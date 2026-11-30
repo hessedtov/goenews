@@ -1,0 +1,411 @@
+{
+ "issue": "2026-11-30",
+ "built_at": "2026-11-30T12:20:35+09:00",
+ "sections": [
+  {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "서울신문(서울)",
+     "title": "李 “김용범, 거래소 이사장 고사… 아예 자본시장 개혁 전권 맡겨”",
+     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130031006",
+     "approx": true
+    }
+   ]
+  },
+  {
+   "name": "경기도교육청",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청특수교육원, `행동중재 교사 치유·회복 프로그램` 운영 - 코리아투데이뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40bGtMTEMzeEdiYU9NZXgyelZXMGx0NG5ZSnJBalBHM1JTRFdhRGd3aDJOY2dYM18zYjB2WUsxRGhEWHpUQ3FN?oc=5",
+     "date": "2026-11-29",
+     "press": "코리아투데이뉴스",
+     "related": [
+      "경인종합일보",
+      "뉴스피크",
+      "경인미래신문",
+      "내외뉴스통신",
+      "경기인터넷신문",
+      "경기평화신문",
+      "뉴스다",
+      "뉴스잡"
+     ]
+    },
+    {
+     "title": "경기도교육청미래과학교육원, ‘영재교육원 산출물 발표회 및 종강식’ 개최 - 경기평화신문",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa0xCdWxnTDh6Z2NKTk9wYVJ1ckE5aVAtM1pxdFZiWWs3dXcyVGx3d0xZMnRPcXBHeUJFNF83TWxXT0tkZ3lEMVhxTTExWDlFUlhZeGxzWW04Y0hiLVp3bEw2RXFCcEdQWW9kQXdTU2E2WmVIV2NoUzNfNU56cHNzblZBRkM2N3hXNHNBdjYwc0NkNjlCNkE?oc=5",
+     "date": "2026-11-29",
+     "press": "경기평화신문",
+     "related": [
+      "경인종합일보",
+      "매일타임즈",
+      "팝콘뉴스",
+      "더코리아",
+      "여성종합뉴스",
+      "뉴스잡"
+     ]
+    },
+    {
+     "title": "경기도교육청, 2027학년도 초·중학교 학생배치 대전환 추진 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15bldFeGtNVHdRZWxHS2xERHA3ZUFEVGVTQ3BmMmtHUHpuNkpiYmtRRFRVTDZyM1Z6Sk5iVzZBbHV1S3plaHp2RjBCbEpwYnpLZnZwNXU5Wl9aN0FPNnNKNHV3?oc=5",
+     "date": "2026-11-30",
+     "press": "경기신문",
+     "related": [
+      "동방일보",
+      "일간투데이",
+      "환경in뉴스",
+      "쿠키뉴스",
+      "수도권지역뉴스"
+     ]
+    },
+    {
+     "title": "경기도교육청미래과학교육원, 영재교육 연구성과 공유… 학생 186명 참여 - 천지일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lSjFmdVdDVThvQzVtUUVDY0Vab1Vtbk1XTThHSlA5TnNxY2hZTlRmU1gtNEFEVF81cVdJUnpiWk5rNGtlazZiUGt3eExvQ1pyb3FiWUNtcWppb3BaX3hXdi1CZWx3aEZFQ2c?oc=5",
+     "date": "2026-11-29",
+     "press": "천지일보",
+     "related": [
+      "포인트데일리",
+      "내외뉴스통신",
+      "투어코리아"
+     ]
+    },
+    {
+     "title": "경기교육청, 2026 경기진로교육 한마당 개최 - 환경일보",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKcUZqN0VrZ1poZzNKX21OMV9vMkhQQXRFczBJY215QjIxZ3hLd0hKUW1EMHYtYU5mRGdWbEczWE5JcUhjR2ctY1lFampod3RBN0ZyNEJ0YU8ybnpQVW0wUlNqbXhWc3gx?oc=5",
+     "date": "2026-11-28",
+     "press": "환경일보",
+     "related": [
+      "경기인저널",
+      "팝콘뉴스"
+     ]
+    },
+    {
+     "title": "경기도교육청, 사학과 소통 강화…공·사립학교 균형 발전 모색 - 산경일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43a1BXVmpMU19GMTR6MUp2eWg1RWozYkVLdFNmSXhoanlNMjVzTlJQSUVFSy1QaUxPQWtOUzBHN0ZtNm50Ny1ocHpzejlPM0tCS2xmVFAtOHdFQWpDdWN1RVdyeW1iMy11bmYzQzZ4cGI?oc=5",
+     "date": "2026-11-29",
+     "press": "산경일보",
+     "related": [
+      "팝콘뉴스"
+     ]
+    },
+    {
+     "title": "경기도평생교육진흥원, 30일부터 ‘2027 동계방학캠프’ 참가자 모집 - 경기인터넷신문",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yNF91WTNlVnF1MjhjNGFWMHFMRHVqWWI4dXRnY3huVE9oVzhnaGIxOXFYZ0ktMjlYUmYxT2EwMkk4RXpmZ3dsUQ?oc=5",
+     "date": "2026-11-29",
+     "press": "경기인터넷신문",
+     "related": [
+      "성남신문"
+     ]
+    },
+    {
+     "title": "양평군청소년상담복지센터 폭력예방 또래상담 동아리 문화체험 진행 - 뉴스미터",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OTlRydUFOMEdBYXJ4bmlRYmJoZklvNzNkOE9xN21xclh3a0hXd2hmXzk1cWNJbUhIY1NZRWRYQjVUcVc0aTc4QlVJd3FtTml4?oc=5",
+     "date": "2026-11-29",
+     "press": "뉴스미터",
+     "related": [
+      "파이낸셜경제"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "교육지원청 및 학교",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도체육회, 포천·의정부교육지원청과 학교체육 활성화 업무협약 체결 - 모닝투데이",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XcHh4cTVMMGtNSXhBVHJxb2w3TnN1UGFnNm1tMVhFUXdSYWktaWtHNFhvVHhVS2gyUm9GcEptbV9MSEZFYkRYUEM2Z3I?oc=5",
+     "date": "2026-11-29",
+     "press": "모닝투데이",
+     "related": [
+      "시사일보"
+     ]
+    },
+    {
+     "title": "아산교육지원청, 학교폭력 전담조사관 전문성·공정성 강화 - 뉴스티앤티",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43UEVQQ2g2VVdwN2l1LXh0d0pWS2xCT19iT05hMGFQSzNvZDQ3cmZZRk1JUjdiSjJ0c09SNDg2UTFWYk5BU1JjZUNxUmtkaElXdFRwRF9UNmczZ3VnZmdzdy1RYk9ZcEdVMHc?oc=5",
+     "date": "2026-11-28",
+     "press": "뉴스티앤티",
+     "related": []
+    },
+    {
+     "title": "경주교육지원청, 「2026년 관계회복 생활교육 연수」 개최 - GBN 경북방송",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wU0pHV1FONk54cHI4RnUySGhYeUhRMTFPQU9YczhvUWlEZ0ctRXRyR1VfZEhfQ0prbDQyQmhJeEMyVWZlTEZCWkkxWld2UQ?oc=5",
+     "date": "2026-11-28",
+     "press": "GBN 경북방송",
+     "related": []
+    },
+    {
+     "title": "김영희 경기도의원 “검정교과서 가격협상 실효성 높여야”…물려쓰기 제안 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZVDB3LUZhTUNoeVg2RFlIWkxNLVY5eHd5QnkzSEttT3NoMUxPRDg0eVRoYjMwZTJvSTZBNHg1TmF3bk5USXZ4M2FnNG5nU1dzMEtBRm15U3I0OFE?oc=5",
+     "date": "2026-11-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "“정책 이어간다더니”…경기도 내 IB 학교 200곳 이상 감축 기조에 학부모들 ‘불만’ - 중부일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oYzBZcVRkZHk2SDFLcHZzWWJvRG5mT1dyYlpMVTFkcEpqMmNyTlU0eTlfT0RJVWZ5UUJyQmxJbGhaYmZPWC0zdURENWsyTnFZUk5fa1FocnQySWEyYXV5LWltVEhhQWREbHVmS28wRQ?oc=5",
+     "date": "2026-11-29",
+     "press": "중부일보",
+     "related": []
+    },
+    {
+     "title": "경산교육지원청, 사례 중심 교권 보호와 정신건강 회복 연수 실시 - 시사통신",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43aHJlWERMOUJ1T1hMVlJqcnFHOWR4ZFVtVTBMSnU3cDh6UXBpNVBCZzByUTFUb2xXYUFKWVJPUEZXWjFWOFo3OEhjalpWSGJQSVlLUGxLLU8zU1NNOHpZY0lGYW13RjFkcFN30gFrQVVfeXFMTjdocmVYREw5QnVPWExWUmpycUc5ZHhkVW1VMExKdTdwOHpRcGk1UEJnMHJRMVRvbFdhQUpZUk9QRldaMVY4Wjc4SGNqWlZIYlBJWUtQbEstTzNTU004elljSUZhbXdGMWRwU3c?oc=5",
+     "date": "2026-11-29",
+     "press": "시사통신",
+     "related": []
+    },
+    {
+     "title": "구리남양주교육지원청, 학생 참여형 학교폭력 예방 뮤지컬 운영 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QdFBZNFJnTlVDTHV0X2JxRC1SUWphSGdtTVlYZWhWMURackUwblF6RDQyWDhmQmFoQ09IN0F1UlVldWN4V2E4UDd3QUxjZWVfYTVfVGZic3dpUl9hTjluYzJB?oc=5",
+     "date": "2026-11-29",
+     "press": "경기신문",
+     "related": []
+    },
+    {
+     "title": "뮤지컬로 친구 마음 헤아린다… 구리남양주 학생들, 참여형 학폭 예방 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxOTRKVmlfUmVVejVxUC1pMHlyODlUVkFNeHJHVm1ybHdjcnRaTEk3SHZUcFQ3Sl9pZXRIME53dU0yYWJDQThETV9lUVVPUmthekNaT3p0ZnhwaWs?oc=5",
+     "date": "2026-11-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "‘고등학교 미리 가본다’… 김포 푸른솔중, 중등진로설계 프로그램 운영 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xam1TaWJmT0x2c2RLak9peXFZSFZHRC1aX0ZsWDdnbFBDb0kzMVVobllxZi1ZXzJSSFpJOW5keDZzTE52ZUN5Q21HR3hfOEJFSkFLMFhJN3I2VFk?oc=5",
+     "date": "2026-11-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "“현장 성과에서 제도적 안전망으로!”… 김포교육지원청-굿네이버스, 학생맞춤통합지원 맞손 - 새한일보",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VdUdDSVZpNklyZk5yWUwxN0NueXJqak01UkFSS3B5QklFZnRJaEo1cUQ2Q1E3Q2lONUVPeGxid19YVUVHbDNiNU9tX19fX0VqdElveUxkTWN2VjZodWtoQ3VXcUJCZ9IBakFVX3lxTE1EbnZjaFRWRy1FOEl6VE1kLTJvTnlDeWwtYUFDTkRhUXk1Yl9oRXNxTDFnMEI3TDJzYnJ6ZjVnaHRtalZJQnFTZHFPZ195RG54OW1GRDlNYnJfTm50WlRJUXM1Q25wNllvbnc?oc=5",
+     "date": "2026-11-29",
+     "press": "새한일보",
+     "related": []
+    },
+    {
+     "title": "상주교육지원청 특수교육지원센터 학부모 역량 강화 연수 개최 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rMWtYZVVTM1Y3M0l2X0xfMEM2eVJkTWxjMWlXWTlhSTdIRU1taFZuV1BjYVZJWFVPRWwtU2E5ZkNLMzdPR0RXTFlYdWFIbUE2ajhDanZwcHJTOUdWaUtxWHhhOA?oc=5",
+     "date": "2026-11-29",
+     "press": "경기뉴스원",
+     "related": []
+    },
+    {
+     "title": "상주교육지원청, 교육공무직원 총파업에 따른 학교급식 현장 점검 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmUy1sQXNVN0laQlN0ZVRSekRTQXM0MGtBRGlrdDNKVENzM2NKaXRRNG5mSHZSQldDQnUxc0NDbG1HOThkVE5Sd0l0d2xhMExDZ3hLeWtKUHVkWTFIZGRhZXMwSQ?oc=5",
+     "date": "2026-11-29",
+     "press": "경기뉴스원",
+     "related": []
+    },
+    {
+     "title": "경기도의회 김경옥 의원, 평택교육의 오늘을 점검하고 내일을 준비하다 - 뉴스파노라마",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3WTFXV0tDT1hpWWVKVVhMd195aG5odUxkaWNGdFBMaGE5LWZaOWZER2l3UXhPVl9mTWhTWk81enp6RmVtQ0Z2a2dua1V6WjBrNlN2OUF4TjFzTE9aZks2Ui12OGZaWWxtOWFPaHBvNA?oc=5",
+     "date": "2026-11-29",
+     "press": "뉴스파노라마",
+     "related": []
+    },
+    {
+     "title": "김포교육지원청·굿네이버스, 학생맞춤통합지원 협약…위기학생 조기 발굴 강화 - 브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vZlBCVEdKTUNOZ2p4WVlxcHVFWFBPLXBNeVhnWjBsUS1uYU1JdEFkdkN3c1BmeFJSNnFmVVJubWtsX1AtVC15VnJheVBldjllRVZ4YzA4THlMUQ?oc=5",
+     "date": "2026-11-29",
+     "press": "브릿지경제",
+     "related": []
+    },
+    {
+     "title": "경기도체육회, 포천·의정부교육지원청과 학교체육 활성화 협력 - 신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ralRkUW5XaFFxb1BjVGNsZjllVm5MRFhyQmdUMHV4LWthUVh4clBUR25CaXViWkRsa2wxUnpENG9VS2tIY2w1d0RnbXdoYnVOc1Z6S1U5UENYbnA1c3dmbWFibHJoODJ6cGNNa3hKbzI?oc=5",
+     "date": "2026-11-29",
+     "press": "신아일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "경기교육 이런일이",
+   "note": null,
+   "items": [
+    {
+     "title": "“학령인구 줄면 교육예산도 줄이나” 전국 교육장들 우려 - 광주드림",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ETTVtOTA5RGk3czV0Ym0zNlMweE9VeUh6andieFdici03WEhvMTN1Qjl6MUpjdllnWjdBaE82YWVoejlHbEUwX2NJY3BVN1JxQ29veU1OdHdxcldlcjd2UnRLeG1jeHJVbEE?oc=5",
+     "date": "2026-11-29",
+     "press": "광주드림",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육계",
+   "note": null,
+   "items": [
+    {
+     "title": "세종시의회 손인수 의원, 관계회복 숙려제 초등 전 학년 확대 앞두고 준비 상황 점검 - 모빅경제",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Q0NJeU9NWlBFU0VnSlQ4bXVEVWprN1EtVEFMSnZFWV9vbVM0TXd1OGlEbHY0RHhIQkhRT3BWeE8yYnVVUm5Wd19Xa0dZY3VHeXpIdG9fRGtYM0lENkR5dGRUc2Y4SXhqUWd5eWJlM3I?oc=5",
+     "date": "2026-11-28",
+     "press": "모빅경제",
+     "related": [
+      "뉴스홈"
+     ]
+    },
+    {
+     "title": "전국교육장협, 지방교육재정 안정적 확보 촉구 - 서울일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWWg5TzBYbTZVR1lSZjhPVldQZlBvWUJHUDZaWGtlQVcyTzFZRTJNTUx3dkJsVXo4eS1JYWtubkhma3E4X3lFVjJyeUFOS0F5eWJOUXJXMC1sUEhUOEp1MFd2aGZsQi1zdm1j0gFvQVVfeXFMUC1hZVpDSmJmUTVITHQ1WDNKRWhMQlRlbGV6clk0clZ3cUh4QkU2X05nUVRXTTNkQVFHRHgweW1UNzQxa0VnQ2VPMVNyVGRVb3UwNmQ5Q2prb0RWZ1I0ZWFlaExSMjViWGE2ZmRhLVhj?oc=5",
+     "date": "2026-11-29",
+     "press": "서울일보",
+     "related": [
+      "유스연합"
+     ]
+    },
+    {
+     "title": "충북사립학교법인협의회 정부의 교육재정 축소 반대 - 충청타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xUDRzcXhhbVhzQUpRbXVoUjNCb3JhRTJoYmhTYXhPMVV2SDVrdWx1TEVlcW5YYW1sSUpIN0h3ZDV2emVpWkplV19nUmFNLUFiVDJLd2E5Sm1nZTdKald3MVYwMEFxN3cy?oc=5",
+     "date": "2026-11-29",
+     "press": "충청타임즈",
+     "related": [
+      "충북일보"
+     ]
+    },
+    {
+     "title": "교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최 - 경남열린신문",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Md3MtRXJwWC1TeE5xTXp5M2YxTVg4dWh5cklvejBpU0ZmcElPYVJELXpmUXRfWjIzVHFqdi0yTzdUWnZtSjllNFNPQm1Fb25iamJ3SGtEZnFOT1NYclNKQ3c2aWcxZDhvb2w3SWpQYjJkVzNm0gF0QVVfeXFMTkx3cy1FcnBYLVN4TnFNenkzZjFNWDh1aHlySW96MGlTRmZwSU9hUkQtemZRdF9aMjNUcWp2LTJPN1Radm1KOWU0U09CbUVvbmJqYndIa0RmcU5PU1hyU0pDdzZpZzFkOG9vbDdJalBiMmRXM2Y?oc=5",
+     "date": "2026-11-29",
+     "press": "경남열린신문",
+     "related": [
+      "미디어투데이"
+     ]
+    },
+    {
+     "title": "충남 학폭 65%는 처리 기간 '4주 초과'…천안·아산은 97% 이상 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXMmxHa2E0dHJQYkVuRFd3aFlJTWhmZmxhVkFqZ2ZyVV8yUnpSZUZDdDdzYVBGZ0R2SWdmUFpQenlpNDNmb0VOSXJHV1M0Z2QxQ0U4SXhnSE9PMU9FS1p3atIBYEFVX3lxTFBXMmxHa2E0dHJQYkVuRFd3aFlJTWhmZmxhVkFqZ2ZyVV8yUnpSZUZDdDdzYVBGZ0R2SWdmUFpQenlpNDNmb0VOSXJHV1M0Z2QxQ0U4SXhnSE9PMU9FS1p3ag?oc=5",
+     "date": "2026-11-29",
+     "press": "연합뉴스",
+     "related": [
+      "대전MBC"
+     ]
+    },
+    {
+     "title": "충남대 학생팀, 전국 AI 경진대회서 교육부장관상 수상 - 뉴데일리 충청세종",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GMG1hT2UwMTFyNThCM2NsNXQ2M1RBUmhKQjFYVHFGaEo2LVltLVlDbkwybmU4OTV5RkJEN3otYTY2ZzFJN1hfZEFwYzkxWk9aYWtMUVhsM0gxLTMyTUctUWJ0UUctTm5mTmgzUm5Qd3pjVHB5eUxsQzFB0gF_QVVfeXFMT3pxZ3B2NzdpZjZEcVJLdzlVTzN6S3lLVkF0VGJjVEl6cEU5V1NXb3M3T19yakZ5R1ZRak1FVDZEdzZBSXpBTjAzWHI0SFJPaEUtT19UTTRpYjVVcWs1NTY3TWVnR0hiLUYxRW02RTBFQjQzaUJOOVVuV0otMDd0VQ?oc=5",
+     "date": "2026-11-30",
+     "press": "뉴데일리 충청세종",
+     "related": [
+      "충청뉴스"
+     ]
+    },
+    {
+     "title": "심상록 경도의원 발의 학교 유휴공간 활용·도시형캠퍼스 조례 2건 본회의 통과 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjck1oU0I1MzBvbkJmVWtBUGVKY1oyM3QtSDVXODI4WmZKdi1RNmNoeU9ZSEQyTW9VT2J2bHNFZVRua0lvT01zUXFYUQ?oc=5",
+     "date": "2026-11-28",
+     "press": "더코리아",
+     "related": []
+    },
+    {
+     "title": "‘참교육’서 만난 인생캐…제 옷 입은 표지훈 [쿠키인터뷰] - 쿠키뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sbE5uVUs1ZzctSmJBUjNtZFpYc3MwVWxrVm9YTWpDSEo3SnZlWkJlei1XdF9tMkFnY09QQ0ZaanNrRUV6b2ZIMVlOWTQ5NHBNWDVISDlHdGNjRlIwdVJ0X2ZsZw?oc=5",
+     "date": "2026-11-28",
+     "press": "쿠키뉴스",
+     "related": []
+    },
+    {
+     "title": "지방교육재정교부금 개편안 국회 심사 기한 임박… 교육계 ‘막판 총력전’ - 세계일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1weWh1RVF3Vng0T2lLb2lLTEI0TnB3cm1idkl2SmE0MzVFbEJrMUZPZ1c5UHFTZ0Q4S0p0QXNSYy1nZS13Q1RPbGFwQ2FtaDhV0gFUQVVfeXFMTUFwN2hfVnRYMFlWYkhFZ3J1OFhQOG1RSW56NzNQeThYUUNQUUJTTHhTS1ltWTFnb2R0MmFuUm1kR3l6TXUweWZyMGs2WGRzOGN0ODIw?oc=5",
+     "date": "2026-11-28",
+     "press": "세계일보",
+     "related": []
+    },
+    {
+     "title": "교육장협의회, “공교육 확대…내국세 연동 지켜야” - KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aWnNHZkRMMnowLU5Wd0JCdUpGTEw3LV9rNzJOQlRnaHdueW1BQzBqSHBqLWhVbkpPeFpVcDVncFJsWDlkZ2tOSlJRQ3FnT281SzJGdXppYVZxcms?oc=5",
+     "date": "2026-11-28",
+     "press": "KBS 뉴스",
+     "related": []
+    },
+    {
+     "title": "\"내년 교부금 9.5조 부족\"…교육장들, 내국세 연동제 유지 촉구 - 아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96RkZMaUFjd1pvT0ExWmVZNjB1aTlSMWRNZGVoSTRyYjI1NFMxRGgxWVk1dVctWS05aEZqX19HdGhkTU43WU80LTUxcWFUcTJYWmZoUWxmQ3pXWE4wMEtzdw?oc=5",
+     "date": "2026-11-28",
+     "press": "아시아경제",
+     "related": []
+    },
+    {
+     "title": "“시험지 더럽다”며 담임 머리채 잡은 초등생…영상 공개에 부모가 낸 진정 종결 - 매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aQmJ5RmpfdmJieFVfNzNILThJWElzb2xKZGR4QURuQnRSdGZMUlNSSjlhenEtY2JrQ2ZaX3FueGs2ZkVwNEdIUDhtNmJ5UlhaRDZLag?oc=5",
+     "date": "2026-11-28",
+     "press": "매일경제",
+     "related": []
+    },
+    {
+     "title": "학생들이 만든 `학교폭력 예방영상` 첫 공개 - 대구광역일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HeVAtTTBSMVBydEhMVFljZXhoUWtIR2d4SG43RFRIVHlhV0l4ODhTV3dyRzk5VFpVcFJZQ2dfN2plRnd4YUR2WXRCRzhmS29DZjY0bmxsNms?oc=5",
+     "date": "2026-11-28",
+     "press": "대구광역일보",
+     "related": []
+    },
+    {
+     "title": "성지송학중, 학생 주도 영화 제작 ‘목포스쿨영화제’ 수상 - 호남교육신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aZUJLbkQwY2M3MVE5YnYzcW4xcGJQaldIcWJZQnBvSUZjb3ZYb0l5UXQ3eUZQZ2JGOE5rcnBKbG5MSGJBU1JMODV2bnlzTVNlUlNRQS1Va3hSb1dzTXIya1V1S3RZOUs2YU1ERw?oc=5",
+     "date": "2026-11-28",
+     "press": "호남교육신문",
+     "related": []
+    },
+    {
+     "title": "부모의 쉼에서 아이 안전까지…보은서 학부모·경찰 소통 - K-Life TV",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56Z2tHMEhMQ29wUG5DMlNWQ0lXSFFsWnFWTDktOFhieTlsTkpDZlpnUGZldGp3bFhvaERHMTc4dWVfS01wd2ptT2cxYURsRlRIal92N1gwaGF3ZDc3ZkRMd2ZLMzdYeGhOZkJuVw?oc=5",
+     "date": "2026-11-28",
+     "press": "K-Life TV",
+     "related": []
+    },
+    {
+     "title": "제주 학교안전경찰관, 학교 구성원 만족도 85.8%… 지속 운영 필요성 89.2% - 라이브제주 LIVEJEJU",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyWWNnNFNFZTBzVTVmOTU3UjFWWjlENlRoRlI5dlp6eUlHSnl0SUtNVnpTUXhobEdEQmJZbUhlYVp4elpSWUZFT0U4ejhsdnBQNHFYbjFOV1U2cUlOdG13dkhVeVhoc0k5STdxaFpn0gFyQVVfeXFMTkY3cVdVQk1qXzktOEZBaDJ6cHRwWTZ4dTUwVmR4VTVOellmdDVTQ0E0NmJHci12RGoyTll1Q0RXbjM3M2Y2X1M3aGZoclEzaEZ3cFQ4bmpMRTJSQjdyYVJVRUJIcFdDQ1FBQzBOVy1iWVVn?oc=5",
+     "date": "2026-11-28",
+     "press": "라이브제주 LIVEJEJU",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "사설 및 칼럼",
+   "note": null,
+   "items": [
+    {
+     "title": "[기고] “머무는 도시는 교육이 만든다”",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338107",
+     "date": "2026-11-30",
+     "press": "인천일보",
+     "related": []
+    },
+    {
+     "title": "[칼럼 - 이진희] 수능식 내신 감독, 취지는 옳지만 방식이 과하다 - 유스연합",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZYlVaa3hvUVoyNk8tWVhpZUJhSmlwMmpjcFNSQ1FQYW1wbjVvanBhQ2N6VTRzakNfZk1fZ2U5TXBxUlRzYjc3NmtRZHdOeVlVdnNv?oc=5",
+     "date": "2026-11-30",
+     "press": "유스연합",
+     "related": []
+    },
+    {
+     "title": "[생활법률_칼럼] 학폭위 처분, “4호·5호면 가볍다?”...따져볼 쟁점은? - 시선뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14LXJTaDFucDcyMTNaTDNDd1NpVHBpR3dDY3gzVXpGcmhGbVNuRGlieTRaV1huZi03ejZVTEtHWmRJcWZfS2lWc25KakVuRFFsV1BfOWZVTlozNUhMWmoxZzFoVThDYUhHbW5jRFU1RzJJQdIBckFVX3lxTE14LXJTaDFucDcyMTNaTDNDd1NpVHBpR3dDY3gzVXpGcmhGbVNuRGlieTRaV1huZi03ejZVTEtHWmRJcWZfS2lWc25KakVuRFFsV1BfOWZVTlozNUhMWmoxZzFoVThDYUhHbW5jRFU1RzJJQQ?oc=5",
+     "date": "2026-11-30",
+     "press": "시선뉴스",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "[기획기사] 경기 교육",
+   "note": "경기신문 월요판 교육전문 섹션",
+   "items": [
+    {
+     "title": "[경기 교육] 화성오산교육지원청, 위기학생 301명 지원…학교·지역사회 손잡고 맞춤형 지원 체계 구축 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rMUFuelBHQkRwUkh3VzFtNVJkQWdpMmFMVjkwY3NieS1sZ2N0WDQ2TTBhSHN1Zkt6THlHVEtybGJ0a2hHZjhxT1FPM0xpZ0k1ZmE4aEppTGdXVUVpN3dJWDd3?oc=5",
+     "date": "2026-11-29",
+     "press": "경기신문",
+     "related": []
+    }
+   ]
+  }
+ ]
+}
