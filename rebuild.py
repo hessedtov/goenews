@@ -6,7 +6,7 @@
     python rebuild.py --only-classify       헤드라인은 두고 재분류만
 
 지난 기사는 RSS에 남아 있지 않아서 새로 수집하지는 않는다.
-  · 주요언론 헤드라인: 구글뉴스 날짜 검색(after:/before:)으로 다시 고른다.
+  · 주요언론 헤드라인: 네이버 신문보기에서 그날 9개 종합지 1면 머릿기사를 다시 받는다.
     한 신문도 못 받은 날은 기존 헤드라인을 그대로 둔다.
   · 나머지 섹션: 그날 실렸던 기사를 지금 분류 규칙으로 다시 나눈다.
     (예: '경기교육 AX·AI'가 생기기 전 지면의 AI 기사를 그 섹션으로 옮김)
@@ -78,7 +78,7 @@ def main():
         msg = []
 
         if not a.only_classify:
-            hl = headlines(day, conf, past=issue['issue'] != today)
+            hl = headlines(day, conf)
             if hl:
                 sec = next((s for s in issue['sections'] if s['name'] == HEADLINE), None)
                 if sec is None:
@@ -89,7 +89,7 @@ def main():
             else:
                 kept_hl.append(issue['issue'])
                 msg.append('헤드라인 못 받음(기존 유지)')
-            time.sleep(1)                                     # 구글뉴스에 몰아서 묻지 않게
+            time.sleep(1)                                     # 한꺼번에 몰아서 묻지 않게
 
         n = reclassify(issue, clf, rules)
         msg.append(f'AX·AI {n}건 이동')

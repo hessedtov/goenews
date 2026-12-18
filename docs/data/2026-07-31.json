@@ -7,33 +7,57 @@
    "note": null,
    "items": [
     {
+     "press": "경향신문(서울)",
+     "title": "재계 숙원 대거 반영…메가특구 타고 ‘장시간 노동’ 부활하나",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003461530?date=20260731",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "“남아도는데 값은 안 떨어져”… 시장논리 안 통하는 금계란",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001864090?date=20260731",
+     "approx": false
+    },
+    {
      "press": "동아일보(서울)",
-     "title": "30년 교단 지킨 초등교사…뇌사 장기기증으로 4명에 새 삶 선물",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSl81ekp2eEtFOFpRQXp2V3o5Z1hCejFiSk45cV91S1VzWjB2a3l0c3J1V1NWcm0yaERveVV0WW5UcE1kVW1LUFZPUm9HYTVnSHJEM0gzXzd6NWRiRG5GeFNUY1NvYnB0V1l4amxBaW92RFRxQWfSAWZBVV95cUxPYjgwV2MzQ1VoWjVCVWtJTG13TloxRE1fZlNwNVI3YjV3VDZwSWZ1LWtZcGlhSE9zd2pwcmRLMW9BWEpqaDVjYWJSa2ZqUnVQeGR6OEhWOFRycDg1bERQZXN6NmliNWc?oc=5",
+     "title": "[단독]겉도는 공공 주택공급… 10곳중 7곳 청약 지연",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003737892?date=20260731",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "‘922조 증발’ 폭락장엔 정부 없었다",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003666289?date=20260731",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "졸속·위헌 논란 속 ‘보완수사권 폐지’ 현실화",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004147207?date=20260731",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "검찰, ‘급식실 손가락 절단’ 사고 영양교사 기소유예",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUh2RjU0MVVPVk9aN2gwZlZTTWNwRWdNRHYzNG1ZM3pGNVBreHBXd1JaS21DV2dDV2tGdVJtZVV1a1Mxb3RyMjhQenBiOXc5Ukx1cDZlb00wMC1Jb0JLY1NPck5fX0NWUFlfUXRTRkhkOXVXbkpNX1FJVWhpVVV3dm1mbllxeWs?oc=5",
+     "title": "검사 보완수사권 與, 완전히 없앴다",
+     "url": "https://n.news.naver.com/article/newspaper/023/0003990642?date=20260731",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "‘교육감도 탄원서 냈다’…檢, 급식실 안전사고 영양교사 기소유예",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGbE9jUUdiSWdhdlBCczB1NHJsM09xR3FlUlJadEtUaEpRN2JCdndvMmNUbFVKQ2VvS1o3MDg0cmd0SDU5UnFPQkIzdDZJVzBzRWthQjdB?oc=5",
+     "title": "검사 수사권 뺏고, 특검 수사는 시킨다…여당 ‘모순 입법’ 논란",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003541442?date=20260731",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "‘키세스 시위’ 참여 교사 징계 않기로…시민단체 “교육청 사과해야”",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRTFtM3k4WUZPczV3dERYWmVwTHpXaE1QaUVkcTM0UlVyNmViLXJ6X2RiU285WEFaM2x1SnJxeFVHZFFScXE4Y3hqT1ZfSE1uQWtsVGprUzlPMGtDbm5uZA?oc=5",
+     "title": "[단독] 기간제 4년 허용·주 52시간 제외 포함 ‘반노동 메가특구법’",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002816556?date=20260731",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "'14세 때 4명 살해' 美 고교 총격범, 사형 선고 면한 이유는?",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwZnpydjNfaEExYUc5N2oya2t1UFpCYkxpWDhJOHYtc3pCM3NqamxhX191NjVUSGIxMFBYMXVsNm9aVUtfQlNnQmhVdHdyUkNWMGN0R1h3WVhRcFlJcVgyVHRDVFdUUGVKY2FVbmx3?oc=5",
+     "title": "檢 수사 지우고 증거로 못 쓰는 '사실 확인권'? '서류 기소' 시대 열리나",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000945444?date=20260731",
      "approx": false
     }
    ]

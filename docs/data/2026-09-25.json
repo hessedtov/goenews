@@ -3,24 +3,6 @@
  "built_at": "2026-09-25T09:30:52+09:00",
  "sections": [
   {
-   "name": "주요언론 헤드라인",
-   "note": null,
-   "items": [
-    {
-     "press": "세계일보(서울)",
-     "title": "전남광주교육청, 심민철 신임 제2부교육감 부임… “통합 조직 안정 적임자”",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QTUQtUlNsWXhhQlNzdUNYWnk2Vm5yLWstYk1TSVlWenpJZk05dl95Z0pBR2UtaEw1OVM4T05fUVJPelo1NXZESXJKc0JLaGNVV2FxR0JraTLSAVRBVV95cUxONDIxczBNWlVUSkdRbzAyNjRPWnZmUHFTY2wyYWN3eDAzUW5ET1JtcmlRYU5vQmg1NGRSdGlNSV9hd3YxTDhTTlM0cy1oa1hLVHE2SlQ?oc=5",
-     "approx": false
-    },
-    {
-     "press": "한겨레(서울)",
-     "title": "교육부 장관이 직접 사과하라 [한채윤의 비 온 뒤 무지개]",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GektqNGpwRHJYSHc2SjRtQy1EaUk2cWxUOVUyamx0eFJGZGhDY1B3M1lleWprblhUcmdFbFEyanROalpISEFzd2pvSjRtVzlsVVlVOGNVaVRDcWdHSkhZQ1dHZGk0dw?oc=5",
-     "approx": false
-    }
-   ]
-  },
-  {
    "name": "경기도교육청",
    "note": null,
    "items": [

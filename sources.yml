@@ -56,56 +56,55 @@
 종합지:
   경향신문:
     도메인: khan.co.kr
+    네이버: '032'
     주요: https://www.khan.co.kr/rss/rssdata/total_news.xml
     오피니언: https://www.khan.co.kr/rss/rssdata/opinion_news.xml
   국민일보:
     도메인: kmib.co.kr
+    네이버: '005'
     주요: http://rss.kmib.co.kr/data/kmibHotNewsRss.xml
     오피니언: http://rss.kmib.co.kr/data/kmibColumnRss.xml
   동아일보:
     도메인: donga.com
+    네이버: '020'
     주요: https://rss.donga.com/total.xml
     오피니언: https://rss.donga.com/editorials.xml
   서울신문:
     도메인: seoul.co.kr
+    네이버: '081'
     주요: https://www.seoul.co.kr/xml/rss/rss_society.xml
     오피니언: https://www.seoul.co.kr/xml/rss/rss_opinion.xml
   세계일보:
     도메인: segye.com
+    네이버: '022'
     주요: https://www.segye.com/Articles/RSSList/segye_recent.xml
     오피니언: https://www.segye.com/Articles/RSSList/segye_opinion.xml
   조선일보:
     도메인: chosun.com
+    네이버: '023'
     주요: https://www.chosun.com/arc/outboundfeeds/rss/
     오피니언: https://www.chosun.com/arc/outboundfeeds/rss/category/opinion/
   중앙일보:
     도메인: joongang.co.kr
+    네이버: '025'
     주요: https://rss.joins.com/joins_news_list.xml
     오피니언: https://rss.joins.com/joins_opinion_list.xml
   한겨레:
     도메인: hani.co.kr
+    네이버: '028'
     주요: https://www.hani.co.kr/rss/
     오피니언: https://www.hani.co.kr/rss/opinion/
   한국일보:
     도메인: hankookilbo.com
+    네이버: '469'
     주요: https://rss.hankooki.com/news/hk_main.xml
     오피니언: https://rss.hankooki.com/news/hk_opinion.xml
 
-# ── 주요언론 헤드라인 = 9개 종합지의 교육 기사 대표 1건씩 ──────
-#  구글뉴스에 'site:도메인 + 질의'로 물어 그 신문의 교육 기사만 받습니다.
-#  제목 점수 = 핵심어 2점 + 보조어 1점. 2점 미만이거나 제외어가 있으면 버리고,
-#  가장 높은 점수(같으면 최신) 기사를 그 신문의 헤드라인으로 씁니다.
+# ── 주요언론 헤드라인 = 9개 종합지 1면 머릿기사 ───────────────
+#  각 신문의 '네이버' 번호로 네이버 신문보기(media.naver.com/press/번호/newspaper)
+#  1면의 첫 기사를 가져옵니다. 아래 패턴에 걸리는 제목(공지·사진)은 건너뜁니다.
 헤드라인:
-  질의: '(교육 OR 학교 OR 학생 OR 교사 OR 교육부 OR 교육청 OR 수능 OR 입시) site:{domain} when:2d'
-  마감시각: 9          # 발행일 09시까지 올라온 기사
-  범위_시간: 27        # 그로부터 거슬러 올라갈 시간 (전날 06시부터)
-  핵심어:
-    [교육부, 교육청, 교육감, 교육과정, 교사, 교원, 교권, 교실, 수업, 학교, 학부모,
-     초등, 중학, 고교, 고등학교, 유치원, 늘봄, 돌봄교실, 방과후, 학폭, 학교폭력,
-     수능, 대입, 입시, 사교육, 학원, 교과서, 학생부, 고교학점제, 급식, 교육부장관,
-     국가교육위원회, 교육교부금, 특수교육, 유보통합, 디지털교과서, 의대 정원]
-  보조어: [교육, 학생, 학년, 대학, 수험생, 청소년, 진학, 등교, 방학]
-  제외어: [탄핵, 시국선언, 총회, 예고, ㅠ, 체육관, 분양, 아파트, 주가, 역경의 열매, 운세]
+  건너뛸_제목: '^\[(알립니다|사고|社告|바로잡습니다|정정|포토|사진)\]|^(알립니다|바로잡습니다)'
 
 # ── 구글 뉴스 검색 (키 없이 무료) ────────────────────────────
 #  통신사(연합·뉴시스·뉴스1)와 방송사는 이쪽으로 들어옵니다.

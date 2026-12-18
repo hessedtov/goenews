@@ -8,50 +8,56 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "서울 중·고교 원거리 통학생, 연 최대 16만원 교통비 지원 제안",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SFlKdmxpX1p0TFppamI2Q19EZUp5OFlIMS1uSnltaGFiU1JaYS1RVXF5MzBYeVBNSFpUX3Q2ZDlfUDlRd3FVaEtrZG5vZkRsZGxfM3BWV2k2Zw?oc=5",
+     "title": "지지율 하락 부추기는 부실한 인사 검증",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003469021?date=20260908",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "‘대미 투자 1호’ 가스발전… 원전 8기 건설 MOU 검토",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001871454?date=20260908",
      "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "‘2년 전 공기권총 수업 중 교사 부상’ 왜 보고 없었나",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85eWczeE5kNHUzdk5tVXg4LXpUNmhXamxWa045SHdRY2pKa0VLZDRXelFVdnZ5N19Wa2lvS2l6ODVnRGRLRFE0RmpGLXdfTGgtdkpsOFhWb016SHV4Q2hWb0gwZm1IVWJodXJmeTBDS18tdjZIYlHSAWZBVV95cUxOT0FPN2tNUl9yaFZPZ3hBSHd5TTdFM0ZxSDViOVRlOXdjUUx6Mjl2cXEyWW1zcXFudHJzVnNjQVFzVXRJQ2NwQ2doaHQyeVlPR2toMEREcDUzdVZuNDhOTkg4UDNUUkE?oc=5",
+     "title": "김승원-용혜인 장관인사 늪에 빠지는 여권",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003746416?date=20260908",
      "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "오현주 서울시의원 “학교 10곳 중 7곳·유치원 10곳 중 9곳 급식점검서 지적… 매년 점검 실효성 있나”",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OM0dtMUtQazdYejAwRHBTTVhjSUQyQTFqZnpCczA4M1VWcVpNU01QclpxcXUtM0FhRmdlLTJXTWVrdHRUTVFSWld2bnFMWmUxdU9tRGxLU1pEc1hPMGhJM3dCOEtzN1JVRl9JTA?oc=5",
+     "title": "“민주 오빠들 더 있다” “한동훈 청문 나와라”",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003677699?date=20260908",
      "approx": false
     },
     {
      "press": "세계일보(서울)",
-     "title": "경북도교육청, 수험생 대상 수능 모의평가 실시",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tWExmQnZBZ1FlRUc3NDVTSU5uTGlILWVDNDQyaHNCOUtSa1VNS29fM2I0a1NETTBMVUc3R1VPempXY2JFNmpDXzRRZkRocnF1ZFFSdk0xNUTSAVRBVV95cUxNbkZyR1ZUWXhXbEMyU1ZBeWlkQ3lpZGp0cWhOOUFWSkpjN1JpNktkQzJkY05WWl9UVWRVb3RUYkV4ZFFabUx5dXYxaEdfMTB0MHRZZmw?oc=5",
+     "title": "한동훈 “민주당 오빠들 게이트”… 김승원 “부정청탁 없어”",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004157047?date=20260908",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "학교서 AI 사용 막겠다는 뉴욕… \"학생들 간 교육 격차 커질 수도\"",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEpGZ1R6WFlHZTRnaG5ZeVlxaVIzWDZKczljU3Z2X2g3aDAwVUthT1paRGF5QnRzdmlfa3lxeXBFbi1lYW1ONzNSX19URm8xU3NxTFNZZU5HaXQ1ZXhuNldVUGIxb0xVSmxUOVhsWnFVUEJfaHZFbkdsODNTZDVvcjhJdFo0eG93a1g4T29SWmFmS0NYN3U4YUp5Z0RWZw?oc=5",
+     "title": "[단독] 與지도부, 靑에 ‘용혜인 부적격’ 의견 전달",
+     "url": "https://n.news.naver.com/article/newspaper/023/0003997212?date=20260908",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "학교가 어쩌다…“죽여버린다” 학생 말에 ‘방검복’ 입고 출근한 교사",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GcGdaNkczZTdPYmpTYkI5aFRDNFpDQmdOdDdnUnc3LWl0UUw5N195bXkxbHlwVFdiV1l2NUhNbTZ0WERWM19uV3hkSjNZb19GRnZ2VzR3?oc=5",
+     "title": "나치 후 처음 집권 넘보는 獨 극우당…그뒤엔 ‘가장 위험한 남자’",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003549785?date=20260908",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "명지대 미래융합대학, 2027학년도 수시모집 만학도전형 및 특성화고등졸재직자전형 입시설명회 개최",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WV1V4UjlvbXVLQVJfRUJqTU9yNTkydEJaTmFoWHlpRFhYSHFSR3V6V2hWQ195VENDSGZGNGc4cVZDSFlib1lxTWtpWWROUkhSek52QmNUYXpjaERqTmFCTzVQSDhVcEU?oc=5",
+     "title": "[단독] 구글, 불법촬영 삭제 요청 피해자 이름·직장·전화 노출시켰다",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002822051?date=20260908",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "경북교육청, 자체 수능 모의평가 '호평'....\"평가원 시험과 유사\"",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LLThNQkxZa2VKd2ZGRjNiTkt2c0x5elRsVndJdXhxc0h0enpudFN2d3VIMTJKU2M1dG0ySklGS0dJWlJfNkFTR0c3SmVTc2hyZENQMkNfcTdzQnQyNUJsX2hmTXhjZEdWbGRfZUpn0gFzQVVfeXFMUFNJYzFlOHFpdFBlbjNjRi1sTXVMYzBKVi1ETncxbFNsakVpaUt1SE1rSDFaa0FSNVluLXFOeVdrd3ZiYm9qaXJZd0RuMlU4YTdwR1R4VlFSLThHSUJVeExQR203Ym1fQmUzbG1zQndXN2lJaw?oc=5",
+     "title": "\"최 의원 삼실 와, 송영길은 돈 줘야\"…'김승원 게이트' 민주당으로 불똥 튀나",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000952635?date=20260908",
      "approx": false
     }
    ]

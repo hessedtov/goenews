@@ -8,50 +8,56 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "고등학생 10명 중 6명 가짜뉴스 접촉…미디어 교육 참여율은 초등생보다 낮아",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWbXpfYlFOb1A4emd1MktoSF93OGVjY1JsSXV2MHFvRmk3VDhZMnd3S0NJV0JQQ01tSnJ6RmgtT0dlRFRFYWJwT1B1N1BVMmxDcUhWWkZZTU5jUQ?oc=5",
+     "title": "역차별 논란에 가려진 ‘다문화 정책’ 사각지대…“보이지 않는 차별” 봐주세요",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003480511?date=20261104",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "신천지 논란 없던 일로… 황당한 與, 두달간 헛발",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001882760?date=20261104",
      "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "급식도 돌봄도 또 멈추나…27일 학교 비정규직 총파업 위기",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FTHJnYVNFR3BwLXJwLUVERHlCWGZjMHVydC1OcXZVREFxVkpVSDAzNXpjQ25ZZ055aHVkUlY2YXg1cDJiZmpoaTk5VmhPajFUd3g0c0JHcEFXU2R1MVA0RkVpNF9OdjFFcF9kRFJwRWZHMHZ3eGfSAWZBVV95cUxPZW5PNTVzcUw2OGI0TzIzVWRuRE5iNFVMdWEzaWpUOGxPTWl5MXpSbmdjeHNqeGFFZHJNS2x4UFhyakxwenJLMGZiSmtvMnM0VHhNYVJSWnZPVTZGMFFTOGZqSjliTFE?oc=5",
+     "title": "트럼프 정치 운명 갈린다… 오늘 중간선거 표심 윤곽",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003759905?date=20261104",
      "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "교육부, 교육혁신선도지역 지정 결과 발표",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXVUVKRTVrQVNxM05ub3Vyck5qRjN6d3dHVk9oSlcyckJ2QTFQRFZGVU1XTDNlaVotYUlCeHV4SmhmaHNCZUFZb1RHYU1LV0FheEJYX1kzWi1taDJXdjFCVjJyZkRrYW1fSktzcWJwaw?oc=5",
+     "title": "[단독] 국민적 걱정거리 된 ‘국가 보안’",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003695445?date=20261104",
      "approx": false
     },
     {
      "press": "세계일보(서울)",
-     "title": "방과후 갈고닦은 뮤지컬… 학교예술교육 축제 ‘들썩’",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zX0R5N19KNlJxYmpRWjI0c05pNVVBMUxKN1p4RklMOVJTaGdhZzM3eERQMkpVUW8zSlY5TVkwbkFPVUFJR0JJTFkxT3VsS3RXZkJXYjNZT1LSAVRBVV95cUxNLWFQdkxQS0lTRXY4NUdtMWRYTEJfX05Iell6OEtYS0FyYkRkbWhsWEdDcnZOQjVzeFE0Ny1kZWtITTlYbjA0aEdXSlQ2TERBMURsZkk?oc=5",
+     "title": "AI 해킹 대응 ‘사이버보안 차르’ 만든다",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004172187?date=20261104",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "차예련 이어 또?..인천 출신 발라더, 학창시절 폭로글 파장 \"중학생 때부터 담배\"[Oh!쎈 이슈]",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDhyd0VYR0NsakhNalpMRHZhM0RTU2NHRWRpb1V6MXRkQXVWTTlTajN3MGxkQy1nQjM0ampTQ2wzSE9Id3BvTi05UVY5eFRpcVkyMXA3N0pPMFBIQjhGdDlUeUtvSC12Z0tWZlRNM2owMS1IY1R4Tl9zUVcyc3N4RlhBMDk2aGVsbGo4ai13TQ?oc=5",
+     "title": "162조 미래기금, 정부가 셀프 운용·셀프 감시",
+     "url": "https://n.news.naver.com/article/newspaper/023/0004007650?date=20261104",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "교권침해 인정받고도 원아와 계속 마주쳐…유치원교사, 또 아동학대 피소",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0cGRQZW53NURzREViNmx1elNKU1dES3pQZmJzY1ZUVmxWNDBRbl84d1dfTUowS3R6QkMwUXlIOE94bTdnZi1iOTY2R0VUSUx5VjJqUk9n?oc=5",
+     "title": "[단독] 도주범에 “추적 중” 알리는 황당 법안…형소법 졸속 개정 참사",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003562663?date=20261104",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "학생 절반 이상, 유튜브·틱톡서 ‘가짜정보’ 접했다…교육부 “문해교육 확대”",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XRjRwZU41a0RhUHZ1VXhDN2pwYzRLMUY1VFNTd3Bfc28ycW9PQUc4bjItUUlZZWctLUFZWjAyMTh6YVlrRGpOX3RHekVRdlhMUTVMbUZUNXp3UDVmVXZIeUk2N2lRZEtDdEE?oc=5",
+     "title": "김민석 사과로 끝난 ‘신천지 개입설’…“3자 비밀연합 증거 없었다”",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002830577?date=20261104",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "섬은 캠퍼스로, 작은 학교는 공동수업... 초중고판 '서울대 10개 만들기' 시동",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51NWQ2VUk2MWJoSEEtcDRrNHlkdElBV3FoWlV0a212OWVrTHhjaWxlQXVqRXZZTW93clhVOEdlWTk5NXJZUFhyYXJvWDVkaTBOcTBHR1JIVzR3UlJRUlg5dThpcEhEdjVHMHQtY1NR0gFzQVVfeXFMTkxacVg5OFNGZUZ0bm1COUdTNDN6T0RxSWtIa0ViUEdncmxBZ1Vxa1NCcnJfbV9aM1RRVWJiRUYtVkJQcnFOdTJ2REdTTWNJdEJqbjNDSGw0dGhTQ3dNVzFTQWRHeHJZRkNZLXBsLTN3NlA0NA?oc=5",
+     "title": "\"서울 주요 지역 집값 떨어졌다\"는 대통령 말, 사실일까",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000963462?date=20261104",
      "approx": false
     }
    ]

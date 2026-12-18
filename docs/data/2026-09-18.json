@@ -8,50 +8,56 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "교육부, ‘경쟁률 확인 후 지원’ 3명에 접수 취소 권고",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BZzM4UWxjRlVjbDhUcDVZSzVDZEduZXVxaGRIcHp4VlJua3NOS0VxUXVXdS13M3N3TjFueEZZelIwRTl4Rk1zamJkVktfckJuUS1nVEZwQ0laQQ?oc=5",
+     "title": "다시 ‘긴축의 시대’…미 연준 3년 만에 기준금리 0.25%P ↑, 한은도 11월 추가 인상 전망",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003471230?date=20260918",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "“공포 매물에 농지값만 폭락” 성난 농심",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001873677?date=20260918",
      "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "수능 서술-논술형 도입? 학교 수업 먼저 글쓰기 위주로 바꿔야[기고/이보미]",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KVlBlOENGVW5wckw5T2dvMlEyM3ZjaWZ0ck9MLXVYMHFoYklLdUhCSEFMZEN5eVlzWmhIaXJUZElJeHZEd3l2X2dIbVFPZFFFRktoNVY3cUhoUFdFRDZrQnpRVE9OQ2VaV1B0MmRTRlZaVEctamfSAWZBVV95cUxOQTJwWXBGTDRQLWNWUjU2VFJJN0g1c1gxU0pQVFZTMlJ4aXo5OFoxZ1hRRHdOM1hHSG9sSjVzVHBlMGgyWnFaTS04MmtCT0NVaE45d0dBUGpTTjZIaTVabWJFQmxZTkE?oc=5",
+     "title": "美, 3년만에 금리인상… 긴축시대 다시 열렸다",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003749138?date=20260918",
      "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "탈북 청소년 ‘여명학교’ 건립 반대하는 주민들",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XNDkxX0tDTWlvenhTekllRkgxWUhOWXpydEVtR3BKdkxYSjllVXBIMjZyN2MySWw5MHRtRjZmQlRZb0l1MGt2Q2lUYzdzTVZlNHRnSnFoeENZNXJHSUdHZmxJaFJVVjJRTDQ4SmQ4NA?oc=5",
+     "title": "與 “국민, 이해할 것”…김승원 보고서 강행",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003681394?date=20260918",
      "approx": false
     },
     {
      "press": "세계일보(서울)",
-     "title": "서울 유일 탈북청소년학교, 지역민 반발에 또 떠돌게 되나",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iUVZDVno0Y0V5THo1UnhGR200elFLSk1kbWFPanZTc0lTOEJaek1zNi1KYTRRRUF3azVpRk5LNFZaQl9LR0RNeWc1bHJVdUxrOHdRSjh6NUPSAVRBVV95cUxORXhWODF2T1ExNEJjR0hFZFYwaDJVREpYV3luWGRXU084WDdTOHZjYU5YVURSdHp2UWtteXJLbXhQYmFvQmlUZzVnVERjSzJFVG5PSng?oc=5",
+     "title": "김승원 임명 밀어붙인 與… 정국 급랭",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004159898?date=20260918",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "교사 폭행한 초등생 학부모, 아동학대 혐의로 교사 등 고소",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMEVSekwwWFJKQTZ6bDE2S29VekhnWmV0dzNUWVZhd1E0ZlJ2NHZPaktneU1JUk9LOEhMbXJMZTQxNi1Oem1xX0FzWnVBNEJPUnVSUHgwd2p0anEtY2FURE5GbU5qN0VrV05Zd2RwY180SW1iM1pDY1NOeGpCMWZWakNpZHJpcUFiVHVYeUdUREZtdVFwdlE?oc=5",
+     "title": "美 기준금리 인상, 3년 만에 돈줄 죈다",
+     "url": "https://n.news.naver.com/article/newspaper/023/0003999154?date=20260918",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "교사 머리채 잡은 초등생…학부모는 학교 측 고소했다, 왜",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nMGlyNktmSkV6R1kzVV9kWDc1QmI3U0lIcjhoekRydmdlMFhZZkZPam5rTmRFX0JTN25DcjYtSE0yVXRQUHZGR3BLNlNQWVlmejRrR2RB?oc=5",
+     "title": "지지율 걱정하면서…‘찬성 25%’ 김승원 임명강행 까닭",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003552278?date=20260918",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "서강대 RISE사업단,한국핀테크지원센터와 함께 외국인 대학원생 핀테크 인턴십 운영",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cXNBTkpXeWZBVF9NYWJ2d2lZYVM1U1BoSmUtekVoWHhZeHdzX0pOUFZMeU9WWnpVYmJIZ3VXSmYzazNjNHZXLU1INEtRZm5IS0JwZkJ3ejNFbnUwX0h4SnZYcXFzU1k?oc=5",
+     "title": "김승원·강신철 청문보고서 민주당 단독 채택…전운 짙어진 국회",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002823632?date=20260918",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "'품질 논란' 수업용 태블릿 교과서, 알고보니 '650억' 입찰 담합",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yemtRZE0tVnJ4MTFHQzZBWWE4MENQaGpOYUVGajY4S2tvQmZ2X0FlVWZLNEhnQ2c4ZnItdDlmSkNfLXptU0E4UWdOVHFocG1kTS1MOHFXTnRveWlKU0ljaUdYQ29DQUxuVmd5RVVB0gFzQVVfeXFMT3JVWS0wczA0RnNOU3pzTFJSUTNQSXhwYUtvYVdyS0ZXYmZ1a0Y5Q3BEYXh6cE85dklBSjAyNXZESEdpQnN6UmtNMkFwNkZWUHRtREFwNGV6cEtqQkpERkt0UHlqQ1lEbWhLdURORVFGTWlFOA?oc=5",
+     "title": "트럼프 '인하' 압박에 맞선 워시… 3년 만에 美기준금리 인상",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000954575?date=20260918",
      "approx": false
     }
    ]

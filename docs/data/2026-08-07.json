@@ -7,39 +7,57 @@
    "note": null,
    "items": [
     {
+     "press": "경향신문(서울)",
+     "title": "질긴 폭염…‘끝’이 안 보인다",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003462850?date=20260807",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "물가·성장 ‘폭염 쇼크’… 경제도 더위 먹을라",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001865393?date=20260807",
+     "approx": false
+    },
+    {
      "press": "동아일보(서울)",
-     "title": "교육교부금 개혁, 교육개혁의 시작이다[기고/박대권]",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rV1Z2SVlJVmJsdlFhOXVhcm5PV1NQYXEwbUp2SEx5TWJxWjNoV2tCc3U2UlAwdjNZbjc0YW1MUTJod29tVFpBdWdUVUFoc1BkLXRSWU1ySG5DdkZtODQtbTd6cjdHMndYRWhDU2RneEZtY1RVcWfSAWZBVV95cUxQdVpFeWpRcVVnNFJobF9BSU1QYk5OZ3Y4Tjk4bXZXSmgzM0ptVGlWbXZaV3NOcDRaYnlPQTBGaDM1Z3ctWXVsWFkzcEpxR1FNWmdKbnBZdkF5Rm53U3BmM0l2WF82NVE?oc=5",
+     "title": "40℃ 불덩이 서울",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003739237?date=20260807",
      "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "이부진 아들도 입증한 ‘수능 대박’ 비결…재수생 10명 중 7명이 실천했다",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlFLMmtQUjNSeThoWG5pWjM5UF9zQWZ6azAyNVVYRDYzcmdYZmFxSTkzdkdEYTZLd2o2VlF3am1TeWJBUnU0TmQ0OGExSk01Y0Y3V0NoOVZkdy0tNEJRZG9BQjJSQzY3dThVd2p0bVRnV0ZyYUdua283NzhsY1dhS3FONA?oc=5",
+     "title": "“그늘길 내비 켜세요”… 폭염 생존 공유시대",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003668324?date=20260807",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "서울 39.9도 터치… 7일 ‘더 센 폭염’ 온다 [날씨]",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004148997?date=20260807",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "배재고 사태 터졌지만 일선 교사들 \"혐오표현 자체에 대한 규범이 부족하다\"",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkZzU0pQa28yaUFZQ0w3bGVCRkxzeURCUHo4TnI2WTdNSXpHTUo0cW5NOXQ2QzZ6OEg4eGlkWUYwWlh4ZTlPN3pmdDdrT2h0ak04Q0tNTFBOYlYybHU2V01qbmVtTnYtbkpUblZCVmhzbEFGd1NuVzRRNHdzMGVNWEFCMm5qR0J2WFFkNDZULUo?oc=5",
+     "title": "집주인 전화가 두려운 세입자들",
+     "url": "https://n.news.naver.com/article/newspaper/023/0003991781?date=20260807",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "한국공학대 학생 15명, 싱가포르 대학서 반도체 실무 교육",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwRkd6bFVFalBQVDZoSUlTUjZqTVdQY2RMdkstcnluaTNXV0RsbDkxQTl2OW9TU1BtZ1lPTFRGUUdFVDBnXzF2bGxwZ2pBczhlMHpJU2JB?oc=5",
+     "title": "값싼 중국산 밀려 망한지 10년…K에스컬레이터 뜻밖의 부활",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003542896?date=20260807",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "중앙대, 교육부 ‘2026 G-LAMP 사업’ 예비 선정…최대 250억 원 확보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjdzU2WTR0RDFuYXpQbVIzcW5oTzhFV3NHUFJUMmNPbnhDRWFMNUpOdXkyc2o3OWJSbElmbG5FSy1SVEQ3cWoxaTZYSjM2Q1VhRDZLVUZ5VUw5dGU5U1cwX3NIQkJHS00?oc=5",
+     "title": "정부·서울시, 공급 늘린다면서…용산 주택 물량·그린벨트 등 ‘이견 심각’",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002817481?date=20260807",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "서울교육감 \"교육교부금 개편 땐 '교육 홀대 정부'라는 역사적 평가 받을 것\"",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uM2djeC00ZlNjXzRrMVJPc2hfSFlRc09fZFNrVFBFWm10VWRtQ09nel9nQ0J0cy1TbXRhZlFUQ0kwLXVrUjBGLWc2VEpOc0R0QkFVaGlpTmlJbnJNeXdvdlliSWxpVVNiR0UtcWZR0gFzQVVfeXFMT25pTlRnc1ZfejhGbXY5SnJieU9lT0gySzVNbFpLYmhhMkE4NC1kalVzM2lDVGVBWFZ0aWM3cmpyYkZxSTlaY2tBdkRLZFJXV0lGa0VlRTI5TmYtVFQ4UFJKa2lBdlNzM2QwdnZlSHJOZmxrRQ?oc=5",
+     "title": "세무사도 '쩔쩔'… 20년 새 9번 뜯어고친 부동산 세금",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000946598?date=20260807",
      "approx": false
     }
    ]

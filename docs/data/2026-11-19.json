@@ -8,50 +8,56 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[서울25]서초구, 수능 다음날 수험생 등 ‘만취예방 캠페인’",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NDFpSTlEVm44UWtLUmN6WUVkcWZFTTgxRmhRQ0IzYVd2WjlYcEp6LW1ZXy1pajJTSGVDdTJ3Sm9ma3RsT1BBRVhFa3B3SjRnMmxmS3JJY3VBUdIBX0FVX3lxTE02bDZTVDQwN205ei01bVRfZlpGWGJ2T0lJa01XaVVhdTdiazM5SUNvS01DalZUZHotdE9TUmpJMFBGQklqdVgtS0tUTnBodS1uZnFrQlBubXo5M1NPNGNN?oc=5",
+     "title": "한·중 정상 ‘한반도 평화 노력’ 공감",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003483623?date=20261119",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "한·중 FTA 후속 협상 타결… 한한령 해제 물꼬",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001886006?date=20261119",
      "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "“AI 커닝 따른 韓 대학입시 혼란”…외신도 주목",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44dDVVOE5ybi1qLXI5cWhMbHBsUTJQS3NnUm8tckw4dzBQQXliVlhQQ1hEZU5PSFJsd2wzQ29VRWVXYTZaVkVvRk5pTncyOVRQWWNwMThwb0pzX1RFRHVZWHgxU0JodHJXVUFyX0JucjZHNTTSAWZBVV95cUxOcWc5b2tpaEoxNmVWcjh3VWZCN2tha2pHQnFVbVMzSUkySlYzUXBVaDRTT2JqVTdEN3NDYzN5TlBLUTYxd2tkV182SE5zeUlqQlBLR3l0UmpOMTAxZTFkRi1nc2pDNnc?oc=5",
+     "title": "AI도 그대들의 노력을 꺾을순 없다",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003763554?date=20261119",
      "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "“전공 구분 없는 AI 교육”…선문대, 내년부터 교육과정 개편",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlU0VHNjZGFEZnZzaGtMRFcwdGZrdFFyLTVSQkFhMXBkZmtidUJzZGhKeFNUZkI3WUNDSFhrTW5OMHNjZnB3N1c4a2RNX3ZhaTFmSk9CY016UGdiZGxqaUo5TDJwVEVEd2FkUzVidDhrY0x3MXNlNHN0NHEyTFEyQTItNA?oc=5",
+     "title": "10년 만에 한한령 풀린다",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003700891?date=20261119",
      "approx": false
     },
     {
      "press": "세계일보(서울)",
-     "title": "전남광주교육청, 수능 관리수당 지급체계 손질… 현장 교원 지원 강화",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2N3F6SUh0QlBBTVgxR05xZ3ZzLWFWckJjWk5qaXNHa0pyOU5iMy1wenNLWm0yLUpzVjdjY3BtTnNIV1NCYWNxVFc4bzdwVUc2ZlAyaVRHZ2_SAVRBVV95cUxPaGw5X2pzSTVtQXBfdUxpakktdjV6SDZzcE5lZ242U1hXUTBhVTVzYi0tUDczel93MUlVTGVPWlY4Y29vODNtdmRfQ3g4bi1TZTM5RnY?oc=5",
+     "title": "8년 끈 FTA 추가 타결… 한한령 풀린다",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004176248?date=20261119",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "수능 부정행위 잡겠다지만… 정부, 美 빅테크 기록 쉽게 못 본다",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNkpsUzdpY3dXY01pSDlZakxFalJSR1Fzblp5UGRSZElUM1Boc3drcVdBeWFoUklvS3g0RldZRkxYUVQ3ekg5RXlNcEtKOE1ZQlhxZ0dmZTJUdG1mbGM5bjZPTUFHd2ZZMGN3UmFxS1M4YXpIUGJVckRsNkNRQTgzSnZSOA?oc=5",
+     "title": "한중 FTA 서비스·투자 타결… 영화·관광 ‘한한령’ 해제되나",
+     "url": "https://n.news.naver.com/article/newspaper/023/0004010479?date=20261119",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "금융보험교육 뮤지컬 ‘프렌즈’, 전국 50개 초등학교 순회공연 성황리 마무리",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0M1prZXA2RzV5aTlWZjR3aEJ6WW9DZV9vNThEMkNGRzVuNUR1VW4wZUNxaENmSUxBblZDbkRTbkJtTDVVVXhpUnIxLWFsZWs4UnB0S2lB?oc=5",
+     "title": "한·중, 서비스·투자 FTA 타결",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003566297?date=20261119",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "학생들은 ‘연필 당황’, 학교는 ‘스티커 대란’…수능 하루 전 대혼란",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0welhNa2xPVnpnd1A3cmRfVmhIZGxzNlh5N0t4b2Z6TWg4RGc0VTNON042MVd1Qk5yTjlHaHhMV19BQXlLR1pENlNqQ3hjanp6cWItYTZYTlRqYkFnWjZPRUNraE9kMkZMOUE?oc=5",
+     "title": "검정 연필만 반입 허용…‘흑심’은 차단합니다",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002832817?date=20261119",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "조모상 당했는데 \"수능 감독 들어가라\"... D-1 교사도 학교도 초비상",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzQUpGQTVVVVA5V3RtRnFROWFWSUtubFlzV19OcTRMc3BWb0VTWXhBV2d3b2xqSGFPTmNrN1IySXJEQTRCLXdHcHVadnV0RUZ1SF9xM0FLRnQ5Qjl6WGUxWGtsRVFieXY5aDBhNDdR0gFzQVVfeXFMTW1wb2tEc1V4TUUtNEhfUFV6ZGJIRWFIdFRvU3hHWDBOOG9BSDlBVWphdjF6WXpEQ1NwVlhwbm9hWmZtcjY1RDRIZElqT0RqMEgyYmtheEF4cWVOS2F2TU1qZWF0WVp5UE5idVEyZkxUNVlITQ?oc=5",
+     "title": "'한한령 해제' 청신호... 한중 정상회담서 FTA 후속 협상 타결",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000966406?date=20261119",
      "approx": false
     }
    ]

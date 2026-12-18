@@ -182,72 +182,45 @@ class Classifier:
         # 6) 전국 단위 교육 이슈
         return S_FIELD
 
-# ── 주요언론 교육 헤드라인 (9개 종합지) ──────────────────────
-def headlines(day, conf, past: bool = False) -> list[dict]:
-    """중앙 9개지가 전날~오늘 아침 사이 낸 교육 기사 중 대표 1건씩 고른다.
+# ── 주요언론 헤드라인 (9개 종합지 1면 머릿기사) ─────────────────
+FRONT_URL = 'https://media.naver.com/press/{oid}/newspaper?date={ymd}'
+FRONT_PAGE = re.compile(
+    r'<em>(?:A)?1</em>면</span></h3>\s*<ul class="newspaper_article_lst">(.*?)</ul>', re.S)
+FRONT_ITEM = re.compile(r'<a[^>]*href="([^"]+)".*?<strong>(.*?)</strong>', re.S)
 
-    각 사 종합 피드는 정치·사회 기사가 섞여 교육과 무관한 머릿기사가 뽑혔다.
-    그래서 구글뉴스에 'site:도메인 + 교육 검색어'로 물어 그 신문의 교육 기사만
-    받고, 제목의 교육 핵심어 점수가 가장 높은 기사(같으면 최신)를 대표로 세운다.
+
+def front_page(oid: str, day) -> list[tuple[str, str]]:
+    """네이버 '신문보기'에서 그날 지면 1면 기사 목록 (제목, 주소)을 지면 순서대로."""
+    try:
+        r = requests.get(FRONT_URL.format(oid=oid, ymd=f'{day:%Y%m%d}'), headers=UA, timeout=20)
+        r.raise_for_status()
+    except Exception as e:                                   # noqa: BLE001
+        print(f'  ! 실패 1면 {oid} — {e}', file=sys.stderr)
+        return []
+    m = FRONT_PAGE.search(r.text)
+    if not m:
+        return []
+    return [(clean(t), u) for u, t in FRONT_ITEM.findall(m.group(1)) if clean(t)]
+
+
+def headlines(day, conf) -> list[dict]:
+    """9개 종합지의 그날 1면 머릿기사(각 사의 간판 기사)를 모은다.
+
+    네이버 '신문보기'가 신문 지면을 면별로 공개하고, 1면의 첫 기사가 머릿기사다.
+    지면 날짜로 묻기 때문에 지난 날짜도 같은 방법으로 다시 만들 수 있다.
+    [알립니다]·[사고] 같은 공지는 건너뛴다.
     overrides/<날짜>.json 에 손으로 적어두면 그쪽이 우선한다.
-
-    past=True 는 지난 지면을 다시 만들 때 쓴다. 구글뉴스는 지난 기사의 시각을
-    주지 않아서 'after:/before:' 날짜 검색으로 받고 날짜 단위로 거른다
-    (월요일 지면은 금~일, 그 밖에는 전날 기사).
-    전날 지면에 이미 실린 헤드라인은 다시 고르지 않는다.
     """
-    hc = conf['헤드라인']
-    query = hc['질의']
-    if past:
-        back = 3 if day.weekday() == 0 else 1
-        d0 = (day - timedelta(days=back)).date()
-        query = re.sub(r'when:\S+', f'after:{d0 - timedelta(days=1)} before:{day.date() + timedelta(days=1)}', query)
-        lo = datetime.combine(d0, datetime.min.time(), KST)
-        hi = datetime.combine(day.date() - timedelta(days=1), datetime.max.time(), KST)
-    else:
-        hi = day.replace(hour=hc['마감시각'], minute=0, second=0, microsecond=0)
-        lo = hi - timedelta(hours=hc['범위_시간'])
-    strong, weak = hc['핵심어'], hc['보조어']
-    drop = re.compile('|'.join(re.escape(w) for w in hc['제외어']))
-    skip = re.compile(r'^\[?(사설|칼럼|사진|포토|영상|부고|인사|오늘의|속보)')
-    tmpl = conf['구글뉴스']['틀']
-
-    used = set()                                     # 직전 지면의 헤드라인
-    prev = [f for f in sorted(DATA.glob('20*.json')) if f.stem < f'{day:%Y-%m-%d}']
-    if prev:
-        for sec in json.loads(prev[-1].read_text(encoding='utf-8'))['sections']:
-            if sec['name'] == HEADLINE:
-                used = {i['title'] for i in sec['items']}
-
-    def score(t: str) -> int:
-        t = t.replace('대학교', '대학').replace('대학원', '대학')   # '학교'·'학원' 오인 방지
-        return 2 * sum(w in t for w in strong) + sum(w in t for w in weak)
+    skip = re.compile(conf['헤드라인']['건너뛸_제목'])
 
     def pick(name_v):
         name, v = name_v
-        url = tmpl.format(q=quote(query.format(domain=v['도메인'])))
-        best = None
-        for e in fetch(url):
-            link, when = getattr(e, 'link', ''), parse_when(e)
-            raw = clean(getattr(e, 'title', ''))
-            src = getattr(e, 'source', None)
-            src = clean(getattr(src, 'title', '')) if src is not None else ''
-            if src and src != name:                      # 주간경향·Chosunbiz 등 계열지 제외
-                continue
-            t = re.sub(r'\s+-\s+[^-]+$', '', raw)        # 끝의 " - 언론사" 떼기
-            t = re.sub(r'\s*[｜|]\s*[^｜|]{1,8}$', '', t)   # 끝의 "｜퍼가기" 같은 꼬리 떼기
-            if not (t and link and when) or not (lo <= when <= hi):
-                continue
-            if skip.match(t) or drop.search(t) or t in used:
-                continue
-            sc = score(t)
-            if sc < 2:
-                continue
-            key = (sc, when)
-            if best is None or key > best[0]:
-                best = (key, {'press': f'{name}(서울)', 'title': t,
-                              'url': link, 'approx': False})
-        return best[1] if best else None
+        if not v.get('네이버'):
+            return None
+        for title, url in front_page(v['네이버'], day):
+            if not skip.search(title):
+                return {'press': f'{name}(서울)', 'title': title, 'url': url, 'approx': False}
+        return None
 
     with ThreadPoolExecutor(max_workers=9) as pool:
         got = list(pool.map(pick, conf['종합지'].items()))

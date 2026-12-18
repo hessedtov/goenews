@@ -8,44 +8,56 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "수업 시간엔 학생이, 하교 후엔 지역주민이···경기도교육청, 함께 쓰는 체육시설 100곳 만든다",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMNG15NkRCRDhiU0t1YVlmX3NROFMtbnRiYjlBd2tmZ2E1WnR6Z0hrQm5jdTlvMlA1dEdiT2ltVzNnZm1ZZXRWOEtzd2F5U01Mb2Nwc2ZLb0g4UQ?oc=5",
+     "title": "순방 마친 이 대통령, 중수청장 임명 나설 듯",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003472725?date=20260928",
      "approx": false
     },
     {
      "press": "국민일보(서울)",
-     "title": "[단독] 베이스 김지훈, 한국인 최초 英 명문 길드홀 음악연극학교 교수 임용",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqOEVLQ2NUd3pkeHNLSlFyV0RyaU53Z3VjQ1dnajg5NE11ZkI4cFZ6a1VWVUJLTUF4aU9Ja0hnSlVVSlVHVndSWHJmc1Z5RTdxWVZpdGlROG4?oc=5",
+     "title": "다크웹 진열된 韓 DB… 단골 줄잇는 인기 상품",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001875192?date=20260928",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "美中, 빅딜 대신 갈등 관리 “무역휴전 두달 더”",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003750906?date=20260928",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "‘DMZ 폭발’ 현장도 못 봤다",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003683772?date=20260928",
      "approx": false
     },
     {
      "press": "세계일보(서울)",
-     "title": "아이 교육 걱정에 세종행 망설이지만…서울대 진학률 전국 2위 [100투더세종-11]",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55RzNEaDhJNmFvM2piZldGSXA5dS1oTjZUNU1RZlJCRDZYZXhSZ19NRVFnd2stTi0yTFY5U3lIT09Ca0JYb2E0NWNqVWlfblBud1pSR0tCWGfSAVRBVV95cUxPVjVlSVozRUpkenlPcHZNdUVOVmJuZnA5RGFwN05CVGgxUWtoX2hVdTVWV2c4VldBaS1fLTR6M3RwaXhTN2h6MXRaQk9rTVdfeUZRQ3E?oc=5",
+     "title": "수장도 시스템도 없이 사건 2168건 대이동",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004162091?date=20260928",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "전종완, 美 구글 입사+사업 성공한 형 언급 \"수능 전국 몇 백 등 안\"",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWdKX3hoTThFcDdKWGJkSkFCbklJYXoyblNKWUFiZEpuR2pDNjRYY0Z2MGdERlBqajR1dm5NeENsVFR3c21oOHh1ZVAtUVJfd2l1Ry1Na2VmVkVqRmxseC1kTTdCTmc4QUpEOXNXcms1M3paYWFOdy1CU3UzNW13T3Z3d3BUM0ZYRzcyLTVrTQ?oc=5",
+     "title": "北포로 송환, 성과 내고도 숨기려 한 정부",
+     "url": "https://n.news.naver.com/article/newspaper/023/0004000679?date=20260928",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "9월 모평 영어 1등급 비율 15.5%…지난해 수능보다 4배 많아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MWldONVhEbklScXIybXZYT09veDhKX1lJMVd1UVJNdm55REl2NVJ0TGFvY0ZzTDI0VW16Q3Bmbk5uVjhoZGR5VmJwM0t2emJVYm5yYzF3?oc=5",
+     "title": "2015년 목함지뢰 땐 이틀, 지금은 엿새 뒤 현장조사",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003554092?date=20260928",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "특수교육 대상 학생 늘어나는데…교사는 법정기준보다 4663명 부족",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoSzROVGJRNG5HQXVxWGlCVS1jNDBqSVpBWlZDMkVUR0x0X1NJVnB3N09OV1BtVGNZc2c4Q0pGNWpUeFljUG41UWNZbDlqVGpaczVOcm5xRi1OdmdNc1NzUGRjbWNfTC1wdEE?oc=5",
+     "title": "네팔 대홍수, 탄소 배출국 ‘책임액’ 미·중 압도적…국가간 소송은 미지수",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002824861?date=20260928",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "초등 학폭 2건 중 1건 심의위 간다… 5년 새 29%→49%",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uamNxOUdabldBSHlHNzVzSGY0U0Q1cUliSDVKMnJBYzVQSjFFSlpyUktxLVlyZnNfcGg5Q2RXZmRPU3BsYlQtUG9LenAwNklUdElWTEF6ZlRfVjdsSlFlblEtU1lTOXFuaVhvY0RB0gFzQVVfeXFMTzZ1UGdLZDdUa3N2X3E0OWdPcFRJNzdNY1JTdDlBbjJ6YTVYRlpTWDZVRU40NldJaVpHSmNjUjdZUWY3MUZOcXhHa01yRDRiaUxkWHpYaEt3STFJUXRpXzFfR3p6NlNjVmh0TmhjN0VxYlZKYw?oc=5",
+     "title": "전 세계 식탁 오를 고기 버릴 판… 평화롭던 노부부 농장 덮친 데이터센터",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000956247?date=20260928",
      "approx": false
     }
    ]

@@ -8,44 +8,56 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "인천하늘고 시험 중 스마트기기 부정행위 정황 적발…교육청 조사 착수",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WZGNyOUFZdUV6b2JFQXlUZDVfbTVIVHhfSDhjNkxmbGNvc1JEcmpaSmRKeDZEbFpBMUppX3o0TUdPNm9QbmdHWHVjVzdUVzVQd25nZ1NIWFQ5UdIBX0FVX3lxTE5zVGstbEh2bWY4WDRUWG01eTM0bHhZb19iMDYtUndfYVkyNjFaREF3RkxISFRJd0JERlU5WjdvbXF1bWl3dzZQRXR1X0xtSk5RcWcyWWdKS21UbWRrVGdR?oc=5",
+     "title": "헌정 첫 ‘대법원장 탄핵심판’ 초읽기",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003488102?date=20261210",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "[창간기획] “일자리도, 복지도 뺏긴다?”…30년간 반복한 ‘이주민 희생양 정치’",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001890303?date=20261210",
      "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "49명 잡은 사상 첫 ‘수능 위급재난문자’…내년엔 안 쓴다",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTblRibU01bDAyVXAyMzlueGNZRWFlNV8wUEp1cUJLTkwwejNIVEx4dGlfNjlaanJkZlBrZWtfSklZT3d0RWIxX21DeTd1enFFT0w2MkhiZGJnX2RRUjc2NFMxc3FFUjZrYlRN0gFmQVVfeXFMTXZzbGwyUkQ3OXVOSUk2YUhEVGZ6V0YtMWZLekNyMlQ3aGZqZWl6ZnlBeWhwdW13aUU2NmxteDQwQXNvWDNKcGpLREpoNkFCcWs5UlFOVGxkek5PSmZFWUtxQ29KZ1BR?oc=5",
+     "title": "대법원장 탄핵, ‘시작 버튼’ 눌렀다",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003768718?date=20261210",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "日판례까지 ‘영끌’… 표결만 남은 曺탄핵안",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003707544?date=20261210",
      "approx": false
     },
     {
      "press": "세계일보(서울)",
-     "title": "교권침해에 교사 홀로 싸우지 않도록… 교사 대신 고발인 된 이병도 충남교육감",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zM0ZnR19DOFp3TTQ2Z25oUXItemxVbzdFMlJ5bTFiQXVhaDVKbWdIUm5jR1dqT2haMXRVd2k2VVYtSGJVbVhyWmVCQk1NLThGTTNSZ25hMnU?oc=5",
+     "title": "범여권, 초유의 대법원장 탄핵 가시화",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004181842?date=20261210",
      "approx": false
     },
     {
      "press": "조선일보(서울)",
-     "title": "혼란의 기말고사… 영재고 학생이 학교 서버까지 해킹했다",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaXRONnFvUGNaSlFwUFJ0NUFFWldkcU5vcjBRZnU2V2ZoUjZfTkdPcHYxQkFoTWxGa2FvVHlMOHVrU3liUzlFTmh1R3MyaDJUclJSM0pTWlZ2M1JmWEJyT1BPc3paOWNiOWlIMXBVNng4T2F3TzNhSkdaZ1ZXc284UEpGTE5DdDg?oc=5",
+     "title": "거대 여당, 삼권분립을 ‘탄핵’하다",
+     "url": "https://n.news.naver.com/article/newspaper/023/0004014513?date=20261210",
      "approx": false
     },
     {
      "press": "중앙일보(서울)",
-     "title": "교육청 ‘학폭 아님’ 사건 법원선 비행 인정… “변한 게 없다” 속타는 부모[사건추적]",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hNnM4dENxOG0yUGJCekQ4YW9HSWh4MDZZdU9KNDF4MkxWd2hDdXZwczZGTVNESXRCY0dJMzNQalNZLXZoN2hWWDlwY0d2REJNNDlQVHln?oc=5",
+     "title": "끝내 조희대 제물 삼았다…진영결집 노린 민주당 도박 [View]",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003571472?date=20261210",
      "approx": false
     },
     {
      "press": "한겨레(서울)",
-     "title": "85살 할머니의 연극 첫 주연…“학교 근처도 못 갔지만…재밌어”",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FR1h0cVE4djF5V19PU3VNUU5RODRkb2JHN1VseVBtOHZWTGpISm9FTXhhWGw2ZEZ0RXlYbFlXNHZ5UXJlNzI1TGdGOFVYUnpYVjlsRkRfNEM5MUxwMHI1SF9ZTTd4YmRZ?oc=5",
+     "title": "한준호 ‘신뢰도 바닥’…과장·거짓·편법 논란 속 자격 입증할 수 있을까",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002836161?date=20261210",
      "approx": false
     },
     {
      "press": "한국일보(서울)",
-     "title": "[클릭! 자치뉴스] 강남구, '예비 중학생 학부모 대면 특강' 개최",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aN1lOeVZyS3FZMjZKb25PNWIwd2h3M0JMT05tTDdHQlYwLUh1aXdkb0tXUGJxaFVPY25TaWRfRXpmVmlmbnlxRjZFRHJ3WkNoVm40SVZrMXhLYWpRdWF1MDFsa0luZEdYSWxpc0NB0gFzQVVfeXFMTm9rV3VWT0dNYy1vemxaSXpreG5GektuSEFXY0JNWHJzQmtxaGpZd3IwNHJaRS1IaDZ2SHdiUlFqdFZpcEl2X0p5VkZWejlfbjNOVVF0UXNhQnRPRFE4ZS1jMzdOXzBaa1M3OXZ5aVFqX2d5cw?oc=5",
+     "title": "헌정사 첫 대법원장 탄핵 초읽기… 與 내부서도 후폭풍 우려",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000970486?date=20261210",
      "approx": false
     }
    ]
