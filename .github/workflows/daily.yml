@@ -2,8 +2,8 @@ name: 경기교육 뉴스 수집
 
 on:
   schedule:
-    # 매일 오전 7시 10분 (KST) = 전날 22:10 UTC
-    - cron: '10 22 * * 0-4'
+    # 평일(월~금) 오전 7시 30분 (KST) = 전날 22:30 UTC. 신문사 1면이 다 올라온 뒤에 돌도록 늦춤
+    - cron: '30 22 * * 0-4'
   workflow_dispatch:
     inputs:
       date:
