@@ -8,9 +8,39 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[인터뷰] 노재헌 주중대사 “한·중 관계 전면 복원 확인···흔들리지 않을 협력 체계 구축해야”",
-     "url": "https://www.khan.co.kr/article/202611230600051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘수능 혼란 책임’ 교육부 장관 사퇴, 시험체계 전면 개편 서둘러야",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLLVFMbHVNT1NNUERhbF8zYm9TbUJFUkdWSlo4cmRkQzFZVTVJTU85Vlk4N3JuRG1Ha3pnSm5kMUxydF9oVWNuNERxZHJrSndZemNJRTlyM2pxdw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "“‘AI시대 준비됐느냐’ 어른들도 함께 친 수능⋯ 결과는 0점이었다”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jN1Mxb3ItdHVnVTlNWmJRUnZHYzJvZUZ4T2JIMVQ0WlFPaERROVNOQWxmanRzLW52S1E1S0ExRXZsRmFsdXpacmw1RkFUR3RqUUpQRlNaNXI?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "교실서 폰 금지한 학교 성적 향상 뚜렷…“年 2주 수업 더 들은 효과”",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4td0NGMVZNMkN0WkFVXzlVc0hqQWlISThuRERjNzVKeG9kelU5c3dwNjVScjRkVE5mSHNLRHhadEFLYXprdkFGc0FzX0xTd2VWUWhCSWRaTkkwbFhYMmhDbTJIX0FHMmFxV0d6WHF1aHRJUWs?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "최교진 교육부장관, 사의 표명 “수능 책임 통감”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zWTQ3QmZKVWlRQU9WUHhBTXdlMDVDWWlUTVptejMyaVRIMVE1SV9RcUZUTXhMYTRrT1A3ZkFrUnF5aUhGSjBqN3RxMjZ5ZFY4ODVYQVZlanlWdm9rVk1rd0h6WFBTbFR4Zmp1SkJMUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "[단독] 수험생·학부모 90% “수능 신뢰도 떨어졌다” [심층기획-AI, 시험 공정성 흔들다]",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSDhGUXRXNmYwOVU5SmxRZFAySzR6WXc2dkRITjdnczdYRWtDSzZYcUI5Q05QNHVwQ1dHNDZOWGRzbjk3QklZYnlNa3J2R0JYcEFVeHFzWULSAVRBVV95cUxQUVpNYjUyU1IyVlFod1VZS3k3eExGTWpEeWNVdGRWSFM1d3lOZEdlclhHODMwLWNONHE4LWZneFNmZ3NkczFNVWlkS05Za3hIbHpBZWs?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“학부모 등쌀에 교육청이 성적 조작”…美교사 충격 사표",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3NFJuak1kUUowMmtWbmgyekJCaS1fUk5jeVAwem9qZ2lFUkNsLW1nWERmVEtyYmdwQV95OXptUzdUQzM3b2dfaHFaMUc2RGtXNHFfZHRR?oc=5",
+     "approx": false
     }
    ]
   },
@@ -43,17 +73,6 @@
       "경기시사투데이",
       "경인종합일보",
       "경기인저널"
-     ]
-    },
-    {
-     "title": "경기도교육청미래과학교육원, 초·중학생 100명 대상 ‘인공지능·로봇 도전과제’ 운영 - 경기시사투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMVFZ2YXJVcGtUOHZDSWYwVTF3VGc0LWNyV1pQa2JPbUx1SmxkbE9wbW9aVXNqMExLajJPUHRhZFd3RTNrRjBFZEtEb01wai1iU2JkdXExbXJHUFhZb3Y3WkluYV85RVBN?oc=5",
-     "date": "2026-11-22",
-     "press": "경기시사투데이",
-     "related": [
-      "광교신문",
-      "세계타임즈",
-      "경기평화신문"
      ]
     },
     {
@@ -102,6 +121,30 @@
      "related": [
       "경인종합일보"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청미래과학교육원, 초·중학생 100명 대상 ‘인공지능·로봇 도전과제’ 운영 - 경기시사투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMVFZ2YXJVcGtUOHZDSWYwVTF3VGc0LWNyV1pQa2JPbUx1SmxkbE9wbW9aVXNqMExLajJPUHRhZFd3RTNrRjBFZEtEb01wai1iU2JkdXExbXJHUFhZb3Y3WkluYV85RVBN?oc=5",
+     "date": "2026-11-22",
+     "press": "경기시사투데이",
+     "related": [
+      "광교신문",
+      "세계타임즈",
+      "경기평화신문"
+     ]
+    },
+    {
+     "title": "소진공 경기남부본부, 대학생 인공지능 아이디어로 지역상권 이야기 다시 쓰다",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363743238",
+     "date": "2026-11-23",
+     "press": "중부일보",
+     "related": []
     }
    ]
   },
@@ -191,13 +234,6 @@
     {
      "title": "수원북중SBC, 선수협회장배 중등야구 왕중왕전 정상...강남중에 6-5 역전승",
      "url": "https://www.joongboo.com/news/articleView.html?idxno=363743242",
-     "date": "2026-11-23",
-     "press": "중부일보",
-     "related": []
-    },
-    {
-     "title": "소진공 경기남부본부, 대학생 인공지능 아이디어로 지역상권 이야기 다시 쓰다",
-     "url": "https://www.joongboo.com/news/articleView.html?idxno=363743238",
      "date": "2026-11-23",
      "press": "중부일보",
      "related": []

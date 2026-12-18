@@ -8,9 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "“네타냐후 축출의 길 열었다”···아이젠코트, 새 정부 구성 마쳐",
-     "url": "https://www.khan.co.kr/article/202612070647001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "세종 중학교 흉기난동 김건학, 일주일간 3차례 학교 답사",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YM1dXUnFFMkN4WGx2NXhoNWlyd2lTU18wZjNpbXhGWXRjekRsS0ZUVGk5dHlaOVl5VW1TbmtGS3dzYlNvRmkxV2Jtb1FyWHFFdThMMlVfVzZJQdIBX0FVX3lxTE4xYzlUSzNjcTVoNEJtR0hGSzY1ZTNNQ2VCNXlNRTFYTm1FMUY4Ty1ibzRlUTAzVkt6bC1zWllWVDU1SDZrOS00R3hDMjlHVEZPYW0xSGh4cHo2YVN0ZU9Z?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "남고생이 여교사 머리채 잡고 밀쳐…교원단체 “교육청 직접 나서야”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtV1IzaTNabWM0TVNhSnlhUGFvTEM3dHd2WFE5aHV4TTNPX3prdGNoQkp3cF9LdTFrZ1NvVGpNdWVvVktFeGl5cTRubTRFZkdvVGQ4OVZHcWpUMW5SUWhRaVBEZko0elZOYnpTalI1U2Zxc3E1emfSAWZBVV95cUxNdEQ5bC0xeGpiLUtQbXI4QXpna2Y3V3EwVGY4VnZET3UyX1hHeVB0Q1R4VkxfbGQ4dnF2UXpUd2RtNTdGMkd5UEdqRGNtTGlhY0FfQjRYNlFmamstVl96cHAyNTVFU1E?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "경남교육청, 학교 예·결산서 자동 공개…재정 투명성 높여",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT19MVzNHT1p2NVJ1cE1Scm1EUmVVVWtXQ2d3VngyQ0VRZzRwNk9iazA0bkZkVDlIaU5uMm05RHZGeFlmaVNsMGdxY0VpcF9PMk43MUNCeDA0cGFaWmF0RlBhcW1KQ2Q4dmhadFZiVjA0eTBMeXZjR212TjhLOGpLYWhZaw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "교육부, 범죄 피해자 근무 학교에 가해자 접근금지 추진",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yaGlSclQ3QWYtM1FSQ25feXM5U2VZUXNyVVM4Wjk2RHpPR2NYbGFTeDQxS0MtX2w4bEQzRHNremdkSlpxVV9aSmRoTW5YMnRBbTB2YW5zb1rSAVRBVV95cUxObHU2bGJCNmZZdkJtMEZsRFk2X3VsWEJ1YTRQZGctMnBWVGxwam9aLUNfc1pWZXBoUDZFTGdfZDdnUFVWbEZIdlNDa3dIMTh0N0VCbEQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"단 한명도 포기하지않는 학교체육\" '인천 첫3선' 도성훈 교육감, AI시대 '읽걷쓰'가 답이다[진심인터뷰]",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlFfeHhTd0ZNWTJiTGdSVElZYXpITVpIRC0zc19BaS1YcGk5d0hUVnhfUkVqckNmUzlMWkpFQVh0cW5HVjVrc3ljb0ZNdGtVVWRXUWZvOXIxS1FRaVdOOVViSFBFczhBZjRrWTBUeFBCVXlBS3dkS085cXlpY1hUd1I3X3ZZX2lGRzRN?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘김정은 생일’ 적게한 초교 수업 논란에…경기교육청 “수업권 침해”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yckNScmstNWVxb1F0d3ZveFNSdndZcDc4YnZ3SFhwXzZhaXRWX2kzU2JrRjlZUmx5d3J0Y3NFTTNCeWJpQU56Smh0aHBKeVVIMzhfc0xR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "학교 노후시설 개선에만 1조원…교육분야 예산 가장 크게 늘었다",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvV1Zva1o4SmZPbGFCU1dodzVhc2kzclAwamV4UjhrWkpBVDlhVnc2LTNyd1NIYUdudmxTVGNvQ2daNWp3QnBmTUFpSEwtSnpyZzVSZW5nV0pWWVNkRWRpZmk5SEVXU0RRaDloeHZvNTRrUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "파면 후 세종 중학교 주변 3차례 답사한 김건학… 계획 범행 정황",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kN3ZSdHNHTC11NElUX1BNcDQ4eVRDVlV5RDVxOG5nZDBpdFlTU3hzbmhhRk5uTzVGRl90Y0xZQ1JPYWsyYWRUM1JsWTJTUnRyOWlXSGVZckV6RUZieThxdnZOaTJEYV9zNU5BWnB30gFzQVVfeXFMUG9ZN0xZd1NfeERfX0JlQ1ZzUUxoemRUaUxLdjB0UVpLbEFOMXFsUXNMV0JodG45eURyZF9hMmhTbzhCRTlNdXpiWHJfdXBYX252QUd5MUx4YWthdmNUSnFKMGUxNmowOGhUWmZGTGt0Q0s5WQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -113,6 +155,19 @@
      "related": [
       "여성종합뉴스"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "교육부, 대학생 AI 공동구독 지원…내년 3월부터 유료 서비스 부담 줄인다 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DVTVjRWhXemRtRkRhNlRRWWd4T29PN1hPM3ZZMDhQZTRUbzlWaVNOWFVoZVJNM0ZrMEx3QVhlY2hsMVc3YWc0N0dpRXB6ejhSbVZ3T2wwM1N3ZGlQd1MxekxB?oc=5",
+     "date": "2026-12-06",
+     "press": "경기신문",
+     "related": []
     }
    ]
   },
@@ -252,13 +307,6 @@
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qX01Mcm5HU3VTa09scXdaVFdLN1hMc05GeVZhTDY3N1QzR08wSUI3OGdhdVJ4NkNxYjNQTVo5eXFKT2IzYlZhcUpwcEwxZHpXVEp3REp1d3IwRXNXUU5uT3dwOXh2UXBZUkVKVzJVN2lHV0U?oc=5",
      "date": "2026-12-05",
      "press": "동방일보",
-     "related": []
-    },
-    {
-     "title": "교육부, 대학생 AI 공동구독 지원…내년 3월부터 유료 서비스 부담 줄인다 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DVTVjRWhXemRtRkRhNlRRWWd4T29PN1hPM3ZZMDhQZTRUbzlWaVNOWFVoZVJNM0ZrMEx3QVhlY2hsMVc3YWc0N0dpRXB6ejhSbVZ3T2wwM1N3ZGlQd1MxekxB?oc=5",
-     "date": "2026-12-06",
-     "press": "경기신문",
      "related": []
     },
     {

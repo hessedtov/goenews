@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "이 대통령 “호르무즈 봉쇄로 세계가 충격…건설적 기여국 연대하자”",
-     "url": "https://www.khan.co.kr/article/202609230517001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "초등교과서 ‘동학 지우기’에···전북교육청, 대응 나섰다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wRzlmY0hxakR2Tjl6ZzFnNXVTaFlULW1pbXdqNm00Q3ZmOWpTQ01aaldPQVJRUmgyalhPQXhHWURYMXVCX2k3bVg5U21NNUZ1M3piT2Fpb05BUdIBX0FVX3lxTFBYQjhZZU9taTJoZFBDeUZ3TVFRR2dNM2dPZkxNaEt6NVpsR0t0Q29RM2ZQbjllbUxnM21iVVZNcGNPNUh3ejZsMTc2YXQxcGdLbDhXX3M1dko1dlB0Si1N?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "조희대, 대법관 재제청 거부… 靑과 정면충돌",
-     "url": "https://www.donga.com/news/Society/article/all/20260923/134723644/2",
-     "approx": true
+     "title": "교실서 콩주머니 던지다 다쳤다…2년 뒤 교사 형사고소한 학부모",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85VHVXeUN3LVFkT3pNdjVXbmFzbWlQYzJzWmE2OUJyeFpKVjZza0ZaV0xiTzIyMTlDdUVrN0ZmOEstcGlRN3NyUUhEUE41ZmFBUVpJUElmemt3U0phZmFZaXZoTlRaaFRoNGdMRXlyTFpTaVNWUWfSAWZBVV95cUxNVV9SSnlpMnlKN3hjT2ZqY1ZxcENESXhiRkFBX2NzeV9aZVlFVUJiUVFJXzFDNHRXQWNqSksyeXI0a1Fob3JhOG9PdVgzV2dyRlFsNnE0eS15c0NPS0ZXN3BhQUR1S2c?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "대법 “재제청 헌법 근거 없다”",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260923003005",
-     "approx": true
+     "title": "콩주머니 던지다 다쳤다며…2년 뒤 교사 고소한 학부모",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GN0ZFV1h1Qnc3aXlfNFE2MlpSYzRFMXp5Q0RzN0M3Qmk3cldWN3ZQdHNMalFQaUs1TXZBbThSdnFfZEZ5NWk1U1ViZ1BVTG1UVUk1cWlqMUNkNjJPZG9RLTZmYWJRUUdPbEJlNklEdw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "올림피아드교육, ‘거꾸로수학교실’을 ‘The완전수학’으로 리브랜딩",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PcXhCSHZrRFFvRzJMSE9qeDQ5NzZwYkVrMEgyUWtPN0gyUktuMFZnUi1rMlVWLWFVV0xyaTFnVW1VSFR4WGh4YnZxaGJBMHpCQnVKYzRISkHSAVRBVV95cUxQeGxYc21iMVp2WFNXZlVIOExsVmFHNkFmeU1PLXdIMFZUclRVQ2huX3ItaXpud0t5U1RvN2MxYUNhcDBMOXJQd3otX3ZKbjFIbnBwdng?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "부산대, 내년 출범 '국제해양전문대학원' 교육과정 포럼",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MV1g1cHZ0VnByLUl4TXZVTUdlb05vYVN2ZWVUZGpGVGEzMzhZVWE5bVh6bjFQcHhQWkhUa3YwUWk5X0dUaUp2ZjQydEZWZE42M25tRVd3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "“‘교권’이 학교 반으로 쪼개…교사 뒤 강한 기관 세우면 갈등 풀릴까요”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QVVk4TktwZHVjSjQxTlkxOElJNmt0YzVONUVId1oxVi1WWTJ5eWlYRWdRb203S2RtYjFNT1pqb1lYNkJJT0NjR19sMjNMdmNDN2NrMlRRMDdpRFZrSko1aU1naGNidXpQUUE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "교실서 '콩주머니' 던지다 다쳤는데… 2년 뒤 교사 형사고소한 학부모",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Wam5wakVOOUtSTzdGcFZqZllQb1BfTGNCNVJiVzBhS2txc19ISWdxOUxDdXRTOW1VM3p0RjV5bXdqZDVyOUJjNlM4RzZCenZ3am1FUGRfLTlSd0ltcFJrLXh0TFNQV0t3a3VHQ0lR0gFzQVVfeXFMTVo4X1FQZm9ocXZsRnJicndEQ3FaR2JCaWVOTk54ZnplUjBDQk9KcUcxZXBCRkd3Qk1PQUZackRwX25NVXNnNGc5UDYtUmRBUFNnZ0k3Vm92Z3R6NzZIZEJuVGF2SW56cE53TjJYZmJhRWxIWQ?oc=5",
+     "approx": false
     }
    ]
   },

@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "주한미군사령관 “조건 기반 전작권 전환 전적 지지···시간도 하나의 조건”",
-     "url": "https://www.khan.co.kr/article/202610140526001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "제주에는 사라지는 ‘돌담 쌓기’를 가르치는 학교가 있다···“돌챙이·돌담 가치 재평가 받아야 할 때”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoUmVZX2ppcVBkcW1UdHphQ0w0aXpHUHhhT1BLZXVheklsbnR2VlJqUTZCaHFNeGJETFg1Z2taSzZUX2poelVtSVhfNEtlZkJ0MkZnRFBIcWdfUdIBX0FVX3lxTFBtbVlXckFKOGVmWGNfTFVkRTROT2VmRDFtVUpEd2VvdkZmLW9jVVFJZTdCNk80Z19WblhTZm1Zc3EyY1o2SFd3SjZOb2dCODN4MWQxcnFOcW9HLXdnM1BZ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "감독관 육안에만 의존하는 ‘첨단 커닝’ 대응 괜찮을까⋯ 결국 대입으로 침투한 ‘AI 글라스’",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MVlpnclNVQkhfTERQTGlvcnZvTi16REhlNlBpb0g0V3FFSWp6VU5kNWh3d3FwQUh4T0R5WVFoaTBVREdLRXNTMXltMjB1aEx3cGh4cUs1QXg?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "외교-국방-통일부까지 세종시로 옮긴다",
-     "url": "https://www.donga.com/news/Society/article/all/20261014/134837206/2",
-     "approx": true
+     "title": "＂학교에서 쫓겨났는데 대박?＂ 성인 콘텐츠 구독자 급증한 교사 / KNN",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kcTFLLVpsSTBwcVBZSHFjRXRBd1hkaHYxVU9OQjMya2ZocndaRlU5QTdRVkFkcTZ6VVZfcGZwMXlHUDMtNVI4RG5FZ0dubS1namNZ?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "전국 경찰서장 절반 교체… 총경급에 향피제 첫 적용",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261014006009",
-     "approx": true
+     "title": "현실화된 대입 ‘AI 안경’ 부정행위…15일 감독관 대응 매뉴얼 송부",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLXVpQTVMSUVMVUlHbkc4TmNzeXFyLUpBTWYzdkU2WE8xY3pxdE1laGFaNXA3emZIX2dhQThZTnplZm96bElITHJRVVpISDUyOGJGM18xY0lreWh0OUliTXp3UW5sTkNteVVsdkRNZy1ONnNWTEd6N3hNV0thaTFKSTQwOA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "투판즈, 신간 초등 미국 교과서 ‘Emerge!’ 론칭… 전국 저자 세미나 개최",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaWxEN09oNllIVk1ZQm5DTnBGclVOajFneXFxSjZnd2dHUlQwbGUxd2JQMXBmUVNQMWxoUFhoZHRfNF9WOGRYdi1fTUs5djg5eHY1WmFnZ27SAVRBVV95cUxOU3NzSXhnQi1DRFhvaDRnaXZxMG91VVVTYzd1RlRtbkFiWkJpeFdQMUxlQk5ZQzZYQVpSQ2hxeVpSak91MUt0X1NQY3EzbS1Zdm5fYzk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "서울시교육청 \"여명학교 건물 없으면 탈북 청소년 심리 불안·정착 의지 약화\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDdGWUZRcmRXVkpmRFA2WXkwYzJsQk80d0FLZEJ0WDliekJJTUV3RHR1UEpoUjlBTWZoUnFfallOVkk3LU9VY3hHVnJXQkRwMWtneXgyZVBSMDNDLTlwSXJRX09NeWIzZ1pxb1N4M05RSnhZdmV1QkE1UkFWVVhYRnAyS1lKbGM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "숙명여대 교육대학원 출신 교사 8명, AI 교육실용서 출간",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzX1pnVEhOQXZ0RzZsdjFDYWtSaENSVEJNQzJzM0h2eEx3S3ZhUXlrZ3B2VHE4T084YVJZV2lsLVotbUVyMm5oVEhmZWJ6YnBXSnhwaE1B?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "남양주 와부중학교 급식실서 불…682명 대피, 12명 연기흡입",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0SXlVOFNFSVdzaUw3aGxULU9nbVNKLWk1V2c0V0w5RmpsN2xmSXVsaDBtVEhUZW16dmRJQTdjS3NuMXdHNnMzRGU0Mms5eVk5THB1TWl4WHBFdG9rUWZHYWxaUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "경북교육청, 울릉도 초등생 대상 '디지털 돌봄·교육' 확대 운영",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjSkZjU09UekxDZmpKMGdYN3pjSExSa1JIMWJJY3NuR2ZXV2RPNDVBeEJoUTQ0Tkp3YjJLY0JySE1hYWUtSnZiRFdQMEpqWVlXenMzNENwcHdxX1o2V2xGRGpTY2I2VGZ6YzZ4QUF30gFzQVVfeXFMTlNOeTZPcFFWbXpBQXY3OTZqTHNrUUpJcnU2OUFybG1zWHFNMTRiSEROSWJpZzRkOGozd0k0ME9rbFRiQzJjaXNfOXowM0xveHl5bFk1Nml0c3JSMS1RdEFGNl9icEVFMk56RTdpaVdDX0VvVQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -76,18 +112,6 @@
      ]
     },
     {
-     "title": "CJ올리브네트웍스, 경기도교육청 'AX창의캠프' 개최…초등생 대상 AI 교육 - 전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3Z3d3ekxhOURudUEyS1Atb1RzeVBuM1lKNnpEdktqRU5kWGFaOVg3cENEUlZlOUw3NERDbjc1VElpY2J3NjJoRlFEWjJSQQ?oc=5",
-     "date": "2026-10-13",
-     "press": "전자신문",
-     "related": [
-      "CJ 뉴스룸",
-      "비즈워치",
-      "아이뉴스24",
-      "IT비즈뉴스"
-     ]
-    },
-    {
      "title": "경기도교육청, 대학과 ‘벽깨기’ 나선다… 경기교육 상생 협력 확대 > 뉴스 - 더코리아",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTmVBZndkSklkMXJuX2Vtc1FUbTY5dDBHNG9TTDlFejJRSWpaTWZ2aEFVcmhaV2dHQ25iWVAyYk9TVWgxMVNxVTFzOHhSS3luOEQ0OVNvRUlJeG44M2psT1cwZy1Rek12aE1NRnVEYjM?oc=5",
      "date": "2026-10-13",
@@ -129,6 +153,24 @@
      "related": [
       "새한일보",
       "웹이코노미"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "CJ올리브네트웍스, 경기도교육청 'AX창의캠프' 개최…초등생 대상 AI 교육 - 전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3Z3d3ekxhOURudUEyS1Atb1RzeVBuM1lKNnpEdktqRU5kWGFaOVg3cENEUlZlOUw3NERDbjc1VElpY2J3NjJoRlFEWjJSQQ?oc=5",
+     "date": "2026-10-13",
+     "press": "전자신문",
+     "related": [
+      "CJ 뉴스룸",
+      "비즈워치",
+      "아이뉴스24",
+      "IT비즈뉴스"
      ]
     }
    ]

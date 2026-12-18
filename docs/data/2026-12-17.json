@@ -8,15 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[반도 앨리스] 한한령 해제 온기 도는데 ‘중풍’ 공세···공직 후보자에 프레임 씌우는 국힘",
-     "url": "https://www.khan.co.kr/article/202612170600041/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "경기도교육청 교권보호국 내년 3월 신설···“교육활동 전념하도록 환경 조성”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yUmp2NzdZQW9jSzM2QjU2VGNfc0ptUjBvcjhrbkczN2liUWM5U1VyTFFtbmZYVkJMOUpMMmxRYXBYUnBMcmU4MTNCM0ItU1YwVmZ5UHNJTWxwQdIBX0FVX3lxTE9fVEhyNzZuRXRERmU3cnp0Q3JlU0pKWDdySi02bTA0ZEs3WjByR1gzaDk5cFowVnFIMkVLMWNacTRCc1ZXcTRjN2dQOTQyblhyQzZPQjRFaGtQLWFGR3NJ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "국민 10명 중 6명 서·논술형 수능 찬성 ‘국교위 반영 촉구’",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5meElUOVNHYU1IUHV5QlFIdmZmQ2FwNEFIRndtdkNVNzN0LU1vTnJucnBfMmVBQWluby1lbWdtQWk4blZNXzZieGJuekp0Z2I1SjQwQllmNHk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "BTF 푸른나무재단, 전국 34개교서 학교폭력 방어행동 체험연극 운영",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVmc0WFV3MTNhblZKem5GYThqYjdIb0FGQ3VQVzRiN3FMU0lCWjU1OVRlUnk2bmpsMGNaUW5IRWM0UjZjRWdyUDg1Uk1VYWxaVk85eEttVHZNcWJVS25hUkVtUENsTW5hcVZJb3UwSURqMWQ1bWJ0Vko1RUU5ZGxIbg?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "이상민 “40억 어떻게 오갔나”…이혜영 “사과 받아들이겠다”",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500006",
-     "approx": true
+     "title": "같은 학교 여학생 불법촬영·합성물 유포 중학생 입건",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VU0J4SDBVcUdJOWNjdkFnN2ZMTDhzNlBzNTJOSW5YS0xRS294blhxdlVYZTczR1o5NnhubkxmeVlGRzJfV3g5cXI4UEJJdFdneVBIRllpNnJHaWljNUhMSGJ2dUdiM2pPTS15Qk8zMA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "경기도교육청, 과학고 입시 대전환…사교육 대신 ‘잠재력’ 본다",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Wam5pTnFidUpqd2l2VWtfQnFOOVVZSGFxTnlLMk1sZGM4STlBcF9JM2sxMHJSN3hsb2RpWUEwVTUtbkVFT0pydUpFdlk4WGlJUDJPTA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "조선일보 뉴지엄 어린이 기자 체험 프로그램, 교육부 공모전에서 우수상 받았어요!",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjNSWGJPXzJabFktYjlpb0t3LUtWX2lLQmRGWUhyTGFZRWVRQ0sxVUE2T2VGVzRhLW8taElIbXVsU0lMSXdfaFJPY200MkxEVy1veS1DS3F0VEVXMUgtSWV3QktGSUJsVTBvSXljckNUUFdMWjJmbVdGZ0w3MEhqNGwzdk0?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "[대입 내비게이션] 면접·학생부 반영 없이 수능 100% 적용",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZkc3MWNmLWJ3NHl6cXNKT25RUDlvaVhPUG1QSEhhZDJqOHRveWxJODNkN3B5R09lOWNZUXp4eXlpV2N2VXlpT0M1VUNrMzdiaGltbmp3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "2027학년도 정시모집 경기대…‘수능(일반학생Ⅱ전형)’ 신설",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iWktycVBraXpSN3N2RGdlZEJzSnQ3Um8yZ2ptaTc0UTJrb1l0b0FkS3FrLTZFa215a1dJdkRuSmNPcndfb3A5MlQxRHFPQUxqMTlDWVU0NVZIUDZCMjdSZWE4Z3VoNHhkMHc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "경기도, 전국 첫 예비 중학과정 문해교육 교재 개발",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hdkI0T2RIcU1PdVFBcmtBZkNobTlzWExKdVZqX0JwdWJFeEYyajNqckhRd3ZwQjVGeFdDUWlQdVJaWnplR1NkR05sUXl2T0pPU25ISVNRTmpkMkU1MXdNRTl0VGxDdGJJMmZzNjlR0gFzQVVfeXFMUE13RDVZNDlFQ05oREhjOUh5cFhpZkE0bEhqWUFfQWhQclY3ajR3Y3NjRWFUSDk5OGgwRzY5NFpPenpYcmlVRHdJS1J5MnV2QkFlc28tbkZDTUFlTVlYRVRTUlZ5eDRtdVhRMU9ZdGtSTjZBTQ?oc=5",
+     "approx": false
     }
    ]
   },

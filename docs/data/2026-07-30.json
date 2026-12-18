@@ -8,21 +8,33 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "신평고, 강릉중앙고 꺾고 금배 유스컵 우승[현장 화보]",
-     "url": "https://www.khan.co.kr/article/202607300139001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "“영유 전에 파닉스 과외 시켜야 하나”…교육부 “조기 사교육 장기효과 근거 부족”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43d3RPaEI4azNoSjFTNDlFZlB6UGtURm0tclQtSWw0SmFNbVlSNEZDbkpmUWF4NG5tdXVOYWtPT0pOTGJ2dWVuN00yOFNIT3hhTkN0R2dDbkVNdw?oc=5",
+     "approx": false
     },
     {
-     "press": "동아일보(서울)",
-     "title": "나를 잊은 세상을 향해 몸을 던져라",
-     "url": "https://www.donga.com/news/Culture/article/all/20260730/134391172/2",
-     "approx": true
+     "press": "조선일보(서울)",
+     "title": "급식 파업 때 직접 학생들 밥 챙긴 교장인데... 징계위 연 교육청",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcnUzOVRFdUdyZlpnTGpTM2pSQzR4VlJ2UGFwYW56MkxxTlRsdGpVUDYtM2pnSWhxTnVmVDB6NldTRTR4RjgybDhoQ3hvS3hDem9sblVpOWtTVFRuRklTc2pBeTFtZDc4YmZuYzhfZThJRU5lNklRWlhjcndKMTFQS2tpSGctOFE?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "‘롤러코스피’가 바꾼 개미 일상",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260730010006",
-     "approx": true
+     "press": "중앙일보(서울)",
+     "title": "같은 학교 여학생 얼굴로 ‘딥페이크 음란물’ 만든 중학생 8명 송치",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KckJOZlM3Q2FDenBXM09ScmxFRVIxYTlZVlNadlhfaVh2SG1fSmVOaVVmQlR6SHdSSDMxNjNTM0FWeEJfczZOS29Lcl9uT0xpUmVmSERn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "교육감들 “학생 줄어든다고 예산 줄이나”…교부금 내국세 연동 유지 촉구",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YMHZISVIycHpob2Z6MEtfRFJId0xEVnRCMkViN0JXdVRmTERDZjYycmpITXRsRXUyR2Nock52OVB3UlJSeTZQU2RvaUJrYlRMSWRlb3VYOXdReXVQcS1LMkU1MWlkVU9LX0E?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "교육교부금 \"재정당국 위주\"... 교육감들 토론회 초청에 기획처 불참",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Cb0dSV1d5OEZ0SzlWYmNia1AtZW5CanZSYWdHYlJQNzdJdC1MUzVsZzZZemN4VXFSYkpMTE1ibWNVdTdpMHRJbk1WbzhyRlJ4eUl0MEwzTnd6WXdpaXloaF9XX2N6RmZlVlYtRm5n0gFzQVVfeXFMTUMxN0lBZVE4OUttU0d3N2JBVDZVRmtLckM3Qk1kYXpOYW9idndCMmdVWjJ6cjNHMmRDMXRabktPOE1LcUF4VzJCcXFTWEV3eVRWNHMwS0Y4QzZXRWxTdW9HaVhRZndmcDd0dkx0UlRqaGRFMA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -48,18 +60,6 @@
       "v.daum.net",
       "매일경제",
       "더코리아"
-     ]
-    },
-    {
-     "title": "경기도교육청, 2026 인공지능 디지털팔레트 예술학교 운영 > 뉴스 - 더코리아",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43ZXVTWVFpU0JScEE2ZjVjUjk0cGZGNEJqNFNJY05QZ3Z3Y0pRUjctMk1pTk01MUk3VUdnOXhOaEZRbzZWZVM4d0o3WkNsb0Z2cnhKVXk4WjVJSkN0ZGl4VEpPVHRMVjBJSndONlFBaTM?oc=5",
-     "date": "2026-07-29",
-     "press": "더코리아",
-     "related": [
-      "파주에서신문",
-      "경기인터넷신문",
-      "비전21뉴스",
-      "뉴스잡"
      ]
     },
     {
@@ -129,6 +129,24 @@
       "stnsports.co.kr",
       "v.daum.net",
       "투데이경제"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 2026 인공지능 디지털팔레트 예술학교 운영 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43ZXVTWVFpU0JScEE2ZjVjUjk0cGZGNEJqNFNJY05QZ3Z3Y0pRUjctMk1pTk01MUk3VUdnOXhOaEZRbzZWZVM4d0o3WkNsb0Z2cnhKVXk4WjVJSkN0ZGl4VEpPVHRMVjBJSndONlFBaTM?oc=5",
+     "date": "2026-07-29",
+     "press": "더코리아",
+     "related": [
+      "파주에서신문",
+      "경기인터넷신문",
+      "비전21뉴스",
+      "뉴스잡"
      ]
     }
    ]

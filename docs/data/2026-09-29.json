@@ -8,15 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[단독]같은 임신·출산 지원금인데···의료급여 임산부는 결제 때마다 ‘수급자’ 밝혀야",
-     "url": "https://www.khan.co.kr/article/202609290600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "폐교를 수학여행 숙소로···충남교육청, ‘위축된 체험학습’ 되살린다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NbDd2eVdydXlPcGJsVGNlakhLLWNvZDlDMmNXcmcxaGNJbC16S0p3QWNYTEpIOWxuanM1YUl6bE1SaEs2eXlZSkMtdnFVOThjcmQtcVpjTjhmd9IBX0FVX3lxTFBHeWpKOWc4Zzg1cHpxQl90c2pKYzlUOEFGaXBwd3Qwb3dieDlkdElZN2dJUFJRYk1teThmQkQ5OFh4blgzT29VY1R0QXUzTE9yUDZPeTZTZ2JIX3RnYmNB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "경남과학고 영재학교 전환 추진… 교육청 ‘UNIST 부설’ 신청 준비",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XcUxBTTducFRfRnNNMWJFREhwazZDWTVSdUhHYkdDRkFBMF93cG9xOHhrY0EySnVsOG5uUFE4aHdFRlkwV0FxZlhwNUNrNTkyNEI5WHh1NFpyVE0wM2JlV2xTUUpGOTdnU0hpN2R4UFRCV3NYRnfSAWZBVV95cUxPNDk0S0w5UFl5UW54UjlPbzBmLXlOdFhMeGMyWFVLejNsa2dRbDRpUjlXZE1NX3BDQkdFV3ZnUlJvUW9VcEJaS1RIM2RRcjRfbEtseEp5aFdlMTJ1SGN0WkR4Z3h1ZXc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "“숙제 안 하면 회초리 2대”…규칙 정해 9살 아들 때리는 아내, 법적 처벌 되나요?[사연잇슈]",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260929500003",
-     "approx": true
+     "title": "안성이투스247기숙학원이 제시하는 검정고시생을 위한 2028학년도 입시 전략",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MUoyVVBIWGR0bkZnaEt5Q3UzSy04NDc0Y2x4UzE3Y0o2Um96MzhmMGlXeXdkcGR6S3dMZDRFdnpkM3RYQ3Z1WEs0Vi1tek5tOFFXeVEzZnpBWUJPNU1ZWTNOcURhSXMyOHFUSUxTTQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "경북교육청, ‘경북형 서·논술형 평가’ 문항 개발 나서",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRFFrTTJOVGZrYWRpZE9XVThsY09XbGZDMHd2cFlfVjRIZ3ZWbTBRYmFqWXdDSEx3ajhCeUlxSThGa3F4VWpFa2tJRC1Xa2NqaDJUZlhYalfSAVRBVV95cUxPczNyaVg1M01uWXFld2RmUG16S0NDZUZra2xtdmcyR1gyNHZpN3MtVXEtSTVqVHlFNHZ6cTBiS2pYZ1p4WmNJck93QUVRdG96c0p2b3c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "대입 정원 채우려 노인을 학생으로 둔갑… 입시비리 3년간 10건 적발",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOODBNZng1MUlQOVZvVHVYaFdpY2JZaS13RURXMlpiVWNMOW9Gcl9GRVRhYjYxY3B1bTBUME82eTg1OXpKQlU4dDdtbTlVUFBXY2x6TUtielZhOVhIdXFLQ1NRcUF2Z2gySDROOUhxWXlSbzV1OGRIU2RfbVFhcGdaZ1BsRE1iM3M?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "한양대 조겸 동문, ‘서울특별시 건축상’ 학생부문 대상",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16ODZfTldOcXlVbFp0bjdaelNfY0lDZnp4Wmg2SEZaUzVxenRxSzFlQkQzTGNCSENJM2tpb3NsZVc2aWdrS1hLNGpKSDQ3Y0pCdlJwQWRn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "“학생 성장과 도전의 발자취” 서울시립대학교, 제6회 비교과 페스타 성황리 개최",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14Y2pMR3Y4UkJVeEpXb05BMjBmZi05anQ3andoTWNpOFFPOHpSMzk2NWNvQ05ZMFVMcnlIaTRhZnZHWXBodVl5R3d6RktBbktVVWtOYmNIdkVsM25iZTN3OWZSRWxsZGc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "경북교육청, 교과서 속 한자로 중학생 문해력 키운다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wNGxBdFJzWDNBeTNDTlVTSXdleDFXTEViV093dEZmRjh4cy1XYWl4RUVPdVZBbTFRbWlkYWNqSHBlQmprN244WGN3eE13by1oS20zbXBPbG12M0tBSW9yU0FRUm1Vc01DTGpncFB30gFzQVVfeXFMTXZPd0Z6UmNHUlFFcVJWbFdNLTE1U2UwdUp1ckUxbGxoQTNBdy1VeWVscS05NGZhQXhKMW9hR2Z3b2VJMlQxUDZNbm9pQ0FBcDJrWDgtaHlTYU0xRC1zTl8ydEhoUjd1Uk0zQ2VyYmlKLXluSQ?oc=5",
+     "approx": false
     }
    ]
   },

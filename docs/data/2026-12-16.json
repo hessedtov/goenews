@@ -3,6 +3,60 @@
  "built_at": "2026-12-16T18:47:20+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "현금복지 지출 많은 교육청은 ‘교부금 최대 100억’ 깎는다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tVUh1aHlWMG5TWnJTU1dIb0J4ZHZmTXp4cUtwZGk4b3pTUFp5cndGR09yR0xwLTd2UmNhTWlQREV1ellBTm1PMkNrVXBkTldPZG5VT1oxaXdUd9IBX0FVX3lxTFBtVVE5RjhNbzFBOEVaeHZjZEFWMTVac2o4WGRNRXRmR2pURF9HaC1NWE9Vcy1jWUE0Y0xqRWRQXzVuRzZQNGhzaWZSbnpwV3ZscGdjaXhScW1KM19DYVpB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "성남 초등-특수학교 아동보호구역 지정",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkNEt4R0FDTzFvYjZ1WUNKVFE2anZ3OUhzZmh5UHBTYmptX1hXaDdRcWw3UVlfZ0xwR0tUdnNoRGRRZ2tfUG9oaEtYSzFiYUtDdmNXZ3NxM1VhUzMyRWVVNG0xbFQ5dUQ4MEt0Z0JhaGdEamNEd1HSAWZBVV95cUxNUlJYOFIyYnhOWS0xazZpaDZlWldydHJMaE5YVVFUcG5ZSzh4LVdSRnNNTTdmbXBGY25TWEVLZUcxNmV4X1hKU3c1Tkk2S0xMZHl6My1Zbm5aLWJPVmQ4LVZEYklza1E?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "‘선심성 현금 복지’ 많이 쓴 교육청, 예산 최대 100억 삭감",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kbzBRbnQ5M2hoam9fUkRNenpIYnJTVkJJUkJfZDJfRXlmUDljbUtzVGI4NG9Kb2x3UkFRRTBzMkFqejlFMDg5VGoxa0VWMGV2clo5RkVKZ2lIWjlHUmpLMUFHcVdGSGtpdDh2RlA0aw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "경북교육청, 수개월간 동급생 폭행·금품갈취한 중학생 강제전학 처분 내려 [사건수첩]",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uUmpidGxLMkd4TVFKamRMYmlEWHBGLUJnSFdFc3ptSnlsQVM4TVhKdmNob0ctb2ZyS3Y3MmJkSkRjbXVBdTZFN21oV1BjTjVXMTVfSw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "새벽에 대전 고등학교 교무실 침입 피의자는 고등학생",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcTNNc0VtY1VETHBYRkhubkQ1eC1abjk3UEVmbENIck1MYTZTQ2dNWWdhUDVXV2tJWVAzTlpHeEZMM3BraVZ0bllYTWdrZHhhY2h1VWpSS2ZZT2JRTzRVbWd6YmlBLWEwcnRDZWlPMVRXQnVaS1lUQWJISHBiZEtlTXhxS2Rkdw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘현금 복지’ 많이 쓴 교육청, 교부금 최대 100억 깎는다…페널티 10배로",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ObXN6M2JHZmVoMGJOODMxdWJ1Q1ZFUW9vWG9sNU9BaUdnZzRSOW51VEl2WVYxbE9vVmc1X29nSjBoNFVtWktaSU44OTY5U2VleDgyMkFn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "교육부, 현금성 복지 교부금 최대 100억 삭감…학교 통폐합 지원금은 인상",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5seUN2NkwycXFpekFhTlV4b3ktaHktR3FHTTBaVnBub0x3R3E3amFDcTJ6M0xXenZzUVY1NWV0QXBoc1lXcHdBM3VPOVliSkQtQlZOWWRQUktwazZGTzl3UEJhQll0Uk5KSkE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "교육청 '선심성 현금복지' 제동... 남발하면 교부금 최대 100억 삭감",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1raVQ5TnZrUm5XTVNuTVRjWm4tdjNWODZ5WHkzWUxUd1J2OE1rY2JvSFBfZFRHQl9WT0h1T01aaUdNVVF6ZW9CbGlmVWtOQ1pTZDNjTS1majVKQ29nN1k1UXM1NDFJWTdaakVkTVdR0gFzQVVfeXFMT1pvOF9QaXJjeGNHWmMyRndkSExEVjJrZUVYdkcyNXFuT3RaelROSW83VlVvRkRxaDJNMFplRERtVTdXMkpIeUtqaWpRQU1PbDd2aUZManVDZjAzZkM4WGtHbG9lc0xLbFVsRzhqY255bmVPWQ?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [
@@ -29,16 +83,6 @@
      "related": [
       "뉴스핌",
       "이뉴스투데이"
-     ]
-    },
-    {
-     "title": "\"폰프리·RAS부터 AI 교육특구 31곳까지\"… 경기도교육청 '2027 기본계획(안)' 공개 - 뉴스N연합",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JdGJGcHY5QW1OYzM5TUlZU0dGeGlSSWxjNjFoMGFqNERzRzI1bGxtVDAtV3o1QUZ3OU9hVVRBa3FTdi1zT2dtRlZB?oc=5",
-     "date": "2026-12-16",
-     "press": "뉴스N연합",
-     "related": [
-      "유스연합",
-      "한국IT산업뉴스"
      ]
     },
     {
@@ -85,6 +129,29 @@
      "related": [
       "성남포커스"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "\"폰프리·RAS부터 AI 교육특구 31곳까지\"… 경기도교육청 '2027 기본계획(안)' 공개 - 뉴스N연합",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JdGJGcHY5QW1OYzM5TUlZU0dGeGlSSWxjNjFoMGFqNERzRzI1bGxtVDAtV3o1QUZ3OU9hVVRBa3FTdi1zT2dtRlZB?oc=5",
+     "date": "2026-12-16",
+     "press": "뉴스N연합",
+     "related": [
+      "유스연합",
+      "한국IT산업뉴스"
+     ]
+    },
+    {
+     "title": "경기교육 AI 대전환… 수업·평가 혁신하고 교사 행정부담 줄인다 - 미디어와이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41RzdRNHVkb0hBbkwzazdXcVJqU3g3cVVCbnNiYm9Vcm5jcGhBRnJ6VnpsM292Y1o0al90M05aT0dBdHFkc0lxN1N3YTl6RThuSDc2ZzNnTWJoSngzV191ZFU5TC12cVMxbUHSAW5BVV95cUxOMEdiQVROVkJxTmoxcS1LNXF1c0dnVGRPdlRudUxPZWNvalN1eEpMSEkxZEtaaWFEVW9DYzFZNk10ZlU2eWVmdEpTN2F3NUplWFJzTkd1bl95MFJlYkZpc2FzUGRsV0pfNm1HMS1KZw?oc=5",
+     "date": "2026-12-15",
+     "press": "미디어와이",
+     "related": []
     }
    ]
   },
@@ -229,13 +296,6 @@
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zbHRReE9oU3BhSDNDdEZ2U1RrYmd3SUJNejFHQ2xfakIwOGlLeVYzVVN5MG9lT2pDLS1UUVBFMkZKc0dPeWZhejh5V0cwU2kw?oc=5",
      "date": "2026-12-15",
      "press": "세계일보",
-     "related": []
-    },
-    {
-     "title": "경기교육 AI 대전환… 수업·평가 혁신하고 교사 행정부담 줄인다 - 미디어와이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41RzdRNHVkb0hBbkwzazdXcVJqU3g3cVVCbnNiYm9Vcm5jcGhBRnJ6VnpsM292Y1o0al90M05aT0dBdHFkc0lxN1N3YTl6RThuSDc2ZzNnTWJoSngzV191ZFU5TC12cVMxbUHSAW5BVV95cUxOMEdiQVROVkJxTmoxcS1LNXF1c0dnVGRPdlRudUxPZWNvalN1eEpMSEkxZEtaaWFEVW9DYzFZNk10ZlU2eWVmdEpTN2F3NUplWFJzTkd1bl95MFJlYkZpc2FzUGRsV0pfNm1HMS1KZw?oc=5",
-     "date": "2026-12-15",
-     "press": "미디어와이",
      "related": []
     },
     {

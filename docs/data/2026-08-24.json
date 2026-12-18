@@ -8,15 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "“가나 비밀금고에 120억 있다”…교도소 수감 중 2억7000만원 뜯어낸 70대 실형",
-     "url": "https://www.khan.co.kr/article/202608240600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘참교육’ 현실판 된다···경기도교육청, 교권보호전담관 공식 출범",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwRnhZZ3AtQ1EtT2tncTMzdlNpSHo2Zk4wSnZnek1BS0lqUDhDS3lyMWZwNXJZMFBrTHNFS2prM1FVanBidVJHOHpOdDlmdWFueThZbldkbk1SZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "“객관식 평가 바꿔야”⋯ 서·논술형 수능에 쪼개진 교육계",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NV2NMaUl0ajNid1dSLWhvVUNWTEtHTUkxVTJtM196MFYxeTBQS3JTc2ROdEFFOUhSZDczcTJTN3hmWUxheVR4MUFDMmk2YjFKVkxkZ2o5bWs?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "與 “1주택 종부세, 비거주-거주 차등 말자”",
-     "url": "https://www.donga.com/news/Politics/article/all/20260824/134528215/2",
-     "approx": true
+     "title": "“학원 대신 교육청이 진학 상담”… 지원 가능 고3 35% 그쳐",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Qelg0VVBGUVkzSWNneGFNbGszNlBwMjc0bkFGbWNrSVRnbjdWczhaWnNOeFI0S3FmNkVkSzFxQnBSU1pRLUJSaVlNRHpiLTl1QTczams0VTd6dFlsTVBoZUhfcnZQR1l0WnlnT3RHOW9wcGFKSnfSAWZBVV95cUxONmh2SW9hM3F5XzdwdTM3T3VMeWtUREQxeXpQZmxOb25hMFp4aFpWeXhMUG1lVktqQ0JCWFVKS3RyQ08tVVF6ei0yUnpHT0QzdzA4UEpGYUM0LWdOSk5uekZueVZnRFE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "아주대, 학생부종합전형 1066명 선발… 첨단·의료·국방 등 다채",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUkdnOUdGM1RtQ3JwQm5VR3JwaXNVbl9jV1NOd1BnZlp5cWRJNkFaam5pZTZObmhMa1phNmFZTzhtWXJYajd1aEtuUWpEX3lmMmdzOHlwSDFQclZEeGxMVEN2TE9fZjlBbnRLaGxjaG15Wi1sT1lsME9XNlp0Y3hlRlhGWQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "초중고 몫 20조 회수해 대학·유치원에…54년 만에 교부금 대수술, 교육계 ‘격앙’",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DM0tzRWZ2cnFYSHphQWRzZHJnaTVaMGVXZjlaNG9hd0RHWlpCclNiUFRfRWhkNVBsWE5TS3JiaXdZOVBYR09ReXdxU2RGcXFKRUc1M3NVcWQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "교육교부금, 개편해도 해마다 늘어… 내년 79조, 2030년 92조",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1RJeGZqQTRlU1VhcVhGZTJmNFNOQ2VYY29CZE5jakppYjk2Qi1Yc2xuMnp6cjRid1JzcXc4UTVKTXY5ajNYcDE3eWNTQkdFc0pvaUFjNUlKOFRWelljT0w5T1dDTmF2d2g0a0dybjhLWnRWRTlxVVRpV2syQk53dFVlUjFseEk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“교사 보호가 교육 전체 보호”…경기교육 1호 교권보호전담관들의 일성",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UXpEOUF5MVhFZlhSeWdmeVBTemZuaXNib05rSlRvUjFrUTB1Z1dOQUJWNFR2bktKWUFlZG80ZmtFdG9FSDBTRUROaEFNOEo3QU44SGh3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘교회 사망 11살’ 계기로…충남교육청 학교 밖 아동·청소년 전수조사",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFMklkbjBPM2J4dVBPVkdyb0xna1RlaF82OW4wcnRhNnZUYm81d2pNb29IMjlDbFNTN09icXl1ZXFwZlRGLWJBWk5qODNtOGQxczQ4NHdJQXdzNG00bWo1YTJnLWsyMzJG?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "정상어학원 학생·학부모 개인정보 털려… 경찰 수사 예정",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FSFlQcUt1VXNZc2Z3SlAyeEo4dnFIbW4wTWRES0UyQl81R2pFNjFqTUtNNDNIR3BIUXNpbWRaRzc5c0laQkJCczFQVG12a3YwSFgzMWNycG1JVTdUV1daWkZsMXBrbjNXS0hLOUxB0gFzQVVfeXFMUDhtbnJrSDB6ZDFFZWU3Z2gtN2JpYXJkQk1qWTNFMHBDQXBGcDNhMkxnQWZjWHB5bmxEajUyLU1NWEh5blRyRU1uNjNnOTFnYjJ4SUlKMlFISTA2T1VlZnBVZEQ4ZFlZenZBVmQ5N0xvT3dFWQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -120,6 +162,19 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "“AI와 토론하라!” 경기항공고, ㈜천강과 미래교육의 문을 열다 - 광명지역신문",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqaHVjZUZQUlg4Qk51aW5yMlZBaDkwTDRBYzRsakd2VndjbVN6SElZMkdzWllUZVNJanRFNkp6Rk96cmZQRmxyUUhuVTdTOUFrYVpGWGJfYXUtS0ZPNDZycDA4ZWF3Z9IBakFVX3lxTE1LT2VQU1VsamdUTVVWT2g5YzBtVDBSeGJzVG90SDYzV3lKUkVwcW03bERJVzl5TGJqMXVQYTZabXdnYkRNZnpNSXhwQUF3MS05dFRWc2QtSUg5UVJrWkdGMkdKWDVlcW5rclE?oc=5",
+     "date": "2026-08-23",
+     "press": "광명지역신문",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -179,13 +234,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZE9hQzhNUXhkSFNPODhBTXVQMlAwVHNXOEt1YmVqT1RZVDR3ZFVqeTU2aVpNeEl2SmZZTjlscEhIUVEtUWN0TENzVTZsUE5LOS1jaUc5T2Q2SDg?oc=5",
      "date": "2026-08-23",
      "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "“AI와 토론하라!” 경기항공고, ㈜천강과 미래교육의 문을 열다 - 광명지역신문",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqaHVjZUZQUlg4Qk51aW5yMlZBaDkwTDRBYzRsakd2VndjbVN6SElZMkdzWllUZVNJanRFNkp6Rk96cmZQRmxyUUhuVTdTOUFrYVpGWGJfYXUtS0ZPNDZycDA4ZWF3Z9IBakFVX3lxTE1LT2VQU1VsamdUTVVWT2g5YzBtVDBSeGJzVG90SDYzV3lKUkVwcW03bERJVzl5TGJqMXVQYTZabXdnYkRNZnpNSXhwQUF3MS05dFRWc2QtSUg5UVJrWkdGMkdKWDVlcW5rclE?oc=5",
-     "date": "2026-08-23",
-     "press": "광명지역신문",
      "related": []
     },
     {

@@ -7,22 +7,52 @@
    "note": null,
    "items": [
     {
-     "press": "경향신문(서울)",
-     "title": "“한국은 똑 부러진다”···78년 만의 ‘헬레니즘 모자이크’ 발굴에 튀르키예 발굴단 ‘감탄’",
-     "url": "https://www.khan.co.kr/article/202610290001001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "press": "국민일보(서울)",
+     "title": "영화 ‘수능, 출제의 비밀’ 이선빈 “신선한 소재에 끌렸어요”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jdmp2enF0cUZKOHU1QjlsUEg4aHFtZE05b2lPUkJ2VGhweG5Ndk1sV0F1Z3VhMWUtZW5XX052dHR0TnE4cElYdUlVT0pHYk1ycXNmWmM3elI?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "“美부통령, 트럼프 지시로 이란 강경파에 협상재개 서한 보내”",
-     "url": "https://www.donga.com/news/Inter/article/all/20261029/134929504/1",
-     "approx": true
+     "title": "교사 82% “수능시험장 AI안경 식별 어려워”… 교원단체, 감독관 추가-탐지 장치 마련 요구",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IQWloemJVeDNhZDJ4YmRvalFXSWZZWFM3aUw5ZENETFdNbkVOVm5iWDNoNGxPNXdDZnNrcVBsb2tqM3BqRDVCMGtKN2NSRVVjcHVBSk80RGVmSHdSTUFKRHlUSGVkVW1jZzM4YWpLczhfdXY3T0HSAWZBVV95cUxPMjRCTXhNZUtMMzFLazE4TXFJUUZXTUtHcENDTHlfMVNwbTNLdXZTNUhYaDA3N1pseGhNMnJHS2ktbThGUlIxYmdsX2hnbjBzcURtU1U5eVdVdXdfYXd3dllMcUFDQWc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "대신·미래에셋·빗썸도 뚫렸다… 북한 IP 접근 440만건 포착",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261029014007",
-     "approx": true
+     "title": "“게임 아이템 돌려내” 초등생 협박하고 학교 찾아간 40대 아버지 벌금형",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fUllzdk9INkx2MVN5Tjc4NXZRTnJzcEdQdk9JbmdNaFhGY29OeDNrX0pndlpxOXp5NnptS2xmenBjaHZfMmN1MmRlaDFmZzEyY0hBd3B5X0tNa1dzM19aS1RReHN6eEhQSTN6M3A5dw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "전북교육청, 교육부 시도교육청 평가 17개 지표 통과",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mS1hRTUVUalFrekFHUl9FZ1NyMWJQU2tsVUEycDZzOVNFQUk4NVFDTjJpd0F6SERwRjVHaElQdVZhSXByZW9yNG1peHJ4bGJfQWhHS2VMSWLSAVRBVV95cUxQVEhLelBTUWFJUTgzc0JvVTlpaVNpY3k1OXhpSTVrRmNJS2tLMU5MUDJnWnF3OFBVTWpHY3FPNnlycXpFdUV1TU15S09CRmUxRVpGMkY?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[단독] 입학지원금, 月10만원 수당… 올해 2500억 뿌린 교육감들",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkl4QW0teG1BSzZUam5HbmFuRWFjTUxCbkRGemZWVFV3dkpRaTB0Z3YteldvazE4RzhWS0VYRV9yWko3cVN5dURJb2JQZ2F6eXN3UURWZTFfT3VKYlJITnBMcldrV1F6QlhkRlRBanVUSjV4elkzZ3pnQWFUV012V3JHYkM3d2M?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“내 아들 게임 아이템 내놔!”…초등생 집·학교 쫓아간 40대 결국",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FY1BjVkl1WXNnaDI2Q01nQ1dmTDV0a2Z0bktqeUtwdnV0YWZnWlFjY09vbGZEZHc2LW56UkdTb1pNR04wSksxckFiNmptYmM4d09IRXVn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "하나금융, 밀알학교에 ‘디지털 진로탐색’ 교실 조성",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UODB6bTJKSVM4X01ELWhZOC10ZjEwbGJzRzd6SDlEMjFWVU5vOWxMSEpOem9PV3d1ckxTbm0zZnFvYUEtc0JENDF3Yy1RVlJodDQxcnZ2UTVIS09sX1BpN2JzSU1mNG8?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "SNS에 교사 실명 공개하고 비방한 학부모… 강원교육청이 고발 조치",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FUHlmUGluVWZ0bEpLMmlrd1U5X29zOEwwN3htUWE4MnEtVzAza0pqMW9fbktZZktTNDJXRE1CcUFQV1Nqd3hHUkVTOVIzYUkxYnVHOFB6dWlQMFNYdWRCLXJ1UTZ2enBmQzFBSWZB0gFzQVVfeXFMUEFuX0Y0SHFIeE1nTDlRZTRJN0Z1RGlIczI2S21rQmszZ19VOTQtcXVNRWNycVBTNVFBc1NULVcydkVYMEtiY2hreFlrRGxtN1JFUzluZllTX0YtOU42WTFBUmNHY2JrTkdoYm5aNlh2WlhDTQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -30,21 +60,6 @@
    "name": "경기도교육청",
    "note": null,
    "items": [
-    {
-     "title": "안민석 경기도교육감 \"중학교까지 생성형 AI 사용 금지 검토\" - 뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YYUc3VDZNazVvanZTWE1LbnFyN2syR3hBNndQd1lBVEFQS0JBNXJ4Nm9feV9iVVY2WE9hZG02MzQ1aVF1TXFrY2o0OTJSYXBScmtISkJ3?oc=5",
-     "date": "2026-10-28",
-     "press": "뉴스1",
-     "related": [
-      "이뉴스투데이",
-      "일간경기",
-      "천지일보",
-      "더팩트",
-      "경인방송 뉴스",
-      "경기타임스 e",
-      "뉴스티앤티"
-     ]
-    },
     {
      "title": "경기도교육청, 中 저장성교육청과 국제교류협력 양해각서 체결 - 중앙이코노미뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JWEVldmxRZVpuNkVidFdlM1JSVG80UHJ5MkQ3Vk5faVJ1bXFsQWt4UTVCaTRMcmg5Ty1KQVFNRE5xMVJOQXQxUkY3b3dnZ056VnFGbnNwTU1nb1RkZno1bzhlRG8wS1pZUTBuWjBCU0lZUQ?oc=5",
@@ -68,17 +83,6 @@
      ]
     },
     {
-     "title": "안민석 경기도교육감, 수원서 타운홀미팅 “경기교육이 AI 시대 선도할 것” > 뉴스 - 더코리아",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3b0c4ZVVhTXQ4eHQ5eVQzTG56RWRJbVRPTkJETXJ6U2tSWDhyYmlNb3lmbW5jSEIxcUFhX3JrWVg4OC01VHVkaXl6U21zWVNsZmliaExpdXQ3eGVMU0FtcTViMGFydUVZTlB3eGZ5eFo3UQ?oc=5",
-     "date": "2026-10-28",
-     "press": "더코리아",
-     "related": [
-      "경기연합뉴스",
-      "뉴스 따옴",
-      "팝콘뉴스"
-     ]
-    },
-    {
      "title": "안민석 경기도교육감, 연천에서 '폰 OFF RAS ON' 발대식...경기북부 교육 대전환 위한 타운홀 미팅 - CNB뉴스",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZbHR6U0xKLVlVNnliMmRKY1ctdU5ocHdQN2hBM2huSGJ3Mlcxa3puR00zSkNndE8xVHBHLUExd2dvOEVBRHlFUjB6ejBIYjJVdW1PTndub2Q3RFFZVHZCTTRVN3EyU0RwQ1Z3?oc=5",
      "date": "2026-10-28",
@@ -87,17 +91,6 @@
       "더코리아",
       "뉴스폼",
       "더글로벌타임즈"
-     ]
-    },
-    {
-     "title": "경기도교육청 안민석 경기도교육감, “교육혁명 진원지 경기교육이 AI 시대를 선도할 것” - 수도권지역뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iRkFER1BUeGE2RzFLaGpFR2YwS2t2bnlUYzJ0eVdxRnRQVXh6T2NOVGJuMUFyTHFHU2dyeEJmejV5Zmlud3FZZWUzNENjdDB1bWw5Sm9rU0xWLVRNcjlVSE9TUGRZY3pB?oc=5",
-     "date": "2026-10-29",
-     "press": "수도권지역뉴스",
-     "related": [
-      "성남포커스",
-      "수원인터넷뉴스",
-      "시사팩트"
      ]
     },
     {
@@ -118,6 +111,39 @@
      "related": [
       "더코리아",
       "경기in"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "안민석 경기도교육감 \"중학교까지 생성형 AI 사용 금지 검토\" - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YYUc3VDZNazVvanZTWE1LbnFyN2syR3hBNndQd1lBVEFQS0JBNXJ4Nm9feV9iVVY2WE9hZG02MzQ1aVF1TXFrY2o0OTJSYXBScmtISkJ3?oc=5",
+     "date": "2026-10-28",
+     "press": "뉴스1",
+     "related": [
+      "이뉴스투데이",
+      "일간경기",
+      "천지일보",
+      "더팩트",
+      "경인방송 뉴스",
+      "경기타임스 e",
+      "뉴스티앤티"
+     ]
+    },
+    {
+     "title": "경기도교육청 안민석 경기도교육감, “교육혁명 진원지 경기교육이 AI 시대를 선도할 것” - 수도권지역뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iRkFER1BUeGE2RzFLaGpFR2YwS2t2bnlUYzJ0eVdxRnRQVXh6T2NOVGJuMUFyTHFHU2dyeEJmejV5Zmlud3FZZWUzNENjdDB1bWw5Sm9rU0xWLVRNcjlVSE9TUGRZY3pB?oc=5",
+     "date": "2026-10-29",
+     "press": "수도권지역뉴스",
+     "related": [
+      "성남포커스",
+      "수원인터넷뉴스",
+      "시사팩트",
+      "더코리아"
      ]
     }
    ]

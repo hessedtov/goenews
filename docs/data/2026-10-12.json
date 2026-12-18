@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "엄마 뱃속에서 가습기살균제 노출 33명…연구결과 부재, 수년째 피해 ‘판정 불가’",
-     "url": "https://www.khan.co.kr/article/202610120600015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘독감 출근 교사 사망’ 부천 사립유치원 원장, 정직 2개월 징계 처분",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PN09BaGpPa0tMTVdkdWZEYkF6YlRBSHVtM3JhZ2FFbmM1MVgzOE84U2ltUFdNNGJkVkZYYlB1ZEZTX2t1MmFoR2Y5QThLT3RNTkR6My1uUFJad9IBX0FVX3lxTE9qNGpiSUUwLVNPMnJjZmdqZ2pfOHU0eEo2VGhOTXRjeU1oVW9LQ1c4MWdJZjR4WlZLRDNXNUJDZ2x5aVUydks2US1Qcks1TVJYNVlIdzc4WEYzNFdNVWs4?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "러시아 억류 박태연 선교사, 5년8개월 징역형",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GUjItN3I5UEZBa201NDRKTDRkZzVMTUlPNHpIQzNMVFRNamlZazROVUFRVjlNUzdZcktYUDM2QUNyeUo3ZXdjdlNEa0dHTHE3dzh3RElXX0I?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "툭던지고 땜질 반복… 정책 신뢰 흔들린다",
-     "url": "https://www.donga.com/news/Economy/article/all/20261012/134822492/2",
-     "approx": true
+     "title": "“공부를 그렇게 못하면”…친구들 앞 9세 학생 깎아내린 교사, 아동학대로 벌금형",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82U2FzR0oweFpsaGpESDlmOTNpZjJyekZvMHVoYzNTUE9vb0ZmakJyRE5PWWlvTXBLT1J4Vm5vS0c2UHAycU5xVTlHZ3U3dVppX3dXekYxYlZwajQ1RmdMR3lmQi1JQjk5bEx4U2RYcDdzSmduNlHSAWZBVV95cUxQaU5ESFdtNkt4RmxxaHQ5V0lwVm5Lck8zYVhabU9ubVF0RjFKY3ZkclgwU0hacnloMUJhTXJybTNzbW42QmJmNjE5WE1heGV1ZjI5ZnBBUUhLN1o3aEQ4dDZMWFlIOVE?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "억새 바다에서 찰칵",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261012012004",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "‘암살자(들)’ 단체관람 학교 17곳 중 15곳 ‘진보 교육감’ 지역…“음모론 영화 혈세로” 학부모들 분통 [지금 교실은]",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UdlNpaEJ1YzhpaTJRN00tUDJfUWl6bmh6RXk4NmhVNGtpOXFrb0VqZUlCd3c1emVDcm5abUV2cFo1NXhCTnBqN0NaaG5HaVJTT3hTWVhyQmXSAVRBVV95cUxPR1A2V1hVWE0tRF93S0lXNDl5Zm9FQU9HR2t4dnBod0NxUkdzWTBPVmlEdTJ4TlAwUUpwWjIyenhmaDg1bVp4UXZVVHh4OHUzXzdJa04?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "비새는 교실, 교사 부족… \"어떻게 이런데서 공부하나\" 佛 학생들 폭발",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNanp5LUdoUGRLeFY3S2VxTW95LVpGMW9Ic1B6WVpOVzZCOGJLZ2ZUSmVsaEVzaGYtYlN2WmcyVk9RU2pnVlc5OHp2ZzROYXB1Y29POXdYQmw3MW1NWlVZNU8zVXY4MDZWWDZTU0ZVTWFkRHlKc0xXTHZrRW5BYUVLT3BsY3dnOTRiMmxwbVRWN2h3ZDB4cWhGdFlQTWhfZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "초등학생에 “공부 못한다” 수차례 말한 교사, 벌금형 확정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qRVNXQkIyU1d4R1BrSHVhN3Y5S2N2bVVtS0JUNFk4bW5uU2FOYTFldjhVWFlmS2ZMOEd3MlZpanlLTmJQVVB5WG1ybEhmYVdDcTlxbkFR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "“교사 없는 교실, 화장실 휴지도 없다”…프랑스 고교생들의 ‘혁명 2.0’",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xWUJldnJBc1FqeXA4VlYzQlNOTXBsNnBtRU92bGFTbXMyQ05ZWXRUVjN4UXVUdFZJNXByR1VDYi16YXZnc0s5X2Eyd2gwOEE4dmdtNVRnNm9veFlhUlc0ZFVpREJ2Q2lTOUl2SzhB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"이게 왜 잘못?\" 학원가 문항거래 관행... 교사 3명 중 2명 징계 불복",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XSnFLSWxUQWNQMlBqSHdOLThaZzlZWm9qdVBnTW5Jb2p5VW1rWTRPV0tXeHF5WWNOVE5VQXVZNFFDZ2VCSG9vQTNEWGJqS2xaQmpfbXNoZ1phRkc0MFdyZkZ5UUV0WDZRM01WUlN30gFzQVVfeXFMTXR0TGt6WVBhazZCRnYtaDM1WExQQnU5THNRWU92VjBwS3lQbEpPQ3dOakFlc0EzRmsySUVERlBMYkJKOEZCV3U3bkY2UHdsRk9qbjBKanA5b1lDQzUxeE54dFp1bUI4S04tRjdOUElabU9Dbw?oc=5",
+     "approx": false
     }
    ]
   },

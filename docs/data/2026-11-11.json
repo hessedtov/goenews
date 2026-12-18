@@ -8,15 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[경제밥도둑]‘말랑이’·‘왁뿌볼’ 유행과 함께 늘어나는 해외 직구···짝퉁·유해물질 반입 ‘구멍’ 메울 수 있나",
-     "url": "https://www.khan.co.kr/article/202611110600081/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘초등 3시 하교제’ 제동…중장기 국가교육발전계획 시안서 제외",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZRkR1Ti1XbERFcmtVVjZsXzNYTU9OclAxcU1jTEFwX1hnRmNBemp3TU1Eeno4T3FnamVqLVJndmU4MFlJd25sc3VsNXBYTWhweG1WY0RRMUlMd9IBX0FVX3lxTFBsS1ZCaE9YZS00dGZ3eURDTVhTVnVPR09jcVpsUjQzS0xZUjUxVU5yc3VBWnZhdGVReXFjYlY1MUxGMkpXaDI4cUd1bDRBcUpac2Jsa29TTkphS0ZERlFr?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "‘초등저학년 오후 3시 하교’ 사실상 철회…섣부른 정책 또 ‘역풍’",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ODVsZUVvNS1ic09jTnBNcHliLVZyeFBGdDVaeVlHdXZJVmM4NFJ4OW4tdEJGM3pWUEx1NFA1N2hmTDhCNVJmNHB2S0ZfRXNPY0NnMnpBcTNiVk1qS2VVYlVJN1hqX1AxMGU3T1Zjb1Zja2xsQWfSAWZBVV95cUxPOGJhZnpPUDlYbHdBYnlpU0VpdGl4Z3pJczYxdW1ESlVfbk5yMEk0alhwcDlZZUg3UE1CLVlCS1NmZ3pid0JqdTJzN3g1c01nREdNTExqbDBZYXFFUGZacWZfQnJjYWc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "위븐, 광주서 재밋 활용 실습…“말로 홈페이지 만드는 AI”",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261111500003",
-     "approx": true
+     "title": "“500억 있어도 다문화면 ‘의대입시’ 우대?”…소득도 안따지는 특별전형 논란",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LdHNrX1kwak9tU1NZX2VqY2ZNMVlqOWpxUjN2OUdRZlVnb0JiR3hMSHRLV1VldVVhbHZWZkNxcHFTTVVSaDBFRkZGSFpET1R0SW9XYWJYUFNEREJ3MktUMHh2TlJyMHZkVXdRWDMwbw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "진학률 70%인데 취업률 2~5%… 박영서 도의원 “특수교육 대책 시급”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wejB6bjR4MmFjZGRGUW1GQ04wY3lDYVRmOUVzYldEMHpDWmhRNW1HYmF1WmFIQldvazhlY0hmVEpLM3FBR3pNcG5qOVBSV2M3eUpYWUttQ3jSAVRBVV95cUxPMEJOYlFZenhoYmxxSlcyTHc4WG9sY09HYjV1d0RFalFvYXItNXRlc09fOHU5UG9RNVFHNUZEYUpLYjMybDdmSloxTDdIcTNpb1IySFQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "'운동회가 사라지는 학교' 안민석 교육감의 약속 \"경기교육이 학교체육 시즌2를 열겠습니다\"[진심인터뷰]",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWTlVT25xVGxtenNDUm9rSjBuOE1fX2NsRnF5Q2RBWUpvSndEbWxHdmY2SjdscjRGZllVajJ5N0xUWHBOQWxxWTMxeHpmRDE5X183Mk4wSXpoRzg3RWhlLThqNzVKNXZ2di1qNDZmUEQ0c1JOREVrQVNlMzkwMmF5M0I2SlNfVDV3QnF3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“AI시대 학생 탐구역량 기르자”…서울시교육청, 전문센터 문 연다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aRnRVZGsyNmhqSjFuRmhtcGRfaXVSSUd5NWpScGxJZl82V1RUTFpMUmh5eURWLXhLRTd3bnBJNWg5dUc0Y0NxYmttZXFDa1lveHhQV2hB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "[단독] ‘고액 사교육’ 미인가 국제학교, 단속 피하려 ‘대안학교’ 꼼수 등록 급증",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXZTZ5MTByb2ZHVWJFNHhGWUVBZkJQRW5KTkhEZ0U2T1hEM1BBRVUxMkRqWDBCUlpFcjlKZG1GUXdOYjA2ZDF3VkhSV0pRQ3NyYVNSMU1na0JVYTh6Z2xYNkxSei1JVkRfc2c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "LH·대구도시개발공사, 지역 청소년에 찾아가는 금융교육",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9idkJTV0NuUERCeUJaTzZKYkZNMmlfWnZETVVQc0V1LXF6ZHVkWnlJbzBDWjZpZE9PQjhORmtmSjVuU1FRcFVOT19WdmM1aGswS0c0WVJya3JqWDRRM3FyOHptb3pQNlVRVjJXcGFR0gFzQVVfeXFMT1hvZXhTNlc4ZjJpTl9mSDQxX3VVVmpNeV9zMENFSzJ1REtYZjFxMmppUjd4aklNMWRhSGt6OC11b0NKLWxRemtsTTJYZ1hwdjhLd2UxNmNNNWJKQnpFOWJUZkViT0hLUmpRYi1TdUtsOTBzcw?oc=5",
+     "approx": false
     }
    ]
   },

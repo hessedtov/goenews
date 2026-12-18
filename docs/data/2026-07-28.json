@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "통영시장 재검표, 이변 없었다···44표차→38표차 줄어",
-     "url": "https://www.khan.co.kr/article/202607280541001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "학생부 상업적 이용 금지 앞두고…서울교육청, 공교육 진학 지원 확대",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sMGY0cG9USU5LRHUyRmJiUU1EOFN2bGh5WTVMc1hqcmZ5R1VCa3JsNVl0bENUVkNZSjFoSmVIODJsTGNTeVNUWkNWSTM0TWZfY2MyXzZYWjFtZ9IBX0FVX3lxTE1acVhjcHNtVWl3VXg4M1dLa0ZjTnBIRERQdDNTRkluXzRNb3NHQlNtYzluOGZmbmxjbmhyRWhsN2NJSEtNdS1zMkFzb2xveUg2UzRmRHliVUEyT3JiYkRZ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "[미션톡]“흰구름 뭉게뭉게…” 그 시절 부르던 여름성경학교 교가 기억하시나요",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13VjlHR3VBMTlFX3FBRWxCQ1psTGMzTWVVMUxQYXd3Z3I4Y3NnZUZxLXRXT2VlMS1vTTVodGZVeGliR3ZiR29IaDlYT2h0NGRtTll4SXdDSko?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "“어렵고 아팠던 시절, 한옥 창 열면 이상향이 펼쳐졌다”",
-     "url": "https://www.donga.com/news/Culture/article/all/20260728/134375411/2",
-     "approx": true
+     "title": "“인순이 공연에 감동”…마샬이 다문화 학교에 스피커 보낸 사연",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwQkJha0MzSzFWQnRSTG4xd0g5b3ZMcGh3OVVTS0xvYUI5dWlfUnBJSldQQ0xZM2hSZEVHMUI3RnRWOFNCNVJJeW1FelNlckJSUjlQV3BUTHR4ZVlhelpQWlVnYVl0S3BjZkdrWTUyVTUyN3pSS1HSAWZBVV95cUxNSDU5LXd4UFZ4VXdocDRjcVprTFhYTzlsM3hMZGNTOXRoTU40bGV1Y1pIZk8ya3l6cGJTTWszVU5yQmhjbzNKTFlOQXVVMkRmSzBFdmdoY2pyTWY1V0lDd3hmSk9MNUE?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "‘섬뜩한 눈빛’ 통영 살인사건 용의자 영상 공개… ‘최대 1억’ 보상금에도 행방 오리무중",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260728500005",
-     "approx": true
+     "title": "조선대 김종중 명예교수, 시신기증으로 남긴 ‘마지막 수업’",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mN0dFY1NxYzRMMFZRemlQX0I4WHVaRVROZlQtZGZSOE5UejR2QnVMSnViWjJTVlVOTjRnenRtYnh5aXpmY19Ud3VKS0ViZ3FQZC1QQXBHQmotUmtLNkxIaGpvUXUwT3NBekY3WXR2aw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "의사·유튜버도 아니었다…초등생 선호 1위 희망직업은?",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2eEZrQkllV2NZcXlpdnpyNm9WZGRSbmlSZFBrYkFGRE1vSmtaanFTRDBPT0ppS19jUTFqakNJTGdoZnV6dlNzbTA0MXJXT2JUY1Y5X1JvUGLSAVRBVV95cUxOSjdPS0FEN3psLVRidTY0U1VPVGV2alprQUFzSHkyOGpXWXlxd094b3JiX1EwYUxSYndHRkNMZjVkSmw3Zi1FMFNuQkhaa25KREI3Nmw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "박홍근 \"교육교부금 20.79% 연동 깨겠다… 교육부 조율 거쳐 법안 발의\"",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTZZSExwMl8tcklESVJjMnNqaFFWWXhFSElFSzgtMzNLdlI1UEJxbnF5OVNHVXdDWHl5VWhSTkNCNnFrRWdEMHFLMHBPZjNZeVFwYkgxOURqOUpaczF5bEQ4V2JGNU1fY0NhRHNUZVc5OVA2eWZxbXRSNHlSbFRCVUFqS3lrU0RfalRqazRB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“우리 애랑 싸워?” 초등생 폭행한 학부모…CCTV 속 교사 태도 경악",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6bWdIRjBMWG1zRTF0S0xHdjE2TnlIMjhfN2s5VGhOaUJ0NlR2Zy1nVjE5MlVGbnpWZ3RiRkZvV040bF9PRlhKaHhlUGh4X2FGczNLUGRn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "학생부 상업적 이용 금지에…서울교육청, 수시상담 2천명대 확대",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzT2ZkUUVnSW1maVpVbjNnWm9aandrOHhmUTAxakdzZTc4YW5BektUUDJwelJhYW9Kd1gxTFRtNWlRZVlQaWhQclBFVVdzNlNYQXZQck12NXRPQkh6akFuV3RVZXhpX29Nanc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "경기교육청, 안민석 1호 정책 ‘폰 프리 스쿨’ 300개교 모집",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hQnE4Ty1XbmZsdzJqNGJkTzVCazZmRncwWk1ORTRnRnlfeUNReUxqNS1FT2JnaGMwalctd2ZGQ2poV2tDdEJCamcwRU9LY2NidVVpOF9ZY1JLOXI4dFljeEdxOUdwMGdOSTFOOHZ30gFzQVVfeXFMTzI3NkNDaGdSc2JaSWd5dDBGLVBFSkNlMzhzdXpPVlY3bENqUkNpRWZWZ2tMN1JnLVdZSzlQWHNIWG1JSnJELUhOVmJ5bjdhcG1FdFNuSkh2LWQ2QURWTl84cGp1LVZPcVEySl9vU2I0em9pYw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -100,17 +136,6 @@
      ]
     },
     {
-     "title": "경기도교육청율곡연수원 인공지능 디지털 행정역량 강화 과정 운영 > 뉴스 - 더코리아",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NQl9OM1N3WmRhM3RvdHA1Rl8yZUxsRkRXMjk1eGxzaDBoWU5lbmhqMklRRk93Sl85ekJyZ25VOEZfU3d4anp3bG94MFBkWHJsblVUdEluSGRETDFQM1dyYzZyOExiNFVyZEw2TzY0WFA?oc=5",
-     "date": "2026-07-27",
-     "press": "더코리아",
-     "related": [
-      "경기북부탑뉴스",
-      "광교신문",
-      "웹이코노미"
-     ]
-    },
-    {
      "title": "경기도교육청, 여름방학 맞아 온라인 실시간 화상 강좌 94개 확대 운영 - 경기도정신문",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2dXRQaVVRclpsVEtXb0NEeGVHWUF0TTFsT2puR0RvZW5ueG0xeERhVjVIV1plZGhMc2RYYXhwWXBlaWVOdVNEN1gzS2NVOUxpVE1WbGtmS2lnNGR2MGNhYTloRUxxNms?oc=5",
      "date": "2026-07-27",
@@ -129,6 +154,55 @@
       "네이트",
       "데일리안"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청율곡연수원 인공지능 디지털 행정역량 강화 과정 운영 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NQl9OM1N3WmRhM3RvdHA1Rl8yZUxsRkRXMjk1eGxzaDBoWU5lbmhqMklRRk93Sl85ekJyZ25VOEZfU3d4anp3bG94MFBkWHJsblVUdEluSGRETDFQM1dyYzZyOExiNFVyZEw2TzY0WFA?oc=5",
+     "date": "2026-07-27",
+     "press": "더코리아",
+     "related": [
+      "경기북부탑뉴스",
+      "광교신문",
+      "웹이코노미"
+     ]
+    },
+    {
+     "title": "수원이 캔버스가 된다! AI와 예술의 뜨거운 만남! 수원교육지원청, 여름방학 ‘디지털 팔레트’ 운영 - 경기인터넷신문",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvTkRZeW5fVHlPenpvWUljSnhLd0xtOHVMQUxyX1dBSzJwdmhhajVjdk55Zml4MHRnZWgtZUFHRjNJZUF2RTdOdg?oc=5",
+     "date": "2026-07-27",
+     "press": "경기인터넷신문",
+     "related": [
+      "성남포커스"
+     ]
+    },
+    {
+     "title": "\"주말엔 안되나요?\" 군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방한다 - 경기in",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ucXVMMjB6NWJiLWNZSlBtajhiY0VxVV9KQXRyMmhqbVZ2Q2c2bS1hbFhab0ZnNkY1cEpfdlJOa2FoTHc?oc=5",
+     "date": "2026-07-27",
+     "press": "경기in",
+     "related": [
+      "경기핫타임뉴스"
+     ]
+    },
+    {
+     "title": "전국 대안교육 500여 명 광주에 모여… \"AI 시대, 다시 대안을 묻다\"",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363732441",
+     "date": "2026-07-27",
+     "press": "중부일보",
+     "related": []
+    },
+    {
+     "title": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작…학교 업무부담 경감",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363732420",
+     "date": "2026-07-27",
+     "press": "중부일보",
+     "related": []
     }
    ]
   },
@@ -181,31 +255,6 @@
      "related": [
       "성남포커스"
      ]
-    },
-    {
-     "title": "수원이 캔버스가 된다! AI와 예술의 뜨거운 만남! 수원교육지원청, 여름방학 ‘디지털 팔레트’ 운영 - 경기인터넷신문",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvTkRZeW5fVHlPenpvWUljSnhLd0xtOHVMQUxyX1dBSzJwdmhhajVjdk55Zml4MHRnZWgtZUFHRjNJZUF2RTdOdg?oc=5",
-     "date": "2026-07-27",
-     "press": "경기인터넷신문",
-     "related": [
-      "성남포커스"
-     ]
-    },
-    {
-     "title": "\"주말엔 안되나요?\" 군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방한다 - 경기in",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ucXVMMjB6NWJiLWNZSlBtajhiY0VxVV9KQXRyMmhqbVZ2Q2c2bS1hbFhab0ZnNkY1cEpfdlJOa2FoTHc?oc=5",
-     "date": "2026-07-27",
-     "press": "경기in",
-     "related": [
-      "경기핫타임뉴스"
-     ]
-    },
-    {
-     "title": "전국 대안교육 500여 명 광주에 모여… \"AI 시대, 다시 대안을 묻다\"",
-     "url": "https://www.joongboo.com/news/articleView.html?idxno=363732441",
-     "date": "2026-07-27",
-     "press": "중부일보",
-     "related": []
     },
     {
      "title": "의왕시 청소년들 ‘교실 밖 세계로’, 캐나다서 글로벌 역량 키운다",
@@ -262,13 +311,6 @@
    "name": "경기교육 이런일이",
    "note": null,
    "items": [
-    {
-     "title": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작…학교 업무부담 경감",
-     "url": "https://www.joongboo.com/news/articleView.html?idxno=363732420",
-     "date": "2026-07-27",
-     "press": "중부일보",
-     "related": []
-    },
     {
      "title": "경기도교육청 조직개편 논란… 학생건강 정책 ‘컨트롤타워’ 약화 우려, 보건교사단체 재검토 촉구 - 진주인터넷뉴스",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCQW4xejNHamF0MUVVbDFaajZleVc0ei1SNVE0QUxDai16c1NwcndGZFVSNmNHSmk4ZWhGU1hob2hTSmRfY2pZNkVDdnphNjZYSm5ONGR1TGlpTFZjalB5Z190aGVmZldnUE8tdGd4NEhCQUYtVnc?oc=5",

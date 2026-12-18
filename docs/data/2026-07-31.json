@@ -7,22 +7,34 @@
    "note": null,
    "items": [
     {
-     "press": "경향신문(서울)",
-     "title": "대통령금배 결승전 리턴매치는 보인고가 승리 [현장 화보]",
-     "url": "https://www.khan.co.kr/article/202607310240001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
-    },
-    {
      "press": "동아일보(서울)",
-     "title": "계속되는 ‘극한 폭염’… 올해 온열사망 12명으로 늘어",
-     "url": "https://www.donga.com/news/Society/article/all/20260731/134398522/2",
-     "approx": true
+     "title": "30년 교단 지킨 초등교사…뇌사 장기기증으로 4명에 새 삶 선물",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSl81ekp2eEtFOFpRQXp2V3o5Z1hCejFiSk45cV91S1VzWjB2a3l0c3J1V1NWcm0yaERveVV0WW5UcE1kVW1LUFZPUm9HYTVnSHJEM0gzXzd6NWRiRG5GeFNUY1NvYnB0V1l4amxBaW92RFRxQWfSAWZBVV95cUxPYjgwV2MzQ1VoWjVCVWtJTG13TloxRE1fZlNwNVI3YjV3VDZwSWZ1LWtZcGlhSE9zd2pwcmRLMW9BWEpqaDVjYWJSa2ZqUnVQeGR6OEhWOFRycDg1bERQZXN6NmliNWc?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "밤에도 식지 않는 살인 더위… 폭염·열대야 일수 더 길어진다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260731008006",
-     "approx": true
+     "press": "조선일보(서울)",
+     "title": "검찰, ‘급식실 손가락 절단’ 사고 영양교사 기소유예",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUh2RjU0MVVPVk9aN2gwZlZTTWNwRWdNRHYzNG1ZM3pGNVBreHBXd1JaS21DV2dDV2tGdVJtZVV1a1Mxb3RyMjhQenBiOXc5Ukx1cDZlb00wMC1Jb0JLY1NPck5fX0NWUFlfUXRTRkhkOXVXbkpNX1FJVWhpVVV3dm1mbllxeWs?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘교육감도 탄원서 냈다’…檢, 급식실 안전사고 영양교사 기소유예",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGbE9jUUdiSWdhdlBCczB1NHJsM09xR3FlUlJadEtUaEpRN2JCdndvMmNUbFVKQ2VvS1o3MDg0cmd0SDU5UnFPQkIzdDZJVzBzRWthQjdB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘키세스 시위’ 참여 교사 징계 않기로…시민단체 “교육청 사과해야”",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oRTFtM3k4WUZPczV3dERYWmVwTHpXaE1QaUVkcTM0UlVyNmViLXJ6X2RiU285WEFaM2x1SnJxeFVHZFFScXE4Y3hqT1ZfSE1uQWtsVGprUzlPMGtDbm5uZA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'14세 때 4명 살해' 美 고교 총격범, 사형 선고 면한 이유는?",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwZnpydjNfaEExYUc5N2oya2t1UFpCYkxpWDhJOHYtc3pCM3NqamxhX191NjVUSGIxMFBYMXVsNm9aVUtfQlNnQmhVdHdyUkNWMGN0R1h3WVhRcFlJcVgyVHRDVFdUUGVKY2FVbmx3?oc=5",
+     "approx": false
     }
    ]
   },

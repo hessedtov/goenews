@@ -8,15 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "트럼프, 다음 달 아시아 방문 중 김정은과 회담 가능성에 “그럴 수도”",
-     "url": "https://www.khan.co.kr/article/202610130727001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "“아이들 갈 곳이 없어요”…무릎 꿇은 탈북민학교 교장",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GYzh6ZjNmcFVaRmdjLXhmb2h4dUJ1Z1dnWmZpQ2xCX0ZnNVg0cUdGMmgtSi1HOGpILTRzaktHbmtoTlAzbG5OVnFKS203Vmwyd1Mxc3FXX0N6QQ?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "공수처 포렌식 올해 140건… 분석 인력은 2명뿐",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261013010005",
-     "approx": true
+     "press": "동아일보(서울)",
+     "title": "신종 학폭 ‘야차룰’ 확산에도…가해학생 78% ‘사과-봉사’로 끝",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42WDRiRkFkREJVb0lWemRlOGhUUllvRjdaVVgyaTRnU0VSWE0zbTFOUmNYRGw4S3l2QUpGdmNWWXV6NDBiVVRsUUR6N0NpY25aTWJIeHA0ZjQ1NkFZTzJfV0w4SVV1MWd0SXZ1T0QwN1BmZFI4S2fSAWZBVV95cUxQcUZLeUhSblF1N3JPOXhLdHNWcU5UWFNicEZWVXo5YkJRWFdEbjZUU1RqZkM5bTdtakVvMS1LUFpFUkZRY0NVQmVKMzNkcm9sWGJ2RmNVa0xKTkpGNTdSQ3VCMEdQd3c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "부산 초등교사 정서적 아동학대 벌금 500만원 확정",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UM2wtWk1BSUJ2Q1picW93TnRmSVFXU0IwNE9RdFM1dmFmMld2MjBVdUhfMkR6YUR5aURHeUNEdUlkbDFQU3JVZHMwZ1ZwNlJaYzVmZU4tNnXSAVRBVV95cUxPS2pKOE9ZNE9SUzVBa3piMzBqYi02SUdCYmFvZGZiTF9TbGJHendHbzRXcXdTNjhHWnphenkzdHFsdll2YTR2cUk1ZDhpTUNXU29CSHo?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[단독] 교부금 늘어나자…교육부 학교 신설 심사 통과율 급증",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDBMZDJuVXJXbWdmX25PMDRxcTkzM1lXMkZrQ3lBSUxwclNGalZLYl81cVU0YnhXRnRwNHpPRGM5Z2owbUJEV0F1UGZlRl8zWF8yWHVKeTFDb1dtMzRtWXphLXpGV2N5Y2hTN0tOYzA4VlVBSkFFRDFxMkhwYlhzck1GOWNRbmc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "국립창원대, 폴란드 6개 대학과 학생교류·공동연구 추진",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vcE1ibi15Um1GZGdKZWtFNldwOGJRTlFrSzNmMDNMbThtVXRlT19SSHZ6enVVeVhwYUNHZVVqZ3RqT3pZNmhlSklkT0pEN3h0R2dheTZB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘수시 먹통’ 원인…교육부 “시스템 호환 미점검”, 유웨이는 “분석 중”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KQV9lYVZ2MDVwY0NhdjRVaTlUN3BwQnktaEVxd1FPdExZQVkza2NsYUhqT041ZFIzRHctRHF0RENSUk9IWm1DVGZRQ01Cb1Nub0xXdXEwUVFZcGlfS21xR3lodnpsX0VkNkE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'암살자(들)' 학교 단체관람, 어떤가요?... \"막기보단 사실·허구 가르는 교육을\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FZ0N6VERyY0N0djFQd3BVQ0Y4T2xYNHk4LXNWY0NhNFFwZ1BWV2VUSmRNUnpFNnVHNEU3VGVMUEtzdm5EQTRDUmdKaV9rd2kyaTBHMmQxZXpGRUxhdy1GNnZkbm1JTTFhUldLVUlR0gFzQVVfeXFMT1NFRGktWkpZY3h0Z1Jqcy1ieGxSWjNvNUdTS2QtVF9pb0RBYUJHLWxiRU9LWXVlck1TV1NndFh6MDF5d1NPcElYYnl5OHJQdDhlXzVMSWROSzZaaGxxYVYtVEFnRVVzSmMyS3o2NlN2MkJBRQ?oc=5",
+     "approx": false
     }
    ]
   },

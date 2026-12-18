@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[단독]10가구 중 3가구서 누수·곰팡이···아직 ‘든든하지 못한’ 든든전세주택",
-     "url": "https://www.khan.co.kr/article/202610150600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
-    },
-    {
-     "press": "동아일보(서울)",
-     "title": "속타니",
-     "url": "https://www.donga.com/news/Sports/article/all/20261015/134843699/2",
-     "approx": true
+     "title": "‘파주 야차룰 학폭 사건’ 가해자·피해자 분리 없었다···“경기교육청 행심위, 피해자 신청 기각”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhWng1RWNFWGdrQVJ3RHZTWFNVMGp4QUlXOElSWTVhNTVvWEQ3dkNGeFhvRGRSOEh2emE3SXpfUC1aamdwNDVHVHNzWDVuS0d6VU1SRGtLWTUtZw?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "“네살 딸 찾아달라 애원했는데”… 또 비극 못 막은 제주경찰",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261015008006",
-     "approx": true
+     "title": "수시 논술시험장서 ‘AI 안경’ 또 적발… 수능 감독 체계 ‘경고등’",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFLaEx0YkluX0drckNVTFZzbm9IMURxdUlvbmZaTjlrV1BSQ0k0ZXowam52SVU4UEF6QTN1aXM2djBMRXhOZEc4V1h3ZVNHMU5uTzRzcHZ4bWV6OFFBMW90NGVhMVNSMlN6T2I4dFptd2pidHdQXzRhVnlhdy1GRzFOYw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "교부금 개편 따른 교육청 재정난 도마에",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3QXhTRWt6Q3lzZkhjU1lqOGd2U29lRHRkNHU1MHA3OGVzLUlOWGxRcC1pMkY4bklZb2RJUUdWZTQ5TTNiZmJiSHNRVEg1Qlo3OFVYUlBickrSAVRBVV95cUxOZEdUNEtoQzdGY2ZjRzFOaURCeTQyYlR4aFR4RlUwZ1FuWk5YSWNGclBfRGgzYndRUTRDUDdUbi1rQW9NMGxOa0lta0JYUGJQdHE1OTk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "수도권 교육청 국감… 교부금·AI 채점·‘여명학교’ 도마",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYTByYlljTDgtOXVpenBNV0dJeWNDcFA5MTNlazlMbmhTMXhTemhacUI2NEFrYkFIR0ZuX042ekhmUlJDNEhzNGN1UlphQUZwOFNha2IwLWExNkFJSTRlUnRFeTg0QjMxTHFTdkpoZGxkQnlENDVFYm9mNTZ2LUxyOW5JZ2I5Uk0?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "양평 초등학교서 ‘연습용 수류탄’ 발견…학생 귀가 조처",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oQ0RoLWZOTnFTNTlkVXR3Q1RDek0zcW9jd2FSbnRZQXFxUDlJQTFQUnpxWkY3RENkd2txVmJxYTAwcDN2Z1F3TmNxSWFCVWdlakh2NURB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘긴축 재정’ 절실한 프랑스…‘교육예산 15조 요구’ 고등학생 시위에 딜레마",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXNaYWdyX0hlRDI3eW5aWER4ME5IalRFbjJYLXl5cEFNNVRqMmpILVFpVlczdUhZSTV6SlhMaVVGaFlOQmpEc2VPU0d1QlFxVnNfb0Nsek9EcktySTNTV1hvVVRYR2d5YXFWWWE5QW5mbHhCdEhYRDdWZjJlY2s4UElB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "예술고 강사 155명 학원 겸직… 대학 교수는 가르친 학생 입시 평가까지",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ocXdmMjhsUzZIVWRhWl9HOFliVXN0Qnd6dnFfcGlxd3U0YlhKekV4UFRuaUY0TWNsTlJ4SDhIREVPSG5mQVNOeUdOcDhrZWc4eFNySFpscDNTQVIyYWFtb2Z6bER3QkZZam1wdjFB0gFzQVVfeXFMUHJnSG5HOEVuZUx6b3dvblhUQ0FCQ0dpQnRVZW5KSm1yS1c1VkNwVExLTlEwSVdOZE5BVGxCUFFaVmZIanNtNjd2c0tiZmxUQnJzY19uUnB2YkxtWTlxaVhiN3hUTFhzUDVmTkFIRjF0MEFFNA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -86,16 +110,6 @@
      ]
     },
     {
-     "title": "경기도교육청평생학습관, 특수교육대상 학생 위한 AI 로봇 체험교실 운영 - 뉴스파이어",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0V1N4R1ZMdVdrRDNMQ2NRQzBIQVVoRzdBczhMdl83MlJQendTN2lqSnpoUVRQZ0liOTVtWGZGLXRHRWhzdFMxNDZDT09tTlpzLXpOT3JnOUxYajdkZzFsUkJUaUFqNWRaN2huWG12cw?oc=5",
-     "date": "2026-10-15",
-     "press": "뉴스파이어",
-     "related": [
-      "도민연합뉴스",
-      "월드장애인사랑뉴스"
-     ]
-    },
-    {
      "title": "[국감] 의원 질의에 답하는 안민석 경기도 교육감 - 뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OV2dqUFpSZTNkTWZlazRobnkyNEFmVDJsYThRNkZKYUFXc05WTy1WMjhKTEhkMXp0QTBtUHVEdzJKQ0huMGlPTFlLZw?oc=5",
      "date": "2026-10-14",
@@ -112,6 +126,45 @@
      "related": [
       "뉴스핌"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청평생학습관, 특수교육대상 학생 위한 AI 로봇 체험교실 운영 - 뉴스파이어",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0V1N4R1ZMdVdrRDNMQ2NRQzBIQVVoRzdBczhMdl83MlJQendTN2lqSnpoUVRQZ0liOTVtWGZGLXRHRWhzdFMxNDZDT09tTlpzLXpOT3JnOUxYajdkZzFsUkJUaUFqNWRaN2huWG12cw?oc=5",
+     "date": "2026-10-15",
+     "press": "뉴스파이어",
+     "related": [
+      "도민연합뉴스",
+      "월드장애인사랑뉴스"
+     ]
+    },
+    {
+     "title": "경기도교육청 ‘하이러닝 특혜 의혹’ 국감서 논란...안민석 “위법 확인되면 수사 의뢰” - 쿠키뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRHplTkxMRjNHR05fS2t0a2ZjZldBanE1OENUM1NBaTNVb0hvWEFHaW11X2JQU1JMMDIyS3FSeWQwa0N0bHFabUt6N1NPVUthYklnN0lPaFNrY0dtWFdWV2ZRcw?oc=5",
+     "date": "2026-10-14",
+     "press": "쿠키뉴스",
+     "related": [
+      "매일경제"
+     ]
+    },
+    {
+     "title": "'하이러닝 특혜 의혹', '신종 학폭 대응 논란'…경기도교육청 국감 질타 - 경인방송 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5WkRHWUt4d3NVcGRubFd1Mlc4WVpxaGpORWlRYjA4X0VZcm9FbVRvT2g5VFkwWG4xazNyQ3NqVUZsYnVMRjNEWEkwZTlWUlZUUTR0TFVZSi1QM21mcUxsc3ZOc2LSAWhBVV95cUxOaEQ5Q0ZXMXlONUVxMndUdE5aOFN5czZXVUdpZHJNWk5TNHU3YVEzd0RDSjd5elhNRjQ5T0hVenZFN2JsbEtWMUdrUklSTVJQTnFzQ3RhdnR5R09mLVZQakZHcjdodVVScw?oc=5",
+     "date": "2026-10-14",
+     "press": "경인방송 뉴스",
+     "related": []
+    },
+    {
+     "title": "[경기도교육청 국감] “하이러닝 책임자 종합 감사해야”…국감서 제기된 하이러닝 편법 입찰 의혹 - 중부일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zZWdNOHJoUEc3M2J5dTZWaTNXczVNWHliQjludXlNMnN5NmljQ3BzRlMwSlNzcU1PWkZ0THA2Q0JuUWRRbnp3UGgyNGlad1RYdFpLS3ZfNnF3WVB5QVJEN0NsQTNxTkkwcGNyRkRkRQ?oc=5",
+     "date": "2026-10-14",
+     "press": "중부일보",
+     "related": []
     }
    ]
   },
@@ -252,33 +305,10 @@
      ]
     },
     {
-     "title": "경기도교육청 ‘하이러닝 특혜 의혹’ 국감서 논란...안민석 “위법 확인되면 수사 의뢰” - 쿠키뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRHplTkxMRjNHR05fS2t0a2ZjZldBanE1OENUM1NBaTNVb0hvWEFHaW11X2JQU1JMMDIyS3FSeWQwa0N0bHFabUt6N1NPVUthYklnN0lPaFNrY0dtWFdWV2ZRcw?oc=5",
-     "date": "2026-10-14",
-     "press": "쿠키뉴스",
-     "related": [
-      "매일경제"
-     ]
-    },
-    {
      "title": "경기도교육청 국감…교권보호단·폰 프리 스쿨 호평, ‘교부금 개편’ 우려도 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mTDIyelRkWEN3YlUtd0JTRklMaENpT0R5b2xOYURNV3VldXI3OTNXamdwcm5Ea0lNTkVyNFBEVEVmRnBvZkFpS0NwSVZ3TkpVZHkwcHd5WEk2WEk?oc=5",
      "date": "2026-10-14",
      "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "'하이러닝 특혜 의혹', '신종 학폭 대응 논란'…경기도교육청 국감 질타 - 경인방송 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5WkRHWUt4d3NVcGRubFd1Mlc4WVpxaGpORWlRYjA4X0VZcm9FbVRvT2g5VFkwWG4xazNyQ3NqVUZsYnVMRjNEWEkwZTlWUlZUUTR0TFVZSi1QM21mcUxsc3ZOc2LSAWhBVV95cUxOaEQ5Q0ZXMXlONUVxMndUdE5aOFN5czZXVUdpZHJNWk5TNHU3YVEzd0RDSjd5elhNRjQ5T0hVenZFN2JsbEtWMUdrUklSTVJQTnFzQ3RhdnR5R09mLVZQakZHcjdodVVScw?oc=5",
-     "date": "2026-10-14",
-     "press": "경인방송 뉴스",
-     "related": []
-    },
-    {
-     "title": "[경기도교육청 국감] “하이러닝 책임자 종합 감사해야”…국감서 제기된 하이러닝 편법 입찰 의혹 - 중부일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zZWdNOHJoUEc3M2J5dTZWaTNXczVNWHliQjludXlNMnN5NmljQ3BzRlMwSlNzcU1PWkZ0THA2Q0JuUWRRbnp3UGgyNGlad1RYdFpLS3ZfNnF3WVB5QVJEN0NsQTNxTkkwcGNyRkRkRQ?oc=5",
-     "date": "2026-10-14",
-     "press": "중부일보",
      "related": []
     }
    ]

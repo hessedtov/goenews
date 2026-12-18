@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "‘축구의 신’ 메시, 21년 정들었던 아르헨티나 대표팀 은퇴 선언 “지금이 떠날 때, 더 이상 낼 힘이 없다”",
-     "url": "https://www.khan.co.kr/article/202609010458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "교육부는 ‘성소수자’ 지웠지만···청소년에겐 필요한 건 중립 아닌 ‘지지’",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OcmstVWV3RmpVN0RCVFhfTEJrbzZscWhQTy10YnNORnNZU2tSQlNHa3pMWGo1VVJ2QUt0aWt1M05ZM25BNDFLY1ZpVWUxWXVVVGRYbkRyb1BaUdIBX0FVX3lxTE14Wk8ybHNXLUlCTW54aFVXWVk0S2pqZzBKNkJQNmVzcElRQTVLbHdWM01rMlFZUUItczZhRnpfU3k4dlBXSDBkVkIzaWItQUVKZ0lMeU1BMUZPa19jY3ZF?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "죽을만큼 사랑해… 죽일만큼 사랑해",
-     "url": "https://www.donga.com/news/Culture/article/all/20260901/134579456/2",
-     "approx": true
+     "title": "“수업보다 목숨”…네팔 교장 결단에 학생 900명 목숨 구해",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10N3RYcFBfM005OGNCLTNtYzgxR2d0dEF0Y1FaX0RVVUxnZ0Foamw3LVNCMUhBeGc1T0FlUDJxTEdqWHNwa0hQMzg4U01leDRQRUUyMnZEN082V1dhWlB5NFBYQUYtTmxOQjhXRlRPdEFSTTDSAWZBVV95cUxPS1RaTDNWM1pROVJjMXAyRFRFUXdHT3VsOHk4d05uSEVjZVhEQmxVc0d3TUxHUHNXSTF1TUNiTVY1bTkxMlA2djRUeHp6a2xiSEZ3OWUtMlNfWUoxTFh4WGRPQkItR0E?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "“타투 때문에 안 돼요”…사찰 출입 제지 당한 女, 사진 공개에 ‘갑론을박’[사연잇슈]",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260901500001",
-     "approx": true
+     "title": "경기도교육청, RAS 우수 운영교 1호로 ‘하원초등학교’ 지정",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFvUHRGMmZmS3Z5RmpXc01pb3YtNC14akpETzZiYnVHZUNKM2VUV1VCazVOYTRnemJRMGV6ZFUyYUs3amRrV1IwMUZUS3g4UVd4WnA3MUt2aERIeVpRbU5DUkpwdl90ajBOdzZ5VElIekpLVlRxaHdobUw1ejJ6QU03OA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "달샤벳 수빈, 눈물의 대학 졸업…\"15살부터 학교 못 다닌 결핍\"",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IX2h5emR2RW9mVVFZQTlDbnlpYXYzTGJvdlJSdVdsYlJ5VlFGMFl1MjdxcHlldjZldkVxYnhTMXdoT3JWcXN4clhPZDlHT3JFU0swaWd1clfSAVRBVV95cUxQNW8wdURJM05nN3NuX0o4YjI3b0dxTHpMbS1JdnlOZk90d0Q1THN2dHRPN3RxSHlObEM2d3hZdTBob0lPM0V3b3FnUEs1TUhOWE5kemM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[단독] 법원 \"업무상 횡령 단정 어렵다\"는데 교육부, 박지향 이사장 해임 또 추진",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMy1aT3JYMmppYjZZMTJlc194R2hhbGt5R1BpTW9YMTM4d0FDeklTV19sRkZEd2hzSWNzYzJvMTFnOWZPN3ZPWDQtQmkyV2I4ZTZ0eTFaa3JhZVRJTFdER0hDVU45VExnWnQ5U0RZbTdpRFJrNVgzRFhaQUpVQmVrYzdsWmlOZmM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "중학교 교과서에 실린 ‘엉터리 태극기’…서경덕 “교육부 책임 커”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yLVU5dlRwLUJDeXpab3BkQ1lFc3kwazY3alpHX1hQeEJMTTFabXlieEtSWnYyeDlIVmUwQk1uaHRWSURYak9EWjR4c3V4Q2ZwVHdNaXpB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "[단독] 교육부, ‘박지향 직무정지 집행정지’에 즉시항고…해임 절차도 진행",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VZERSU3lJYU1Tek5SdGJsNWVyWmtKNUl0eG5hMWV4aENNdVB4bFBlajg2VmJvdExsV1Fia3dUVUk3c1otWmJFcmNUNFAySWIwS29FVTlDd1F6QUZ1QzFidUhNOThQVmZHamc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "국가과학기술자에 5년간 연 1억씩 지원하고, 영재학교 3곳 더 연다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvYmdrekZiSXdHbl82dHhKUGFGcDhrS2xTS3poZ3lWRElPQUlTdDFhS1RxdzcxeE90VlhPZktva0wxbjdGT2V2VjVCcTdtVE9kYkMyT2Z5Y3ZmX2xGU01XbHMtSkoxazZ1SlU4dmZn0gFzQVVfeXFMUFhOQUU5VV9mdlZZVGlxMkRxejkwNi1iWXF3RkdjVC1HaUNBVlBtamtTTnNfOFpMOUNaTUJxWE1aV1R5UG9Da1VDQks5MnM0VWJYT0Zwem0zaWdLM3dWSWMzNFVFZEpVYU5SSVIzTEdrSnU5OA?oc=5",
+     "approx": false
     }
    ]
   },

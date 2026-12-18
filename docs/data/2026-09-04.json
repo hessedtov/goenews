@@ -8,21 +8,39 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "우리가 ‘창고 털이’ 라이브에 미쳤어요…미친 가격, 사장님이 미쳤어요!?",
-     "url": "https://www.khan.co.kr/article/202609040600005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "“공교육 격차 줄여야” “수업 확대가 답인가”…초1·2학년 ‘3시 하교’ 논의 본격화",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42amtLXzVvZ2F1U05WOTBkdUJVV0JydXhKV0NveTYxb3dlZGg3MFBoNjNkelBZZjN3c0pVaFFCR0haX1AyYTd1QUZUMkxiRFhOR0tNcWlnM3ZyQdIBX0FVX3lxTE13Q1FJVlNoMTU0NDRCTllIYS1wTVJYUGhPaUZoVVBLOGdOM1ZDdDdvT2IxV2U2QUJibDVOcVFCNWR5bnZ3Q0tmc0Itay1OaFlsSUlNTFRhd1M5ZXFaeEJV?oc=5",
+     "approx": false
     },
     {
-     "press": "동아일보(서울)",
-     "title": "신호 바뀌어도 교차로에 갇힌 6대… “빗금 위에 서면 안 돼요”",
-     "url": "https://www.donga.com/news/Society/article/all/20260904/134602737/2",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "춘천한샘고 박세희 학생, 전국상업경진대회 교육부장관상 수상",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51OGZiOG01QjNrXzlLdEFKQU04bTBYZHdvalpnMDBuT2Z5VFpZYTUyUnEycmNCMFJrZUFlRkFGSlJuWnhFdFNMcjdLWVZWYUVLa1FOcjBkbFLSAVRBVV95cUxOZk5OMDZ0Q0RKWkc1dG5ZaERzZ2RfLTYtcGU5VFNHOGJ0WnZJcy1uX1FJMHpLaFZwa2plcFo2NDJkV3FBanJuVS1xSWt6ZkJfS1QtNWI?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "‘N% 성과급’은 파업 못한다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260904001004",
-     "approx": true
+     "press": "조선일보(서울)",
+     "title": "초등교사 99% \"저학년 3시 하교 반대\"… 교원단체들 반발",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnh3clRyY3dHdXc1YVlGQklaeXhSUE1ZUEVlX1E4cmh6aVRjN0l6ejVBbURIYjdXUHIzdlFudUVuTWRBV3BlVk1sS3NodEpPZ1pEdG4tSURCUURSTGRJUm1zTWhrSlo4NVR2MzRNTFhNemZRMk1naEdILTAxdWZ5aExzaEZUTGc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "교사 사용까지 제한…학교에서 쫓겨나는 AI",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsUF9PeG40Q0o0S2RRQ3VqSHhmQ2ZKUHNNbzJPTWFDZDRRNGd3M25tek8xU0xxVHp6bU1icFpkNUVDc1l3NDNxSl9FTHY0Q0pkeGdEb2ZR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘초등 저학년 3시 하교’ 방안에 “돌봄 공백 보완” “교사·아이 부담” 맞서",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tbjNmVTFSZFdCZUpSTVoyMUZQSkxsS3dxRTgwV0RsVldGdWtCV1JqUXYwV0hsWVdyV2hoeWR3a2kweF9sc1MzQXh6NmQ3elh5SlcyOUticnlLRHRvR0ZtSTUtZWlHcmRLTWc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"신고와 소송만 늘린 학폭 대입반영, 학교 얼어붙게 만들었다\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGb0Y5TUV2SUxVSDFJVEtvOWY4Qkd0dXV6UGZveGtNRTNFYmxFb18xZDBwT08xMWlFMXRBNHk4cFNsV1REd3N2S1NYZFdYY1RGSFdSSnF0ak52a20tRmE1MEhoczRjUzZCWklmS2xR0gFzQVVfeXFMUFpWQWROYWxkUjA4Y296by1TWWYxRlBib2ZMMXNidlMyeU9nV1pncklFampmUnhMamVIaFNmNXdNYVlhaEVzZUtHM3JVcVFWVUI4Rk9BRUlhZm9rUjk2V01nQy1ma3FpNGppcVpGdG5pZHZQbw?oc=5",
+     "approx": false
     }
    ]
   },

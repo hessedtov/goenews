@@ -3,22 +3,69 @@
  "built_at": "2026-11-10T13:04:34+09:00",
  "sections": [
   {
-   "name": "경기도교육청",
+   "name": "주요언론 헤드라인",
    "note": null,
    "items": [
     {
-     "title": "안민석 경기교육감, “AX 교육대전환으로 경기교육뿐만 아니라 대한민국 교육모델 선도하겠다” - 팝콘뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80N25hWEI5NDNha2Y3MWdjVTVGMUdHMHdqUDBrYTNZeVJmQ2VGVVJLLWpyVVUzR3NZSTdIeVB1REJTd2JmNHYyNUs1S0dXNUF4V25YNGRMZkRONmtvUTR0UDhTLVMwTEx1bnduQXBVMVFYQdIBckFVX3lxTE80N25hWEI5NDNha2Y3MWdjVTVGMUdHMHdqUDBrYTNZeVJmQ2VGVVJLLWpyVVUzR3NZSTdIeVB1REJTd2JmNHYyNUs1S0dXNUF4V25YNGRMZkRONmtvUTR0UDhTLVMwTEx1bnduQXBVMVFYQQ?oc=5",
-     "date": "2026-11-10",
-     "press": "팝콘뉴스",
-     "related": [
-      "더코리아",
-      "경기평화신문",
-      "KPI뉴스",
-      "중부시사신문",
-      "서울신문"
-     ]
+     "press": "경향신문(서울)",
+     "title": "동급생 간 서열 정해 심부름 시키고 싸움 붙여···시민단체 “나주 중학교 학폭, 입시경쟁 교육이 원인”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01bGlXQ21SX1BKTnB1dU0wckt2aHpORlI4ZkZEblFCREZmRzdHeHRDd1RhQXNGdEJhZ2VTR1FNYUxRV3JSSHpudHlpNUVzVjdGOTh0blFicnBvZw?oc=5",
+     "approx": false
     },
+    {
+     "press": "국민일보(서울)",
+     "title": "3주 남은 수능 강의는 중단, 예능은 출연⋯유명 인강 강사 누구?",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kaUZhN0tNelptRUprdFFpMWRDbmlHai16QkpvVzNZcmFESkg0UlhJNmFUOGRWcUNoc2FVazRaMmlPWktTOVFBWmpPaDdYRzQ4LTVNbWhJeUM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "수능 D-10…AI 안경 부정행위 차단부터 교통 통제까지 총력",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9weVJyTWJxeW9meGhZaXl5czFZcjFYWm9xWGZOM0V6TEhjLWcxWEM4MGE2YzZJWGFHWnlNdC1XZ3FtUjZFemZKd3V1eFFnZEI2bDBEZC1zME5zRzh2ei1iX00yTXdCR3BKNm0xeFN6Q04ta0FVQ1HSAWZBVV95cUxNQVlGYVpqSXJSa2U2UFpVWFR3a05YaXZzLUN4ekxpUXJ3ZDNIQW1DUGJ0WncxVDh5V0JRY2pnSC1TRl9fUldnT2lpMjZ5X01rTUl2WVd1MTdMUExtYTFXZWhVeEV2VUE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "자폐 학생 5년 새 2배… 5명 중 1명은 특수학교 못 가 [고립무원 자폐]",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjBta1QtdlpaMVUzYXpmQk9PYWh3aklSVDltTUEzNmc0ajRjNWVrdjNFSTBnNzhmTnZsWkFLc0htY1ZtUFJaX05DcEtmVkZJWW4xTFE5ZHFLblFQdTZKbXNPemFsUm1fc1lVZldPQ2M5Yy1HYlliWFp6Q3JOb0dUWA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "중·고교 내신시험도 ‘AI 안경’에 뚫렸다…교육부 전수조사 4건 적발",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90LThDdGhtYllrbWpJalB0M2ZPSlNUTVJIcTgxM252Z2ZKNHg2SWYtemV4aHJQdjFobG5QSjFxQVB6eDdUdWJUM2NnYXpIbDdydGdhcktDT3HSAVRBVV95cUxON3hGNjZTaTM5emUtdTQ1TTk2QTVIb3BNelVfR01oRVdsdWJPWkZOWkZoTGVYVklNb1BjWXBUYnlySjJpVlBZYkMwMXMxbTgzSTNhVlA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[알립니다] 조선일보 NIE 교육센터, 2026년 초등 NIE 겨울학기 수강생 모집",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU3UwWWQ4ZGI0QzZxWVhvbFJaZVlHaTFPaHVMM2FHaWxsTldlNGNUQ2wwUDNELTFtOFdLSGlNbWRmY1UzclM5cGZxRFpFazMtV2dIYUxYeEFWcGxaX1kxQ2dvbnFUckl0X0E4aHNWRGwtQnU3QUlkWVRGemg0LTR4Y2JFdUY?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "[김현철의 퍼스펙티브] AI 초등생은 제한, 중학생은 감독, 고교생은 활용교육을",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YNFBtcEFOcTdHU1M1UExfZmd4cmZlWHhRZ09DRGU2UGJnZHY5VHBDTkJJNWFvSWV0SWYzUnVReTkzZm41LXplQThyc2JaV0FvdWNsZTNn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "[단독] 학폭 가해자는 교실, 피해자는 준비물실…교장, 반 안 바꿔주고 ‘형평성’ 탓",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlREJnSmg2eEhrRG5BM1dCTFd1UzNQMVpoc1hXTUMwaTk1akQ4NUNxaHNUMW1zTkduWWtTNlo5aWx0dnhkb0JyZjc2b251R3MtVVhZSTdkRkVxT0xfMk1EU2tpZ2RkbDh3MURnMW0za0c3UQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "“불안한 건 멘털 약해서 아냐”… 수능 전후 수험생, 이렇게 돌봐주세요",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PM29rbTVlSWZpYmRQLUFfRWZFRWliamdOeGd5T2JTUV9yc0lKMXV6QXBZQUNkNWlKcHJUTjFpc1lEZ1FoUm93VnNlOUZKWHBUWEU5ci05U2kyeEY1by1lVXdxOHMyMXEzTGNnMTV30gFzQVVfeXFMTkRrZUVNNlM5WVpoZFc1cVh3TmN0OHJxamlCUDhpVURwYXJNcU05blpMbmU0U0V5NmZJVEE1M0V6NW9VX3JaLXFia0Rnay0zU0JYTlQ2RjE4WXRLNkltRzZyYm9qaF9JMW1Nb09WR3AxbzNYOA?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
+   "name": "경기도교육청",
+   "note": null,
+   "items": [
     {
      "title": "경기도교육청특수교육원, 특수학교 학생 미술공모전 수상작 14편 선정 - 경인매일",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nOS1hRU9RTHdHWXRoN0FQaU8yOUlseTMtMWpJRnFDR3N6QmpXQ1YyM1BTalBoM2NGYnhoTmVValZENEIyM0dnUEtCMFAwQmtYdlRBMnV3NzkyMW1BbUdkZHkyNDJKdllE?oc=5",
@@ -83,6 +130,25 @@
      "press": "매일타임즈",
      "related": [
       "서프라이즈뉴스"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "안민석 경기교육감, “AX 교육대전환으로 경기교육뿐만 아니라 대한민국 교육모델 선도하겠다” - 팝콘뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80N25hWEI5NDNha2Y3MWdjVTVGMUdHMHdqUDBrYTNZeVJmQ2VGVVJLLWpyVVUzR3NZSTdIeVB1REJTd2JmNHYyNUs1S0dXNUF4V25YNGRMZkRONmtvUTR0UDhTLVMwTEx1bnduQXBVMVFYQdIBckFVX3lxTE80N25hWEI5NDNha2Y3MWdjVTVGMUdHMHdqUDBrYTNZeVJmQ2VGVVJLLWpyVVUzR3NZSTdIeVB1REJTd2JmNHYyNUs1S0dXNUF4V25YNGRMZkRONmtvUTR0UDhTLVMwTEx1bnduQXBVMVFYQQ?oc=5",
+     "date": "2026-11-10",
+     "press": "팝콘뉴스",
+     "related": [
+      "더코리아",
+      "경기평화신문",
+      "KPI뉴스",
+      "중부시사신문",
+      "서울신문"
      ]
     }
    ]

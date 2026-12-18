@@ -8,15 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "Former Alaska gas coordinator warns LNG project is ‘too risky,’ urges South Korea",
-     "url": "https://www.khan.co.kr/article/202610080158001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘중학교 시절 앙금’에···학교서 교사에 흉기 휘두른 고교생 ‘소년부 송치’",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rZkxYaWN3VDRSLU5WRGttbW8ycUgxOUVXZHl6WGl3SHd5SWRTd3Eyb0ZKNXJfZ1JsNUxUV1Y1eTNOWlE0ZU9FMzhlZUZsbjFNU25VVmxIODhTd9IBX0FVX3lxTE1vY1l1cFpKOW5ZVmtCZ1pGbFIybE02b25jY3YzZGR4SkhNbGJDS1pNdWNwSUQ5MTAzSDJLWUZRbmRrNzlIbk9RcmdhMC1MN0lnTFBlY3hmSnQzbXI0Q2Vv?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "[사고] AI 시대에도 ‘한 줄의 진실’은 당신 손에",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261008001004",
-     "approx": true
+     "press": "국민일보(서울)",
+     "title": "교육부 국감서도 ‘암살자(들)’ 공방⋯ 최교진 “학교 단체관람 간섭 어려워”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4SHBYLV9JUFlCbUtUaU5NYmNZejBDcUNjQ21HZ1ZDZ2tZbmplTEZDc3VyTkQwQVU5cEgyWV9CbVEzWXpySDVabTlyMzkzTWM1OVVxLWRyMUc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "중학생 시절 앙금에…교사 흉기로 찌른 10대, 처벌대신 소년부 송치",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrc0xIZmlVVW9Yay1UaTlEMEc4MklFblhQOGNVbXdKTEg1cEgzeXBEWnNRWEk4LW12c0EtT0R2bldkWHVlaFBJNzdTd3k1MUsyZjFaMmlxekJiX0t6alBrUkNtZDlBV0Y4YmFDVG1yMnM4dTR4ZkHSAWZBVV95cUxQSEMwbllCSFBxdXN4OEMzOGlVQnhIS1NqWVJKVnFWdDV6M1hDbWVzbHA0VTBvSUlVY3ExMjBrRFBqYUphazVGV1lfWVNIZGRKb0VtTk44OGo1MXRvdnFBSk5nVWJTNnc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "SK하이닉스, 충북교육청에 5000만원 기탁…11월 ‘몸활동 마라톤’ 달린다",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lVlVyT0hLRWxlR1pvMjJQNXRQOXhXT01nSWRkaEZVZ3JyYi1xMnl6NFF0Tk41MVF6Y0VzNGtyX29UdnNoSzRPT3RIYmZFWG1ob1NhM2ZUVmHSAVRBVV95cUxOQ1Vad0l3ZWFYck5IVDhYZUdNVVFCWl9pSGR3NDlhUlFqb21vU3dKYzJzdjlIQjNZMHJsWnNkcmExeEVkeFRSR2JQOTFfcFB5SXpGYzg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[단독] 미인가 국제학교 제재 강화에…학부모 40% \"폐쇄되면 해외 유학\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWN3d2poNllENU41b3dfc1pnclhNOW5zbnY3NmgyMGdaV0dHbWZwT2hWQjhMZkJfZjJaajJiMl90aE1rMTdHZFV2NVJfbDVSaUdXRkhlTEF4eFplWDhpZjRLNWNLTmdkZ2Jfc00xdzV2WDlDdXBDQzZNd2VRNE1aRWFJTTA3aVU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘암살자(들)’ 고교 단체관람 논란…교육부 “일일이 간섭엔 한계”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yQUpOZ2V5SzFvSVU3aXYtZTJYeFV5RDdta21ES2pCNTZJLTAxQXhuYjBMNmoxdjl2U1EyV1RTekx6bm4xM0RMWTRTQldDcldnM3lSeHR3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "학생 수 줄어도…인천 서부 중학교 절반 ‘과밀학급’",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xZkpVdFZSRkVnbF9CenQwRElSWW5DQTVVLWx6eGFEODZjWHhjRng5X3RTVUo1SWhwV3I1a2NMRVhta0plTWt5RzFNV19kQ3BDT3UzUnJXdEpRYmtvNi1HZTc2UEltU2RTeWc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "학교서 암살자(들) 단체 관람 추진, 국감서 '시끌'… 교육부 장관 \"일일이 간섭 어려워\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JVFZJS2gxdjRjX29WUUZkckFIN0s1QVZ6UVRoblJPVzNhdmxMT1M5VjIwWncySVZPekNnR1dtemZueFphSHlJeUtVOVN1T0dHVlItdlFCOFF3VGVydFAwMkR4VDBsQ0daNGxjczJ30gFzQVVfeXFMTU1JblktWTRvcnA0LUdLbk50Wk92akNWTTdKQlhTUWlqTkpsR29DS2dGYjJIaWE0d0dfZ2w1amlXOGU4UFFram5tRVYyRlVtcFgxZ19LYkl4ZkNFUHA1YWhzZXVYSVpNOTgxcUFFU1MtNzVGZw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -55,19 +91,6 @@
       "엔디엔뉴스",
       "하나뉴스",
       "경찰연합신문"
-     ]
-    },
-    {
-     "title": "경기도교육청 안민석 교육감 ˝AI시대에 필요한 교육, 공교육 통해 사교육비 줄이겠다˝ - 경기연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnSTlRMVRFdC1NeU9jcnl3dmpVcGFzR1JaejNyRlhBcXVqdnRNcDZ2SVpOYlM2V2lzeGptdFppdkNDNW1xcWN4R19zT2hydnBCNDJIdEs0aFJtRlVRV2pBME15ZkpBbE3SAWdBVV95cUxQZ0k5UTFURXQtTXlPY3J5d3ZqVXBhc0dSWnozckZYQXF1anZ0TXA2dklaTmJTNldpc3hqbXRaaXZDQzVtcXFjeEdfc09ocnZwQjQySHRLNGhSbUZVUVdqQTBNeWZKQWxN?oc=5",
-     "date": "2026-10-07",
-     "press": "경기연합뉴스",
-     "related": [
-      "뉴스인오늘",
-      "뉴스잡",
-      "일간투데이",
-      "광교신문",
-      "전국도민일보"
      ]
     },
     {
@@ -119,6 +142,32 @@
      "related": [
       "사회적경제뉴스"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청 안민석 교육감 ˝AI시대에 필요한 교육, 공교육 통해 사교육비 줄이겠다˝ - 경기연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnSTlRMVRFdC1NeU9jcnl3dmpVcGFzR1JaejNyRlhBcXVqdnRNcDZ2SVpOYlM2V2lzeGptdFppdkNDNW1xcWN4R19zT2hydnBCNDJIdEs0aFJtRlVRV2pBME15ZkpBbE3SAWdBVV95cUxQZ0k5UTFURXQtTXlPY3J5d3ZqVXBhc0dSWnozckZYQXF1anZ0TXA2dklaTmJTNldpc3hqbXRaaXZDQzVtcXFjeEdfc09ocnZwQjQySHRLNGhSbUZVUVdqQTBNeWZKQWxN?oc=5",
+     "date": "2026-10-07",
+     "press": "경기연합뉴스",
+     "related": [
+      "뉴스인오늘",
+      "뉴스잡",
+      "일간투데이",
+      "광교신문",
+      "전국도민일보"
+     ]
+    },
+    {
+     "title": "안민석 경기교육감, 취임 100일 “AI교육·사교육비 부담 완화 본격 추진” - 중앙뉴스타임스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uR2hKa0ZzdDQ5aHNlTGlxc0R5NFVYbDBLbHZBNlJZaU9jU2ZiNEpGVEh6TVNiaklZblpYU21HR1dtWWhXM3ZQM1huc0QzMHpTLVBNUGpQLTZ5OW5sMDV3MmROVmU?oc=5",
+     "date": "2026-10-07",
+     "press": "중앙뉴스타임스",
+     "related": []
     }
    ]
   },
@@ -262,13 +311,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RVVZCeE50WWg3bFZkWlBaaktKdW9nWDNWLTZhNVV5LUNlVlUtM2JmYTlLM0t2VjFia29oeG5jb0tIWmhXcng4NzNUb0I0Znl3TERzWFdBb0FaTUhsdW9WdzZn?oc=5",
      "date": "2026-10-07",
      "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "안민석 경기교육감, 취임 100일 “AI교육·사교육비 부담 완화 본격 추진” - 중앙뉴스타임스",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uR2hKa0ZzdDQ5aHNlTGlxc0R5NFVYbDBLbHZBNlJZaU9jU2ZiNEpGVEh6TVNiaklZblpYU21HR1dtWWhXM3ZQM1huc0QzMHpTLVBNUGpQLTZ5OW5sMDV3MmROVmU?oc=5",
-     "date": "2026-10-07",
-     "press": "중앙뉴스타임스",
      "related": []
     },
     {

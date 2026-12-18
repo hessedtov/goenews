@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "온열질환자 31%가 ‘길’에서 발생···땡볕 피해 걷도록 서울 ‘그늘 보행길’ 만든다",
-     "url": "https://www.khan.co.kr/article/202608200600005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "교육감 공약이 학교선 ‘일 부담’으로…교사들 “새 정책에 업무 영향 검토를”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UYVBlTjI5TGJvY09EYk9QbE1MOXlvQW85VHpjR3MwVXVBbUx4SjQ3SXFqNWpfTEE0ZEhaU2hlaTVHVDJmVmV1X3o2SlpobDJ0a2dvdl9HN1NVUQ?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "오디세우스는 귀향했지만… 아이맥스의 여정은 시작됐다",
-     "url": "https://www.donga.com/news/Culture/article/all/20260820/134507930/2",
-     "approx": true
+     "title": "“교사가 직접 교실 속 문제 해결”…ATC, ‘티처스 바이브코딩 챌린지’로 교육 혁신 주도",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZ2FONElTXzI0WXY5UzFVWWExcnQzMUE3YXBQTURsZWNsZ0hpeVMweGYyVFZfZGt5QXZXSmJ5NTE4enF2ajJhQnNPRUJtUDd0akpaZWhTdk1hM1JvcmtVTXRYY3kyMFFSb2IwcjhIb9IBZkFVX3lxTE1TOS0zc1BLSFozTVNPZ0stOEo0YUpuUlB5MFNpZmlVYW9WbVBQNVRtTGsxS0s3bzRhUkxsaXdkd0tHakpGQUtUODNkTkUtMm5TWlRDQkk0SkZZU3FIMmZ2T3ZzZ3BsQQ?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "김정관 “대미투자 1호 접점 찾아가 ”… 구윤철은 암참서 ‘에너지’ 언급",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260820004003",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "대구시교육청, ‘수포자’ 예방 나선다…‘고교 수학 10분’ 배포",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1MkZyT2pCSnhseWRNVmoyX0N1NnJVN19JRThsWFktYUFhWl9QWWpCMmEySlZmaEVJNUEwNk9UUkQ1MWpmb0RUTFBaVUFnN0hMUk1lbWhzUWHSAVRBVV95cUxQTFpjZlVCU1ZZTTZYdGluMFluSV96QjM4WGtEQ2VsbWhLRDBLUk00eGpuazdHcUNyOG9mOXhWSHZHR3lQS1hFcEx2b2dMSVp6VG01RHM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"학교 주인은 노조 아니다… 급식파업에 학생 건강·학습권 뒷전 안 돼\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVHp3SzlyVFktZkcwTUZ3SndtRXlzLXVTMk5KaDY0MF85Wm5rUW9QeW1ONEtXZWZhQ3hod2sybFhWRlpNWmUzZFk2RllXdVJ6LWpldzVwdGxPc1hkaVlUQlhpbWhfWlJzQ2M0UTNWNzVVRVRmN3BjcEJ1d0pVRlp5em1lRmo5REk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "김석준 부산교육감 2심 ‘무죄’…“해직교사 특별채용 정당, 직권남용 아냐”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qWnJjZzdtSEt0bGVkakdDY1NXY1doOVBENDVWbVdwalBTdkZGdGkxUS1hd1pUNVBvYUVnMGtGeUVJQTh1OVRMQ21GNUo2VUFkNEpzbHBn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "교육부, 취약계층·농어촌 고교생 12만명에 유료 AI 계정 제공",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzZ010SDFQaWNqaXRYY2FNZU5UbTVuLTF6ZWtjT3dwSFZPSkM0YU1TV3lNVzBFdTZ3cUtPRU1uZ2VjejFGY09ZVUVVUzk1ck9mVXhLMUNMa3JVRmFzRVpPcWhPSVBkRXN5WWc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "김재중, 외모 때문에 학교폭력 피해 \"나를 왜 이렇게 때렸을까?\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qVl94YmxiYV9fMjQ3T1JjaG5jUEc3RmRMRVNtV25PU3FJbThoNVM5Q3V2SndFLThZMXVLWlF4MWtvelhpNE1wVEhqeTI3Y19jX1lPcGNTN1d0dFBhOGkzcG5IblZxUjRIbUxFZUtR0gFzQVVfeXFMT0o5NkhxdG00M1N4Q05rNkthM1VlUERFMDRJc21VWnkwRzlnNkIwVllOcmotZjhVcXBZc3hXUHAwUjJ5U0lxTXRXYXgtMk9sRlB6TExBYWxpVWVUVGQ5MjFQeFJyQ2N1SWUzQ3dRakxmMUlfVQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -108,6 +132,33 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기 직업교육, 인공지능(AI) 대전환 시동! 지식 전달 교사에서 인공지능(AI) 학습 설계자로… 2026년 직업계고 교사 ‘AIX’ 융합 러닝퍼실리테이터 자격연수 개최 - 포천신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmN2luZldRR1REdGcwQlZ1SWt4TzZpYWVuMTcxNnVaSVphNENscFNQZ1FkRllUSGM5ZU03R3ZmS2h3ZW1xR2FzTVJORXpFX0pibi1ZUFQ4RXAzejNTcGdPa1VsemNxWjYxY3hv?oc=5",
+     "date": "2026-08-19",
+     "press": "포천신문",
+     "related": []
+    },
+    {
+     "title": "경기도평택교육지원청, AI 행정혁신 거점학교 연수 - ptsisa.com",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWUhSTzhQZGtWWVdlTEh4dWNRTnlVWlFDcElobFI3ZTZfaWRndlNYdHVpYU54ZE1penFRMkI3b2NwUUsxR09RbHNrTjVzM3EyMUVKTGhXRkxFM2p0RkJaV1FWNDFaeWPSAWtBVV95cUxQVUNoUmVzaEZ0Vk5TZHZMRzdCTk9tekR0WTV2c19jeTcwMzhNZmhYanUxcUNzdXpvQUFRUHJUSEJQRE5XMnRtTXJobWZheGRzVTBWYmlQMXh4ZXlPazhvb2tGdXZ2QnNfa1NfYw?oc=5",
+     "date": "2026-08-19",
+     "press": "ptsisa.com",
+     "related": []
+    },
+    {
+     "title": "[체험형과학탐구 ] 성남교육지원청 온동네 돌봄·교육센터, AI와 함께하는‘여름방학 과학점프’운영 - 서울뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UQ1VhNmVsRnVSLUJsSDNpRW9kNFBvZnpPaHlmbk9raWpRYTJkNE4zRVJwMW5kU3dWWU5HNHUxanU4MnN0SDlZUXBjQUFaUnJkR2VHcDJ3d19jUUlBUU4xUHBzajA0S0gzTWNV?oc=5",
+     "date": "2026-08-19",
+     "press": "서울뉴스통신",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -116,13 +167,6 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtMXNzaVp3MTJLOFB3NGlxRElhVTUwVzlRUmJpN0sxLWpnclBwUG5iZGRpSW54TnpvQ1F5cGFwZWtMYi0tdzE2S25WdkphdVVKaW1ReGJMUTlkR1otcDdrYVV3?oc=5",
      "date": "2026-08-19",
      "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "경기 직업교육, 인공지능(AI) 대전환 시동! 지식 전달 교사에서 인공지능(AI) 학습 설계자로… 2026년 직업계고 교사 ‘AIX’ 융합 러닝퍼실리테이터 자격연수 개최 - 포천신문",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmN2luZldRR1REdGcwQlZ1SWt4TzZpYWVuMTcxNnVaSVphNENscFNQZ1FkRllUSGM5ZU03R3ZmS2h3ZW1xR2FzTVJORXpFX0pibi1ZUFQ4RXAzejNTcGdPa1VsemNxWjYxY3hv?oc=5",
-     "date": "2026-08-19",
-     "press": "포천신문",
      "related": []
     },
     {
@@ -168,13 +212,6 @@
      "related": []
     },
     {
-     "title": "경기도평택교육지원청, AI 행정혁신 거점학교 연수 - ptsisa.com",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWUhSTzhQZGtWWVdlTEh4dWNRTnlVWlFDcElobFI3ZTZfaWRndlNYdHVpYU54ZE1penFRMkI3b2NwUUsxR09RbHNrTjVzM3EyMUVKTGhXRkxFM2p0RkJaV1FWNDFaeWPSAWtBVV95cUxQVUNoUmVzaEZ0Vk5TZHZMRzdCTk9tekR0WTV2c19jeTcwMzhNZmhYanUxcUNzdXpvQUFRUHJUSEJQRE5XMnRtTXJobWZheGRzVTBWYmlQMXh4ZXlPazhvb2tGdXZ2QnNfa1NfYw?oc=5",
-     "date": "2026-08-19",
-     "press": "ptsisa.com",
-     "related": []
-    },
-    {
      "title": "구리남양주교육지원청, 구리남양주 미래장학 모형 개발로 현장 지원 내실화 - 경기신문",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlZm83U3hrakhxeEpnNkhSWlBuajhKdGtsVUVZSWVoZTJ5MDNiZUhaelFTRHk0VEFnVEFyVjU4SWtPRzhVSVpEYmM4SVhvTnJBTk5lb3ZJeVp0UmVyejRDVVBB?oc=5",
      "date": "2026-08-19",
@@ -193,13 +230,6 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WeFk0Q290cG9uTlI1MVowdlBXWjdQZzZ6bXZfYzhKbjI3dzlRZVNYbHMyd2FLX2pxT19iNml5MkVDTlZSWW9jdktEcHotZUd3a3JiSDVfTDRBUXV1RFJtSkpqS3lkdmVEX1hha1NMZ2JSS2hVYnBpRk1LVjA?oc=5",
      "date": "2026-08-19",
      "press": "자치안성신문",
-     "related": []
-    },
-    {
-     "title": "[체험형과학탐구 ] 성남교육지원청 온동네 돌봄·교육센터, AI와 함께하는‘여름방학 과학점프’운영 - 서울뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UQ1VhNmVsRnVSLUJsSDNpRW9kNFBvZnpPaHlmbk9raWpRYTJkNE4zRVJwMW5kU3dWWU5HNHUxanU4MnN0SDlZUXBjQUFaUnJkR2VHcDJ3d19jUUlBUU4xUHBzajA0S0gzTWNV?oc=5",
-     "date": "2026-08-19",
-     "press": "서울뉴스통신",
      "related": []
     },
     {

@@ -3,6 +3,66 @@
  "built_at": "2026-11-24T14:56:12+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "승마·서핑·양궁을 정규 수업 시간에··· 제주도, ‘1학생 1스포츠’ 참여 초등학교 확대",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FOTdVSzc1RkRTdVdlV2J3ZTd4T2JKVjlHb3BKdTMxMmVtUzFxZnBKOHRGZlJoaTg5VWVfNHB3QzRWNFFNRUl3QmpVVWl0b3BsUXhQcXdFRVBsQQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "[국민논단] 수능 논란, 바꿀 것은 시험이 아닌 대학 서열",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pc21qVmM1SFVwelJCRzBpc0hJTXY4TkNfeFpYTXllRzFDZzF1eVAxZTlUcjd4N1VXR3h1X2dEVFNkM3lkZm42VFhUaVVUcDZGSXhFbnpBZjg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "LG CNS, 고교생 대상 AI 교육 챌린지데이 진행…10개 우수팀 선발",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5eEVlUi15SGJRZnk5RGZUMlZtRnNJR0I5OGYtNDdpVlYzdU8tUnR6Z29FRTlTbnpjLUQ3eWdTZTRaejRXT1BSMjZ4eXA1YmtHaFNaa3dHdEJYNU5qVzVGTFBOUHRDUmpYbkJKYkZGMWFxSnBQSFHSAWZBVV95cUxPLVI5NkFjTXhhc1dpZlZnNVFIUVB1QzJXSURUaUl4OFVURVRDTENoQ3VqMGZxeEx1SE0wb01JS3dWRlh5NFh6a1ZJVmtqZEF4UE1ROHBIVjdfemR5c1ZJb3FBak1ockE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "교육부 “수능 스마트기기 부정행위 5명 전원 고발”",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oWFZOT2NvQUgtRUdpdGRxSEszcmRxLWphY0U1c05WcVZnS2ZrY2ZQRVFQX0wzTm8xTTRsb1JBU0RiM21CeGRKRnZKdWhwRlJ3em9IM3BRQzdqcWF1WDJYdmhXamE5M0FmOXI0Yw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "안민석 교육감 “AI 시대 수명 다한 수능…대입 논·서술형 전환”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93MDRIV2QwdDRpU3JLUS1XbGNlNkpTcWw2MVAwTkw4SVBFYlFHU0ptdDZfdGRnX3Z0R2FUZWdvd3l4S1hVdTU0eWZZZE1oRnpxY1J3UG02SGLSAVRBVV95cUxPNWlmVTUzVDdqdUJnRGZ2bmpJblhERVJEYzl3Y2k1M2dEbE1waGdsNVJNNEx6VUJ2U0FXdkdXTmYya3NyUXgyQXBUN3hITlMwZ3hNbnc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"인공지능 커닝 막아라\"… 대구, 고교 내신도 수능급 단속한다",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPME5GX043RVEzaUZTUTVMaVJBN1ZfMjFoUzhoUDVYZEpHUmRuazR0V1VuQ1NOcFRTRXV1cHJDM210REFIcXJqU2NUR1NFajNia0UzTS14Tk9NOU91N0V3aWthTDlFaXVkUzhfSjdMRnZjdHJtNnhCVFNucERSREltSkVGU1pwNzQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "제주서 중학생 숨진 채 발견…유족 “수년간 학교폭력 시달렸다”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkNXpBQWNRdktFRHNXNEcwNVNaazNwTXp6UE5CdEdLUHJFblVVbXpRelVPMGE5ektCY0tvM2pzS3FCTWFhYTAxMV91eV9tNHRvY0pnbGJB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "급식노동자들, ‘환기시설 예산 축소’ 전남광주교육청 규탄",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OZ0N4MWxrUWZPNC1CN2U5RWtJQmZ0RUNXdEJmQnNreGdyNEtnQkQ3TlZSeTZQOE9PYjF4TGpJQ013SjA3NVdmTkJZSUZLUkx1ZDRTcWl2QTVhdlZDNGVhRg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"학교폭력 AI로 잡는다\"... 충북교육청 'AI탐지모델' 개발",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaRmgtSkRiNEhETzZKUzJxdEluWkU1YXdNcjVrREZTTkp4ejlFM0FuRDQxMVRqZWtsMjRXaFMyQndiYU9BVXZBUlNPTFNURWhQazFmQVpPTWhpMWFHMm5NcHVaQ1ZzOEYtU3pKX3J30gFzQVVfeXFMTU1la05SdzM2Z3BGWVV2REtVYkdvanp4Q0dtNUlsTEs4VE5WZHVfNG12Mk83UE9xaDNvXzg2eVcySERaTHowS3U5b3BhM3dQZlVSZC1GN2hfTW1XZExyVXp2S3ktbUVWWkt4bVZ1Y1JuT3cxRQ?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [
@@ -36,16 +96,6 @@
      "related": [
       "전국매일신문",
       "신아일보"
-     ]
-    },
-    {
-     "title": "경기도교육청미래과학교육원, 2026 경기 인공지능 교육 좌담회 개최 - 웹이코노미",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1UnJjX3JjUDFRVTViTFo4LVZUakp1S3hseUt2eTJoOVBXNUdsN0RxeUxaUE1SWHFFaDQtMDNsOWpOdncyMlFtVm5mSlI3X3ZkeGVrS3gtbHVGcXZISGFhLXNhTmRhb2pBOWpCemtTOHpndw?oc=5",
-     "date": "2026-11-23",
-     "press": "웹이코노미",
-     "related": [
-      "성남포커스",
-      "더코리아"
      ]
     },
     {
@@ -85,6 +135,22 @@
      "press": "뉴스1",
      "related": [
       "기호일보"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청미래과학교육원, 2026 경기 인공지능 교육 좌담회 개최 - 웹이코노미",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1UnJjX3JjUDFRVTViTFo4LVZUakp1S3hseUt2eTJoOVBXNUdsN0RxeUxaUE1SWHFFaDQtMDNsOWpOdncyMlFtVm5mSlI3X3ZkeGVrS3gtbHVGcXZISGFhLXNhTmRhb2pBOWpCemtTOHpndw?oc=5",
+     "date": "2026-11-23",
+     "press": "웹이코노미",
+     "related": [
+      "성남포커스",
+      "더코리아"
      ]
     }
    ]

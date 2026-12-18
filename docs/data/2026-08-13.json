@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[타보니]시속 200㎞에서도 지면 ‘꽉’…손에서 핸들을 놓기 싫었던 폴스타3",
-     "url": "https://www.khan.co.kr/article/202608130000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "학부모의 교권침해 촘촘하게 막는다···부산교육청, 지원청에 전담센터 설치",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mU2hRN01KRm15YnAzMUp4QmEwQzNOcHdHTDJvTE9qVE5iVTU2anpkMzB5bEh2cnpTSDRxMEJldk9mX243a3NGQXhhWEF4WHdHUnMwT1FHQXVrdw?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "뒤집고 비틀어서 새롭게 펼친 세상",
-     "url": "https://www.donga.com/news/Culture/article/all/20260813/134468438/2",
-     "approx": true
+     "title": "수업중 떠든 학생들 5초 촬영한 교사, 아동학대 신고당했다",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aRFpQTTBfemNLd3FucHE0OW1KTHhacDFRb2NYdVM4eHhDRFM3V1JISkJxRUNzWFpoMlRMREowNWc3Q256ZnhDeHZtQUZtOC11UW5VUUdBNmFmTG1JMER3NnpFUEllU1JrZkZpRGhMSmtPVmpYTVHSAWZBVV95cUxOdE05WVlQWFJnMzQ1WkdsMldWTGVGRmRKRG50TG0xM3VEZDlHMzdSSHA2cGxsd01UUHRXRDBoUl9GWUVvekJIdmpsbUFiWFRteDdjc0VnSGJyT2FYNW1pMUhqU2ZZX0E?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "‘나혼산’ 멤버들 잔혹사?… 박나래·전현무·키 연달아 경찰 출석하게 만든 ‘주사이모’",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260813500006",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "제주 다문화가정 초등생 투신 시도 경찰 수사… 학교 담당자 대상",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LWGF6TEk1MzlHWnpvZURSNENlNUdTc2tiV3llTUlXX1YyVGxFVjBiUEF1TkotczU4SDVVS3V3ODB4VzFzZzhNcWpLUGQ1NmtoWWRXUmlBMFbSAVRBVV95cUxOWThONWRwb3U3QnNvM3dzcFExVGNqQ3FPajBidl9XMEpZN3dWOFFRNVlaazFYZ3N1NmxKcjVJdUFlMGJIZ09iV2w0dXBldlJNdGZMdFU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[단독] 국교위 용역보고서 \"채점 공정성 시비 우려…수능 서·논술형 신중해야\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTDBVd3g0UjctSWQ2MTZsQ0l5ZVZ4bUhKWVBydk9jb0NzMUlRNVNHdU5vLWY2UXZRTEJMTHlkS0VZYXBCNHRIa0FwSlgtMTZFTWprVTRMVzlpdnloRGh3R05LQjBDSWprZjlxbk1OZVJZSTB3SmZWMXN6ZEFHNElwNEpqanY3NFU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "방학에도 밥 주는 초등학교…‘점심난민’ 맞벌이 학부모 웃었다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tY05uaExrVmVBLVJkM29YTnZBQkhGTEthQXVhdHlzcTBpQnVWbXJMTnp4bDUxRUM0YlpkMmhJSVQzSm5BZkVuc3JwQjRnclMxQWdxT25R?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "서강대학교 교육대학원 역사교육전공 김민정 교수 저서‘역사 문해력, 어떻게 가르칠까’,2026년 대한민국학술원 우수학술도서 선정",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PTm16TFpzT2pRVE1Ea3dxaWNYT1VSQ2QwOEFBMy1uNmhlOXBsWE9nNkVwZE14bUl3dFZDMFR3S196TWlFSkUySUdmSWo5WERoU1hjZWtDTGhIbm8yS1BvVlhHOGxlYkk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "경북교육청, 교원 340여 명 대상 '학생 마약류 예방교육' 연수",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xNzByLVc1elN1Sm5uVWVUUmJsNWNsblJHMGZCbGpXT052RmlmSDB3cERCNnV3dE5OVDdpRDQ4anR1N291bVEyR1U4UzBKa212WnpUVlZsaDZLOWlwMmhBRUhEYWpoSmFhcXRWQUhn0gFzQVVfeXFMT0ZZa0pma3RkdGlDc1FhTkc0SkpVQmdlVGgwZ1g3MjRfSkx0WUc5X1JlbExXTlZuR1hmV1VMWDRqZWlBNkp4cHNjTlpNM0JOSk04SlJzWENXM1ZQb0RZOFluODQxRkpOQklWRFVIcmdyR3FqNA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -85,17 +109,6 @@
      ]
     },
     {
-     "title": "[부고] 이정현(경기도교육청 디지털교육정책과장)씨 장인상 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16R0VCLXYwbExuejN4SDk0X3RhRkxlb0NhYnNCUjJsaE83TnozcnpHNmY3RURvNEM1ck9rZ3MwekRpM09aUC00SkxqOEpoSTR2OFgzekNaeEtSMzDSAWBBVV95cUxPM2FNQTA5RVFndWx3TFJ3Rlc0VlNhVG10SVhpRGVYeDA5WHRnTGpUOHhkeDJpdU1RSmpnSkp1MHRFNWFmUUFRTENNVl9ERzF0MkdRRm1Rbm82bFVIY3Z1NEQ?oc=5",
-     "date": "2026-08-12",
-     "press": "연합뉴스",
-     "related": [
-      "뉴스핌",
-      "한국사회복지저널",
-      "상조장례뉴스"
-     ]
-    },
-    {
      "title": "경기도의회 조병진 의원, 경기도교육청 출자·출연 기관 투명성·공공성 대폭 강화 - 웹이코노미",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FRnNMdVRkenBwQkl6WmlfUDZSUjREYUdkcUZtOG1penhscTVHbjZFUkM2ZU94SFNPTkVnZ1FTU3RVYkFZcUpvTUlUSEhnYWNpLVBfT2ZnMlNrVFN6RnJNSmhSVEZmbDlNajNwa1daVUdiZw?oc=5",
      "date": "2026-08-12",
@@ -126,6 +139,23 @@
       "경기북부탑뉴스",
       "엔디엔뉴스",
       "v.daum.net"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "[부고] 이정현(경기도교육청 디지털교육정책과장)씨 장인상 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16R0VCLXYwbExuejN4SDk0X3RhRkxlb0NhYnNCUjJsaE83TnozcnpHNmY3RURvNEM1ck9rZ3MwekRpM09aUC00SkxqOEpoSTR2OFgzekNaeEtSMzDSAWBBVV95cUxPM2FNQTA5RVFndWx3TFJ3Rlc0VlNhVG10SVhpRGVYeDA5WHRnTGpUOHhkeDJpdU1RSmpnSkp1MHRFNWFmUUFRTENNVl9ERzF0MkdRRm1Rbm82bFVIY3Z1NEQ?oc=5",
+     "date": "2026-08-12",
+     "press": "연합뉴스",
+     "related": [
+      "뉴스핌",
+      "한국사회복지저널",
+      "상조장례뉴스"
      ]
     }
    ]

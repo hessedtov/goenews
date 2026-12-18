@@ -3,6 +3,42 @@
  "built_at": "2026-12-09T15:38:58+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "교육감들 “교부금 증가액, 인건비 증가액에도 못 미쳐”…학교 안전·급식 인력 확충에 국비 지원 요구",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nc1FzZTBGTl9oWE5UNHR3eTJ6ZmZaQThDNVFFY2diZGdEdEoyaE54ajhEWkNZaGxTWWNITEw0a3JkU3BIdHFZMDNYd2J1REpHcXRSVm1zMDYwZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "리브위드와 리브올, 몽골 고교생에 태블릿 100대 기부…STEM 교육 지원",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmOWtZU1JjVHBYY3VfbVA5NjkzN0FWRzZPWm1LZURDdzBmQy1QS2hhUDMwNXRQZ3VRN1lXcG1aeFBNNm9UQjQ1TkZUWndhS2JNcVY4Ui10MDA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "중·고교생 희망 직업 12년 연속 1위 ‘교사’",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUUxIeUxOOXNPR3dzUzhpUWdIa3BSMzJBYU4wQmVlUzRnaDI4UGgwN2tVZzBXU2RVMTNSQkcybE5ndWg4dWJjWl9JM3ZGU1AtRXdKeG1LbWlRWjZMYTVRSldWRXVrc3dLbl9ZSzRBWVFzVjFoZW54MlpRYkFLR1o1M3RROE1YOGM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“교감이 아이 꼬집었다” 허위 신고…충남교육감, 학부모 직접 고발",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aNEUxMElDSTB1U1NvNC1hWEwwQnd2elFiYkZkWC1aUnhnbWZmaGkzMjdnMXVITEJnaERGN3lac081ZGVnLXJwc084dGZXRW9EbW82dlhn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "사이버한국외국어대학교, 글로벌문화교류연합회와 교육협력 협약 체결",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85azhlTkdiNmZIRVR6UXI2bG1hRUdZN3NlWTZsTU94X3hBZEZmQ0duRDNtemFYZEd3WmVWLTFwYmtEbEdCV0FMeVNvRGdXQjRCNnM5UnRCZjVzc3lpSHBVMlZmYjg0Rlk?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [

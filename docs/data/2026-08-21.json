@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "나승철 총리실 민정실장 27억 재산 신고···박혜진 국립오페라단장 465억 최다",
-     "url": "https://www.khan.co.kr/article/202608210000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "제주도교육청, ‘초등생 자살 시도 사건’에 ‘회복 지원단’ 투입···은폐 의혹 감사",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdHJHREk1eHd2SlJET0pGZDZxY3Q0ZDV3V0oyc3pGcERqQWFJc0UySWNfOUkyMzhGa19ybV9mbl95eExTMVdZajN2S0dhcWNONFFVenFNdW1IQQ?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "한풀 꺾인 더위 실감",
-     "url": "https://www.donga.com/news/Society/article/all/20260821/134514881/2",
-     "approx": true
+     "title": "제자 세심히 챙기던 50대 초등교사, 떠나는 길에 5명에 새 생명",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TX1FtRUlCTkN4WkdKZUZJSmVldjY5Z19nOGtaUWdIbDBWRjc2em5BSTRRRGN1dS05S2xuOFNDelhGWGJyX3hsdnJJZmhvLWNrWXEwSm5ZRDltV1JpSXp0M0R5czN1M095bEhtMzN3bVFXNEkwTVHSAWZBVV95cUxOYkt4ZG1Zd2xJMEJmTVM5Zi1jdklBSW1Zck40dmF5ZGNMUDFPbnZsVjd3RFd2c2hwTktWVEZCMkN3U3FkZVFCMFlEUXFjV2xWX2dIU3RvaDNfdmtmc2h0d2g3X3NaeGc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "대기업 회장·BTS ‘380억 해킹’… 중국인 총책 징역 20년",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260821010008",
-     "approx": true
+     "title": "학교 돈으로 조원태 지키기?… 정석인하학원, 한진칼 지분 매입",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CaEoxMzlKbk00aWdUWUZob3BQRWVTWU1GQ1JyZzBIcE13SlhsVzE1WTZCVkRGMUd3am5hLTJDV09aUDFRdndIN1RwZGNtaTh2dlBDWXNJVUpxcDJDeE5BUVJ5SnRfTFpvRmxBV2VaRldVc3NRalJLMHd1Zw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "형편 어려운 아이 돕던 교사…5명 살리고 '하늘로'",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QSWhodTFGQ0pLQkRRekNheTVDX21DVDd5Nlg2NjlWejZuU2JKWlI0anhuU3JUQXJjR21meWNVdGNMX0dvZjlGdmw5eUNPZmNvR29FWTNYbnrSAVRBVV95cUxQdXZBeThvaGpKdXQ1cTVKMVl2dkZtZUtHVXR2VVZkaGR1UkRPaldNcElTUkdpT2Q0RlZIaHRQcHI2bGFsQjJ0bGRjNDRQU3paaEZ1ejQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "‘전교조 해직교사 특채’ 김석준 부산교육감, 2심서 무죄… 1심 뒤집혀",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYl9HUzFWQXhFZWZ4ZUxaMnduaUV5N2JKVVJVUVBnQTFRd2hTZjRrZ1MwY2FCX1VKUW5UcHd1QTJtOXI0SEx0b0w3NUs1dmkydlRZcTBDN2NEX3FwM1Z6MFJCQnppcGJ2MDZFNnN3bjFtYXJSSGpnRHBLanEzUjZPSkxwOUdpNGc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "학생 물통에 소변 넣은 20대 남교사…“정신적 충격” 日 고교 발칵",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Eb1dKOE5QSldkdHQyWDdhdTg1WUNDVnI3UVY4Nm9vc194WTFPZUZxX1Fja2VQTFZQTndnNnlaNHh5aGhSUnU3Z2hjOGNPbWxMaWt6RFNB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "또 성희롱 피해 교사가 떠나야 했다…교권보호위 실효성 논란",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuU1BEQnhNckhoc1FBZmtJU08yZW1TdUdBc0xXR3pkcXpUU2VqdDBxbm5NdFpBTURjV2FDeDBRaVVqczc1bGI4NHl4UU8yYk9uT1J1a1kxWVd1WGU3NjhKNXlpVQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "제주도교육청, 다문화 초등생 학교폭력 사건 재조사",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xN2JMaTNVMk5XOUtBbUlnU25CNlJ6LVJUbGV1YW9Od0RvTFlzUXZFNjdtaGZaanNhWk55bmpCUUNIZHNja1UxV05RUll6WHo3RC02WEtrU0wxY3ZSQkQ1OTVhY0ZmMWhpTDBxVmNB0gFzQVVfeXFMTjZWQzN3eFUwbW5jNEI5bGRaZnJSTDhXc0hpcXZvMU42cElGVEhtU0NPWFJ4M3lQX3B4WUR3TFBpMmtsRzVyeEd1LTlURnRhMnBwcjU0Z2FYVDRyTWRvcHIwZHV6SDNrV3p3VF9FOS0tb2pnWQ?oc=5",
+     "approx": false
     }
    ]
   },

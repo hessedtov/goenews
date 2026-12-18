@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "이 대통령 “트럼프와 군함 건조 얘기 나눴다”…월가 ‘큰손’에 소개",
-     "url": "https://www.khan.co.kr/article/202609240040001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘혁신’이란 이름의 수업···학생은 데이터가 아니고 교사는 관리자가 아니다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05M1lpekF5blh0THpaU3Y3QmJQYTJKYldQSmJmempwX3hSUU5acFhNTEpHTE5leEx5NXBHQWNMMFl5cUs5Q1BOb0R0czllZGZpVDNMamY4dUtoQQ?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "4인 4색 블랙핑크",
-     "url": "https://www.donga.com/news/Culture/article/all/20260924/134729886/2",
-     "approx": true
+     "title": "현 체제 마지막 입시-치열해진 수시…“기출논술 풀고 면접 실전연습을”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nYUs3bV9wTjBOSGNwOXE2bGlvRVdJclBfazVNRVNSaWFHdXZsdDJDY0NPY3kxTjlYV0xxWmZRSGg2b0s5aUM3Rnl2Y1RZT20zLXU0MkVvb1ozaHplZl91d00xLV9MTnE3U2MtU0p3SlVCamNsa0HSAWZBVV95cUxNRWoyZWhGdzNBLXY2d3hBcFd4X3J5WHEwQVd6YzRQZmMyUWRYZE52ZFgzOER2UGdGYjdOVmtDQktwcTU0LVlYNTJaa1RxLVRSbUZUZTl2bFR5UWQyWHZUZ1pzNjg3NEE?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "낮에는 옛이야기, 밤에는 달 이야기… 추석 명절의 추억을 만든다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260924500010",
-     "approx": true
+     "title": "‘강동엄마’ 박춘선 서울시의원 “학교용지엔 학교를… 강현중 반드시 개교되어야”",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwSjVId3JVcTl3LUFhWEp1RlBtV1ZrdzQ4WTE3c201Z21sSlNldHBEVU9leWxxRjNKSGR2NmZvWURyRW02aUtUNW5pRGJwNEZqQWtSbTlxVXRwUnExLU9xZU5wOXZUaG9aeEFPMVFfeXEzQmxUbThUa3lR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "[단독] 특수교육 학생 느는데, 재정지원 ‘뒷걸음’",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yTDVfTzJWWGRIbmkxRHhudkFBbVJPRksxSFJWS3Qwak9IX1UtV0d2OTRxbktjUTF6Yzl2LVpkRzRDUHg0MlItWlRrdXhpLXR1OEJTbk9rNlHSAVRBVV95cUxNclBOVHE3SXZxSjZzMjM4VllkX1JaV0tnQzFzMjRpbUJoTEZudi1MQjU0ak9JRkx2MjRjdmdyd2tmcDlrTGtOZDUza2pvTmZBTFljLVY?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "여명학교처럼 반발 컸던 서진, 편견 깨지니 이웃이 됐다",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmhhaEgzclIwZ1dKSTROaFo4Zjk1S0E5Z3pmVnZ3WU8xQ3BxRTNyeE1tUWNQcHAxZE5rZUNqdnNyMy1KeElSeFNzSHRXaWJFbmwzNlhmNV9TMEs3bFl1UlIzQTV4Tnp6cjRldXpTdFVzMjRtVkpJbk5kSGQ5LWJodENpTy15NTQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "세종대, 외국인 유학생 취업·교육 논의 국제포럼 개최",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54cU1GR1lYZnFaOUlOZ1R2MlMtR1pWRzJQdzBRWnBxcmh5Wm50VGJuNGljd0hBUk9iVkxRSDN4a256Y0hVeC0tU0FyUUEya2hvTmljZWZR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "수능 서술·논술형 52%가 “도입 찬성”",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDRm05WGlXdlZKNGJYOVpTSmRLTmdTWVRzNl9mY2RneFlOWmI1SXd5LTlfalBlc0NCS2JIeC1NTUhhV2NlaDhmNDVKRkZKYkpmQkJyLVo0ckIwODN2S2tfMk00UGFnaGNIX3RidGxEU3BsN1BW?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"도를 아십니까\" 포교 우려에 초등학교 정문 앞 종교시설 건립 무산",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kMG5xeTRHLWduem9RSFhENkN2Q0ZRVTVoS2pCYXNJWld5dENQSWZmdGFuRExnbGxwVGstOTc4MlRudjdBYUIzaFQ4eEhacGh4VkRudFl4ZXRJWEhKZnljZ2tjQ3BrUU5aR2FFTlp30gFzQVVfeXFMTW8xaUkxR3hsWEhBWHFCNXVSWC1Va0dlRGlSOXp6OFU0UmNfV3hhNG0zaFpJV0JPcmdzY1NsWGV4SVdWcEx6bXBDTkJHUTVUU0xYYWNvZnBjYmc5SHpfa0NwUElINEF2eVJobDNwWEFWZGhrcw?oc=5",
+     "approx": false
     }
    ]
   },

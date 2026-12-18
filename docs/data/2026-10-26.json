@@ -8,21 +8,39 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[단독]‘**’ 찍힌 AI 보고서도 못 잡아냈다…공무원 국내외 연수보고서 3160건 중 적발은 14건뿐",
-     "url": "https://www.khan.co.kr/article/202610260600051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "서울교육청, 학생 마음건강·교권보호 전담부서 새로 만든다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3M0hrcGRiOHhwYXk4Nk5oTWZKWFBsYS1zQUdRQThYU1loYWZmb3BlVUV2dDFhOW5YcHByem91V2ZOMmZZb281dkJfekJyckowRE94Y1otcE1uZ9IBX0FVX3lxTFBzWjljVEZkeTRHeUZmS3dYODAzLUQxQjJFdVlnbDVLQjViX1R1TW13bmRzS1QtaEphWnptUE9DUGk5QV81ZVBTZU12TFZaVi1FZU1lM2U3WGQwWkdSQzlr?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "‘佛 바람’타고 번지는 유럽 시위⋯ 그리스 학생·교사 1만명 집결",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93VWNPd010TThLLUJaYm5lN1A1VFBnc1dGSVowQTdvdWZraTd0aUxNUUowemNYa1FULUZ6LTFhREs3N3NlT1FmZ0x6SkR3S19wTGJCeDFGQVA?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "조선시대 수학자 최석정, 마당극 무대에서 만난다",
-     "url": "https://www.donga.com/news/Society/article/all/20261026/134905103/2",
-     "approx": true
+     "title": "“코딩 모르던 초등교육과 졸업생”…혼자 만든 앱에 30만명 몰렸다 [더긱스]",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DUXpkUmxyNExZOF9FRUNfbzZlUU92SlZNZzhkZ3lFNWVSNUgtam9VRHhyRjUxNXBMakNQOUttSzFpNkRxOTBJVmltVGxQS2JDQ0RjbDVUbUd3NFJ1Q3NLWVRTdG5obGZmeXFhMzRQWjUyYVlvc3V3ZTlqTdIBZkFVX3lxTE5ranhTQTkteVh6VGV2ZnhMMEx3VUVaOW00UGlFbkx3X3duVDB4VzZwbURwSmU1TEFpYlF2LVplcXZqaWxpckdIQTRwbEhZTnh3MVdiQmpjOTgxT2c0X0RaT1c4akFOUQ?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "글로벌 ETF 운용사 11위… 금융시장 존재감 키운다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261026022001",
-     "approx": true
+     "title": "‘전문체육+생활체육’…2026 경기도교육감기 태권도대회 3,087명 참가",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZ3FfbUk2Mm8tUWNXRUdKUWNYS3VfcDNtREoyN3QzSmxoSVlvR3AzaW9ZeHB2RGE0bjRzSHlEQUJxWFNVZnJNaFFwUXhDRUUwUHltOHJrYlRoMW0ydmtVVnNGcE8wX0ItcW5lYg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"진짜 중학생을 뽑았습니다\" 경악! 프로야구 드래프트에서 14세 포수 지명",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdng4MXItWTAxZWZVUzc1WDFZNjZnOXNLRHJYc0NIbmZVazBUdzJhdEQ0LTlZTUhma1c1OFVLTTBKQV9oLV8xamwzNkxIajBmRi0yMnFBZkpoV1hzbE1Xczl6enRlNUw4VldNeDhlU0c2UnNiNTF1M0JLVU9heE9YLW01bVRWWW5zUFFj?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "교사 ‘정치 발언’ 신고는 느는데…국교위·교육부는 ‘정치기본권 보장’ 논의",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RbjUtQ0Z3RGdwc1FQQXpJdmtTVFBoNmtDTHpuZHBvTmk2T1pWY1EtNVVWRzVDN2tmdUNDZGU0bGFIVV96ZjEzWkcxTUhKci1RdWg0cUZn?oc=5",
+     "approx": false
     }
    ]
   },

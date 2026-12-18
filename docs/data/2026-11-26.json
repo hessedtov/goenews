@@ -3,6 +3,66 @@
  "built_at": "2026-11-26T13:06:24+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "지난해 수능 시험지 233개교에서 이미 폐기···교육부, 보관기간 1년→5년 연장 추진",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSkQ3WlYyYV9qdURCdWpuLS02MEd3T2szc2xTdW9FdG03SWRHQ2hJb2hnWG0wcmh5Mnh4RnZ0cmdNRzVnZ2pZU0xFcVRZMVBBZ3lyWGVUREdsQQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "[단독] 괴롭힘 당했는데⋯ 국제학교는 학폭위 못 연다?",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VaUtFbG41TzRxTGNvVHdtMnFlRmpHX2s1dEwycFRldnNObmJzSXBCbDlXcG1xLXVDWHo0ZHBNbjdMaEtMR0Q5d2VvNXV0aFlvbHdxSmIwS1M?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "학교 떠난 청소년들의 특별한 졸업식",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYdkpJb2VrVGlhMlV6UUpxejBmaXg3YmRBZ2xCS0ZUOHNEdV81ZEx5ZHRPUkR0QV9vUHk2UDJmeERaS3lTbjFDX280aTNjOWZIWi1SRGVWd3M0LTQ5RGwtTC1janluVzF3MW16VURKaGtwRldwVnfSAWZBVV95cUxPRUdfNFRWTFR2QXhJM2VKa2ZPSmJYNEtrdy1BS2VfTnRaRi13RmxpbWNLN0JwVFd5TGJNY0g4ZC1od1lRRHJBdzd5TVJUeGVwOTVFNHNYa3ZBTXZ3TlRIS2M5Y0NNcHc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "[단독] 교육부, ‘AI 윤리적 활용 가이드’ 12월 배포…“교육과정 개편 중간다리”",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUVpucmxPMDlrb3EwWHF6ZUtBZVEzaVl0YzJSQUdCMHlrVm9xTEpZckpyUEhqZC1OVUNSQ2hMU2NMODRxT1BPRERaRldZVHFYWHNjMWx1LWxKVGU5MnphZ0xzYWFGRkdPZzNpaDRuZk9fYnpLZVNSMDlXWnVjV3R0aUJMZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "한화손보, 성북우리아이들병원서… 병원학교 ‘다숨교실’ 개교식 진행",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QUk9kem9tbGg5ZnNZUjB1Y1lfUERWOGJnM0FDQVpFZnVCbFJTWXZzWnFFUXNNT1YzckctX1BLSVdBTHZGZ1Zrc05EOGFTdnl1Qng4aHk4aXjSAVRBVV95cUxQVzQxTkl0ZGZhNjR4M3BmaUFuTEQzNGhZQjFTYkxPUFZFNjBwenNUY29vLVZFckJLby1IQ0tNejQtN0trZERVaUVlSndNYXF3MTVJSzk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "작년 수능 시험지 폐기 학교 200곳 넘어... 교육부 \"보관 기간 5년 연장 추진\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM0dUUFVnQjB5Vy1WSktWNlBDemlQNXVjMkJhcTYwYjJvTjZtZmZiSDByUUpISVlYc0tXZzNoTENEcDRCSzVzZnBpNXpTV0pqY0lYMzdSaTd2a3VtN3Y1S2hyVHMzVEVVRFRiMlZOWFVkTlo2bFBOdFp6VE03bGpDWkJvUDhkX2c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "서울 고교 기말고사도 ‘수능급 단속’…다른 교실서 시험보고 금속탐지기 전수검사",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1veFRoYlRsR2VkamVFbzJaYko3a0xFZWNIVXh0VTdkYkpXdEFuVzhpUmRTaEFiSkpEc2NDWk45cXlpSzY5a2FjLVl4WWNDNGxHUUR5TEJR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "숨진 제주 중학생 가족, ‘학폭’ 의혹 제기…경찰 수사",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xN2txek5MRTdDSTJ2X0F4SVlZN2xfMDg2VkxTM2RLOTJSaFhTckJTNWZFY0tyZzRCNmtUMVdIWExpcWVIY0p6Yk9YM25rbmZlZFJaOHZ0eU5EeFFKTmN3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'리트 만점자' 수능 과외 교사 \"죽음이 범죄의 도주처 되면 안 돼\"... 경찰 참고인 조사",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CTUZSRHVPaXhuc21BeE9oVXZvZ0FqSllrUDd5clRaaFgyQUdua1lTVlE1bTljakxQR196QXZXcDRuWUF5VmlLNS1iZ211Z1Z5WlZUOHY0SThxSmpVcVRyeDl2bEZaOHZKeUFjWnp30gFzQVVfeXFMTkYwWnhsLW1RdFFPSWp2S1ZaLWFjdkhSZHpPeEJFUy1SSDRRT25NbXBNdXpBVklfdy1DdFJnTTQ2eVBfYkNGS3N2ZjFJb2NfTTJVVFBPaVhzZlJWcGZDNEhhQjFKdExSaFFfSTBDUmg3U0JGYw?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [
@@ -93,6 +153,28 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "“상상을 창업으로, 아이디어를 수업으로!”…수원교육지원청, AI 활용 창업교육 역량 강화 - 경기연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16MDZiMGVBbTJOaDFZN1hLN2VEY3pSSDUzM2lEd1JFZWhlVERwWkpWbGstbFFBT3MxYWpiVnE1MktqVER4V25xcVREOVRiaDdpQlphazc2Nm5rS3ZudURpdjB6RkowcnfSAWdBVV95cUxNejA2YjBlQW0yTmgxWTdYSzdlRGN6Ukg1MzNpRHdSRWVoZVREcFpKVmxrLWxRQU9zMWFqYlZxNTJLalREeFducXFURDlUYmg3aUJaYWs3NjZua0t2bnVEaXYwekZKMHJ3?oc=5",
+     "date": "2026-11-25",
+     "press": "경기연합뉴스",
+     "related": [
+      "경기인터넷신문"
+     ]
+    },
+    {
+     "title": "AI 만난 경기 학교 보건실, 학생 건강 챙기고 마을 문턱도 낮췄다 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvN2F6aG81NDFyYmV1ajVoRUhzZVh3RG11eVlpaFAxSnZGXzBlQTBKYTl0TjdYLUR3blhCUkRodG5sNWNZSTBWLTBlUUt3OEtnblZ6TktaSEJ6TzA?oc=5",
+     "date": "2026-11-25",
+     "press": "경기일보",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -127,15 +209,6 @@
      ]
     },
     {
-     "title": "“상상을 창업으로, 아이디어를 수업으로!”…수원교육지원청, AI 활용 창업교육 역량 강화 - 경기연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16MDZiMGVBbTJOaDFZN1hLN2VEY3pSSDUzM2lEd1JFZWhlVERwWkpWbGstbFFBT3MxYWpiVnE1MktqVER4V25xcVREOVRiaDdpQlphazc2Nm5rS3ZudURpdjB6RkowcnfSAWdBVV95cUxNejA2YjBlQW0yTmgxWTdYSzdlRGN6Ukg1MzNpRHdSRWVoZVREcFpKVmxrLWxRQU9zMWFqYlZxNTJLalREeFducXFURDlUYmg3aUJaYWs3NjZua0t2bnVEaXYwekZKMHJ3?oc=5",
-     "date": "2026-11-25",
-     "press": "경기연합뉴스",
-     "related": [
-      "경기인터넷신문"
-     ]
-    },
-    {
      "title": "안산교육지원청, 학교와 지역의 벽을 넘어 진로교육의 길을 잇다 - www.newszoom.kr",
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5CeXdEMl9NSU9SYkwzTDFpaERfeXRpdmZaSzVfSUV4dlktY3lvbGtmNUNia1BMT3BySzZLdmNGdkFodlF4R1E?oc=5",
      "date": "2026-11-25",
@@ -161,13 +234,6 @@
      "related": [
       "세계로컬타임즈"
      ]
-    },
-    {
-     "title": "AI 만난 경기 학교 보건실, 학생 건강 챙기고 마을 문턱도 낮췄다 - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvN2F6aG81NDFyYmV1ajVoRUhzZVh3RG11eVlpaFAxSnZGXzBlQTBKYTl0TjdYLUR3blhCUkRodG5sNWNZSTBWLTBlUUt3OEtnblZ6TktaSEJ6TzA?oc=5",
-     "date": "2026-11-25",
-     "press": "경기일보",
-     "related": []
     },
     {
      "title": "구리시, 경기 북부 교육격차 간담회서 구리교육지원청 신설 건의 - 매일일보",

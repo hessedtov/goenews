@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "‘시력이 얼마나 좋아질 지 감도 안 오네’···지상 초정밀 촬영 ‘신개념 인공위성’ 내년에 뜬다",
-     "url": "https://www.khan.co.kr/article/202608110600031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "“교사 협박 용납 없다” 안민석, ‘오정초 악성민원’ 학부모 고발",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XQS1keWR3YnA1RzI1bWZqbzVtdGVSWWwtYzdoMFFuMlptb2dEaE4tZzN4eGc3OHJlSTBNWHJ3Z0NtdUxVR0JUYXdwME5TQ1oxYV85M3lBcDlHd9IBX0FVX3lxTFBscldCY2tnVTFYOEJhWEljWHZ3NVg1SkxWb2VHQTFIaGdOallwQ2lmMU91MmlRRjRYOFpBOXdlcUtrX3dreGlUUXZJVGN5XzhFSjhhcllzQkF3aTk3X1pJ?oc=5",
+     "approx": false
     },
     {
-     "press": "동아일보(서울)",
-     "title": "‘왜’라고 늘 묻는 어린이야말로 최고의 독자",
-     "url": "https://www.donga.com/news/Culture/article/all/20260811/134453415/2",
-     "approx": true
+     "press": "국민일보(서울)",
+     "title": "교원·변호사·경찰 등 300명⋯경기도에 뜬 ‘현실 교권보호국’ 모습은?",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ob2NXSEFHMHhta2hNQUJ4RzZFby14QVFjTlBaalp6U3M4c0NxZDB6X3hPSmNDSnJWQ1VJeWJHNE9vRVFiWHZIUi1qNVZIVUtGYnlJNjA0Vi0?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "‘52시간 예외’ 노동법 밖에서 추진… 청와대는 “숙고” 신중론",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260811005002",
-     "approx": true
+     "title": "안민석 교육감, 담임교사 3명 괴롭힌 ‘악성 민원 학부모’ 고발",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGRqbDR1YXVkUURaUDVmTUVWMlJ6MHM1R1JCRFpuWHBEMkNVRmZPc0l4WTVGTmlQMlhOaFdHYU5GOWdEMUJ0OS1NRnRacnludXdJT0RLTW56MnQtYVhwUGc0TTBBY3RQckx1aW14bWc2aHdmOTBvXzJPWEczWFRXNHp0MA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "SK하이닉스·충북도·충북교육청, AI 기반 청소년 '마음 방패' 세운다",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yYmxkWTRpOVI5R283YmppV0ZqbW8weUtxQTlNLTY2bEdkZno2WDJxRDRCS1c2RU5NU1ctOUdMSDdzRjd2VngzSDUwVTcxWi1KNTV5cWlGbXc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "세종대, 아세안 대학과 AI 공동 교육한다…‘CAMPUS Asia-AIMS’ 신규 선정",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKUlI4ZTJ4MmphcExuWVFVQkFXaGZORHRaWmhoT2NYMVB0SFJvQlhiVndKSWpoTTBhaTlNLTZzYzNSakJWVlk1QzMtcDRjOXE1M2JSNmVn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "학폭·입시 고민, AI 키오스크가 상담…충북서 전국 최초 설치",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rdTFTU0tYdUZZLWlpcTQtR0tjNk5CaXJkeGd2MGFmTkl3ZGExYjlNRU1MMm43WHN5dkgtMTNPaWduLU9WeDgwb2tUYmgwMk00QUkwdHUzaS11blJxY3pvaWFITFFPaEVM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "일본도 '참교육' 필요? 학생·학부모 대응 어려워 떠난 교사 최다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zRUlEQ1g4blNiejB0cXJGYzg4MHhxeU0wdjFUUl9ubEd1MU9VampCbnMwV0t1VHdtMmlaUG5QeXFKQTlFY3lvVDItanZ2T0E5MHk0eVVtMEhvNGt6X2ltX3ZQRF9obkxid1RhRW9R0gFzQVVfeXFMTUFTZlltNjZ3ZkdSR3RxQTBCWHRLdGhCMFR5Q3FlRTVzWHFHUW5BOEtFb2RhUTdlVjMzOFJPYS1zeW5qMXRhVHhZUE54TV9Md05wN18wb05yLVowaEZaVEJ4TlBoQ0Fub1ZzQklUdWIwYXBOaw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -133,6 +157,21 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "연천교육지원청, 경기교육대전환 실행으로 지방공무원 AI 실무역량 강화 본격 추진 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xbDRfbkhCaGJxa2JHVzhuemtNYnd2a2p2c0kzM2JkN2xVNzBQWXBfcF9aR1VmMlZQT1ZYb1RELU1NUUh6MVVfdklKdU9jS1h0MUU3ZEpkaG52VG0tdFAwZURB?oc=5",
+     "date": "2026-08-10",
+     "press": "경기신문",
+     "related": [
+      "gninews.co.kr"
+     ]
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -165,15 +204,6 @@
      "related": [
       "경기in",
       "경기시사투데이"
-     ]
-    },
-    {
-     "title": "연천교육지원청, 경기교육대전환 실행으로 지방공무원 AI 실무역량 강화 본격 추진 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xbDRfbkhCaGJxa2JHVzhuemtNYnd2a2p2c0kzM2JkN2xVNzBQWXBfcF9aR1VmMlZQT1ZYb1RELU1NUUh6MVVfdklKdU9jS1h0MUU3ZEpkaG52VG0tdFAwZURB?oc=5",
-     "date": "2026-08-10",
-     "press": "경기신문",
-     "related": [
-      "gninews.co.kr"
      ]
     },
     {

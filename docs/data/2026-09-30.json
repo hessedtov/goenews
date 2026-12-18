@@ -7,16 +7,52 @@
    "note": null,
    "items": [
     {
-     "press": "경향신문(서울)",
-     "title": "[경제밥도둑]보험만은 여전히 ‘이모·삼촌’ 영업, 디지털 판매 어려운 이유",
-     "url": "https://www.khan.co.kr/article/202609300600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "press": "국민일보(서울)",
+     "title": "‘암살자들’ 고교 단체 관람…“민원 넣자”-\"학생 선택\" 시끌",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNnJxcVRtb01NT2gyZHoxVjV5WDZjaDFHTy1HRml1ejJwR1RrT2J0MmFFX2tlbG51VlBzWFVGQ2kzVTlPeXJiX3lFdEdmX1A3R3doak5aNkg?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "울산 태화강서 증강현실 보물찾기 페스티벌",
-     "url": "https://www.donga.com/news/Society/article/all/20260930/134755038/2",
-     "approx": true
+     "title": "＂학생 83%가 AI 설명을 선택＂ 하버드대 수업과 비교했더니 / KNN",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0dFJuTElUM1J2c3NEM2RWemY4aVpqQUVRYkhVSkp3MnItdmUxMlJ3SFZQLWFRcWkxYUlWWnJKdDZxTEM2Y3o5a01PemFDdmpLNXdV?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "‘학교에선 스마트폰 OFF’…경기교육청, ‘폰프리 스쿨 학생 공동 선언식’ 개최",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2hSSTU1YlNKNElRU3YzMXJySmlIV2p3SjBvcldWNEhQMHpsTVYyN3FsNWh1SFFWSUdrQWQwcXdtVHNzaG9WRlZWWl9ZWDVzbWNBb3ZQMnN2dVZhMklPV3BDaFRKNDg1dE9ua094RElFWUgybkVRZHRHSHd6UG9SRl9DVQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "[법조브리핑] “중학생제자 동의” 성관계한 교사, 檢보완수사로 강제추행죄 기소 外",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NZ2VVMU9YeEZ0QldoQWpQZng0QkFHdHRuTHYtT3hvd2dnVE1wYlpKRnM1RVczNnpZQ3M0SmFUQzRRODBCaERncW1XckNqRW44Y05oR0xtMTXSAVRBVV95cUxOZ3h5MFUwNElmUjJidUI5cDAwTnVjWkx2ZG9lU21felkyWDRJS1hpR0tubWEydV9NQmRSOVBkYWNydHA3TkZQcUU2bU9ONEM0NnFteFE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"AI시대에도 교육은 사람 중심… 질문하고 생각하는 교실 만들것\"",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdDQmkzMmphdklrOEtMTjVDT2lqT3BYQVB4UGU0bjZqTDNQWWxNaGpLU01oN1FrVTloSTJaR3ZlbWhEVGlwQ0FnUW92MVRTbkFSc0RYWEpSbndqczVXS0s2UmFDc0s0VGJ3blpXQUF6UXgzZVlqc2ZWWWVheFE0dXBjaENXalcyX05VUElR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "[더 나은 미래로 인천] 관계 회복으로 학교폭력의 새 해법 찾아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HMk43UHpmNFBQeDRPc2JVNjFCbnhULVBzMHB6RkJXcHM0ZEZ1c3ZoVDF5RE1KSFp4RlpTb0lsendBeW1mRkZnMDZkVnp3aURYQ294RHhB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "[단독] 학교급식 노동자 폐암 산재 승인 첫 통계 나왔다…5년간 180건",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRXlQOEJPNnJMWGVCcEhNV0RTakZ6eVpyM3FrdFZZaVE1NUFUeEY2cGo4RkY3SVdOUDM0M183YlZza0pYOTZyUGdMS09RSkJoRC1GX1VQbFkwRVJGM3NSR1dSUkpVZUI3Unc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'해마다 2000명' 학폭 가해학생이 또 학폭 … 중학생이 가장 많았다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MWldDTWhIYmZfeUw1eXRQT0E3Tm03SzFQYk9QTml6Z3pXVkw5MFFFcmNzS21fNWxzekhJWTBDWHVQZnVoblc1ZkJBejRWVDBMdDJIZmFqSE1MWXItbjlBVjFvTUg1NVB1N0lxdUxn0gFzQVVfeXFMT0VERVRCUU1PcDZxSGdnU2QtVV8zc25Vc0NlbzR0NVE5d1liLWdTZnkwbTlaSWVxbGNRVzh1c2lKZ2xqcV90VFdkQnRkXzlpaXVmNkVBdTk4Nml2VGlLUXdLOC1FNUR2aVlfcEpXWGpPbE0zbw?oc=5",
+     "approx": false
     }
    ]
   },

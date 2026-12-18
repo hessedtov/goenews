@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "중국, 미국의 대중국 제재 반격 … “대미 드론 부품 수출, 건별로 엄격하게 심사할 것”",
-     "url": "https://www.khan.co.kr/article/202608060009001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "“‘청소년 극우화’ 탓만 해선 못 막아”···학생·교사·학부모 모여 교실 혐오 대책 모색",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Bajk1SERLWWJSWTM5SFJKYVAyTG82VDlheHNoQlRqcWRtbDJkNmFHT05wQ2QteUJpTlZmdWJtaTQ0ZkdKdnQ5cDE0QWkzUFE3T0F1czNfR01TQdIBX0FVX3lxTE5JOUdBbFdIVW0waGxqZm54TTVfN2dRc0tWQkpleWxMOWx6SnJvSDJUbTN3YkFCLVFxSjZtemo1TEZZNnZDdDBqRUZEM0hKa0l2dmowUkpJaHBWR0R1SWM4?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "[단독]서울대생이 혼자 쓴 코인 논문, 전문 국제학술지에",
-     "url": "https://www.donga.com/news/Society/article/all/20260806/134427842/2",
-     "approx": true
+     "title": "내년 국공립 교사 선발 3.3% 줄인다…초등교사는 9.4% 감소",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTnFDUlZhLVBpWXNvTFNMV0ZCQUk5WFIzc1pCN0x2enhrbTBBRUNMRHpsUFdSUkZvWENLcXd1bFFsNGIxUEZTemFSYkpsU3lacy1FLW5WNDJ3N3NUdGFkVWg2Q25XcngzeHJDS0VvNE1UOURXQkHSAWZBVV95cUxPdHNFbzVPeEVlNVRteFBFWjVQQVllMzZVMXFfQzhIdTZPLTBRZ2tYOVgxOF84dGRva2Uzc2I3UlBRU29Pb0FEeU5CNDNaRkhDclozSjFrNmtxVVpXVEprN3VnUVZiQ1E?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "[단독] 태어나면 3560만원… ‘아동기본소득’ 추진",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260806001008",
-     "approx": true
+     "title": "기업 공시 분석·금융상품 설계… 교실서 자라는 투자 신동들",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTRjVlV5ZFhfa3h1QXREcDFKcWM5ZkEtdWswSmg5cndkSGpoU05TS09xb0FjRnZpaGZUV0tBbGJnZVNScV9kcDBYaHJWcDAzRXQtanNLT1dTX1I4SExqd2t5OUl4TVozV2hqMXZKU2hLS0Q2eUYwUDFsbU01YVBTUmFTaw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "답답한 정장 교복 벗는다…경기교육청 ‘편한 교복’ 대전환",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQRFRGRWd5Nl9YNjM3ZnN6dWRlNjI0UlN5OVhDNDVGLUlsd2RiSWNhZk10VUltSXdrS0NjQzVhUkxIa0VzZUYyYjdLdUtkbTA4U1p0OWJTZE7SAVRBVV95cUxPeHpFb1dGbElWWEdySlR0SWtSLXFBS3Nud1J6eG1VQmFtY01MVFlzUDkwUG1FMElxUk5tckE2UHgzWEh4c2NMd05xejJicUpRekZYV3A?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "조리사 파업 시달렸던 교장, 교육청 징계 위기",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdi1jNG9lXzBxWld2eVJWOXJxb251b0x4WjQyOC1fWnlWcmhBTFdKNWt2V2FpbFhwTmtleFhpcHhndVNCQU1CdnBnU2V3eFFJZ0dpSW9VRzJNN2FuXzVhV3pfRUpWaDA1amNORnc4S3VFeGFSTEhKTjU0Z3JsN1VOZWRtQkdacGM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "경복대, 외국인 유학생 취업·정주 지원 모델로 교육부 장관상",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JZ0dZWkQtSmxWVk1pMkRsQk1Ndml4UWFqV2x6eTFiNGFZNnhTRlNtcXpuMndCR2pUN0w3QjN0N18tRk9XbWxuX0V0YUZFSGZSaTItTHVR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "[단독] ‘성폭력 공론화’ 지혜복 교사에…서울교육청 “형사고발 취소”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jZGowZEVkMWJtYWJuQ0dwWTJmckdTbDNOd0VFRUJacm5pTmlFcDZiM3RNVVNsVDlpT2ZPY0h6YW5tYl9yem81eUI3d3dJVm5pdmlXU3cwalp5cWdiaUcwcTVxUUM4QmVjVGc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'실격' 판단에도 당선… 전남광주교육청 설계 공모 공정성 논란",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tbmlXczVSOTFlWmxaSWxuMWlZSGdURUdtS1h1cmhGcHg1MVB5Z0VUUi1yTDJReEhTd3psSnloeHl5Q21PeURRYkd2WjNoak9tQi1peEFTQUtfM2ZyMkNTOEdydC1BSWt3VzBXNC1R0gFzQVVfeXFMTVJVOXF2dFp3bkNWbXR4T2RnMndObktYN0MtMGg2RjVTaGJ2VXpiVVpwZDdoRkNBOUJyUnQzWldxOVcteEJFU3ZHWXp6eU5uek5fODNsZWxNYlJ0Rmp2bl9Wd1B0dm1NblJleUV2SFBEOWhWbw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -87,15 +117,6 @@
      ]
     },
     {
-     "title": "‘AI 시대 첫 교육감’에 발맞춰 변화한 경기도교육청 블로그, ‘네이버 메이트’로 선정! - 새한일보",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03Q25BUnVkek1CSFdUUEVEa0NfTjhuQkNfMmd1ZVRGNUNKTXM3anB3Ti11TDg3emkxRjlIRndsNnhDa1NWZEhwZ1pMM0MxZFAtTmlWa1l6NS1vdUp6YkFzbV9hNVRhQk93ZGfSAWpBVV95cUxNN0NuQVJ1ZHpNQkhXVFBFRGtDX044bkJDXzJndWVURjVDSk1zN2pwd04tdUw4N3ppMUY5SEZ3bDZ4Q2tTVmRIcGdaTDNDMWRQLU5pVmtZejUtb3VKemJBc21fYTVUYUJPd2Rn?oc=5",
-     "date": "2026-08-05",
-     "press": "새한일보",
-     "related": [
-      "엔디엔뉴스"
-     ]
-    },
-    {
      "title": "경기도교육청, '편한 교복' 전환 추진 - 네이트",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96V0lUbnpmODhJUlFUQmhiX0FfSXdDUnpxVjlvdDNEdmRlSFcya1Z5N0NQcDhWdnIxSndkSnBOTEdYWVl5STlNQVBFdDhWZTcxYnF0RjJQYjFDTzQ2eGhCZA?oc=5",
      "date": "2026-08-05",
@@ -120,6 +141,21 @@
      "press": "월드장애인사랑뉴스",
      "related": [
       "아이뉴스24"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "‘AI 시대 첫 교육감’에 발맞춰 변화한 경기도교육청 블로그, ‘네이버 메이트’로 선정! - 새한일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03Q25BUnVkek1CSFdUUEVEa0NfTjhuQkNfMmd1ZVRGNUNKTXM3anB3Ti11TDg3emkxRjlIRndsNnhDa1NWZEhwZ1pMM0MxZFAtTmlWa1l6NS1vdUp6YkFzbV9hNVRhQk93ZGfSAWpBVV95cUxNN0NuQVJ1ZHpNQkhXVFBFRGtDX044bkJDXzJndWVURjVDSk1zN2pwd04tdUw4N3ppMUY5SEZ3bDZ4Q2tTVmRIcGdaTDNDMWRQLU5pVmtZejUtb3VKemJBc21fYTVUYUJPd2Rn?oc=5",
+     "date": "2026-08-05",
+     "press": "새한일보",
+     "related": [
+      "엔디엔뉴스"
      ]
     }
    ]

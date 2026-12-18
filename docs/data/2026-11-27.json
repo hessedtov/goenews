@@ -8,9 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "늘어난 대출에…은행 3분기까지 이자이익 48조원 넘었다",
-     "url": "https://www.khan.co.kr/article/202611270744001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "대법, 김석준 부산교육감 ‘해직 교사 특채’ 혐의 무죄 확정",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPTHFRU0tGbjJnMnV3Wm52MkVfdGRWT0hnN0draFRPU2hvMnVOLWtrRTU2bnZyREpSNXBDckJKTktHNHZWSDlLbTMyUHk2dmp0X01qR3cwaHVadw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "리트 만점자 ‘생전 집·수능시험지 보관장소’ 압수수색",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCYW5KLVMydlVBZ295c3dKR2tsbUwzc3N4TzYtZERKdjltczhoUkppdXk4ejVXQnUtaElsU0lpeEhfUkVXV3g4NXoyRHFCNjNseFFEVk9HZkg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "학교 비정규직 27일 총파업…급식·돌봄교실 차질 비상",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BV0Rvbld0eW0xRGlMT3dKR2VjYzYyNzM2U2RxbGx0TmhHY0xtTnREMkxibzlOT2N2aF9BTjFtMzYxa081MGdfWXM1bUhCY1N4d29VRm5lMWtjUHloTlk2WkxNTGlkcWtyQUkybVV4NVlxWUowTkHSAWZBVV95cUxPcTRvVDBlUDR1M3hGeXFoS0tSMXBiQy05emsxclN0Sml0WHhIVWdtajJWTXlDUTJQTGlaTzhXeS1rRTlpNW5tQVdwcUppVFJyU0tiakg3UjBfNjh5NE1Gekh3VTk5eWc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "[단독] 교육부, 학교 ‘AI 활용 지침’ 만든다…“윤리적 사용 유도”",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVlJUVFSRVJvdENMN1QyUHp3ZWREOEVXa2tza2RnV3pxLXdzMnpWeF9HcllZX1lUZmhxbEUxV2lreG5EQXdxWHhpeDE4ZkdyZXQ2ZkFNb3VjOWUyQ0RJSkpQOFplUFd5allRQ0JYZXFkMWE0S2NaRThFcjRWLXZxckpqbw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "경북교육청 소속 교사 3명, ‘2026 올해의 수업 혁신 교사상’ 수상",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vR2JuNjRVNnJlWDZjR1J0MldKMm1scW1mbmdMLUFTNXFCT3RaaTFQYjczV3RIWlNwbDQ2LU4wUFVqNFBrYklXOTJwTkxGN1lka0I5eTJLMmXSAVRBVV95cUxOS1pSNDNGSjkzSDYxOUt0ZUs2ZzJZblpqNHByOUxQakNYWC1DNTY0Rm1WNXlkcGgydGhpTmxXcUthY3g2ZWxURzJ1MVBuZWVMQ3htcUs?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "‘분당 고교 시험 문제 유출’… 교사·학원강사 징역형",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTAya0hSc2dMbXN1dXJySG1nbFlsejhaanVFWTB1ZGszQU1yaGF5R2lzOS1aZG5NMWprN1JfZ1owR09RTGdlS011eGFpaDBEVk80XzBPRFoxaVE0YU5TOHlXU3hhbWctY0Ywa2k2STktdmlseDJFRF9QdU5uMzFKeFpRMkdfWjQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "고교 시험문제 학원에 넘긴 기간제 교사…강사와 나란히 징역 1년",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVVVXZThFZWY4SzNrZjhCT29BVUFqV0ltaWRiNnpYaUVrMHlacVVJT081T3ZLSmtfRVFPSVVoOXRvOGtkUHc2MlBabnUzazB1M0V3aW5R?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "학교 비정규직 노동자들 27일 총파업…교육당국 “대체 급식 등 마련”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80SW1uVHdRVHE5NjcwcHdsUUREdFY2TkFqa1pwZzBlM2puakVEV0hxT3ZrbEJFQm1yaElDVFNwdWJCU1F2Y0dDWUxhaDZacElpenF0X0lMdDF5Q0Q5TVo3UFozWE9BeDNpVkE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "한우 받고 시험지 유출한 분당 고교 교사·학원강사 징역 1년",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TN3pYNGVmSFc4RHZWeC1rM2VqOHgtQXNzVnJ5UmJfbnpXWmV5Sk83eEY2Si05NjM0SGJJYmdacl9MS3JSc0ZFbzFXc3FQNG1NTFlIXzBoQzV3M0M4WFlJaFE4ZTFHZVBQOW5yRWNn0gFzQVVfeXFMTmg4ZGRIRVZWM1hsdk5uQmlHQ1QzZ0dIaXQwaTlTRmdycjRCU2JxbGJCVHVteURQX0g5Z1F1aV8ySXRTRjVlSG9sLV9faTY4V2FQZ1hqMEQxYVA4SjRPbktyazlVRXVrdVlwNGdQdTF0VFZOcw?oc=5",
+     "approx": false
     }
    ]
   },

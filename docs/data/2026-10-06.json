@@ -8,15 +8,39 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[창간 80주년 특집] 도파민은 ‘맥스’, ‘밸겜’은 필수···조은영 작가의 웹툰 ‘청년생존매뉴얼 2026’",
-     "url": "https://www.khan.co.kr/article/202610060630001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘고교학점제 과목’ 작은 학교엔 부족한 선택권",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XNTRWYm9IU2o5VEljZGZoWGQwTHNNUkwyc1p0NUZpTENPTFRJSGhhWjBWMU43V25OVENJT0tycmoxblZwVHJ4c284QlB6RW9Ma0pfY2hSdGtGZ9IBX0FVX3lxTE5tcnlUYlh5RzJjemlLSzZvMWc1MkhtTFFHZnVleWhmWWZ3Z2c1cUlOaUJNVF9HbWV4TXZYZlA2eEp2TFlnd2pxY0s3VzFiRmpxRGdwalJuSEVBOVQtdHUw?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "무릎 통증 줄이고 수술 늦추고… ‘SVF’ 주사 치료 주목",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261006016001",
-     "approx": true
+     "press": "국민일보(서울)",
+     "title": "학교 파고드는 AI⋯ 문해력 갉아먹는 독? 교육 혁신의 약?",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01UGMybjUzX2ZrTUJWeUZPS0lhbjVubmpkcDhpOTVSMWQyRUlfQm54Q3JDeHU3RlpRY1Y0QWhXSFhJNC03ajlHNmVEMnhnRzdpYUVXZG1yRkk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "성난 고교생들 시위에 학교 불타는 프랑스…500곳 휴교",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sYzVBYUpXakJ0R25zSGprMms5clA1aWdjSTZhRE1zWWtNUWhTT0Q1aDI5NXdZeEppYm1lTTJuZnJuRXBBWGFFTXhfMnh3Nk1BTjhQZ3hNMlUwQ1RLQkw1dXJjWXhuRlJlUUg0T0JBZ2Y1cDTSAWZBVV95cUxPd29uZmRXeUZxc3owanM0d01vQ3lBbEF1UWJqclo3TDNXYnhleWNHQ0l4OG5tVm1jVEZsRFFkWmN1dEhEVnQyd3dFTFE1WHl0cnEwN09tZFdVTTB3Z1JhQl80aUk0LWc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "대구∙경북영어마을, 초등교사 대상 ‘몰입형 영어연수’ 확대",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xdDlCS3RKMzdnUThsVEsyMmh4Sk8xNy1CcXFOUWVkQXl2V1NsdFkzMXlsNzZGSS00MWtoSTN6aGg0T1RrQ0d0dnp5RmRRemZBY1FrYk1nbnXSAVRBVV95cUxQbG5hNnp3c2s2bFNhdE11SkNPNXlMVFV0SFQwandvdmwzVGd4WHpDRk56djNSdFN0cWVBUUdSTkVhMWNwdkg4dVh4Ym5qTzJBcXd5cE4?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "1교시 AI교육, 2교시 실습…갤럭시 들고 초등학교 간 삼성",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yTlgyUE5JQU5fN1R2dlFLNWhmQ2lRQ1ZuUTg4bS1vbFlKVzhWeTVZaFVKUVpCRGNnUEZvNjE3bVNFaHRnTkdFNDNKeFRPdjkwcVBIc2dB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "“고교 독서·예술·체육 활동 대입에 활용하자”",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81bjZMaGFCSHJwY0ZQUXdlbTZuUVlFRnQ0ZnpMQWZTQ1U0NVJsSmZTdUVud25qRENDVFFMbG4ybjdiWHI4eGdMNXZvVXVHOWdoSzJodWhpMk9ic0h0QjJHaGFqOA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -64,13 +88,6 @@
      ]
     },
     {
-     "title": "경기도교육청 학생건강증진센터 누적 방문 1만명 돌파…AI 연수 등 현장 지원 확대 - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQd0QyQWl2NC1Nd1dXdTdoTEgtNkE2LXF6Ynp4Q2xOWXVoc0pxNHdoRFkyS25BZmpHZjRxejY0VkRIMURPc0w3OS1fMzFUaGd2QnBXRDlfTWg0ZUU?oc=5",
-     "date": "2026-10-05",
-     "press": "경기일보",
-     "related": []
-    },
-    {
      "title": "경기도교육청국제교육원, 싱가포르서 청소년들의 창업 도전 이어가...학생 주도 창업 프로젝트에 글로벌 교육·창업 현장 더해 - 의왕미디어저널",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WeTBhSks1eGRURVBDdVVKbTBielB1Z2lsVW91cEZKOWhtYUw2bEhXMFB1bWJidTJxb25yZGVjQjFhV1RZYkpzTDBoQVNzMW01T0ZCN2FvVHFMRm83UVNBTDQ1RVhzNnhIWGRNNmdn?oc=5",
      "date": "2026-10-05",
@@ -94,6 +111,26 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청 학생건강증진센터 누적 방문 1만명 돌파…AI 연수 등 현장 지원 확대 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQd0QyQWl2NC1Nd1dXdTdoTEgtNkE2LXF6Ynp4Q2xOWXVoc0pxNHdoRFkyS25BZmpHZjRxejY0VkRIMURPc0w3OS1fMzFUaGd2QnBXRDlfTWg0ZUU?oc=5",
+     "date": "2026-10-05",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "화성시 태안초, ‘AI-DREAM Lab’ 개관 - 인천일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83RDIwVEZVQWYwbmFUT3JRZlNRcm5xVmp3THV0d2x4VlB3WFItOV8wOGl2MWxvUmJ1aVVxMmNjNjA0MS1uVW14WmtvWnZOal9EbDdXdXJwLXVwRlVacXFmdk9LQ3I1U1NiWkpuZm5ueko?oc=5",
+     "date": "2026-10-05",
+     "press": "인천일보",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -111,13 +148,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KcXFla3dhd3FZRmFVSERQTldDbHRZS0owV2ctX05YNjVqelJGUjNUNGRNdEJMbG9Qb1NTcWhCTTRfa0xJNl9WblRmSnpwX1pwU2hDWjdndWVpWFRwSE5GUFR6T3M?oc=5",
      "date": "2026-10-05",
      "press": "m-i.kr",
-     "related": []
-    },
-    {
-     "title": "화성시 태안초, ‘AI-DREAM Lab’ 개관 - 인천일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83RDIwVEZVQWYwbmFUT3JRZlNRcm5xVmp3THV0d2x4VlB3WFItOV8wOGl2MWxvUmJ1aVVxMmNjNjA0MS1uVW14WmtvWnZOal9EbDdXdXJwLXVwRlVacXFmdk9LQ3I1U1NiWkpuZm5ueko?oc=5",
-     "date": "2026-10-05",
-     "press": "인천일보",
      "related": []
     },
     {

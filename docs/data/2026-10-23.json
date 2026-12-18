@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "부산교통공사 노사, 단체교섭 최종 타결···23일 열차 정상 운행",
-     "url": "https://www.khan.co.kr/article/202610230000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "청주 중학교서 여학생들 딥페이크 영상 만든 남학생 집단폭행 당해···경찰 수사",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrQ1UzeGZ1c24yc1VocVlIOXpwMTZISDFHSXNXaTNjRkpneEFZcEJzZXYxSFJxVlYzSWZSWUdzNVJCWk5FRjNjaXlHLWVuazdhdDdrMFVHb0poZw?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "‘산유화’ 김순남 재조명 무대, 내달 서울-제주서",
-     "url": "https://www.donga.com/news/Culture/article/all/20261023/134893369/2",
-     "approx": true
+     "title": "특수교사 10명 중 7명 “교권침해 직접 경험”…학교 알아도 홀로 감내",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vT3hxcFpvaFRfNFJjY2FqM1JIM1cwMjJPZDFfYXJnM1hPa2k4bUQzSDllbjl1OHlDNDJ4dFNqd2VDeXdCemJEdGZDbU02SVoxbUFKekR2YVNxRDA0NjAxT0tPcjlxTVZnSlFpUHdzSnltX09tcXfSAWZBVV95cUxOWDVXZHVNdlFJSC1aSWFxLUhMb2hUMC1WcXhPMHItT0o5ckoxT0twOUtwMzZkcTVuMlUtN1JxSWJYTzVxY04zMkN5SDZibmg3Ty1uQUFRVG53a2dVYW51eTlwNi10R0E?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "영풍 ‘8369억 손배소’ 패소… 고려아연 손 들어준 법원",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261023010006",
-     "approx": true
+     "title": "‘교권보호단 1호’ 아동학대로 교사 고소한 학부모, 되레 공소청 송치",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BeXNfdEQtNmhfejBjUHBNVWNZM1ZmRTd3ZmZKeVpsRjBzbGwzM1lLZ2ZqUTQ5a0FjWi10TDdESXV2Y0dCTHdQSnVfeVlnbGEtMTN5RlotYzlOTEw1TllxNHJpLU94RjNQVjRqNjE1SQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "중학교서 여학생들 딥페이크 영상 만든 남학생 집단폭행 당해",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGRmhKTEZXN09QZE1qaHl4TjB6N2hiVHN3NUstWUtJLUx6NENrMkswYm81Ym1pX2xUMlRkUXRDSXlmLWdqRUpVbFUyeXpSS2RiT2hES1FDUEzSAVRBVV95cUxOajFvX1YxNUxSdEUtRHZYT1JBdE1Nd0FWT0REUW5NWGEya2hsOEE5VFFNcmxDT1NOUVJTTnlXdUdhc2JVaEJfemxSQ2pkSUF4T1M0RlY?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "美가 6·25전쟁 일으켰다는 유튜버… 경기교육청, 교사·학생 강연에 초청",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnlvbS14c3Z6TFhBQ3N0eVpKTmZiNHYyZUhOWUV5cm9ZT0NGZGZHS0VtMXBuMFJBeGRob3NqNHRvUEhuQUlodE95UldsSG80NUNrU3dYRG1KRkF1MC1MTEZyelJjMWVQMld3RHB1WVRPd3lySVNjVlZzSHRuUXBwT1JudFVodTA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“중학교 내신은 쓰레기라고?” 2033년 파격 대입안 온다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OQ240YUVRazlYeHEwME1FYTJqUGJfWnBiWFFZR1NydWlQRU5ybkU1aW5RQXlrUFZScW5qalVfUGZZbTljZkF3dVo2ZmNWX3RiWHFxOTd3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "강원대·경희대 등 대학 30곳, 성폭력 예방교육 듣는 학생 절반도 안돼",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vdGtDQWlXMWhQa2QxZ2FKeUVxMFZYbjI5U2MxZ2dXbTQ4TGRXR1BhalhqNkZCazBRRHZBczg5anJOVVVmSHVUaHgybGVsMFR3blFSdk5Gcy1xbGJMSDROaEVHZDQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "내신까지 파고든 'AI 안경' 커닝… 교사들 \"실물 못 봤는데 어떻게 적발?\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMnoxT0Q3WkY4WVdHSjBkX2hUd0dBdFp5anUzZ19lVUJJckdvaEVWTGs0cmFPUnllM19vd2JWSEJwT0w0czlnS1lQM1hkRC1QUDR0Q19Wd0Zyb1YzV25VWFJnTlNhM09nNTlwVjJB0gFzQVVfeXFMTXBETElOZU9fU05oWEJZNENuMFBpeEVib3NIQ2haaDBqakY5UDNTZXM3WWtQWmhMUEprS3VUM2xIR0JtcENrQy1lUllkQ2FQc1BrenZtYzZQdUtFWU9TLVJGcDAzTWhTR2ZQXy0zUy1SQjdJUQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -45,19 +75,6 @@
       "오늘뉴스",
       "SK브로드밴드 회사소개",
       "노컷뉴스"
-     ]
-    },
-    {
-     "title": "경기도교육청, AI·디지털 문해교육 현장 토론회 개최 - 경기연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWdXZIUHFGUGMxc3N4c1Z6dnN2SnVKNnBYS09oYkpxazlHa2VHdm4tNzZieGJRb1BveFJ4dFRBc1JualBtR2lrTmRzYWRKWnV6YzVqT0dNMldEbW1yYnJuZThiT3hzbTDSAWdBVV95cUxQVnV2SFBxRlBjMXNzeHNWenZzdkp1SjZwWEtPaGJKcWs5R2tlR3ZuLTc2YnhiUW9Qb3hSeHRUQXNSbmpQbUdpa05kc2FkSlp1emM1ak9HTTJXRG1tcmJybmU4Yk94c20w?oc=5",
-     "date": "2026-10-22",
-     "press": "경기연합뉴스",
-     "related": [
-      "광교신문",
-      "국제뉴스",
-      "내외뉴스통신",
-      "뉴스잡",
-      "웹이코노미"
      ]
     },
     {
@@ -124,6 +141,25 @@
      "related": [
       "이뉴스투데이",
       "경인매일"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, AI·디지털 문해교육 현장 토론회 개최 - 경기연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWdXZIUHFGUGMxc3N4c1Z6dnN2SnVKNnBYS09oYkpxazlHa2VHdm4tNzZieGJRb1BveFJ4dFRBc1JualBtR2lrTmRzYWRKWnV6YzVqT0dNMldEbW1yYnJuZThiT3hzbTDSAWdBVV95cUxQVnV2SFBxRlBjMXNzeHNWenZzdkp1SjZwWEtPaGJKcWs5R2tlR3ZuLTc2YnhiUW9Qb3hSeHRUQXNSbmpQbUdpa05kc2FkSlp1emM1ak9HTTJXRG1tcmJybmU4Yk94c20w?oc=5",
+     "date": "2026-10-22",
+     "press": "경기연합뉴스",
+     "related": [
+      "광교신문",
+      "국제뉴스",
+      "내외뉴스통신",
+      "뉴스잡",
+      "웹이코노미"
      ]
     }
    ]

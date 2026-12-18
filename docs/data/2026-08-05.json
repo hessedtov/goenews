@@ -8,21 +8,39 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[경제밥도둑]AI, 요샌 이렇게도 씁니다···‘음쓰’ 감축부터 가품·과대포장 검사까지",
-     "url": "https://www.khan.co.kr/article/202608050600091/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "교육교부금 개편 반대 확산…교육·시민단체 306곳 공동 대응",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GaVE1a0lZMmg4ZzRDbG5JOXNXaC04RHA3N1RSNEZjeVEzNVlRWjNueDdQR3paUWotbklUTmFrMlNmY2lGWWZCMXBRTkVzR19DRjRsTWdKbER2Z9IBX0FVX3lxTE96Vjdod0ZXVm5xTk10VTlIZThCbEVETDk5NENTNno2bkl5RTRvZEJSckxCN2FQMlNRMHZvR2NFTFNVZjZ6OHN0dFpYd2NaMmI5MVFIRElVT1JaaE9uNm9v?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "18번째 백두장사 오른 김민재, 이만기와 타이",
-     "url": "https://www.donga.com/news/Sports/article/all/20260805/134421572/2",
-     "approx": true
+     "title": "“교육하려다 의욕 앞서”…죽도로 중학생 때린 검도부 교사 입건",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xUG0zZVBNM3pmVHRxdnNEcHdpeEtickd2NW53OF9mc292YTdNV1hnZmtRMEl5SlZFZk90bWozY3IxVzhJYjlEU0I4NUhBYU1qcWxKbFdtbGxva1lYdG5qeUVLTHJGZ01FUUlUU1dCTG5Sa1R5MkHSAWZBVV95cUxQWHR3NWhOc3ZHNmdaR2FidlFRUWlIWEprc3Vwcm1OZ01OQVlpS2R1TWlMcFdrR25PM1o0bGJ1amlUd1had2I2RjFTUlZBMGZtMDh3S2RZLTZDMmRFekZfeUVEU0FpZFE?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "마트 ‘金삼겹’ 알고 보니… 6년간 1.2조 담합 있었다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260805010009",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "초등생 때 SNS 시작한 학생, ‘학업성취도’ 낮았다",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3WTRsOENVQWdtZ2N0ZTUyVjFuTklVazNrdkN4c3dMMWVnQnBkRmVxOXlZYV96R2dWSGt0LWNOVEs2WkZ1RHJOYm5iLXhyeVBPbVJaOTdEZ2fSAVRBVV95cUxOWUxmbGs4eHI1MnV0VmxqYVlYdjkyNWhpRU03SzdjLW1YeFU2MjVlNFJ4SVdxR21QeUtCdWNUSTZ2R1lsOUFJcFlqRXdxeDBBRklFYUU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "국교위, 수능 서·논술형 도입 전 중·고교 내신에 먼저 적용 검토",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZU96SktCTm80ZVMzQ2d6aUF0bHcyS3c2RHBETlozMWl4bTRUYU1SMFBldmd5MTcxN1RnUTdqWHpEYjA4eTBjWHAwTmJ3S3k2U0F5cC03X2p4SE5OandaeFRuZFMwdV9LVGxNRmxsLU84bm4wTlhCVmpiMDJVNXZrbFRlLW5WUms?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "경희대, 교육부 ‘외국인 유학생 취·창업 우수대학’ 대상 수상",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRd3BnZG5WYXBOZlBGd1RSNzlCRWFtQnQ4OS1zcVVOZG1FLUhFQXRqZV80Si1NM1E4Q2o2WUFvUmZCU0sxSXR1ZVdjUzlxTV9TTU5XcGpR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "경희대, 교육부 ‘외국인 유학생 취·창업 우수대학’ 대상 수상",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SN1UzbENNZkR4RkF0ZFBGY2FYVXMxcW5FMjVwUUpHQzNxZ2lvNnBEZDZ3TkdlR0hfRmtXZVl6emFTT0pJYVZLY21FZmI3eDFBMXhGTm1PUzFnNXdNYjUwOWJ1TUpUWEE?oc=5",
+     "approx": false
     }
    ]
   },
@@ -41,18 +59,6 @@
       "미디어와이",
       "경기평화신문",
       "뉴스잡"
-     ]
-    },
-    {
-     "title": "‘AI 시대 첫 교육감’에 발맞춰 변화한 경기도교육청 블로그, ‘네이버 메이트’로 선정! - 뉴스 따옴",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJSTEyN0NKcjk3M3RGNWNBdk4tWjkyTUpIS08zc0U0YkRsajR5TEwtNU5UMDNFcnFfdkNRaVFxa1dHMVY3UktoVlhzN1pGY1hNWHd0OUJiZkdjRFBDYTdNNElDV1FVSDBjVmNtRWpySdIBckFVX3lxTE5wMFBoYzgxT1ZGeU1RMHh2OFg5TTQwbVBJUlFjQ1dGUWs0TUhzOU1mSVFfZWh4eVJZZEl0Z19oMjFDWElMeGRVcTlQWVMycUt6RVZWU05WQmZucXBzeG9fUFJWVUlYUktiZ0ZQTmcweVlpQQ?oc=5",
-     "date": "2026-08-04",
-     "press": "뉴스 따옴",
-     "related": [
-      "뉴스팍",
-      "아시아뉴스통신",
-      "엔디엔뉴스",
-      "중부시사신문"
      ]
     },
     {
@@ -129,6 +135,40 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "‘AI 시대 첫 교육감’에 발맞춰 변화한 경기도교육청 블로그, ‘네이버 메이트’로 선정! - 뉴스 따옴",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJSTEyN0NKcjk3M3RGNWNBdk4tWjkyTUpIS08zc0U0YkRsajR5TEwtNU5UMDNFcnFfdkNRaVFxa1dHMVY3UktoVlhzN1pGY1hNWHd0OUJiZkdjRFBDYTdNNElDV1FVSDBjVmNtRWpySdIBckFVX3lxTE5wMFBoYzgxT1ZGeU1RMHh2OFg5TTQwbVBJUlFjQ1dGUWs0TUhzOU1mSVFfZWh4eVJZZEl0Z19oMjFDWElMeGRVcTlQWVMycUt6RVZWU05WQmZucXBzeG9fUFJWVUlYUktiZ0ZQTmcweVlpQQ?oc=5",
+     "date": "2026-08-04",
+     "press": "뉴스 따옴",
+     "related": [
+      "뉴스팍",
+      "아시아뉴스통신",
+      "엔디엔뉴스",
+      "중부시사신문"
+     ]
+    },
+    {
+     "title": "의정부교육지원청, 여름방학 AI·과학·환경 캠프 성료 - 피디언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Mc010Rzh6am5LMVpTdjVoUWxjdURINkdqTXRvdmMyT0lkbHRBMkFMZWl5RTllOVozY19NOWFTeVB2dFdxZi1ZbmQyejhQdnpTbXJkTG54UEVtWDJp?oc=5",
+     "date": "2026-08-04",
+     "press": "피디언뉴스",
+     "related": [
+      "경기in"
+     ]
+    },
+    {
+     "title": "경기도의회 여야, 정책점검…민주당은 교육, 국힘은 AI·반도체 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZGZRS091ZDl2eU5IWWxSeUs5dVpQaUdvUTZvc3ZLYzA3RGRBUnFQT194bFRIQmZGWXFyc3YyZzQyTE0wV09XNUR4SnJMV3ByeTNtUU12RUdJVTVPR1dRTlJ3?oc=5",
+     "date": "2026-08-04",
+     "press": "경기신문",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -170,15 +210,6 @@
      ]
     },
     {
-     "title": "의정부교육지원청, 여름방학 AI·과학·환경 캠프 성료 - 피디언뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Mc010Rzh6am5LMVpTdjVoUWxjdURINkdqTXRvdmMyT0lkbHRBMkFMZWl5RTllOVozY19NOWFTeVB2dFdxZi1ZbmQyejhQdnpTbXJkTG54UEVtWDJp?oc=5",
-     "date": "2026-08-04",
-     "press": "피디언뉴스",
-     "related": [
-      "경기in"
-     ]
-    },
-    {
      "title": "속초양양교육지원청, 찾아가는 ‘청렴·안전·소통 간담회’ 개최 - 경기뉴스원",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EVm5sMGlqSFRNLXQxWTJsMHhCNFB2THFfbktyaU53MTVLTlRoeTN2R29CTzFNcmVPaFJzMzJNOEhvRGdwcUJCeVI3NWRCRnFwMjBEelBXcjkyaVZxQ2gzajYwcw?oc=5",
      "date": "2026-08-04",
@@ -208,13 +239,6 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iUFJER1pwZ1BmeGl3SFowTE9XeEszZ3lmbHhLMFZzTEFGNDhYcjl6VlNYMkZ4czVRbGZhaUJ4TlRZbXJtWjgwbDdyYmZaN2VMYkNUeGRmamxaZUhjVGJKaVNhSXFVcWdaRHZnQdIBb0FVX3lxTE5kSnBVWkVjdGRWTE9vdExMaUgyeVV2QXAyQk5COElSa3otV20yQ3o4VkVSSTBPOEQ4bkVua0xOZWpEQWJDYzZSN01kQjZJZHdSXzNqU2ROUnZzVGVUcmdYN0tvdmJ5YVVpS1pLZHJrbw?oc=5",
      "date": "2026-08-04",
      "press": "한스경제",
-     "related": []
-    },
-    {
-     "title": "경기도의회 여야, 정책점검…민주당은 교육, 국힘은 AI·반도체 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZGZRS091ZDl2eU5IWWxSeUs5dVpQaUdvUTZvc3ZLYzA3RGRBUnFQT194bFRIQmZGWXFyc3YyZzQyTE0wV09XNUR4SnJMV3ByeTNtUU12RUdJVTVPR1dRTlJ3?oc=5",
-     "date": "2026-08-04",
-     "press": "경기신문",
      "related": []
     },
     {

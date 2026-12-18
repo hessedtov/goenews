@@ -3,6 +3,66 @@
  "built_at": "2026-12-01T19:44:14+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "“선생님이 ‘교실 문 잠그고 나오지 말라’ 했는데 그런 일이”···흉기 난동 중학교 학생들도 ‘충격’ 휩싸여",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1INkRMZG4zNG82cGpZNE1wUlVoLWFWaHFtbHB5a2dJOUoyalFuWHpDdXhzWXVnN3ZKbnNVTVQtQ0lGNHVDc0ttTGdTQk9sQnlYRzdTcTVwRFp3QQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "세종 중학교서 흉기난동⋯난동범은 ‘스토킹’ 전력 있는 공무원",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WV3NJU21UclVmUjh3RGVRc1Qxc2ZoOUFzMGNXYlhZZGgySzkxMkE1Q0hDSXV1S0ZCd243VV9BejcxODEwdm9Ia0RqZHhPblBEd1BtU2d4SjA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "흉기 피습 세종 중학교 교사, 6시간 수술 끝 중환자실로…“의식 아직”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90cVJOZnJGNHVMVHRUZEtGcFNydWhIX2xXUWJrOUVqbEUzUXB3OUJtWmQtRTFxM2FCQVVWM29PV0o4WVBRM3I1dkJBZkhvUzlESHBjVV9OX2xwbGdEdkVvYThMODZuVHlJbVgyd3JVRXRiZlhoTEHSAWZBVV95cUxOTWNaQktGMUxMd280TGZzS01vb04tcnQ5dW52cTA0ei1VQzVYYUl1TEJoa0ZDRDBOUDRVZXd3TFZfVi1tUFpVWm5tNXIwZF9iVmRHZVVEWVlCeGpOREZxVjBCT2N6ZHc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "변화된 2028학년도 수능 조기 대비 필요한 이유는?…안성이투스247기숙학원, 영역별 학습 전략 공개",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfTTA1LU9seTMtSDVYd0dTcVhCOHNkVU14a3VmUzBBYnE2U25GTUQ0RFlQUFV0SHVSZEx2MmdMa1dLYnBRY3pCT2ZBTlZSY2R5Q3p3TUhDckRENHFlbzRTMGpTMDJvLXRJRkNIMTVsOA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "세종 중학교 교직원 2명 흉기 피습…피의자는 스토킹 전력 있는 전 교육청 공무원",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4Z0dRb0NWQ0VQYl9xeldGTnhZWUV6Y0R4RExMMWpyOWY3MjdVYW1aLUpHYS1nZzU3VkNnd2N5bWIyTFBBVUlXcEktZ3JOY3Y1MjhCdGc4QWrSAVRBVV95cUxOMUFQMUJpMGU3ZllhVE5nWlZFZjV3TnZGTkp5SDlwUF8tc0tIekNDeDR3eDA5WF83czF2UTI2cUxCckxPb2VXRjdha2t6d3phSDdiYzE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"교실 밖으로 절대 나오지 마세요\"… 세종 중학교 흉기 난동에 놀란 학생들",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObF9FdFhJNGNYa1VDbmFNbm8xM2MwT2JBQ3pnQmtsX2JiS3UyczJJU1k3WFFPNWJraVQzbXFZdF8yWVhtUjdsMjRNYVdTM01KR19QUHhQUFh3UnJpTUJxa3pFVjBKNTZTR2xpaXNHV0JGZ2xxQlNfbURGNTlpNEtaX1dLSktTUjNzUG56Rlp5Z2c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘스토킹 파면’ 전 교육청 공무원, 일주일 만에 ‘중학교 칼부림’",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrTThGU3p1NEpMS040clpjTGF2Tml1LWNUTmtxN0U2Rk1KdmJSVTFXalhJOWMxQmhSWkNERlpBTGVWVUFCT29LNnlZLXpaVnVCMmxELXlR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘스토킹 파면’ 교육청 전 직원이 흉기난동…피해자 근무 학교 찾아가",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LeWIxNC0wRFN0bE5TZXpBR3pCd2FzZnctOU4wZzdicEFxV2JneXM4YWdKeHBJZWdlWDd6VmxpZWlqVFFXanNiaXBNSzBLUF9wQnlMTTRQX3VMNGpXaWRWSjJGb2E5OHVv?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "중학교 흉기 난동 범인은 '스토킹 파면' 전 교육청 직원... 교사 1명 심정지",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pYTZiQ1J3OTY1UmNqQTVIUmJLeWU2SnY0NzQ2V0tEd2RsMmZxUGZfZWloRGljV0xmdzktLXJjWmxkVFVCM3BqOVpDVnc4bEpSU3FZdGlsUE4yOFpLVGdVQm8yMnBqMTI5bjRYa1N30gFzQVVfeXFMT1J1cmpaUWpFcjFhRllLZnN1Q0NnSzU0Uk9GVXhFNlVtMzJMNF9tRlRBeUxJWV9OcldERTRuMlJtOXdsY19PN3ZnMnhGaWotd2c1ckNISFZGRnA3Y3FMZHUxT1o5aEx5aVJXQ21EMVQ5cVhPTQ?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [
@@ -96,6 +156,39 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "명지대-경기도용인교육지원청, ‘2026 용인미르아이 로봇 페스타’ 개최 - 매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rV1hkRWFka0VNd0wtUjg0SjlObVVhZ1lpZEdfZ0hYNGFKQ3ZyQW5JbUFiS1ZFa3ZhZWRmcGRTS3dfVm5mSk5iejZCTlZtTEhtd2ZpQ1h0N3dSZGY2MXE5ZWxJNlk?oc=5",
+     "date": "2026-12-01",
+     "press": "매일일보",
+     "related": [
+      "시사일보"
+     ]
+    },
+    {
+     "title": "“막힐 땐 옆 반 선생님께 묻듯이” 안산교육지원청, 'AI 옆반쌤 시리즈' 보급 - 경기헤드뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56dUtCOE1CQ21MdVJwVzRQbkFOWmhKSlR6clQzaWRxUk1aTWxtQ09kV1htS3QtYTN3a2cxM0NvOVpDdWcxSWtDenM0RkdURWZFZm54SVpudXVWQQ?oc=5",
+     "date": "2026-12-01",
+     "press": "경기헤드뉴스",
+     "related": [
+      "더뉴스코리아"
+     ]
+    },
+    {
+     "title": "道의회 이은미 의원, 경기교육 AI 대전환… 중복투자·과도한 운영비 부담 우려 - 경인매일",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jN3lzQ3UtQXdMazRtZExvM0FhYkxlS2w2eU4zMEpuWnFQR2dUZXhKWWJ6OGZrU25Xb0ZkM2w1RjhWOWVKTFZ3cXNjWV9fa2ZkcEp4WklvUE9LU25kVk92d2xIMXlWLXBO?oc=5",
+     "date": "2026-12-01",
+     "press": "경인매일",
+     "related": [
+      "HKBC환경방송"
+     ]
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -184,24 +277,6 @@
      ]
     },
     {
-     "title": "명지대-경기도용인교육지원청, ‘2026 용인미르아이 로봇 페스타’ 개최 - 매일일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rV1hkRWFka0VNd0wtUjg0SjlObVVhZ1lpZEdfZ0hYNGFKQ3ZyQW5JbUFiS1ZFa3ZhZWRmcGRTS3dfVm5mSk5iejZCTlZtTEhtd2ZpQ1h0N3dSZGY2MXE5ZWxJNlk?oc=5",
-     "date": "2026-12-01",
-     "press": "매일일보",
-     "related": [
-      "시사일보"
-     ]
-    },
-    {
-     "title": "“막힐 땐 옆 반 선생님께 묻듯이” 안산교육지원청, 'AI 옆반쌤 시리즈' 보급 - 경기헤드뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56dUtCOE1CQ21MdVJwVzRQbkFOWmhKSlR6clQzaWRxUk1aTWxtQ09kV1htS3QtYTN3a2cxM0NvOVpDdWcxSWtDenM0RkdURWZFZm54SVpudXVWQQ?oc=5",
-     "date": "2026-12-01",
-     "press": "경기헤드뉴스",
-     "related": [
-      "더뉴스코리아"
-     ]
-    },
-    {
      "title": "최지희 과천시의원 “과천교육지원청 조속히 신설해야”…교육지원센터 기능 강화 촉구 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meWYzSWhJS2ZWWjFEVkZnblFsMFhGTUdfVkhqYW54RXZkaVJ1ZzRyWElvdnkxNjFuNF9EejlpWmtHWlgxQUltM3lqSU83UWZYZER3YnNRRmxmS2s?oc=5",
      "date": "2026-12-01",
@@ -275,15 +350,6 @@
      "press": "누리일보",
      "related": [
       "뉴스파이어"
-     ]
-    },
-    {
-     "title": "道의회 이은미 의원, 경기교육 AI 대전환… 중복투자·과도한 운영비 부담 우려 - 경인매일",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jN3lzQ3UtQXdMazRtZExvM0FhYkxlS2w2eU4zMEpuWnFQR2dUZXhKWWJ6OGZrU25Xb0ZkM2w1RjhWOWVKTFZ3cXNjWV9fa2ZkcEp4WklvUE9LU25kVk92d2xIMXlWLXBO?oc=5",
-     "date": "2026-12-01",
-     "press": "경인매일",
-     "related": [
-      "HKBC환경방송"
      ]
     }
    ]

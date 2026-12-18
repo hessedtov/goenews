@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[단독]“화재 6번 난 공장도 안 받았다”…반복화재 시설 10곳 중 6곳 ‘안전조사 사각지대’",
-     "url": "https://www.khan.co.kr/article/202610020600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘14시간 강의’는 ‘14시간 노동’일까…학교 강사들의 ‘수업 밖 공짜노동’",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RQWZXaThNMVlBWWloNnVtV193WktMQ21aTUxja0w3M19FZm16Rm9TbDNYLUJXMjVoRVg2d21kcUN6Sm1wT2wyWVZTcXpKUS1POWZqdjFUVkdIUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "전남광주교육청, 교육감 직속 ‘교육활동보호관’ 신설 추진",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44eC1VaVNfZmd4LXRNOHFkeVB1c1FXb0pKVmg0Y2JjYVZwaWszSjJZTEhLQTlvZDhJN0lTanlXc3UtYVlqQlBoWUdyRUJSRWV1QWlsWDRLMVlXVnlmRm1tOUVCTFUtdzViYnRZc9IBbEFVX3lxTE44eC1VaVNfZmd4LXRNOHFkeVB1c1FXb0pKVmg0Y2JjYVZwaWszSjJZTEhLQTlvZDhJN0lTanlXc3UtYVlqQlBoWUdyRUJSRWV1QWlsWDRLMVlXVnlmRm1tOUVCTFUtdzViYnRZcw?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "‘여론조사비 대납 의혹’ 오세훈 서울시장, 오늘 항소심 결심",
-     "url": "https://www.donga.com/news/Society/article/all/20261002/134773100/1",
-     "approx": true
+     "title": "“초등교사 10명중 7명 우울증-PTSD 겪어”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NGtPREltMmVqX1NITnVHY183dE9tNEp5M3RoX2pad3c1UDR5SVM5aWNsY1pEWnRxTzNCcGdpUTJDLXlfdFRXN2VMc0pHUkNSaGdmM2s0SXBOelhSZ1pwQlJjb0FwRlZ4R3JXMlZIdG90T0kwOFHSAWZBVV95cUxQWl9fcnVEZUFIaUMyWmpBVWk1a19uWldaYmppdlZNendKTkY1U1ItOFg0eUZTNXpaZXJVNzhuU3J3ZFpERWJqLWFKdjBYVWk2SXhOalIxTnBzcUE3aDlMbHJDenEtVlE?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "중수청 차장 ‘판사 출신’ 전종민… 서울청장은 최재민",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261002004005",
-     "approx": true
+     "title": "울산 중학교 몸싸움 뒤 1학년생 뇌출혈",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaSUxUUE1yRzZSNTRQVmtDaXpES2FrelNMUkd0TWVGREZKNnNLNlhBenlxdGw1MEg0RHU4STAwRTd5QzI4bWdaZ1U2RTUtX1VlSGtNSzBCYW1KU1IzdXJyWWxQOTRLakVQUkplc0FPVm1Wak0?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "日 오사카 건국학교에 ‘재일제주인 제주교육 공덕비’",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0NzlGWVJIUm5zODFnLXRNdzFhU191emg3NjlSa2J2alYxdUItbkFzaVZ6SWlpNFZhZUU3SElfd2FtVlZacXFXdW05RUVfR0VsSlVQb1BVSUTSAVRBVV95cUxOeXdxMmU4OTZVbUJPWWVQalVkcGIyaUV5U1JmM3Q1NVZVbGd0bTFTWlY1RjJaYkNMZUEzbUsxVlNPMm9BSjZfZmg0R3VLVF9LUGNoeHM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "학교서 CPR 배운 날… 버스서 쓰러진 승객 살린 고교생",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4SDlYdm1la3lMakRrdWI4VVFYa2JiTTMtZXNzUmVHTmRVV1JZZ0U0UHFQRjYyU1daUERUeml5VjBJSWpEcERyQ05aanJ6bUJwcGNkRDl6dGV5Q3BsMzFqdUJBaVpFWkdncmVoWVFuWVNMZ2U0eUNodE93?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "이투스247학원 ‘2027 윈터스쿨’ 모집 시작",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GUEpwa0N5V3ZZLVJXOUxMb2llb0hua0ZULTZpOFBCMVMybnRDYTlRVjA3WDVsR1RmR0dHR3JfeHQ4MjBPbkd5OGMxWUw1Z1F4RnFWY25n?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "초등학생 시기 교육은 ‘인생의 예방접종’",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qbmc2YzM5WlU3b1M2LTV1WVAzSFY0OVNqZEk4YW5YZnZKYnFmeWlRakJaQXZNQ29ucXRfTGNzNFczOU1xT2U5RFp3eDRFUDRjVW9yV0dnaWN0TnNEcU40Z25QVkpqNHl4aVFkNENld1BWZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "야구방망이 폭행 영상 공개된 아산 고교 학폭, 피해학생 측 \"처분 가볍다\" 행정심판 청구",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XQUxZbHlhXzlpeHRqTGhtbXRWdmdQSHdWbm95TDhTWE5SSk5KS1lZSGkxM1RhWmljcXpnYW9oU3M3bm1oRGlKVEdJckxZRFdqZWo3V1pneTJuUTBzUzVqaXg4YU02akZHeG84N2dR0gFzQVVfeXFMTmxxMmJZTzJuT0V0a1htWWZ5eV8wSHpsUzRzUHJBVEhGQ2VNWTZNMGpibXFiV2c2UHRza0JudWFwaHVkXzRtMmlBTFdfTU14N0pyTVZtM2xweW5vMkR2MHYyRE81LVlhbnVaNzF6SmxCZWp1UQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -120,6 +156,21 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "의정부교육지원청, AI 기반 미래교육과 경기교육 대전환, 학교 현장에서 크게 제대로! - 메트로타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lUFExXzNleXBudGlTZkhEUXp0NElFcEp1T3MwS0NlaWtIdElUTWVrTVJtLS05UmJLSTR4NXVtUGlyem0zZUJYcHEza1ZVMUs5am54NHMxQkE?oc=5",
+     "date": "2026-10-01",
+     "press": "메트로타임즈",
+     "related": [
+      "시사일보"
+     ]
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -141,15 +192,6 @@
      "related": [
       "아시아뉴스통신",
       "일간투데이"
-     ]
-    },
-    {
-     "title": "의정부교육지원청, AI 기반 미래교육과 경기교육 대전환, 학교 현장에서 크게 제대로! - 메트로타임즈",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lUFExXzNleXBudGlTZkhEUXp0NElFcEp1T3MwS0NlaWtIdElUTWVrTVJtLS05UmJLSTR4NXVtUGlyem0zZUJYcHEza1ZVMUs5am54NHMxQkE?oc=5",
-     "date": "2026-10-01",
-     "press": "메트로타임즈",
-     "related": [
-      "시사일보"
      ]
     },
     {

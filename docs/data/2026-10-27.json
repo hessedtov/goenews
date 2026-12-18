@@ -7,10 +7,40 @@
    "note": null,
    "items": [
     {
-     "press": "경향신문(서울)",
-     "title": "“누가 봐도 보수 꼴통이죠”···70대 원로목사의 뼈 있는 쓴소리",
-     "url": "https://www.khan.co.kr/article/202610270600031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "press": "동아일보(서울)",
+     "title": "수시 학생부 전형 경쟁률 하락… “내년 대입 개편 영향”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVUpjd09DY1owcUtZaGpkXzhJVC1pbWJfaHNwRm1LR0Nuc2dCcnZQcWM3NV9DelJ6STVXeF9BbWFXVndTQjd1SUljb2xyakhxYzVzZHp4bnlXQzJCdFAwVnJxanpYTHZfVlF4QjlxOG5aU3daYlHSAWZBVV95cUxPS2dRWmo0akd5Q2gxUVRMZFVCd1ZhQ1dJQk4xUkM3STBUaGx2Wk1jNGU4T1VITkRLZk8zTHNmMWt2T2h5ejAxa1FvdXZsWnBBZk85RUxOUUhnN2FIYzVNOTRPN2JmZ3c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "중학생 우울감, 3년째 입시부담 고등학생보다 높아",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82dXlkZUM0SXFtblplM3lMX0RBaTlDWHRqWDRpYktUWEdUdXJuOTFVTUp2X0Z2ZWE1Yl9kNm9KVG9lb1BuZEJMSWF2VE9meV9OZWRLQnl4Y0jSAVRBVV95cUxNWUtPOHlGdGtRZUVFMDV4Zy1SME5BSnZIdHU2MGVEWElCZFlEWWx2a1p4eTBEempTYkhlNUpGcFdycHNvVEN3M01vUkM3dmRqTTlkMFM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[단독] ‘역사 왜곡 논란’ 유튜버, 경기교육청 돈으로 안민석 교육감과 中·러 답사",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObVJsM3gtNHpFajctUEpLcld0NnBJcnFmUmJ1ZWh0Y1ljRTBSLS1vWG9yVFlXX1hFTEpVQnhZVEttRllqbFNuYWNjb2xhSk5MQ0xsQmJ2RXltSlN5dEhQMkpCbktzZzVhQmd0SnhJMWZXaERib2QzNGVTV1ppX2ExQ1FmS1RLcG8?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "佛, 한 달 넘은 학생 시위에 교육 개혁 승부수…교사 늘리고 대입 플랫폼 손봐",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KS3ZQNkVDd2EyX3RqSXZLQWJIdVZrNE40NEQ5OG9IcU5uWDl2eHZpRFNoN3JjaWk0N0ptTXJnRUFtVnlVUHdjWGxtcF9uX2FvVHBMSmlB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "고려사이버대 교수학습혁신센터, ‘온라인 수업을 ALIVE하게 만드는 5가지 방법’ 교수법 워크숍 개최",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NVVNM25zMFZ5Y3ZwMzJjQTM0dGpWcXdDNXYyNk1uaFZ1cHdESkVJM1Boc3FSYVZRMmxUajRnUVdlaTBaYmtxSC03YlBmblBPT3pIZWNkYU13c0F2Q1dpeFhPM3RpVFk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "경북교육청, 2028 대입 개편 대비 '학부모 진학 아카데미' 개최",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rRFB3V0pfUjVXb2tPS3YyTWtkcGVkeUtiWmI3aW0zMnNZbl9LM1ZjOHZBYVJIN0RHWWc2VENTMUpBdC1LbDMxUzA5Tkx5ckxVRlF1UTFLSHg5cHVESE5xcUozTWhqZkxpT2oyMVpn0gFzQVVfeXFMUE9ad3NEMkE0Rm05bVMtRVZNbDVpMmFMQzI2STF5RHo0RVk5QlBtU1JHNnFzWnhtZmxqYTMyTWdVUGxCTl9aNFFDYkFUeWp0enJ2YWJNZ1NLeWtTeERrbm9ndHlPblVaSHBtaVdQdHl6dmIyTQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -112,6 +142,26 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "한·중 고교생, 경기도서 교육·문화 교류로 우정 다진다…AI부터 직업교육까지 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSjlRTEZlemQ1dUlncl9Rdmt0NjNaUFFFMFN3OGU1VHM3X1VCSW8zN2VzdlNTd3EyMXpXWTRtNjVjUk1Ob0tnaW42WkEydWkwSXljYldsaG5lZHg3dHYteUFn?oc=5",
+     "date": "2026-10-26",
+     "press": "경기신문",
+     "related": []
+    },
+    {
+     "title": "싱가포르 과학교사 22명 방한 연수…경기과학고 'AI 수업' 참관 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LbjIyZnp2bEtZT1gyNDFIcGhFWmFTV01EWnJiOTAzd2F6UkVsYkZhNXJjTGVFdjBMNFZ5QURRT2hkUVdLN0NDRmgxdnJ2dDZWT3A0Yl9SN2RicFJPQk80SNIBYEFVX3lxTE9LbjIyZnp2bEtZT1gyNDFIcGhFWmFTV01EWnJiOTAzd2F6UkVsYkZhNXJjTGVFdjBMNFZ5QURRT2hkUVdLN0NDRmgxdnJ2dDZWT3A0Yl9SN2RicFJPQk80SA?oc=5",
+     "date": "2026-10-26",
+     "press": "연합뉴스",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -178,13 +228,6 @@
      "related": []
     },
     {
-     "title": "한·중 고교생, 경기도서 교육·문화 교류로 우정 다진다…AI부터 직업교육까지 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfSjlRTEZlemQ1dUlncl9Rdmt0NjNaUFFFMFN3OGU1VHM3X1VCSW8zN2VzdlNTd3EyMXpXWTRtNjVjUk1Ob0tnaW42WkEydWkwSXljYldsaG5lZHg3dHYteUFn?oc=5",
-     "date": "2026-10-26",
-     "press": "경기신문",
-     "related": []
-    },
-    {
      "title": "경기 역사교사들 \"역사교육 정쟁화 말아야\"…수업 자율성 보장 촉구 - 경기신문",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KZk12SzI0alNmZ1RENm8xelRlZVFJdW0wMEY0cy1hZy1KY2tCUHFVRW5oZzBWSUhCZlpTZ2VzR1VEMGFKWGpGU00yaXlXMkE5Tl9DZ0pVLWRjYmpnZk1rYkxn?oc=5",
      "date": "2026-10-26",
@@ -224,13 +267,6 @@
      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9tT1N0dW5jY09SRkRNUE9wNEdvTFEyUjdkRHd4b1kxbFU1Ykxuc2YybllRdHB4ejVQZHpJdHBTRQ?oc=5",
      "date": "2026-10-26",
      "press": "사회적경제뉴스",
-     "related": []
-    },
-    {
-     "title": "싱가포르 과학교사 22명 방한 연수…경기과학고 'AI 수업' 참관 - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LbjIyZnp2bEtZT1gyNDFIcGhFWmFTV01EWnJiOTAzd2F6UkVsYkZhNXJjTGVFdjBMNFZ5QURRT2hkUVdLN0NDRmgxdnJ2dDZWT3A0Yl9SN2RicFJPQk80SNIBYEFVX3lxTE9LbjIyZnp2bEtZT1gyNDFIcGhFWmFTV01EWnJiOTAzd2F6UkVsYkZhNXJjTGVFdjBMNFZ5QURRT2hkUVdLN0NDRmgxdnJ2dDZWT3A0Yl9SN2RicFJPQk80SA?oc=5",
-     "date": "2026-10-26",
-     "press": "연합뉴스",
      "related": []
     }
    ]

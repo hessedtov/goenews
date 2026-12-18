@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[올앳부동산]30년 넘은 ‘90년대생’ 아파트…허물까, 고쳐 쓸까?",
-     "url": "https://www.khan.co.kr/article/202610190600011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "미 초등학교서 총기 난사 사건으로 어린이 3명, 교사 1명 사망···총격범은 16세 청소년",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xd01kV2pGRnlzRGZYMXVlb2NOOFM2dXFydTdVaElkbVFzdEhLb1hRazlMUi1BRlpISm40aTQ2ZThvM252ZzNOWVJuSUlMMjJmYk1rZzJ5ZE1OQQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "‘학교서 히잡 금지’?⋯인구 97% 무슬림 국가, 반발 시위까지",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEVVlfaW93N09ScHZOMHRlTjJYRGNKbkh2aXlpUEMzd21aVlVsZGJDakppX1c0ZndlQ2dHbkxyV0NjNU90NXc3QWNxblRxWmpoZU5vT1R5ZFY?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "빛나는 성장의 그늘, 빚내서 버티는 청년들",
-     "url": "https://www.donga.com/news/Society/article/all/20261019/134863578/2",
-     "approx": true
+     "title": "美 오리건 초교 총격범은 16세 전 학생…교사·학부모 나서 제압 사살",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LdVVxZkFGNzl1QkdETEtNQ0oycHhYREFQUEdaRGFMQWVjT1Vxa25kOERJeC1lLUpndUVLd1VHeDdvWDZkWmswMlkzTzZ4WVh6Z21HVUwtQXJYMHlVejFIMmpLUTU1eUJuZTAyZG1pbUlBaUnSAWZBVV95cUxQb0F2djFQVV9lLUFVVzlPaTNnSFhpNlhKb0JSdlByNU5DUGJ0NXIxRzZ3NkZxY0s0V2JBanZJV2VuS3R5MWQ1ZlJWMGF3NktZcVRSb29vNDBZUzNhN2txY1dFOGs5Z2c?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "말로는 ‘국가 영웅’… 처우는 지자체 몫",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261019001005",
-     "approx": true
+     "title": "‘부천 화재’ 순직 소방관…초등학교 입학 앞둔 딸 두고 떠났다",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11cEZEU1lqaS1ySTRzcFg3OVl1R2dNNEE1S2xXXzg1YlJPWk5vSHBYYWlRVHlDajFVemxJS3RZb1hFY3dibUFrMG9LSmpOelF0VTl0dXNLOG1oMDRuYl9iMHJmbG43ZlNRdEFrSA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "짓밟히는 교권에 움츠러든 교사…‘아동복지법 개정’으로 교단 정상화될까 [지금 교실은]",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxeHloNHF0aFRHWlpVcVRLVjVMc09ScXdoNHdPR2FySm1TNXRUWjJXUzRQN2NHOW1remZmRUEwa21aMksyMS1FMTJHWEs0M1hlRE9hMU9HTHnSAVRBVV95cUxNRnVDUUgweERDaWY5N3FTYUxYVlhiU19Bb3lhek5LNG1NeHR2SWppSTRtOGFoZjRwLTdhdWRRNzY3ZEo0TkJWRTQ1X1plb3BJZU00ZUk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "미인가 국제학교들 \"대안교육기관 받아달라\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNzFNNE5GbHRkclhCZ2pCWmlsRDMtZS1QWFJ6dHhvdEx5SDBaRGNwaEpTYkFKamRZRkRmcUFaT0NUeXc2RDI3aDBJelZyNlhsaGppbUlmWWY3Y3ViWGdTTHhqQllubG5CRHJjcVpldkpxWURLeW94RmRKMGhVd1JLeW11VjJ4STg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "美 초등학교 총격범은 16세 졸업생…교사·학부모가 막았다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dkR6LU9MYUNWVjdYd2F1YVRKM3FpNGYwWThqTnpFTTBFSHF2QVFjVmxUdXBTYVFodG90TXhkMVgxSFlqRG1YR3podmtkbnBlV05pQXNR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘참교육’도 ‘갑작스러운 화해’도 없다…교사가 펼쳐낸 교실의 ‘민낯’ [.txt]",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fZlJScUh5SkllbE40VzJtQjc4a1QxbFJja3NFekRmTjRYVUU2Z3lhMHJuSXBMNmVPTm9QOEFmX2s2Q2t3Z1lfUXJaOVhXLU9zUy1xeVU4bWFNTVZ3QVJPOE9IVQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "美 오리건주 초등학교서 총격, 4명 사망... 범인은 16세 남성",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBacEFNYmN1eEVpSlRiOG13VDBKeF9ISUJuaThpZG43LU9Xd1JDUEpleDdtMS1jdGFEMHJhU01McFR1MHpkQmhtNWtidWN5ZnNwMkd5aEp3OUJNOEhoY3JsYWE1WjVvdG9YeGpOQm1R0gFzQVVfeXFMT2tMWEFyY0JPRHIwcTh6NkNLVEdWU1dxWGpaX0dpYWVad1FsbTE5a01XMm9peHRWNEN0Zl9vbl9VUEZXNjdHX2Z2dmE1YUV1WkZCbWdlZEwyWmZyTno3aUtvU1RzdExibklrWGNTTmtYSHM2NA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -107,6 +143,26 @@
      "related": [
       "전국매일신문"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "안산교육지원청, 특수학교(급) 교사 에듀테크 직무연수 운영 - 시사통신",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkbGtqdksydVR6YzFHNmx6d0Q0UU5oOWlUMkt4TTVvTkFxVTdYbml4T01CRnlLVDQ3cU0tMGcyVzNKWGdONXY3bGdSRUF1UjU1MEtSVG05bUJKWXdPNjVVMXlFYzhnT1nSAWtBVV95cUxNWjBPd3BMa1l4Z1NFOW9jQmFBWk02RTJWc1pqdFQ4OTVlZ2oxX21uYzdfaHZTWDl3VGNrekNTSnBYcWVMZXh3Um05RXNXNjdMNnBYXzM5bmpndERwanp5aGJQcUVHS1VtX0JsOA?oc=5",
+     "date": "2026-10-18",
+     "press": "시사통신",
+     "related": []
+    },
+    {
+     "title": "AI 안경 부정 잇따라 적발…수능 한 달 앞두고 '비상' - 광주타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ud3p6MEh6TWdyandaN2dqaEtRYjVGVnFCSXRPUFlaQjBkcnJYa0NsQ2U0ZTlicGJNWUhtN3VGTE5nZS1FOVdRbTllU2N1Qm1YcWRaei1KSV9uOUlrQzFQLWFSTGxNUFpKNmc?oc=5",
+     "date": "2026-10-18",
+     "press": "광주타임즈",
+     "related": []
     }
    ]
   },
@@ -210,13 +266,6 @@
      "related": []
     },
     {
-     "title": "안산교육지원청, 특수학교(급) 교사 에듀테크 직무연수 운영 - 시사통신",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkbGtqdksydVR6YzFHNmx6d0Q0UU5oOWlUMkt4TTVvTkFxVTdYbml4T01CRnlLVDQ3cU0tMGcyVzNKWGdONXY3bGdSRUF1UjU1MEtSVG05bUJKWXdPNjVVMXlFYzhnT1nSAWtBVV95cUxNWjBPd3BMa1l4Z1NFOW9jQmFBWk02RTJWc1pqdFQ4OTVlZ2oxX21uYzdfaHZTWDl3VGNrekNTSnBYcWVMZXh3Um05RXNXNjdMNnBYXzM5bmpndERwanp5aGJQcUVHS1VtX0JsOA?oc=5",
-     "date": "2026-10-18",
-     "press": "시사통신",
-     "related": []
-    },
-    {
      "title": "오산시, 운암중 체육관 증축 사업에 교육부 특별교부금 35억 8천만 원 확보 - 동방일보",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rU2taTHlzTlkxVWlSNDVuQ1NlelN4bXVMbGgxMmM4blJiY1g5Q2haNGpPcmdjTnM1cGpFbjJ1aWRnc0pLaTV0cnh6bS1uN3R3TGdZbUxES2p3TmNpS0x2LXlfa25UVm1oRlo5MVdnaE81azA?oc=5",
      "date": "2026-10-18",
@@ -248,13 +297,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Zbk1HWE96d1ZIQlF6blI1SUU1aDZyRWc4cmlwU0tWY25ZcmNiZUNTekpBVGxvMjFPVEtESjg4M1BuQVhOOXJzNFlkM2hsejRiWER6bTYtdTNrV3o3akphS0s5SUM?oc=5",
      "date": "2026-10-18",
      "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "AI 안경 부정 잇따라 적발…수능 한 달 앞두고 '비상' - 광주타임즈",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ud3p6MEh6TWdyandaN2dqaEtRYjVGVnFCSXRPUFlaQjBkcnJYa0NsQ2U0ZTlicGJNWUhtN3VGTE5nZS1FOVdRbTllU2N1Qm1YcWRaei1KSV9uOUlrQzFQLWFSTGxNUFpKNmc?oc=5",
-     "date": "2026-10-18",
-     "press": "광주타임즈",
      "related": []
     }
    ]

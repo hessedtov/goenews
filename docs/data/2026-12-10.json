@@ -3,6 +3,54 @@
  "built_at": "2026-12-10T19:19:33+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "인천하늘고 시험 중 스마트기기 부정행위 정황 적발…교육청 조사 착수",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WZGNyOUFZdUV6b2JFQXlUZDVfbTVIVHhfSDhjNkxmbGNvc1JEcmpaSmRKeDZEbFpBMUppX3o0TUdPNm9QbmdHWHVjVzdUVzVQd25nZ1NIWFQ5UdIBX0FVX3lxTE5zVGstbEh2bWY4WDRUWG01eTM0bHhZb19iMDYtUndfYVkyNjFaREF3RkxISFRJd0JERlU5WjdvbXF1bWl3dzZQRXR1X0xtSk5RcWcyWWdKS21UbWRrVGdR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "49명 잡은 사상 첫 ‘수능 위급재난문자’…내년엔 안 쓴다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTblRibU01bDAyVXAyMzlueGNZRWFlNV8wUEp1cUJLTkwwejNIVEx4dGlfNjlaanJkZlBrZWtfSklZT3d0RWIxX21DeTd1enFFT0w2MkhiZGJnX2RRUjc2NFMxc3FFUjZrYlRN0gFmQVVfeXFMTXZzbGwyUkQ3OXVOSUk2YUhEVGZ6V0YtMWZLekNyMlQ3aGZqZWl6ZnlBeWhwdW13aUU2NmxteDQwQXNvWDNKcGpLREpoNkFCcWs5UlFOVGxkek5PSmZFWUtxQ29KZ1BR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "교권침해에 교사 홀로 싸우지 않도록… 교사 대신 고발인 된 이병도 충남교육감",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zM0ZnR19DOFp3TTQ2Z25oUXItemxVbzdFMlJ5bTFiQXVhaDVKbWdIUm5jR1dqT2haMXRVd2k2VVYtSGJVbVhyWmVCQk1NLThGTTNSZ25hMnU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "혼란의 기말고사… 영재고 학생이 학교 서버까지 해킹했다",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaXRONnFvUGNaSlFwUFJ0NUFFWldkcU5vcjBRZnU2V2ZoUjZfTkdPcHYxQkFoTWxGa2FvVHlMOHVrU3liUzlFTmh1R3MyaDJUclJSM0pTWlZ2M1JmWEJyT1BPc3paOWNiOWlIMXBVNng4T2F3TzNhSkdaZ1ZXc284UEpGTE5DdDg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "교육청 ‘학폭 아님’ 사건 법원선 비행 인정… “변한 게 없다” 속타는 부모[사건추적]",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hNnM4dENxOG0yUGJCekQ4YW9HSWh4MDZZdU9KNDF4MkxWd2hDdXZwczZGTVNESXRCY0dJMzNQalNZLXZoN2hWWDlwY0d2REJNNDlQVHln?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "85살 할머니의 연극 첫 주연…“학교 근처도 못 갔지만…재밌어”",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FR1h0cVE4djF5V19PU3VNUU5RODRkb2JHN1VseVBtOHZWTGpISm9FTXhhWGw2ZEZ0RXlYbFlXNHZ5UXJlNzI1TGdGOFVYUnpYVjlsRkRfNEM5MUxwMHI1SF9ZTTd4YmRZ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "[클릭! 자치뉴스] 강남구, '예비 중학생 학부모 대면 특강' 개최",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aN1lOeVZyS3FZMjZKb25PNWIwd2h3M0JMT05tTDdHQlYwLUh1aXdkb0tXUGJxaFVPY25TaWRfRXpmVmlmbnlxRjZFRHJ3WkNoVm40SVZrMXhLYWpRdWF1MDFsa0luZEdYSWxpc0NB0gFzQVVfeXFMTm9rV3VWT0dNYy1vemxaSXpreG5GektuSEFXY0JNWHJzQmtxaGpZd3IwNHJaRS1IaDZ2SHdiUlFqdFZpcEl2X0p5VkZWejlfbjNOVVF0UXNhQnRPRFE4ZS1jMzdOXzBaa1M3OXZ5aVFqX2d5cw?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [
@@ -61,16 +109,6 @@
      ]
     },
     {
-     "title": "경기도교육청, 국내외 석학과 AI 시대 사람 중심 교육 방향 모색 - 경기중앙신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtd0kySXVnN2dWcHFXQTl5dU1JRGZoRmpra1p2czlVMHJLZTJGYXVqaEtfd29ueVdVQWZ1VG9pWnA4eEllNzl0OGtyUjhva0dSRFB2ZWVxVU1qYWZlYVRRTnp2bmNPZHo3?oc=5",
-     "date": "2026-12-10",
-     "press": "경기중앙신문",
-     "related": [
-      "인천교육일보",
-      "더코리아"
-     ]
-    },
-    {
      "title": "남양주시·경기도교육청, ‘경기 역사로드’ 협약 체결…정약용유적지 체험교육 활용 - 경기신문",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83V2FqWDNrUFdPTGFBNTRIbmRJa1Jmd1h0VmNnajBxaFU0Q3p0X3BoaWFiMEpVWnExSjZQYnA4UmdnUGhHLXZENS0xbDFEeXN3VnBxS05CY3hXNUsyVUw2Q2RR?oc=5",
      "date": "2026-12-10",
@@ -88,6 +126,22 @@
      "related": [
       "부천포커스",
       "경인종합일보"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 국내외 석학과 AI 시대 사람 중심 교육 방향 모색 - 경기중앙신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtd0kySXVnN2dWcHFXQTl5dU1JRGZoRmpra1p2czlVMHJLZTJGYXVqaEtfd29ueVdVQWZ1VG9pWnA4eEllNzl0OGtyUjhva0dSRFB2ZWVxVU1qYWZlYVRRTnp2bmNPZHo3?oc=5",
+     "date": "2026-12-10",
+     "press": "경기중앙신문",
+     "related": [
+      "인천교육일보",
+      "더코리아"
      ]
     }
    ]

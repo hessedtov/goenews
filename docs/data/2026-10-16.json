@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "여행작가 부부가 권하는 ‘느리게 사는’ 여행…5060의 한달살기",
-     "url": "https://www.khan.co.kr/article/202610160600005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "안민석 경기교육감, 하남교육지원청 신설 약속···내년 9월 개청 예정",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85dnFZN1pfNkpieTd3RFhNVnMzNjBPMzlXc3dBYl9fa2s4Rk1DaVRjOEIwSi1mYUZMOENRdWZvOUd5dXR1ZzhiWnFzSERsaHppNWJjQTdNTnNMQdIBX0FVX3lxTFBjYU4zSXJqX2QzS2RGWUllb19VMG1xNFFtb1ZzamFsRUtCbWNjVzhaenJjZW4xSE5hcDF3elZfMXAwVlZQdzVDVzVmOGVoRDRrNzlNbUpGUHJwUUc2TEVz?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "다리 하나 없는 불안한 의자… DMZ 사이에 둔 분단의 흉터 돌아보다",
-     "url": "https://www.donga.com/news/Culture/article/all/20261016/134851358/2",
-     "approx": true
+     "title": "수능 ‘AI 안경’ 적발 시 내년 응시 제한…소지만 해도 ‘무효’",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fZ2JiOTc3N2QxUXpRVE9OdUdNVWl4dWE5XzJCMUhNV1dkRi04UnFXcVJLMmFTOTZwN0trWERMdWN0OFNEbFM1cTZrYzVvQXFIczQ2Z0I3LW1KOWlieHJRMEU0TUtOQ2VUU001ZDBsZE5rcHUyS2fSAWZBVV95cUxNbUFxSC1lMWh2a3gzSTVpNkJuVVVmYUdhRHBVTjg1RkplYzVuRzJPbHFTNkRrM0VHSFA5TG83QUZWaEFhajBBdmJudGQ2a01BMGlhNk0zdm9KMEZNOWpQYUIzNmhZb1E?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "미성년 납치·유인 사건 28%… ‘양육권 다툼’ 친족 범죄였다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261016008006",
-     "approx": true
+     "title": "서울교육청 “여명학교 건립 방향 유지…2029년 3월 이전 목표”",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObWd3WmhUQ0daak9JcW1TNDZXQk5LaTByX0ROem9yS1plb0V6aEdrYTN6UVI2RmFoUU5ld3hlcG1WQUNwejltc2ExMjYyeERSUXpXTThGVmxZS05iRUpOOG1icEFrRllULUFGVC1hOFJ3V3pzbmdqa3hOQmFUSl9heUI2UQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "전남자치경찰위, 목포공고서 ‘학교폭력 예방’ 캠페인",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OUWhMU2p6NllENGxBalpRZk1vdVpkdnNUbkJKNjFhdHJQN2llZE5mVVNTcS1odjV0QlB5Yzg1WWsxREMyT3pRNGwwY0VLTEtvMVhuRXdJZHjSAVRBVV95cUxQZ1hHUU9nOVJlUDBEWEZnRVlQRTN0SXlGWXRwMVJVLThrU2ZtazNHSzhWU25ucFoydFRaSzF2R3lvWWx1SUkzVHdfUmhlVmtKMlBmTXM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "서울교육청, 여명학교 신축 계획대로… 2029년 3월 이전",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2Vjd2ZOZ2V6OVJJMUtDOHdPdDdwejJfVXlhanR2Y1JmNC00ZVcxQTJrX2RBRDQtMDI2cHVGdDRBMWh6aG9fUHotaUtOYnM4NDVNNUtUMGFzRlN3VzgyOHc3QmEwd09PQjR6UFFsVGw2ekVKZU14U0dndkFoUXpjYUtWdVNvUGM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "아이비김영, 미용대학 입시전략 설명회 개최",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByd2liSlhYMWZ1UFVLUHVTcnl1dXAtLXpWWWlkcUYyZTJRLW1EVzlWZ3cwVV95cDFOaXI2b1Z5QkI0TVk5dGoyam9ZQTFWeHFBeTBEVWJR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "“초등학교 6년간 단 2번 검진…아이들 눈 건강 지킬 골든타임 놓쳐” [건강한겨레]",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiWjdUSTJIVFQzSk10Z3hjOUtOejBJZUJ6Mzl3NE4wTmYwUklrMldjZEVPcmZRMWk0SmxtX1VkWkJnQjBodS1tbDdLcFJ4eXdLNTlqVGpCdmhIaXFFVDV4MVk5eVlXSE9yekcw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "교장 무릎 꿇고 호소했던 여명학교 예정대로 짓는다… 서울교육청 \"2028년 착공\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNc2xKekN4QVRVSFlwU0g1MmRQb0VVQk41OE9BakxpOXliRGNJcnVyR2IzQlhMVV91N0J6WGhiRGo5MFI1QnNBdmJxeHpzbkhrODJ1bC1VeDNWY2hEeDhjVU1iNS0zczJWWmx6Ry1n0gFzQVVfeXFMTUlQMXJVSEFtdkx4cVpScDdBSXgxYTJzVTBITjZvTFdCVjBBWEIwWXo2czY4b1JRbk1fTTZsUWhzMnVjMkhiT0pFUnR0UE94XzYxU1NyWUY2NnlZdnRRMHZpM1BPQWRDWVRoR0JRbWFWZERFWQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -30,24 +60,6 @@
    "name": "경기도교육청",
    "note": null,
    "items": [
-    {
-     "title": "경기도교육청평생학습관, 12월까지 특수교육대상 학생 AI 로봇 체험교실 운영 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LRjA5d0huVmVFVFA3ZWRVZ1MwenBrcVdVUU95dkpuTmI1OHRfWHhLZXNvVnRJV0tnSndfZURaNVNSLWxCWENzeW9QYmhiV2trTnZqZi15VW9RMjFXZ3d3LXVB?oc=5",
-     "date": "2026-10-15",
-     "press": "경기신문",
-     "related": [
-      "오늘뉴스",
-      "경기탑뉴스",
-      "경기평화신문",
-      "광교신문",
-      "뉴스 따옴",
-      "성남포커스",
-      "웹이코노미",
-      "더코리아",
-      "월드장애인사랑뉴스",
-      "메트로신문"
-     ]
-    },
     {
      "title": "경기도의회 김성수 교육행정위원장, 경기도교육청 중증장애인생산품 구매 박람회 참석 - 경인종합일보",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Wk1YUlhtUUQyVnNzWGpOQmtocDEzY01peUJSY1NSVHUxUEhlOGJra01RRXF2VDdsa3J6U1JiSVZXV0JyY0F0bzJONWRub0VMQVdjbnAxRy00RHQ0X2VsckpEQXg5bkRIanVXR1Q4aEJLUdIBckFVX3lxTE81Wk1YUlhtUUQyVnNzWGpOQmtocDEzY01peUJSY1NSVHUxUEhlOGJra01RRXF2VDdsa3J6U1JiSVZXV0JyY0F0bzJONWRub0VMQVdjbnAxRy00RHQ0X2VsckpEQXg5bkRIanVXR1Q4aEJLUQ?oc=5",
@@ -60,18 +72,6 @@
       "일간투데이",
       "서울신문",
       "서프라이즈뉴스"
-     ]
-    },
-    {
-     "title": "경기도교육청, 특수교육 학생 위한 AI 로봇 체험교실 운영 - 기호일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVU1JqMHFzaDBDbnBCTzE4RkcweXEtSldzUGJfZWFiSGYzOHJpclowNUliTmhiRElpbUFreHhta3JUUEJ2d1dQR18tcFZ1QTZJeVM1ZDYtRDczT1VZaTNzSVJXc3FuNkM1Y2J4NlNsWQ?oc=5",
-     "date": "2026-10-16",
-     "press": "기호일보",
-     "related": [
-      "말길",
-      "뉴스경기",
-      "뉴스신",
-      "뉴스잡"
      ]
     },
     {
@@ -96,15 +96,6 @@
      ]
     },
     {
-     "title": "경기도교육청평생학습관, '2026 찾아가는 특수학급 AI 로봇 체험교실' 운영 - 데일리안",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcXZ5ZmNESXVvUURubVJ2QmpsenM4RFdZN3hEUGoxRzJGNVd5WjlZcTFXSHJ5QWlMQ093ZHhSSWlVQ1Fwb3VyUzhicE5QWjBtOFRENHZvLTlLYnRiMm9LYzExUEhPMzVKUzhGOGRneTZKeERZUkR4UGR3WnpfTW1lb2JGM3JWMi1PeFNLWTZvaDhTU3dtV0E5NkhraC1wN3lZcEFKakFzazlvYkozY19MZldPcUJfMkJDdzZKS0tSTmw2N3FkZUJ6QkhNaGlINXZLZi14dkFaeENyMm1BdXNJZld3ajVkVE5MZUtKOVBpMXdydXR4dlE4UzJlU2kxSnZ2aF82RGFqc1J6NjJGS0E?oc=5",
-     "date": "2026-10-15",
-     "press": "데일리안",
-     "related": [
-      "모닝투데이"
-     ]
-    },
-    {
      "title": "경기도의회 조병진 의원, 북부유아체험교육원 찾아 유아 체험교육 현장 점검 - 경인종합일보",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KbXVrTWQ0dndzQ1MyNzI1S0ZMVDdzemlCd1JMVndBT0dRSXpMSTZKb2FkYWlyTGFaSHFValJFUkZvTURDRHFHcHpIcUZHZHdTQThCeWx3aFJwampJaGN2a1NXNDM4bW9JdVVyNUR2YzM3Z9IBckFVX3lxTE5KbXVrTWQ0dndzQ1MyNzI1S0ZMVDdzemlCd1JMVndBT0dRSXpMSTZKb2FkYWlyTGFaSHFValJFUkZvTURDRHFHcHpIcUZHZHdTQThCeWx3aFJwampJaGN2a1NXNDM4bW9JdVVyNUR2YzM3Zw?oc=5",
      "date": "2026-10-15",
@@ -112,15 +103,47 @@
      "related": [
       "뉴스 따옴"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청평생학습관, 12월까지 특수교육대상 학생 AI 로봇 체험교실 운영 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LRjA5d0huVmVFVFA3ZWRVZ1MwenBrcVdVUU95dkpuTmI1OHRfWHhLZXNvVnRJV0tnSndfZURaNVNSLWxCWENzeW9QYmhiV2trTnZqZi15VW9RMjFXZ3d3LXVB?oc=5",
+     "date": "2026-10-15",
+     "press": "경기신문",
+     "related": [
+      "오늘뉴스",
+      "경기탑뉴스",
+      "경기평화신문",
+      "광교신문",
+      "뉴스 따옴",
+      "성남포커스",
+      "웹이코노미",
+      "더코리아",
+      "월드장애인사랑뉴스",
+      "메트로신문",
+      "기호일보",
+      "데일리안",
+      "Queen 이코노미퀸"
+     ]
     },
     {
-     "title": "경기도교육청평생학습관, 특수학급 대상 'AI 로봇 체험교실' 운영 - Queen 이코노미퀸",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XMkU2Tm1wa1dlYmVZV2c2cFBnNThYOGRXamJHblZWSWw2VExmRFFlN2FqZzBXcFJOX2NUbFotRHFpMGlGUEFyVDkyVDhDdmdhbHlRZ0lhUW9ib3gzSGVTT1o1dmpGYWVkcFE?oc=5",
+     "title": "안민석 경기교육감, 하남교육지원청 2027년 9월 신설 추진…학생 AI 사용 제한 정책도 준비 - 월드장애인사랑뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QcVM2aEdXcVktMUQwNWp4WTMzZlNVRVhwYVFiQ2FEa1diOEY1Z1NaaHRTN3ptQ2xOX0I0WWVKWjA0cHRyNXFZMXBySXNobWNZRWczZjhWeVRjZVRsUjUxbDlmOWlGMHN4TnhqLU5QSQ?oc=5",
      "date": "2026-10-15",
-     "press": "Queen 이코노미퀸",
-     "related": [
-      "더팩트"
-     ]
+     "press": "월드장애인사랑뉴스",
+     "related": []
+    },
+    {
+     "title": "경기도교육청 '하이러닝' 385억 논란…KT 특혜 의혹부터 교실 활용도까지 - 시사프리즘",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WMWxKdlpaTGxNeUJORnBWMXdwb3M0SnlrbGxMWXRNdUFNOC02MXl5N3N2cWg5aHZIanBuUjJMZWpjTzVHeVhQZnBVNXpDZ0ttM0NXbW9LTW50N1h0Mll5VUVlYlh6bjR0?oc=5",
+     "date": "2026-10-15",
+     "press": "시사프리즘",
+     "related": []
     }
    ]
   },
@@ -242,13 +265,6 @@
      "related": []
     },
     {
-     "title": "안민석 경기교육감, 하남교육지원청 2027년 9월 신설 추진…학생 AI 사용 제한 정책도 준비 - 월드장애인사랑뉴스",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QcVM2aEdXcVktMUQwNWp4WTMzZlNVRVhwYVFiQ2FEa1diOEY1Z1NaaHRTN3ptQ2xOX0I0WWVKWjA0cHRyNXFZMXBySXNobWNZRWczZjhWeVRjZVRsUjUxbDlmOWlGMHN4TnhqLU5QSQ?oc=5",
-     "date": "2026-10-15",
-     "press": "월드장애인사랑뉴스",
-     "related": []
-    },
-    {
      "title": "[위클리오늘] 안민석 경기도교육감, 하남교육지원청 신설 약속…개청 시기 6개월 앞당긴다 - 위클리오늘",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MLUFyS0gtclRobThXQmhpTGFDUWllNm5jOFBpMnd5bHFNd0J0NnZ2MnpqbENuZVNYc0RXN0pPc25FQ0xXdTBwdjRyRllSalhyTzNibmVHaURqTUM5cDBxR2lNOHlNUWJLUkt4RXNydw?oc=5",
      "date": "2026-10-15",
@@ -274,13 +290,6 @@
       "더글로벌타임즈",
       "정도일보"
      ]
-    },
-    {
-     "title": "경기도교육청 '하이러닝' 385억 논란…KT 특혜 의혹부터 교실 활용도까지 - 시사프리즘",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WMWxKdlpaTGxNeUJORnBWMXdwb3M0SnlrbGxMWXRNdUFNOC02MXl5N3N2cWg5aHZIanBuUjJMZWpjTzVHeVhQZnBVNXpDZ0ttM0NXbW9LTW50N1h0Mll5VUVlYlh6bjR0?oc=5",
-     "date": "2026-10-15",
-     "press": "시사프리즘",
-     "related": []
     },
     {
      "title": "안민석 \"교육교부금 개편 시 경기도 7.4조 감축… 사전 공론화 미흡“ - 뉴스체인지",

@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[2026 세제개편안]회사 발령, 아이 학교 때문에 실거주 못하면 세금 더 내나요?",
-     "url": "https://www.khan.co.kr/article/202608040600041/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "수능 전 과목 절대평가와 서·논술형 도입 검토···교육계 “대학별 전형 경쟁, 사교육 확대 우려”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RVUZuNU1mUzQ2dkszdFcxN3otYWFCeGlDenZBQnRSb3FwWDJfQ1VERUpldlF6M2FLRm00clBDdzFTdVNNTnp2MWI4RXpCelBrQmlGOHhabnpvZ9IBX0FVX3lxTE1MY05VMWpFcTlUeVdsdlJIUTM4ak1UX0lxYjdGYkdqaUxGdm1qNkxfbjVJWEVXNHB2WDQxT3k0dzdhOEhkdjV4MVgwVldVVDFveDB5b1JzTWV0TVc0Undz?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "[국민논단] ‘정부책임형’ 유보통합의 과제",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiTWJITGpneHZ4VWtNZWZ5MzNZMzN0TjhFcGZZWlJ4TFRMMkdnVEpVMGl6SEhHSFdSOWRaclJSRGx6TkdHUVpBaXloeEFKWno5bXZTRXZwQjY?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "데이먼 “한번에 영화 7편 찍은 느낌… 커리어 최고의 경험”",
-     "url": "https://www.donga.com/news/Culture/article/all/20260804/134415049/2",
-     "approx": true
+     "title": "초-중 교사 66% “학생들 어휘력 부족, 수업에 미치는 영향 커”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFVjdBZW1CYzJwaEg0N25pR2owSUQtMGJNMVU4MzdLU1F0bnNLbXpMeHQ1YlhsajdCSkoxQ3ItY21XVXVra2xVd0lyd01wRnZxNS1LZXZPZ2ZJS1V5OHRQcjRHSEJIeTU3U3dOajk1UXFCUTc1dFHSAWZBVV95cUxPMUt1NXlzZGhSakpkbjVQa2QxNVFxTW92aGRTTVR1VGl2d1NnMS1GUDNwMS1xTDAwRHYwREc2cjA1bncxaXg3UzVFSVcxQXdZby1mTFNGMk9NNDdwWUxEeXN3MG5WVUE?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "“국평 최소 20억”… 단톡방서 담합 주도 주민 檢 송치",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260804012006",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "세종대, 교육부 G-LAMP 사업 예비 선정… 양자·AI 융합 연구거점 구축",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zTGJaWGdyZFE1Z3l0R2ZCeUYzTHdpOG9WVktoU1BqdEJBU3FGSnhydjVIQm42b2RiREM2NWxKSnBuUE9DMDNfeXFHYmZuVGYtQWJ3UjVOMnfSAVRBVV95cUxPdnZ1Q1NFR3JlVG5zY0I5cVpGX3I0aGROTmx0WW9SRDZUbkhIamxoVlNWb21ZaHZBV1lqRTBfZ0VVWTRnZDR2Y1pqSkE2YVRXN25rV0E?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "[단독] 수능 전 과목 절대평가… 서술·논술형 문제 도입",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM09EeGhMa2RSc1U1TlJreW1NanVNaHFkY1RJMU9QN0pzcTIzc2RUSXpfbHpEVjhINElQYjZocVdqamlfNnl5SWstWGJwdXRRRDBOZEVNRWc0S1hDYkd2SFlhMHNUdUxxTEplU2JwQzhiVHZzWUxERWxvRnVTUW5jMXlBR1NuVkU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“의욕 앞섰다” 중학교 검도부 코치가 죽도로 학생 폭행해 입건",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rTG1QYW1VNldGUTVOajIwMmx0SVBxUnoyOGFaV2ItR1llOGUxakpIVS1VUi1vNzRBcTB3d3pZMXROWE5XOGp0bnBySmc1N1llc0VvT3RR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "전남광주교육청-전남대, 미래 지역 인재 양성 '맞손'",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdTZXMkpQYTc0MmRsczdIeERMd1FfN2wtbzl6UkhNZUU1b1BlZ2ZYNW1nNnE1WXhYM1NpUEZOUjdpN3h1c05DVWRjZGpTelU2WEM0TVdQRDBoanIzcVNRT2lxLWR3OVg1WTNlLTVR0gFzQVVfeXFMT1VFNERoLXJLSGRIMnk1bWtES1duY2JtYlpQSExkVXVIc3RYZXpTR3VNMUxjb3Z5enhaVFh1ZkQ5R0FNU015alJhdFl2TWFzQmVhQXJ2b21idGRVUlRCRFRkTkdObUhnTW16OGpKdHNrRXFEbw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -30,26 +54,6 @@
    "name": "경기도교육청",
    "note": null,
    "items": [
-    {
-     "title": "경기도교육청, ‘2026 인공지능(AI)·미디어교육 포럼’ 개최 - 메이킹뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wU2pKempvTUxIVlFMQjJWX3R3WDdwY2NsMFlzR2pOQmUxTk5STXdNTzNuZ0diSFJuS0xmQjFWSzU5Ry1UeFFhUDNHallpblY3MzVfVWZRLVh0MjA2dDlZWQ?oc=5",
-     "date": "2026-08-03",
-     "press": "메이킹뉴스",
-     "related": [
-      "메트로신문",
-      "anewsa.com",
-      "뉴스인오늘",
-      "뉴스팍",
-      "새한일보",
-      "성남포커스",
-      "모닝투데이",
-      "웹이코노미",
-      "파주에서신문",
-      "신문고뉴스",
-      "뉴스잡",
-      "팝콘뉴스"
-     ]
-    },
     {
      "title": "안민석 경기도교육감, 경기도의회 교섭단체 대표단과 정책간담회 개최 - CNB뉴스",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQXVaMFFUdVJvSEgtc0FhSDhROC05THVhb3dSU2JfeEhEcUxUcWQ5QWptdFZya0RiWXZUMURwQzhYM0VocmY3M1Y0d1FYUDRLYnBBSE5lWXUwVjdwS3N2XzJvYXhQVHlWemNF?oc=5",
@@ -104,22 +108,29 @@
      ]
     },
     {
-     "title": "경기도교육청미디어교육센터, 24일 'AI·미디어교육 포럼' 개최 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04Y2Q1am55M1RnbW15d1d2WC1fTHBNSlRTTWp1ajVPbW1jLXhfeXpGQ3BjNmt4cUF0Z0V5cV9vVUU5N0hGN3RlczRjb183MnRWbmVwUS1UWlk4RzBuT1p6ZVJB?oc=5",
-     "date": "2026-08-03",
-     "press": "경기신문",
-     "related": [
-      "미디어와이",
-      "전국매일신문"
-     ]
-    },
-    {
      "title": "경기도교육청, 미국 서북미 한글학교와 교육교류 첫 물꼬 - 경기인저널",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XUnoyR3h3dXk4MlFTd2hoeWJJUGJTejdrT3VHeHVnYXVHNmotalJSWUJFZFRsQ1BXanhNRGVnY1RzX2NJV3g1YTdSb0w5NEJyN3BJbmtFRmFsRjE5LXN1QUI5OVg?oc=5",
      "date": "2026-08-03",
      "press": "경기인저널",
      "related": [
       "부천포커스"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청미디어교육센터, 24일 'AI·미디어교육 포럼' 개최 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04Y2Q1am55M1RnbW15d1d2WC1fTHBNSlRTTWp1ajVPbW1jLXhfeXpGQ3BjNmt4cUF0Z0V5cV9vVUU5N0hGN3RlczRjb183MnRWbmVwUS1UWlk4RzBuT1p6ZVJB?oc=5",
+     "date": "2026-08-03",
+     "press": "경기신문",
+     "related": [
+      "미디어와이",
+      "전국매일신문",
+      "메이킹뉴스"
      ]
     },
     {
@@ -129,6 +140,15 @@
      "press": "네이트",
      "related": [
       "머니투데이"
+     ]
+    },
+    {
+     "title": "파주교육지원청, RAS(문예체) 교육 본격 추진 AI 디지털 팔레트 예술공유학교 운영 성료 - mediatoday.asia",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVBNTEo0SEN2OVFsWXY1c2Q4TVMtRURnUjFlaXF2Zk5zZXV2Z2NoNkJwOFo2eG1PbmNWdVJWaEt1S2s5QzFkNjlyR2lSU1Q2al9RUlZfZlZGbzQwZjNpWUV2T1cwdnhLVFk1d29MYTM5RUlxcnRpOWYxSEZabE5yTTNjRkpaYWV3NkUyNlVzT054Y3NCQ19XZQ?oc=5",
+     "date": "2026-08-03",
+     "press": "mediatoday.asia",
+     "related": [
+      "newszoom.kr"
      ]
     }
    ]
@@ -165,15 +185,6 @@
      "press": "경기탑뉴스",
      "related": [
       "경인종합일보"
-     ]
-    },
-    {
-     "title": "파주교육지원청, RAS(문예체) 교육 본격 추진 AI 디지털 팔레트 예술공유학교 운영 성료 - mediatoday.asia",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVBNTEo0SEN2OVFsWXY1c2Q4TVMtRURnUjFlaXF2Zk5zZXV2Z2NoNkJwOFo2eG1PbmNWdVJWaEt1S2s5QzFkNjlyR2lSU1Q2al9RUlZfZlZGbzQwZjNpWUV2T1cwdnhLVFk1d29MYTM5RUlxcnRpOWYxSEZabE5yTTNjRkpaYWV3NkUyNlVzT054Y3NCQ19XZQ?oc=5",
-     "date": "2026-08-03",
-     "press": "mediatoday.asia",
-     "related": [
-      "newszoom.kr"
      ]
     },
     {

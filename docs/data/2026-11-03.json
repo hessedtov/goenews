@@ -8,15 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "“카타르 중재단, 미·이란 잠정 합의안 논의 위해 테헤란 방문”",
-     "url": "https://www.khan.co.kr/article/202611030738001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "교육부, ‘인권친화 학교’ 권고 8건 거부…인권위 “괴롭힘 대응·인권교육 법제화 재검토하라”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uRFVXbHJUVlpQRnpyTVdGZGcyaGhIZVhjeTRzTGp4VUxDVzhfUi1OTEpZQ0xJWHIyaFMwN1hPbGc2WXdwOGYxLWdFUEdzYUhrWnZJcU5JNTVrUdIBX0FVX3lxTE10dlJwWUNiekM4aW9xZ0owRWdhQzFBdUMzaWl0cUh0LS1SSU5STHl1ZTVOQnNQLU5nYTVUbTB1OVA0TEtrSXlkeHBDRTJZQ0ZuVVdtV3lHanNFMmNOYWhn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "13살 중학생 강주원, KPGA 제11회 DB손해보험 영건스 매치플레이 우승",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByNjl6RVF5UVFUeTZDMU1RZXZlSHF3bjU1VGpXc21wMTNia0FHMXRVbTRndnBIOGY3cEJIQ3VqSDZ4MmVLZktGbm5KQVhvMElhVVVWZGtocUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "“위험해!” 학부모 민원에…초등교 운동회 계주 취소",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVOWxBempReGh6dUEwVDdsV3h0bXpTV0c4dmdBc3U4V1pGTlBYdFY0RFNwbmF6SGRPQkVOZWI1MVZIRUdlSTZjTmY0R3htcDY1eDJVTmlQQUc5cGtSZGhmcGtuaG1KMXJicW1PZlJMcUZaNHBuc0HSAWZBVV95cUxOSlc1YlBQclhGTXQ5SXhvM2gzdmMzbHlBZmNTRTBfMGphU2N4SkdJR2wzOEE2R2x5R0Fpd2o4RWVCNWtwWGtsLXVGS1B1SF9EMnpBS01wMnJhZ04xOVI4VXJMTVIyNWc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "“너네 지금 과소비야” 남대문 스카프 아저씨…‘돈보다 손님’ 결국 문 닫았다 [이슈픽]",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261103500001",
-     "approx": true
+     "title": "수능 시험장에 뜬 ‘엄마 수험생’ “우리 애 과탐 깔아줄게”…‘극성맘’ 손가락질 못하는 이유 [이슈픽]",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQzVVMENPRjJncHdJZWQzbkY0dlh0dkNQbzdSdnNzcDRMdG9MVWVSTnJKMnNJSFlWdHU5Nll3dFVnOFVvVmluYnVPOW5RYTdkMXVUazJ4bkVGRzQtT21xN0pYTUtrWmMzcmNoZ2NlVmVmVFFvNV8xVE5fek1kSU5ubEdrcw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "전주효문중, 국제 바칼로레아 중학교 과정 월드스쿨 인증",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxWW9UT3daSG12bUEwRXVvMUhpdUpuRUJJOTJqSjBkZGVhWXJCX1AycVRyeHRpM0wyUHhkR2hDQ3FENm9oSVgxdFNnS2pqc01hZENBUEI0eWnSAVRBVV95cUxOWkp6VVVFVkI5bDRhNmViNHZrX3k1UkxlV1k5QjdqQ3lnVjJHenl0QlI5Nmpkb0VRTlowNS01UUhLelFaYWVFQkZvWDFqa3JFbkI0bV8?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"AI 안경으로 美 수능 83% 정답\" 수능 앞두고 부정행위 우려 확산",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeE9YNGlfVkliQkFuN05jSDhpZEpURHQ1THUzWGh0MTlSSmJjR1FGaHRLSGhrR2lGVWhWZkExWlJkNEIySS1lN2pJdktxZFBUZTBTLVVkYkhoci05aXA3YjR2QXdUaFlrUFBOWjJWSk9jWnZ2VzJ5SFVSY2IyX1I1NzFDaw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "더성장 대입면접, 면접관 평가기준 기반 대입면접 교육 확대",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWSGoydUN5RW9oUnhFb0laR0Y3bFJ4RUZqTkxsTFBxUkRubWRUdDNOVDltal9NWVNIaUJiaGhiVlRIRk81WmswZjBHUFM0TFNVbGVmcjFn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘디지털성폭력예방교육’ 1년에 1시간뿐…“학생들한텐 자는 시간”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41RlkzZEtaRDNMZTBjVjJYeDJuMENmcThoS256QnhvUEUyajJ6QVdDVjF3cXdFVS1jZm9RVHBhZ3oxbFZjbDdoMWNJZEVoejVuXzItMFlsZDBZRjBocEt6SklZbWZtTnBva0E?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"결과 중심 평가 벗어난다\"… 경북교육청, AI 기반 서·논술형 평가 전면 도입",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BQ3BKbS1lVEhUcGdvUVB3ZTZwaE4zSFpRRVRFNEpCZE9SaUQxNUNENHJQc0VmbDJWYlZKaGoxUjdSekZBcFg5dDJMVzNyUXdPaFA0Z0RQUWNIdVc0WVhiR2Ywcnp0OXlyY3hyQ2R30gFzQVVfeXFMT3pYWDRiVV9TdDdBeHBtSUdQd0M2VkVuY24xd3gxeUtCREhsRnVVbzB3ZEtMaDVsMTJzbFNVRnlnY1JmRjFBUGFIYUVSTTJmMTFCZWFHbkJ4RmtOWUJSMFlBaGR6dGF0cU1GYWVZZlpiN1FLQQ?oc=5",
+     "approx": false
     }
    ]
   },

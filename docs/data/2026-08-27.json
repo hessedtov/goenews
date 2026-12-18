@@ -7,10 +7,52 @@
    "note": null,
    "items": [
     {
+     "press": "경향신문(서울)",
+     "title": "학생 19만명 줄었는데 이주배경학생은 8600명 늘었다…초등생 20명 중 1명",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQXNpUTRxZnlPUTliQTFHVHQ3a3BhMHFlbnB1LUdLTEp1dGxJTGRkY01wajBENnNIMTZRaHhuUThPazc0cGRQY1dkcl94UXNFZzg0Mk1zcXBnUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "서술·논술형 수능, 독서만으론 충분치 않다[내 생각은/이우진]",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BNlNjYnl0S0N5SmZjVlNMTWdtc0E2eHZGeVVKeXpMc09ISU9PTjhDREFvUTczUUxNLXB4S0F6R0lPOU1TM3JZZWpmVGJQTmZ3N0pOci1FUjVTQlA2SWxtRnlQaXlCX2NxWVZyUjNR?oc=5",
+     "approx": false
+    },
+    {
      "press": "서울신문(서울)",
-     "title": "“불평등한 폭염, 수치로 사회 재난 증명… 대안은 구체화해야”[독자권익위]",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260827021001",
-     "approx": true
+     "title": "현직교사와 문항 거래 현우진, 1심서 무죄…도덕적 비판 여전",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTQkNSNjV4MTM3a3pfbFVPcXZyR2NVYzlSQ2hLNmFGR0NVUEVwRE95VVVURTVHeDVnQTdRa1lhTVNzbjlmdThadU83cEROaGRRalBxbm03bHhrbURGSGJaVW5IeXh6MXpyR3VycnRCZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "10년 끌어온 천안 불당동 중학교 부족 대란…‘모듈러 교실’로 숨통 트이나",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvQjgzbUNpdkwwYl9wZDZzRkJ0RHZZMThDWUQzYmhCWTJUbGVrZHQzYWVLN1dTTVJjNWZOWkZrVmNGZEwySGZIS0pMRFBQVWstQVJocmd5UHbSAVRBVV95cUxPQ1R6cFhJNWxiOW9zOUdHeFlKMU5yNHJNalpVUVFRS3d5WUk4RXo0aThJaUViZHVBYjB0NW93endlQkI4VnFSZnRkRnZxS0piVWg2Y2o?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "‘현직 교사와 문항 거래’ 일타 강사 현우진, 1심 무죄",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcFhQX1VOMWZMcFQ5Nzk5cThUVzdTTk9kSzFDTDZPdkdiZ182SzhiREN1M0Y0aW9yeGxubEhyWURLMkxpcU1XS3JKRzNiVm9LSTZ3UUY4OEFmbEdXeElHTVNyM2otN2ZVRnQ3bmR6eDhVMmpfeVBQYU1mQ3hVMklRSV90VmY3TFU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "[시론] 지방교육교부금 개편, 지금이 골든타임",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50aHZPWjJPallTSWdRcGxPVGQ2UWJMM3A4ZHRUb3QycDNEMFd6TkN3cVk2TDd6XzlWaldwYmJwcGJFY082Mk44R3N6UWNTalpKbnk0cHJB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "공장서 일하는 이주노동자, 일요일엔 학생으로…대학 꿈 키운다",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96TnVZdDJyTlhHcjhRajdyZmw4Ulg4ZzhXOFdGLWdzQ0VXRWlCNVItenlpYkZ2RDVjNW9QOEFXYzBKOVJNUnkyQkphQ2l0MFFoYXExSUNzNFhwYVNFVldKdklmOA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "한 명을 위한 지원, 모두를 위한 교실…경북교육청 '수업보듬이' 주목",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40cllLWExTeVNaMlNzRHpvTXFtWnBvM3pUWS1kNUpZcjBJN2NBOFhldEtaUzhjYlFxMXFOQ0lMSUppSzQ2Mk5mX3BXRGRLZ2FYazVvcHVRblFqRkJXY1F5d2doWG9VNzdiLXJsVEZB0gFzQVVfeXFMT09EWS1DUzhreUR4N0Jid1JJUjJqR092SjdWYjhJaWJBU01PbEZhTmxKOUQtNmlvalJYeWdiMGJ3dUhRMUlaRUpCTFhHMDJWV0k3bGJXSmFpVFkyX0Y3RmIwUVZFM3JvbE96b2szRTBSSkFiYw?oc=5",
+     "approx": false
     }
    ]
   },

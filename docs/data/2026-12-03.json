@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "여야, 내년도 예산안 합의…정부안 대비 4.1조 증액한 ‘825조원’·미래대응기금 200조원 규모",
-     "url": "https://www.khan.co.kr/article/202612030200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "사교육 받는 서울 학생 절반 “학교 수업 집중 어렵거나 피곤해”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Dd3J1d0Q0WnZiWWVCOF9PZFRZaklIN3JWVzZSOXVwS2VEcHRZMlJQaWI0ZEVkT3RrRUVXVEVRUlF2X0psNG90NWhwYkl1MjRtT1ViU1ZwdWsyQQ?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "트럼프와 똑같이…김정은, 中 권력 심장 ‘중난하이’ 차담",
-     "url": "https://www.donga.com/news/Inter/article/all/20261203/135131349/1",
-     "approx": true
+     "title": "AI 커닝으로 얼룩진 대학 입시…대학생 절반 “올해 대입 신뢰 못 해”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMVEtyRHhyZXloQmdjVlktaGdkNjY0QlFZXzNHZWpvWFBISzhqdEFwZlZjbXhkVEUtbVdzbkE5bzhGdDBQc2FLbW1FVnhIcktqR0RVWmJfS1Z6bTVQRU9XbmNmeWpFVDNrTVd2eXRVWjdFYldXS2fSAWZBVV95cUxPQWUxYWxUeHBDbjdMUlo2aVY1MWhHdVpneFY5YmlRZjZEZDBXRlU0a3MycEpYU091RF9RcFZTR2JPTTBEYzJWTnhTVDRWbjlUOWpScmctdzFjU2JoWE9fTVZIUy1vcnc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "버핏 두 번 한국 찾게 한 대구텍… 한복 입고 대구시민과 소통도",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203002003",
-     "approx": true
+     "title": "전남광주교육청 ‘학교 외부인 출입’ 빗장 지른다",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oNlp1TzVDb2dWeUNsXzgwaTdwQmxZX04zbzROMDNQcVJKMmpOOVQ0QThEV1F6TEJzUWc1dlllLUVCYVFPMW9NV2NZXzN3S2Z6d3lfZ0pVN0YtN29kOV9xU3JDMWdGUUx6U25BOGVBWQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "세종 중학교 교직원 피습에…전북교육청도 학교 안전관리 강화",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGVXAwUHd2aW03alVlNUlQMkJTcFYtVUlsdXloMkpjcTBlY0gwenJpR2huRmVEMFdNc0g3VENYNURkRWJSSjNpODZvNHBsbGFRaFE4Y2sxNDA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "교육부, 전국 모든 학교에 ‘학교 보안관’ 배치",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmxrX2F2dEt0NDQ1djJhOXRaV1pHYzkyWHlOU2ZqOUdTUzV0cjF3cGVrR1BmZGFqQ3JwYmVlWHRjUWFGUG5XRlBla3lKbG54NTM3VjA2UjBtYnNxcHRJenhjWVhTZmVvMEFkbzZNYUlxdDlvdUNnSGxsYWhETGVncm51cU90emM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "여교사 머리채 잡고 칠판에 ‘쾅쾅’…수업 중 남학생이 충격 폭행",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wRlJ6Z1ljU3hfRXhReGFfV0V1ZW5VdzBPb0hIS2g2N3RaQnd5ZUcyZW1LWnZBdmN0Qk5wRkJqbEhDeG9WUWlyOTFsUW8tZUY5X1RDNEFn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "불법 웹툰으로 도박 유인·중학생 동원…사이버도박 181명 검거",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82S2NoVHBYOTJGS2ZNUjhlc2lNVUdZSHhEcmtPX2wyOE1QeHhvQUVKR2pTc0NPZXYyWVIybTZoSGppc0hDTm1MckR1b2N2am5WbDRkejlnVjExbnJ3OWU1cFFyZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "세종 중학교 흉기 참극에… 전북교육청 \"등하교 외 교문 원칙적 폐쇄\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yajdfNjFQMnZ0dEtRSTMxbXp4akxoR3I1TlZoWWpmbTk1aUxwYTNpQkVjREpvSkVkS0EtdU5PZllpVHUtOFBUYUhTcktwNzdEcmp4Qmh4Q1FITFh6QTV3RGZFV3EwVUlScG9qUFV30gFzQVVfeXFMTTRnRkh4anNLNjdadGtxNWd4TU53YkRuSkpyTzREYUVGWHctb2dSSzVCWExFMkF1Mmd5amFxc0lUMFM2ZXNsTGhHRGg3UHZBMW9YUmFSalVmZlZMNk9PY1p4YnBFZ0VZbTJyTVlfSjdrM1lWOA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -80,17 +110,6 @@
      ]
     },
     {
-     "title": "예산 분석부터 행정업무 자동화까지…경기교육 인공지능 연수, 현장을 바꾸다 - 경기시사투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94alhiWGpFN1NmZ2RUeHFQRlN0YmxLbHM4OWZaQXhMV0pGSnNnN1pRTUNKdWJYc2dMMFV5VU5ZeUFnd0NmNnZYRkpxemM0UzR5WmtIbTZaTXg4a0tBbDNiTHYyMURXa2Zra1E?oc=5",
-     "date": "2026-12-02",
-     "press": "경기시사투데이",
-     "related": [
-      "서프라이즈뉴스",
-      "엔디엔뉴스",
-      "하나뉴스"
-     ]
-    },
-    {
      "title": "경기도교육청, 직무상 소송비용 지원 대상 기간제·단시간 근로자까지 확대 - 기호일보",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKeVk0TlY2WjVzRTJhY2gybkFxcmQtaUtldGxObjBSdEw2d01OOG1Bb0JTaEs4bVF1SmZwWUhoOEhLcnNOZlA1VDgzeVdIU3ozUXh4ZUJ5aV9TNzFhM0RJZnJlZTV1c1lORW1GRFZOZw?oc=5",
      "date": "2026-12-02",
@@ -119,6 +138,37 @@
       "경기연합뉴스",
       "뉴스미터"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "예산 분석부터 행정업무 자동화까지…경기교육 인공지능 연수, 현장을 바꾸다 - 경기시사투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94alhiWGpFN1NmZ2RUeHFQRlN0YmxLbHM4OWZaQXhMV0pGSnNnN1pRTUNKdWJYc2dMMFV5VU5ZeUFnd0NmNnZYRkpxemM0UzR5WmtIbTZaTXg4a0tBbDNiTHYyMURXa2Zra1E?oc=5",
+     "date": "2026-12-02",
+     "press": "경기시사투데이",
+     "related": [
+      "서프라이즈뉴스",
+      "엔디엔뉴스",
+      "하나뉴스"
+     ]
+    },
+    {
+     "title": "“디지털 미디어 중독 예방부터 AI 건강 측정까지”…의정부서 열린 ‘학생건강증진 한마당’ - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hZC1Ka2xBUHNtVllPZFJmeVEtSzVfNW5LNkFueW1oNFg0ZURmSUhTZzNRaW9XRWdrNnN2aEpaUkpLb2hMOFFSTDBVcGM2NXRvMVZUbndtWkpYNTg?oc=5",
+     "date": "2026-12-02",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "AI로 그림책 만들고 놀이로 배움 잇고…경기유아교육 현장 실천 공유 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5R19VVmNkd3NUMG9NRk9lRTl0WU9NcXg5dnNLX0dNMjBPdG1sU1BmdXFHN0h4a0ZxeENESVJHd08tbC1XUzZHTjVlVWZHdXJFalFlQXBuOUxjdFRfSU5qalRn?oc=5",
+     "date": "2026-12-02",
+     "press": "경기신문",
+     "related": []
     }
    ]
   },
@@ -212,24 +262,10 @@
      ]
     },
     {
-     "title": "“디지털 미디어 중독 예방부터 AI 건강 측정까지”…의정부서 열린 ‘학생건강증진 한마당’ - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hZC1Ka2xBUHNtVllPZFJmeVEtSzVfNW5LNkFueW1oNFg0ZURmSUhTZzNRaW9XRWdrNnN2aEpaUkpLb2hMOFFSTDBVcGM2NXRvMVZUbndtWkpYNTg?oc=5",
-     "date": "2026-12-02",
-     "press": "경기일보",
-     "related": []
-    },
-    {
      "title": "경기도의회 오민용 의원, “청소년 중독 예방 예산 확보하고 통합 지원체계 마련해야” - 시민행정신문",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIZkJKMzBaSTRRS1djR2YtTmd0ZDEtZllmczVkWXIwa0ktQXBMM2xMRkN6SHI1ZEQ3OGFPY3NHNTNHc05OLVJQalNYbVIzM1dCY3B2ZWdTTnpvZlI4dnc4cGxBSnQ2V2RGdDN0Z1d3?oc=5",
      "date": "2026-12-02",
      "press": "시민행정신문",
-     "related": []
-    },
-    {
-     "title": "AI로 그림책 만들고 놀이로 배움 잇고…경기유아교육 현장 실천 공유 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5R19VVmNkd3NUMG9NRk9lRTl0WU9NcXg5dnNLX0dNMjBPdG1sU1BmdXFHN0h4a0ZxeENESVJHd08tbC1XUzZHTjVlVWZHdXJFalFlQXBuOUxjdFRfSU5qalRn?oc=5",
-     "date": "2026-12-02",
-     "press": "경기신문",
      "related": []
     },
     {

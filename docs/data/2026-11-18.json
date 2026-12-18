@@ -7,10 +7,52 @@
    "note": null,
    "items": [
     {
+     "press": "경향신문(서울)",
+     "title": "수능 감독 교사는 수당 17만원인데···전남광주교육청 간부는 최대 330만원 챙겼다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fb2doTHVzOW5IendobzBMZ1NSb1hNRkVkdkRveFdYVDVzR1IzOWZnendzM1NyMVI4MGdRODNDTGxST2EyQ3pNc0kwNEdtMTk0S1hTZlMtaUUzZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "[청사초롱] 수능을 앞두고 ‘양심’을 생각하다",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XTDdfbUM5UG1YekhyY21WZEsxRnFCOVVnVGs0Rk9ZMlY2NFhsREtVRktES1ZGVVUyY004SlpIZlpwMzZ2c1ZQOE45RW9EUTRhSGRsR2lOTUc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "이준석 “수능 수험장 전파 탐지 앱 개발…교육부, 한시적 허용해야”",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Qkh1Q3ZONTRMNVVabWFjVG1LaWdob1M0TFIxdi1jb1JabUt3YUowZHBXUmgwTzlHOHRIVVFUdzBVdkxkUkhwc20yYUdZR0hSUzRjLWUzeW1zeklSa1ZrQW84NEVtR2d4U2RVTWMtZjBCbW5xd2cw0gFmQVVfeXFMUHBjb2dBSUdPUGVXRWFjTHliMm1PcmpGUkg2MnFOZEVLaFdJRmpZSUZQaGlVOUdhVnRzUzJMbTQ4eUxPTDdIWUtaR21HWVRyeEhNNE00T1BoRE8tMXA5bTdRelN6MzBn?oc=5",
+     "approx": false
+    },
+    {
      "press": "서울신문(서울)",
-     "title": "[속보]수능 이틀 앞둔 밤 경북 상주서 규모 3.6 지진…수험생·주민 ‘깜짝’",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261118500001",
-     "approx": true
+     "title": "‘AI 부정행위’ 수능 번질라…대구교육청, 1·3교시 소매 걷어 집중 단속",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lVDJrVjZtVWk5dmx3WjhIYkN1b3cycF94VFRlUFh5T2UwVmtxd2VoalFfOWxFTEtzNUpkT2VyQ0VXUHBfVTRoczZSUHRuZUN6X1Z4ZGxRY2VGTXNCS2RVZ3RnTHoyNjZVdW1jRFdOcw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "전파 차단부터 AI 기능 일시 정지까지…‘AI 커닝’ 막는 해외 대입시험",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02N19qdGxkaTF1Q3VJWFI3MkNEbUlBYmpsYU1GNlJVOFIwMkl3ZlFtWWxWbUJzek54RlI5M3BaYjUzXzQwYmZzek1SNDFpV0NoQjhwQ3ZIbWnSAVRBVV95cUxQU3I5Zk5HMXJXTEdLUW53YjhqZzI1SHdhRFJZMUFtNVNjWjlOWHYzdlU5VGxDZEU5OUQ5N09JSmx4ZUp6U1BHMkQ4azRDRnNjU0w1eGc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘리트 만점’ 이진우, 고발 당했다…“26학년도 수능도 수사돼야”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RRjhTam10WkFybDN0d1JzTGE4REd2MUtRa05QME10STFvOVZ0MHdUVnJZbUI3Uzctb1phVUxaRTZYdzNEcDMzYzZscXFtODVrS3FKVkF3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "한국외대·한예종, 대학 경계 넘어 공동 교육과정 확대한다",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHSlpLd09xcEVGcHoxV0Jna0RMcHIybjF5MVNHdS1nanhQSDBTcjd0TnVzckljMXN3dzBydk4tTnhaZkRWc09rU0NDYVZUVjRudzM5TFFnc1RwWHZsekFSN0l6bWhCQUk?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"부정행위 비상\"… 대구교육청, 수능 '초소형 카메라·이어폰' 집중 단속",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04VzBHdE5wX19sdTJwMnFoazBMSm14SDVZd3lqX3ZDSk0wZjdacE1oNnFlbUZVeVd6VGthUElaRVNySzV0aWJFWmN4YkZ6TC1KbERldUhXMHUzaWxEVlM5bGR2NmVaWVN4bUZRMXpjalZERkXSAXNBVV95cUxNOFcwR3ROcF9fbHUycDJxaGswTEpteEg1WXd5al92Q0pNMGY3WnBNaDZxZW1GVXlXelRrYVBJWkVTcks1dGliRVpjeGJGekwtSmxEZXVIVzB1M2lsRFZTOWxkdjZlWllTeG1GUTF6Y2pWREZF?oc=5",
+     "approx": false
     }
    ]
   },
@@ -68,17 +110,23 @@
      "related": []
     },
     {
-     "title": "경기도교육청-한국교원대, 대학 전문성과 교육 현장 경험 연계 AI시대 교육혁신 위해 맞손 - 한국강사신문",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56bEU4VkVhMnM1MzVqS0Z2Y09PWmVwdHBiODd1VzhKZlBKcUJzejRCNjhGOHE1emVETHAtcmVMYU9iU21lcG85STVwR3VzLXRIVEpuc3d4Y3FmZElIV0k4VFlfUlBsc2JwLUFtZlNsd1E?oc=5",
-     "date": "2026-11-17",
-     "press": "한국강사신문",
-     "related": []
-    },
-    {
      "title": "“유아 입학시험 금지 한 달 반, 현장에선 여전히 시험?”…경기도교육청 집행 실효성 도마 - 쓰담미디어",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KbW5Wb2t3N1RLZmZxYXZzNGc1WlNTYmMtU0NHZTREcFEwZ0hCTXNMdnhtcFRhV3h3V29rUzUtUzFJUVc0MFhKOFh2YW9kVjVhcjZ4S0kwT1F5bjd1bk9YN3BoZDdXQU0?oc=5",
      "date": "2026-11-17",
      "press": "쓰담미디어",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청-한국교원대, 대학 전문성과 교육 현장 경험 연계 AI시대 교육혁신 위해 맞손 - 한국강사신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56bEU4VkVhMnM1MzVqS0Z2Y09PWmVwdHBiODd1VzhKZlBKcUJzejRCNjhGOHE1emVETHAtcmVMYU9iU21lcG85STVwR3VzLXRIVEpuc3d4Y3FmZElIV0k4VFlfUlBsc2JwLUFtZlNsd1E?oc=5",
+     "date": "2026-11-17",
+     "press": "한국강사신문",
      "related": []
     }
    ]

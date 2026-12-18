@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[속보]서울 시내버스 정상 운행한다···노사 협상 극적 타결",
-     "url": "https://www.khan.co.kr/article/202609160150001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
-    },
-    {
-     "press": "동아일보(서울)",
-     "title": "“고하, 3·1운동 기획 등 민족의식 고취 핵심역할”",
-     "url": "https://www.donga.com/news/Culture/article/all/20260916/134676280/2",
-     "approx": true
+     "title": "교육부, ‘동학농민혁명 교과서 누락’ 논란에 “역사적 사건 학습 충실히 지원”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxemJyblQtUkFYcG5FQTdDbGZha05KSTJHMlBrQ0E5VjlFQkJrdTFZdi1ub2prQ0IzTzhlYjJZUHg5UFNSbXJkYWtjU0dkYnEwMHd4R0Ntc240QQ?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "미국 국채금리 ‘마의 5%’ 돌파",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260916001006",
-     "approx": true
+     "title": "안민석 교육감 “행정은 행정 전문가가, 교육은 교육 전문가(교사)가 맡아야”",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckd1aG1rcUlyR090al94S2t6d1dIOUpUSWUxX1d6cWJMNFM4aHBMNnM5LWE4TVJjNG1xY1hxV0ZWQjQwZ0NxZFJWSUdHdFplN0lFelhOM1ZlOFF3YkVGVElJQmY3NGZtMlhhdGJaajRONzl4NmRyM0licTZROVFBZHoyaw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "“선거비용 5억 필요, 당선되면 해결…” 천호성 전북도교육감 ‘사전선거운동·정치자금’ 의혹 확산",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85TzdyeDRkazdIQ0xJY0ZQRzdDcUZfd0xyQlUyS295aERMVi01THhPeGdfT1ZIRTlFbXllMjBVLUVOYldETUtmcHlYNEhWaXZTVkJvQjAyWTDSAVRBVV95cUxNTTdNZWx3UVlVS2REUnpXdDFrR3pUYzdYclRfNktDX0RCRU9aaVQ3dlh5VUs2amhQZF9JVkYyNHYyeGpNemtWYUNSQUNGc2pWUjVsOFI?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "3세 원아 12명 114차례 학대… 어린이집 교사 2명 1심서 법정 구속",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkd1MzEtLWQ0Z2w5WWVScUtCNmp1bXpBWEV5dVlhejZXcy1BWmMydWVKQlVVYXFYOGNSNkNzUE9Bd01uaHRFcHZFdVdxWDF1Q3R2SmZ5OEZreUhISjBDNjVfXzFaQ1psUUNMWDNEaF93MENURFZMMzFZOEFQM2ZpUlhUalpBblE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“급식 못 남기게 해 구토까지”…인천 초등교사 ‘엽기 체벌’ 의혹",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5MFZ5Tl9LdkU3dnJHWWQxbHNjenJiTjk4SjA2dk15ejdKMDlOa3dXUnM5YjE4UHdTZkwzS1BJeExoVktaLW5EdjZjYTQ4WnkxTDlrWDlR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘등교하면 휴대폰 수거’ 중학교 87%…초등학교는 9%",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZXRkNFhvMUJRY1A5RDY3NEY3ZV9oZE9kSkU3TTdkNHdYSG1lR0FieXN1aElZSVR1UWZrUXdJeTFfaEY2S1lGUlFfQU50Ui1CYmk3Yk5nNlY0Wng5dExYV0l4TjdDTFNScVE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "대입 원서 접수 '먹통' 사태 처음 아니었다… 민간에 맡겨져 '감독 사각지대'",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JSWhiQk5feE9lbG5TRF9uSUh0QjhyQkRfWWhKVHVmS2VfQjV3S24xZXhybU13eWwwMHh2WFYxQlBHWE9IbnZ4VFFmMy1abFVPbFYwcWhqdjRfakVrUXA0MjZ0Z01SczB3RU1UTm5B0gFzQVVfeXFMTUs1clBiZWtGX25SOUVGN2hkdXJ2NDFnVVZWM2o4LUtaYzJ0cmdlcFN1VGliSlVkay0yTzBFVXNxTko3NDFrbnFiRlppZ0tFZUNIZlV3Wi01QlZiZERLbEZLdXdvZUxsTUFYb1FXWDdWSTU5cw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -59,17 +83,6 @@
       "중부일보",
       "이투데이",
       "etnews.com"
-     ]
-    },
-    {
-     "title": "경기도교육청미래과학교육원 ‘2026 경기교육 AI·교육대전환 명사 아카데미’ 운영 - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DQlVVVXd5NXdoN3NCM3BDUnhuY25hbTZXMXhGN24xU3pjcHJBN1lIWjVQWkY2ZzBsdkQzUFhSYlNNbVkwcWNRUzRucnpGZWUySkJPRzBuTkc0YnRnZUNZVDRuLVRydw?oc=5",
-     "date": "2026-09-15",
-     "press": "경기뉴스원",
-     "related": [
-      "시사미래신문",
-      "시사일보",
-      "웹이코노미"
      ]
     },
     {
@@ -120,6 +133,23 @@
      "press": "뉴스핌",
      "related": [
       "모닝투데이"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청미래과학교육원 ‘2026 경기교육 AI·교육대전환 명사 아카데미’ 운영 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DQlVVVXd5NXdoN3NCM3BDUnhuY25hbTZXMXhGN24xU3pjcHJBN1lIWjVQWkY2ZzBsdkQzUFhSYlNNbVkwcWNRUzRucnpGZWUySkJPRzBuTkc0YnRnZUNZVDRuLVRydw?oc=5",
+     "date": "2026-09-15",
+     "press": "경기뉴스원",
+     "related": [
+      "시사미래신문",
+      "시사일보",
+      "웹이코노미"
      ]
     }
    ]

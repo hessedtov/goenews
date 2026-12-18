@@ -3,6 +3,66 @@
  "built_at": "2026-11-25T13:51:47+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "제주 해안가 숨진 중학생 유족 ‘학교폭력 의혹’ 진정서 제출···경찰 수사 착수",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GbDViZ05lMnNxZnhsMk9Tb0lrSzR5M05GTkVxVDZXUzUwN3hoRFl0LWxJNkRjTl9MYjZ5ZFNMTEpJYnJFSVlPNWMxTFhZVGpiSmM0ajJKRXg4QQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "일본은 대학 입시 ‘AI 악용’에 어떻게 대응할까?",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54SHYzTGw1WHJxeGlpVzhCX1JEWXdBRXZmR2RnMUc2S1d3Nks1YzZSRXRTWGJnVlg4VVZ3aU9lb3J0MmxQdGhBV2pfZ3BNczhzU3JaRDJtZUU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "제주 해안가서 중학생 숨진채 발견…유족 “학폭에 시달렸다”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00eTFDcngxM0ljYlFvaTBEMlBmdTVDZ0t4R0FxaTB0TDA5S3FOX0hwZDFCSkd4N1J3QXJlTDJ6SFJtaDVRYTNlTE1PbXd3Qzd1d3FScHI4dGE3WlhfRVRweVA5X1l3aUQ3S3JCenF2Szl3WlREaXfSAWZBVV95cUxPTzFqbldGT3ZtWkVFNGtzQmo4TFhzUC1XUlYybDZId0c3WVZ2X3dvUmQzRXY0b09hLVVWb3VRczl2dFNaOFF1T2JXOGxTY2hjX1hFZ0ZSLVNIZHFpRjJpZ0RUMUNUV1E?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "“내신도 부정행위 막아라”…충남교육청, 모든 고교에 880대 금속 탐지기 보급",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40LUpuSkFoX2dUWnF2Rl8zVEstbmVzVUh1UlpMSC1zT2I1YnhRTmEtT1ZDdHdQSUVQd2pQSWkydGhHemM3YzZBM3dRQ0ZyUmFNWlh3MDBJYUdsaWJhZzR1Ny1PMTkyYXRrTlNsZk1fZw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "서거석 전 교육감 재판 뒤흔든 위증교사·방조한 교수와 변호사 항소심도 징역형",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tb2R1b2N0YkhCcElCQUpoNUdtQ2RfRlpQZXpVZmhvaWtZOXRiWTJaWEQzZlFJYVhnYUdpSW8wMnFzOEFGOEdxcWFhXzRjY1RrVnNpSWNRNkHSAVRBVV95cUxOT1BJbDg4TUIyeF9Ia0FNcHA3c0Ita3lkdXRtNXFBRk5FakE1dkJlejZ0bHJNcldMbmY2a0lwODl0TGlLOW5Kc3ZxRUw2S0VtNm5Vblc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "수능 감독 교사 68% \"계속 추가된 AI 방지 대책, 안내 지연·변경으로 혼란 겪어\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWZGc3ZpdVFqWlVqQXI2bzhMMFpOSDdEb0NjaE5TLXNaNHBuR2JHakoyMms4cnVLN2RfZ29SdDZublV6NUlsU2xYZEJSR0xidzhEeExjUWJJdGxWMU9hMnVYbXBPakk2SHRuM28zYTZVMW9Mb3pRSndqdkt3blVsbHYxbUhBbXc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "2033 대입 바뀐다? 중학교 더 중요해진 이유",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NR2xOQWhzbEo3Q0FnelBTX0dxYWR1SHU3VEJGT2ZWR0J5b2tHRTg4MmVJaVkzQUxaQ0o4RmdEcEFLXzlzR2w4N1JfTG8yb3pIY1Etb29XeEE5TWxVMHF2S2RRQjVLTFE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "경찰, 스마트기기 수능 부정행위 4건 수사…신고센터 상시 운영",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85ekV3R0RTdndtWkN4SkVlMDl2TF9palJodE1hR2RzZGxDanZqZ3JhNWhmaHU2SHpEWGxTOVF3aUJ6TWR3dTdGOFVGRDRiVmxBdW9Iei1rSFhIVVQxMkxING9hMHF2Zm5rQlF6dGF6WFZoUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "전국 학교 1만여 곳 분석했더니 480곳 에너지 비용 과다… 충주용산초 교사 '대상'",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOR0dTdG13TS1TY0p1emlkOWc5T2pmTlJzNksxMkhsU09icFRTMGdDZzJEME4yUkdGUnB4dnlnaHJlblJrNlFJLUJiTmdhX3VqTFRZWHhraldNamJHc2wtVkFpek1wbEpEZEdsNmtn0gFzQVVfeXFMTUljUWktc3d2Wm52Mk9EcU9GZFRTV05IX2Vlc2h2dFRjRnFjOGwtSGFQc2g0ZkxrTU9Tb1ZmUVBkMFB0MndSa3d6UXdfUVRQSHpoZmhXWG9JNndhVmIyNGR0R1NnaVpjOEUzZ2xaa2dyZm1ZWQ?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [
@@ -28,18 +88,6 @@
       "세계로컬타임즈",
       "더코리아",
       "화성인터넷신문"
-     ]
-    },
-    {
-     "title": "경기도교육청, 인공지능 전환 시대, 경기영어교육 대전환 모색 - 경기시사투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56RGpraUFTU3BIaW5naXlZVFZTc1JXVkFNS2FQYkhuYUczRWl1bzRqSzNoRkg0S1JYb0tQS3hTQVFISnlFRUlRdUFTX2hFaWJFbkx4SXR3X2hTNWFVSE1TbHNZVjFXSEJHb2c?oc=5",
-     "date": "2026-11-25",
-     "press": "경기시사투데이",
-     "related": [
-      "뉴스인오늘",
-      "세계로컬타임즈",
-      "엔디엔뉴스",
-      "더코리아"
      ]
     },
     {
@@ -90,6 +138,21 @@
      "related": [
       "주간한국",
       "군포시민신문"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "인공지능 시대 경기영어교육의 방향은 ? - 인천일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16Rk1lYlVlb1VkYVpKekhuSFcxQ2w4bWlHUk1OZzZWLWdzT1g1LXFjelJELTlacmt1OGZDeXdseWwzUkFLMjFDbGpOODBkMG5tYlhFM1BZb0NIVlJYakJVSFd0Y3pQY21ZYlR1c3RpZmg?oc=5",
+     "date": "2026-11-24",
+     "press": "인천일보",
+     "related": [
+      "경기시사투데이"
      ]
     }
    ]
@@ -152,13 +215,6 @@
      "related": [
       "코리아방송"
      ]
-    },
-    {
-     "title": "인공지능 시대 경기영어교육의 방향은 ? - 인천일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16Rk1lYlVlb1VkYVpKekhuSFcxQ2w4bWlHUk1OZzZWLWdzT1g1LXFjelJELTlacmt1OGZDeXdseWwzUkFLMjFDbGpOODBkMG5tYlhFM1BZb0NIVlJYakJVSFd0Y3pQY21ZYlR1c3RpZmg?oc=5",
-     "date": "2026-11-24",
-     "press": "인천일보",
-     "related": []
     },
     {
      "title": "교권 지키고, 폰 내려놓고, 교복 바꾸고… 경기도 ‘교육 대전환’ - 문화일보",

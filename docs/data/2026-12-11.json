@@ -3,29 +3,51 @@
  "built_at": "2026-12-11T20:31:22+09:00",
  "sections": [
   {
-   "name": "경기도교육청",
+   "name": "주요언론 헤드라인",
    "note": null,
    "items": [
     {
-     "title": "경기도교육청, 디지털교육연구대회 2년 연속 전국 1위",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339159",
-     "date": "2026-12-11",
-     "press": "인천일보",
-     "related": [
-      "경기남부저널",
-      "경인종합일보",
-      "세계로컬타임즈",
-      "웹이코노미",
-      "글로벌에픽",
-      "뉴스티앤티",
-      "월드장애인사랑뉴스",
-      "아시아경제",
-      "아이뉴스24",
-      "일간경기",
-      "NSP통신",
-      "경기타임스 e"
-     ]
+     "press": "동아일보(서울)",
+     "title": "올해 수능 만점자 4명…재학생 2명-졸업생 2명",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TdTRUZUY1eFhjY01IYXVrLUtqb0swbjVxZmJFTUd6M3ItaDZiLWFqNVV1M1c5NWJDXzRTaU5Gb2RQSGI1S052MHBmeThTeXhmMWtkNlVnMXFQUDhKRXBCLWw0RzB4Vnp3dmR1aGJ2SkcxTzQzZnfSAWZBVV95cUxNQ04tNTRkRmlhdzBGblhkTFY3VlZwcTJJMlR1dmVfVkZZRkNhRWNJSkVzajk0NG5mcFJTeWQyX1RESlRnUlVEQWZlQTF5T3hyTWVDcUpXd0k1MDNvLTFjaXdvR2RSR1E?oc=5",
+     "approx": false
     },
+    {
+     "press": "세계일보(서울)",
+     "title": "전북교육청·소방 ‘체험중심 안전교육 활성화’ 맞손",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UT2FURC0tVEJMd2JhMnJhLU9QN0YxTzIzMzBfMDN1UXVlb1VJOFI1d2YtV1VORTl5REZQaFlTT0RQY0o2VDAwVi1Pdy1nVHR4WEZzSXlNRUXSAVRBVV95cUxQRDUxTGFZWmlSNzFjQkw4c1d1c1BMbGt4b2dHdm5mZDdOb2pPRjJhV3ljVEFmOXQxLXJSWmFSZVhRSTlCY3lOSjkyLW9rMVN4eVRUVTQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "한준호, 초등교 이력도 논란... 최강욱 \"내 후배 아니었어?\"",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR2RGLThkemhzSTgxVHFrQ3FNWUtsWk9PTXRoNC12SFNzUHZVQ3BhWVFFcVo3RXZTSjFnbWlCM2NqUE5UcUtDMDd5UEdnT2JjNWp2emdZVmRrWS13M0ZoR3JESGN2blZvUjJDVDF6ckUxVnFiQ295QXU3T0RBZlBhcnZSbjl6dw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "발달장애 중학생 바지 벗기려 한 또래…학폭 인정 안 돼",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QQldOUEpCWXpoS1JCdGdtZkxRRWQtblBfT0ZUV3JOd1JQNmFndXk0Rm9RckE3RF9zdjdmVTAwZ1BGemlpcGhDNTJpM2FTTWExLVJrdmVn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘인천 특수교사 사망’ 유족 정보공개 청구에도…교육청, 상당수 비공개",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13ZUFGZ0FXTkoxZURyaG1ubm9PSV92N0pFRG90STVCTmUySmo2TnRUZF8waUQ0SHBsQWF1NE5qVHFjTF91bGVOalhIVmZvZHM2alphay1QcWNUQ2Jud3Q5eDNZYw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'AI 커닝' 걸리면 수능 10년 응시 제한... 개정안 국회 본회의 통과",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQel8xbExpQXgzVks3YUE3dG1PNDZZOC1Ld0ozMmJQVUo1emNWTlZraVZ3cmZ5WktoQ2dReG5RZzhDYXdSTmRsRU5xYVZJRVhyeWJFX0VtQnY5bTNxZEFsd1lLYnlISkU4dWpvUXp30gFzQVVfeXFMT3NLdWFqZUNNQXlZYnpxWW9PeTVvUVRVdDI0LVlkWGdZS2tycHRtNVczMnVjZl9mdGYwallDNDhlNjYtb3IweXN3WG9scHI3c2tQZzY0QTY2Z1N2ai02cnBfb0EtMmRGZ0hvY2JnMFBVNktROA?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
+   "name": "경기도교육청",
+   "note": null,
+   "items": [
     {
      "title": "경기도교육청, 계약심사 사례집 발간...교육재정 운용 효율 높인다 - 세계로컬타임즈",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTk5YejdfNmxrYlVfMlNrRGZCdE5fSmJJeWx3alVqWU01SWJlSU0za2xTOHBoU3NHMTk1azdlT0psYUJQQ0FYWDdYX21LQ3JCNHdxSi1SU1o1SllkWXfSAV5BVV95cUxNSk5OWHo3XzZsa2JVXzJTa0RmQnROX0piSXlsd2pVallNNUliZUlNM2tsUzhwaFNzRzE5NWs3ZU9KbGFCUENBWFg3WF9tS0NyQjR3cUotUlNaNUpZZFl3?oc=5",
@@ -60,26 +82,6 @@
      ]
     },
     {
-     "title": "경기도교육청, ‘2026 AX 경기교육 대전환 국제포럼’ 성황리 개최 - 경인일보",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BS0hBUVRaUC1wTGtqMUtJcHJEUUtGUm1oa2Vfb3FUdDlxQ19kNGozNGtqMTBpOHBQMkMxQ1FLQzBrNV9Bc2N6MXFzZHpyVERBSGc?oc=5",
-     "date": "2026-12-10",
-     "press": "경인일보",
-     "related": [
-      "매일일보",
-      "유스연합"
-     ]
-    },
-    {
-     "title": "경기도교육청, 국내외 석학과 AI 시대 사람 중심 교육 방향 모색 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDandKQVJXTnlBQ0dMN0tqLUNnSXFtNmYxenpCbFdnajh6b3BHaTBBQnVoU01TQ0lpNXpuaERzU0Jub2ZJTnd3cUxCUWZZODJJdkRpUE5jT2pkeGdaaEI0?oc=5",
-     "date": "2026-12-10",
-     "press": "누리일보",
-     "related": [
-      "엔지오프레스",
-      "더코리아"
-     ]
-    },
-    {
      "title": "경기도의회 김선희 의원 대표발의, '경기도교육청 학교 업무경감 지원 조례안' 본회의 통과 - 경인신문",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Tmltd2hRZGFMdG5EQmsxOXBaMnVJZWpwUWNaQWdobW0wNlB6aWhfY2VvNUlzaUhiaFFUOFVLYWpCTzBDQ2VWdGtKelNBekFya1hZdFZnYzJlVE15UUV0YVJZMnN3N2M?oc=5",
      "date": "2026-12-11",
@@ -97,6 +99,52 @@
      "related": [
       "한국시사경제",
       "웹이코노미"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 디지털교육연구대회 2년 연속 전국 1위",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339159",
+     "date": "2026-12-11",
+     "press": "인천일보",
+     "related": [
+      "경기남부저널",
+      "경인종합일보",
+      "세계로컬타임즈",
+      "웹이코노미",
+      "글로벌에픽",
+      "뉴스티앤티",
+      "월드장애인사랑뉴스",
+      "아시아경제",
+      "아이뉴스24",
+      "일간경기",
+      "NSP통신",
+      "경기타임스 e"
+     ]
+    },
+    {
+     "title": "경기도교육청, ‘2026 AX 경기교육 대전환 국제포럼’ 성황리 개최 - 경인일보",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BS0hBUVRaUC1wTGtqMUtJcHJEUUtGUm1oa2Vfb3FUdDlxQ19kNGozNGtqMTBpOHBQMkMxQ1FLQzBrNV9Bc2N6MXFzZHpyVERBSGc?oc=5",
+     "date": "2026-12-10",
+     "press": "경인일보",
+     "related": [
+      "매일일보",
+      "유스연합"
+     ]
+    },
+    {
+     "title": "경기도교육청, 국내외 석학과 AI 시대 사람 중심 교육 방향 모색 - 누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDandKQVJXTnlBQ0dMN0tqLUNnSXFtNmYxenpCbFdnajh6b3BHaTBBQnVoU01TQ0lpNXpuaERzU0Jub2ZJTnd3cUxCUWZZODJJdkRpUE5jT2pkeGdaaEI0?oc=5",
+     "date": "2026-12-10",
+     "press": "누리일보",
+     "related": [
+      "엔지오프레스",
+      "더코리아"
      ]
     }
    ]

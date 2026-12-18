@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "경쟁률 6.33 대 1 기록한 ‘옥정중앙역 디에트르Ⅱ’",
-     "url": "https://www.khan.co.kr/article/202611020600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "박지향 동북아역사재단 업무수행 유지…법원, 교육부 즉시항고도 기각",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5STk2RzZUWEZUQk8yRTUxR1lSUWxRckRpVzU2emFfRlhudmdMZFZ2WmM5RHd4TFJvQ2dLem1JUEMyZ2FXd2xSSFBNalRlTEIzUjViRWN5Q05oUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "AI 안경 전담 감독관⋯ 올 수능 시험장 배치",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWd3pfQUFXMmtWb01WYjdSQ1VQRGxOMkVaVVp4OF9FZ182dkdndm4tS1o5VGZqUWdqQkU5UjdsTDNpckVvcEpEOXNYd1dpeXowWHhvdGxVVUc?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "완도 보옥항 정박 어선 불…인명 피해 없어",
-     "url": "https://www.donga.com/news/Society/article/all/20261102/134947618/1",
-     "approx": true
+     "title": "박지향 동북아재단 이사장 직무 수행 유지…교육부 즉시항고 기각",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjcUZLb0d3cEVLZlF1QkZfa2lGT2NOM3F2d1BfbzBFWXhUTm1hRmVLN0tvdldMUVRiSzVOZFhoVTFsZ0VqRzJMeDh1aXdXMjl2YUFoeldCUi0tZUc0c05wN0Y1NUJIYlFmVGVuTThzUGFkMjkwMkHSAWZBVV95cUxPSml6d1RhRG5icEtXUi0wRlNuOUNXbnljOENEdW9lY21FUTN3ZTBod3lxajJnNGxzTlYtbWdpcmxSZ0t3eE80TTRLZTBWM3d5MUk2ZW93VGxIa08zUmhlWUNvemFQaVE?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "사람과 동물이 행복한 동행… 경산반려문화축제 7일 개막",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261102500007",
-     "approx": true
+     "title": "수능 때 스마트안경 쓰면 3년간 시험 못 본다",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVZxRFp0NFZOa3czMm16U1ljQzE4OEItbWpBMUgtdldsNGMwTThlWDktcU0xSVdra191cnJHUnZyX3VPYVFLMVZnZm5aTkJuT3l4MnZrcWJqM2Y5dHd6NE9wbXljMkpBaVA4ck9oZ3g3amNTSndNZ194VmhJdzVnM1Ridw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "교육공무원 신분으로 교육감 후보 비판 게시글…교원노조 위원장 송치",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ubDVhVkp3ZEdmb2FEMjJXNHh6d1lvbW5mUnJ4WEU5Q0JKdEsteW05clh5OU43ZWhXZ0JPSHFKVWU1STF5R0k0TUZ2V3Vpa0V4UzFRSEc0XzDSAVRBVV95cUxQNU1aT04zODBvcUZweEdLZ19qYTlOWHI3ejFPdjhsbENMMDBXa2N1RWg2a18tWS1xeFVka1B5cG1OeHZCTVBVT3g5akdJZzJkYUlETmc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "'서울림 3연속 출전' 정근식 서울시교육감 \"나눔과 성장, 다른 시도 교육청도 함께 했으면\"[서울림운동회]",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbFlVVmp4YTZ0NTFPQVk0U3JMYTlZc05IU3Z5b0VpZ2Y4MHhiNVJmWnhxZkt6WllUZG9nTlVQcEtOMkNKZ3JnZ3gxVG45ZjNScGhIYWhSbTM4STdUZU54RjEyZm40QWYycEpFNzlNLTAwMUFjRG56MG1FUWNxenlVdGFxSHh1b1Y1bEow?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "수능 ‘AI 안경 단속’에 수험생들 “의심 받을까 금속테로 바꿔”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LWkpaVUgwa2FhWWVoTE5jalpMYXNRdjFydFNxNDZlU3dxb3puOTA1MlpqUGx1Y1p4UkdkVk5Ic2JONDFYUDB4elQ4YjhYZmtfdUR3STJB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "13살 중학생 “평생 그림책 1권도 못 봤어요”…‘무국어’ 아이들의 현실",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12Y05oUFhPYXNZNTM5OEQxendCTmNhdm9iV1BnLUU0Y3U0akU4Mm84U0NVOHJ2RUVNSTJIaWhRSndnakl4SWlvYU91Z2Zoa2xoU2hIMEN2QXYtbmNfc3Q4dWhybw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "전남광주교육청, 학생과 교사가 함께 71개 체험 프로그램 선보여",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OTXBmSGNKUndvckxwSHA3QmVObG1jeUVwWEV6aVAyRDJVdVpDWWlaR0RGdDVpbE5KYThwVEZ3TmRlOC1XTldaTDFyWUZ4NVF0cmNESVptcVZseDdfSmJucGItSC1NWlhpcE8yd29R0gFzQVVfeXFMT3VIRU9BRG1GLUhadmc1ZldjSWRwWEpuRXdyTHdzejFPTHFobmh5azZVTkE0ZkUyYU5QWDNsTEpwY2hMUmRsX2dUYWNRakhUbF9vcVh6eFo2UnpOTnZGLV9qZWlvMVF1VXNKTHNXYXpXQ2pYUQ?oc=5",
+     "approx": false
     }
    ]
   },

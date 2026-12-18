@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "이 대통령 “페루와 잠수함 공동건조 모색”…후지모리 “FTA 현대화 첫발”",
-     "url": "https://www.khan.co.kr/article/202612180334001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "스마트기기 수능 부정행위 6명, 10년간 대입 응시 불가",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsakVhem44RnRvUnRlWlBCWU1yT3JjRF9welVURlU1aU90RlZTNHQyS1o2UzkyWFpFcS1GRXI1ZnkwUXh2SEVHbnBKVDl5cHNKUE9iVkZvc3hwUdIBX0FVX3lxTE12Y1pGMloyNERscENzS0V3QXVCX2xJZ0JVOW94QmwyamkwMWU0S2lwTkRUMDMxU2RYdzJiVUJfc3lFTnNOWEFQbmpWVVBQV1RfN0tucmtSTHpBWDZETzJN?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "올 수능서 스마트기기 쓴 6명, 10년간 대학 못간다",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10MHNlV3h6LXBfRU4tRUx0TDA2LUtNaW55d3VrVFlDVm04YXR0VUFnNDZQMUVXekNQdHR6VHFqaTlLMG5VanhWelAyODRydXN3MUM1VXV5YW0?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "낡은 축사와 폐철도, 농촌의 성장 동력으로",
-     "url": "https://www.donga.com/news/Society/article/all/20261218/135221802/2",
-     "approx": true
+     "title": "“나를 때렸던 학생 같아서”…등굣길 중학생 흉기 위협한 30대",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORm5hd0w3VC1qQjM5a1FRZFJ2bExMUmdmNWxRVHF5bmNzUkxSakZ2NXJXRkQwaTVGUXdZeXNYam9WZHl6bk1yOU1IZ3pGdGFSUjZLd0VMQmlGazRzbEt0aWdpNVJxRFEtcU1zVU0tcDBIcURMbWVLZlVUNGZIRHRocA?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "아주대학교, 첨단학과 개편… 의학과·국방IT는 면접 적용",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218043001",
-     "approx": true
+     "title": "전북대학교, 학폭 조치사항 적용… 예술대는 수능 미반영",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX3ZHSmxyeTQyVGxRWFlneWp5UFotU19LQ21xSDNjRU9YR0RySWxBZzZPTGVuTHc4YWliNkh3X2J4c2V3TWYybWpDQ0VkLXVBZkJUNWlxb0labGpRSE51Y1hoUENheDJjS20yMXBHNGpqM3RDMkY5RlZVZXUwZW9EcXBXRQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "대입수능서 스마트기기 활용 부정행위자 6명 '10년 응시 제한'",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJaU1RMzE3Z1Z5RG9rbVdrUGVtR1JlM2R4RnZMM3hST0VEUm1TTi1CWE12WHN4dndaWXMwT2ZMT0pTd05BVzczZmVPVjdFLXBxdXFkMTIyZEc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"AI시대, 미래세대 위한 학교체육 활성화!\" 안민석 경기교육감X유승민 대한체육회장 손 맞잡았다",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjh1SUZvLUxvTnp0b3BrX0VTVHVWS0NBRElEWThISnhISHZUaVJrNnBXdFlXaUx3YkxoQ2x3M0NLVTRUaDNVRmMyekItREdnc29mSTFpSkZtbFNLeUk4aFVIZHJ1bG5JRkJUa1Z1VU16Z1FHWGh3Y09SM3E1ZFVpbG90QnZuNzBYSnow?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "드라마 ‘참교육’ 현실로? 교육부, ‘교권보호 전담과’ 신설한다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wY1Y4ckhyVVRKVkVDZWh4eU1iXzRISm9WTWY1QktIZkNnQ0pPOWdtdzlwSWo0YkZ1c0VDMHJZdW5jbjRGZGdEZTFNdEkwS3ZWVF9kbnFn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘흉기 3개’ 30대 남성, 서울 중학교 근처서 학생들에게 달려들어",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uek1vZzllLVJ3V2REMFZZYmk4Vm9HYkpjejUyb0x6RHl2SURLRjZVWmVKMlBoVEZJOGZNRl82V2VpOUYybi1Hb3lIRGVVOWhWc3R6ZWlILWdtaThkamduTkVRRmtLaW00MlpETkd3a3RCdw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "사교육 논란 의식했나… 초등 교과서에 한자 병기 안 한다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fYTExYTBvRGs0Qkhhdm5iWGx4cFZaMXpWUmt2elRPZ20tSHlsR0haNUpfd19HcnNIYVZpY0NkZjJsNWhnZ0pFVm1BQm9VdlQ5WWdsUUhJRG1IaVdzWUhWeVNaRE1jbTFYbnVzLWln0gFzQVVfeXFMTXdYUmh2d0NIWE1YTDZpSTVhLUd6X2dkdW1NXzVDM3pmTnhzNjU2UDRvUXJKSUExcU5TMEF0ejh5cVFmaUNNU1FuelhFbmJDT3FQLTRZYVlNRVF5RzdWbm5HQVZDUG9ndFB4ZmFvVU9WZkNPNA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -30,19 +66,6 @@
    "name": "경기도교육청",
    "note": null,
    "items": [
-    {
-     "title": "경기도교육청, AI 시대 토론 수업·입시제도 변화 모색을 위한 ‘명사 초청 강연회’ 개최 - 경기남부저널",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pTUZMT2lCUVJwcHFxSHNDT3Y4N1JlTmJ6NTRVOTdBa1A0NFBNai1LSXNpZVJ1am9mLUxuM3gxN190Y2VJdDlwVk8wTlhJOHJibF91dW92dTB2TmpyZi0wUXM0dmtHRXM?oc=5",
-     "date": "2026-12-17",
-     "press": "경기남부저널",
-     "related": [
-      "경기시사투데이",
-      "경기중앙신문",
-      "뉴스파이어",
-      "투데이안산",
-      "더코리아"
-     ]
-    },
     {
      "title": "경기도교육청, 전국 최초 ‘벽깨기협력관’ 제도 본격 운영 - 내외뉴스통신",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pYW41dGwySExWNFJzTy11dmlCMHVrX0VPOElvQzBZWU9Cdk96Zk9pQjRnX0VQR3NHalVLLWFpdTBHZDEybzAzS3IxSzIzWjVucUVGYnRyMkNjVTJlQjlscEpJVkYzVDdfdTJwS9IBcEFVX3lxTFBNUTdpaDY1ZEZBWTdBS0Q2b3NpTFhPRWRXeXBIR3ZFc3UtclJMeDRhVjc4d1FaT1FPUUhjLUhCQzd0SWI5WmxvRk8tbEh6OWREcTRtb2lEQkJfcXh3MWdrLU9ERVlCME1LMDFiSTltRkY?oc=5",
@@ -116,6 +139,25 @@
      "related": [
       "웹이코노미",
       "뉴스인오늘"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, AI 시대 토론 수업·입시제도 변화 모색을 위한 ‘명사 초청 강연회’ 개최 - 경기남부저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pTUZMT2lCUVJwcHFxSHNDT3Y4N1JlTmJ6NTRVOTdBa1A0NFBNai1LSXNpZVJ1am9mLUxuM3gxN190Y2VJdDlwVk8wTlhJOHJibF91dW92dTB2TmpyZi0wUXM0dmtHRXM?oc=5",
+     "date": "2026-12-17",
+     "press": "경기남부저널",
+     "related": [
+      "경기시사투데이",
+      "경기중앙신문",
+      "뉴스파이어",
+      "투데이안산",
+      "더코리아"
      ]
     }
    ]

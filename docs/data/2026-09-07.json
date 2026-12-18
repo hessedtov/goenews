@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[올앳부동산]12년 만에 지방 이전, 이자만 151억 낸 공공기관···정부가 2차 이전 속도전 벼르는 이유는",
-     "url": "https://www.khan.co.kr/article/202609070600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "[단독]서울교육청 ‘성소수자’ 내용 복원 추진…교육부 ‘허술한 의견수렴’도 도마",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSmMtdWJ5Um9MZVRKdzFhRXowSjQyaDY1cHFxRlM2Uk5JalY3RDROeUxVTEhsbmNDaHZfSDVrVmhuc3lEOUZEX2h0c1hFYklRcHlOd3FpUWJ5UdIBX0FVX3lxTE9SSDZSOUxJS0NIeXdXNW92bTAxd0QzT3hJZUViQnpjVVlUSHRKX3ZhbnlYQnUyWE1HYjZVX3ZKaGg0YjRhZnFuWnE5X2Z4OTBCdjRJa2ZKTEh6VFhFZU1j?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "소리 없는 교실, 손끝으로 피어난 당당함 “소리 없이도 온전히 행복해요”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56R3pweXprT0hxVnJzVUJtZkMtS2p0T3hFRXEyWldyb3F5bEF4a1l4UDFjR1gxU3BlNE1WYVZndVJvS3hmMXNSVF94MkNoVERJWkJZVUNMOVU?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "고민 커진 호르무즈 파병, 이란 “전쟁 참여 간주”",
-     "url": "https://www.donga.com/news/Politics/article/all/20260907/134615775/2",
-     "approx": true
+     "title": "채점 공정성·도입 시기·사교육 우려…수능 서·논술형 전환 쟁점 셋",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IZlppSERNUzhXMktrQlUyc0FBYlBRVVVuTldpUXNfWjBadlFXU0pGa3RYSXczRDdZWUFXYm5OSEdXUjRLdTJEN1hTcVh4TTdiVkU4WGUyT3dxWHRKRUN1LXVwOHdXVzZZcmxtc3Z2RUJxY24xX1HSAWZBVV95cUxPR2hHczNnR2NCUzBXV3VadE1Lc0xvRGt6R09ibF9uS1Z1Zk5PSVFDNmxseVJUdnFtLV9rY2JzR2hWUmdNMkU5dEF2c1h5RU9heEJtejVKYTlucy0zR196ZzBmanU4ekE?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "“남의 나라 지하철서”…노약자석에 발 올리고 숙면 중인 외국인에 ‘눈살’ [이슈픽]",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260907500001",
-     "approx": true
+     "title": "전남광주교육청, 근무지 바뀐 공무원 이주·교통비 지원",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRTA2LWQtNVZib3gtbzVFSVZHc2RMQ0oxclNfa2c1WGE0eGVYZGd6UTZ4NHZCbzNYX2I2OG5hZXQ5a3hnTWVLMkwyRHVpbVFuR2RBOFBtWm8wR096aUlBZ250Q2xSRXYwTkNVdnJfMA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "4000건 넘는 교권 침해 심의… 중학교 학생 ‘수업 방해’·초등학교 학부모 ‘악성 민원’ 집중",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tQlV4dl9BUUxDY0VOMEhLbU1NeEtSWmY0dE1HVzlYMzdUZndFRE9CS0pxUXhTdU0xVFVxbHdfZGVPVEdsSUR3MFZqV3lOY3BFSDNING5Zc07SAVRBVV95cUxNN1lRdFh6VGJhRFc3MW45dWYwc1pQUGsxSHBUdF9UVGZuRkgyUEJiWnVmb2VZcTNrcE43ZTlMSXRRN01IVFdTNUUwWEJNcHZxa0V5Qlc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "남녀공학 전환 앞둔 동덕여대 \"교육과정·대학구조 싹 바꿀 것\"",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2RSMU5hYkR0SGJxYldzd2xxYW04S0NlellhQjIwNU9lT1VVdUtqYWdqNjdZZFVzMXBmQzVMblZjamFEbmJYcVo0RjRvcFVuaUh6MjIzWWVZNXlwZzBhRU1PUmFwUmFoWEFxbE96UEhhNGF1R3FlYzFoLURVVnM1bFFHNi16ZWc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘5·18 폄훼’ 배재고 사태에…서울교육청 ‘응원의 품격’ 가르친다",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03N0JzOE0yS2ZxRlYwc1ZQQ2VmT2x5aXZCVmpOLXh6aXZ5Vld1eFFRQ0xORnlNYThGNWVNVFFpZWlZSzZGMkVMZ2stVWJVQTlLTk16bFln?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "경희대, 중학생 대상 무료 코딩 교실 열어 지역사회에 AI·SW 교육",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyTVRlQmo2SGJqbFgtaTY2VzVoQ25iOXNYR0t3MVZqeFQ4SHNBdHFZdjUxa0pScXg0RWhYaHhVdzh1VlVseVE3cXd1YVNtc1lxdGdtRElUaGFPM0x2TVJra3FlZnpnVDA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "사교육 업체에 문제 판 교사 126명 징계… 1인당 8400만원",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZcVY3aGFMRDNBYUE2elBjT250TGlYRWpjOUZlVElDNTM2cUQ1Y2VlV0NVUGUwZERYdlZCNTJ1dUQtcUNHUlRzM3pSWlJJOWlyQ3kzc05ZN1N1NlVoZGw1UUhMQ2E2V1JVU2RCc2x30gFzQVVfeXFMUDRXTks0SmFSU1FLbW9DRFhhZVBZNlg4djdRNWY3YzBPVWt5OUh5bGNzZkJuNWNwbU42aEZRUUJINjRfR1NuajQ2X3JGS3hHX2JlT3hneW5td0xCdUNrUWNpUGtMWkpTY1hvRDFiVXRXT3lBbw?oc=5",
+     "approx": false
     }
    ]
   },

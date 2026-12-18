@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "[단독]셀프조사로 사업성과 뻥튀기 된 51억짜리 ‘섬닥터’···근거 따진 민원인 신상 찾은 해수부",
-     "url": "https://www.khan.co.kr/article/202608170600041/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "교육교부금 개편 막판 난항···“차액 보전하라”는 교육부, 난색 표하는 기획처",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdkZHS3BESDc5VFhaZUU1dlpKTjVvd2xUdTk1OGhHZG5Da3prWGdTOW1Ba04zOEhGNkZNZDBFc0cxUFNNd2pwdnpvYzJNU3dIcWtKZllLc1BjZw?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "포르투 황인범 쐐기골 어시스트… 리그 데뷔전부터 강렬한 첫인상",
-     "url": "https://www.donga.com/news/Sports/article/all/20260817/134486333/2",
-     "approx": true
+     "title": "학교 교육 장비 빼돌려 중고사이트 거래서 판매한 초등 교사 입건",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xOVNGNGtzVVpnejA2a0dfR01xUjloc1ZiZ1hDcVE2QXV6WTBNMDVMak9JMFV2c3IwNnU0bnE2MGppUTlkeW1GNEpJZzlZNmlHUWJyREFfLXEyYWhuaFdDOUVDeVlONDhvY3M0YkhBQ1FuV3hxVGfSAWZBVV95cUxPNHBSOV9yOHhUNVkzZnlUUmtvdWVWdG9WR2JYUDBVRll1N1BOT3ctVVpsbzV2ZGxXd2pNRFo0S3g5SEFHR1A1SFZCdDI0dF9PcG5OcGZYNmtCX2h3V0h0cTZaNm02clE?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "법무장관 “친일 재산 최소 325억 환수”",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260817010007",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "서울 학교 67% “수업 중에만 휴대전화 금지”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MSkxzTktKVzNfMHdkcWxlbmVCNWQtb2VwUlBqZWJCY2tWeDZyY1EycXFTUlFZVTlyNUpTeklfNWp1U29rSkFGR085UjY0SWo5X1hXVk84cU8?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "여중생 제자 20여 차례 성폭행… 전북 중학교 교사 구속 기소",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWwxQnBrbHQwOXNSbkNScU5zTzhEdUpRXzBFX0VaWmppR2l2eVdOQWdoWTlndF8yXy1YSGpHengtXzRSSzZpSHpqRmtHNWhYcjhQVTd0Vlh2cUhoUEtGd3pkZGZscWM3dVlJVWxJZ3pvdnJmazFfSHBIc2k1cTkwUF9XenNUOVE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "한신대, 교육부 ‘대학혁신지원사업 평가’서 교육혁신 A등급",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJdHVSdDNYZkRyMDZGeEUzNGVRdzZBRnJaN05TTC02SWdqQ0FETUR3OU1ab25YWTRqTFE0bFVWQ1ZLak1pWGtfYWR6MnRNbVZGWHRGRU53?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "수능 바꾸면 학원 갈 필요 없다고? [유레카]",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03N0tjdV9oU0NpRWx4UGw5THVyTnlweVc3QkFzT0toa0xnaTJ0YWV4ZkV6SlhueEFIaExZVWVCUFI5bi1aRjBCZGNmVGx4ZUdMZXBkR0ptcXV0OUY2NkpCRlpiODN0QQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "중학생 제자 20차례 '위력 성폭행' 40대 교사…검찰 수사가 죄명 바꿨다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3RFZxSWhVMjRCUGdtWGptcndhWVRDRzB1RGlaZUc4TEMtUDJKclhCUU9TTk43dlVZcGFwamFBekF3MEZ5ZnpVZmo1WTNEeFI3VkFqZ3E1LXU3M2VNUVFHN3JKeUZGUHpLQkVXTlBB0gFzQVVfeXFMUDZxSGxfQTE2X3pveF9JVGJONllYZkFiTzFfbDNTc3ZtUlZlb0pCNDlleEVYSUtjWVhKX3ZHaVZGRlBzMWdoc3k5MXlvZkgxcVZ6RHUzOGhmTkIxdnp1b1ptX01wSEozX3dTZGRYb1RLZnNISQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -111,6 +135,19 @@
      "related": [
       "뉴스핌"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 18~21일 ‘2026 을지연습’…AI·VR 활용한 실전형 위기 대응 훈련 - 한국강사신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GM3BmOF9RQTBDZTQtekMwQkZ2REFjUnBSQndCTlJKdGZVVHBDLWJPUGplWWVJSlZ4cG1EUEwtbklpdEU3MFNXMWxJVnZHbEJ4cFhHTF9GUXhnQzZ6SS1nem5LS3hLVkRYcVRxQTZ4UHc?oc=5",
+     "date": "2026-08-17",
+     "press": "한국강사신문",
+     "related": []
     }
    ]
   },
@@ -251,13 +288,6 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05dnQ5RHMyWWZQbXpZTWVnOU50U2J0d1B4RURiVGRVT3BKOGtiSFFfVExURU9QQlIyT3FqaXFTX0hvWFc0WWpzdjBvM2pwTzlnTXhwamhsMnc1VlNua29jZG94NzRYVEw0QXc?oc=5",
      "date": "2026-08-16",
      "press": "컨슈머타임스",
-     "related": []
-    },
-    {
-     "title": "경기도교육청, 18~21일 ‘2026 을지연습’…AI·VR 활용한 실전형 위기 대응 훈련 - 한국강사신문",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GM3BmOF9RQTBDZTQtekMwQkZ2REFjUnBSQndCTlJKdGZVVHBDLWJPUGplWWVJSlZ4cG1EUEwtbklpdEU3MFNXMWxJVnZHbEJ4cFhHTF9GUXhnQzZ6SS1nem5LS3hLVkRYcVRxQTZ4UHc?oc=5",
-     "date": "2026-08-17",
-     "press": "한국강사신문",
      "related": []
     }
    ]

@@ -8,21 +8,33 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "조현 외교장관, 미 루비오와 통화 “북핵문제 해결 긴밀한 공조”",
-     "url": "https://www.khan.co.kr/article/202608250031001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘참교육’ 지킨다···충남교육청, 다음달 교권보호관 출범",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qNE5JNXI3X01RSkkxQVZPSFRYT0hDT3FwZ29DSFJHeDVBQUpUdldMaHdRYzNkT2syckVyaXFLOVBacmhScFlRRnpFWDdNWFBlakhFd2ttaTJpUQ?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "미슐랭 주방과 작업실 공통점? “갈 데까지 가보자”",
-     "url": "https://www.donga.com/news/Culture/article/all/20260825/134535803/2",
-     "approx": true
+     "title": "사라지는 학교와 은행…농어촌 아동의 ‘기회 격차’ 메꾸는 기업들 [콜렉티브 임팩트]",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfeGpYM281SXQ5QlNGWUhpNFBaQjJTTUxNRUd2UC1lZkxJRzQ3LXBnRXhHZnRCNnU4SDZZbUZqeWZ2NllVOTdqbTBqX290M3lVRzNMcjRUVHlVQnVxX1VkM3k1Z1N5SDNkZEhVRXdWSWE0OTQ1elHSAWZBVV95cUxPbW0wbWIyUU1hTGNKS2VIcmdaR3dNa3lQU1NqdWRwWUdLbDlyMGxNeXhzWlg5YXdyZ3ctQVpQSGFidFduRklSbWI3T1ZMeUVvcU9taDdxYklsX3NVZHpBMUMxdU5qQUE?oc=5",
+     "approx": false
     },
     {
-     "press": "서울신문(서울)",
-     "title": "수시 판이 달라졌다… ‘학종·교과전형’ 변화를 읽어라",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260825012001",
-     "approx": true
+     "press": "세계일보(서울)",
+     "title": "“바다는 사람을 바꾸는 학교였다” [세계평화통일가정연합 70년-글로벌 평화운동]",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03T0RoLTM2Yko2SDFlTGRQLUxvejBPcmlQN0VXdnl1OVZKdm85eVBRYXJjNnoxSlFPRmNSSy14Z2VsV0dldFMwd29ybUkta2VJUU9taGwxRXTSAVRBVV95cUxNbFZ4SzFJTVc5UVFnY2FKVGNycHBSOGZlV3Ntd2pveHF2QUVvaHRuVkFNemE3MDZ6OFNWTkczek9RZGU1NjNtbmRsSXJfVnljLVZ3bW0?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "[단독] 민주 시의원 전원 독대 나선 오세훈…무상급식 반면교사?",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Wam5adkNadzZzMF96OFVMOGNUdmxpTWpBNGdmS1JFaVFZRGU3WWNEeWMySWFRblJHcWpCMk42Zy1paGhTRkFIanlWWi1sYm5SOV9GNmhR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "[클릭자치현장] 울산교육청, '학생맞춤통합지원 열린 박람회' 개최",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PR084TmNVRmRmNTV5ek5jbnJ0NTNpbDM3cFVzOWlkLTJwaVExZGtPREVSY0dLYmdoTk01R2tiU2tXd3ZYeUc3UTdYcWZlNWhjckVfOURxd2Z6bXI4ZDN0Q2dyRlZQZGFmTEVwN0ZB?oc=5",
+     "approx": false
     }
    ]
   },
@@ -148,6 +160,21 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "의정부교육지원청, AI 시대 '2026 초등 교육과정 통합설계 직무연수' 운영 - 한국시사경제",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OX0hhajNDS3liT1A2UnpvUzJRTHhHUXEzWnRPdUFtY0RUUWxZMlZ5amo4aWVJMFMyQkRrR0c4YmpyWVBLTVhEY1J5d3dKOGhjMmkySVRlcDhqSGt4VEpMOVdrVnhNc0VSUVE?oc=5",
+     "date": "2026-08-24",
+     "press": "한국시사경제",
+     "related": [
+      "서프라이즈뉴스"
+     ]
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -205,15 +232,6 @@
      "press": "뉴데일리 경기",
      "related": [
       "일간투데이"
-     ]
-    },
-    {
-     "title": "의정부교육지원청, AI 시대 '2026 초등 교육과정 통합설계 직무연수' 운영 - 한국시사경제",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OX0hhajNDS3liT1A2UnpvUzJRTHhHUXEzWnRPdUFtY0RUUWxZMlZ5amo4aWVJMFMyQkRrR0c4YmpyWVBLTVhEY1J5d3dKOGhjMmkySVRlcDhqSGt4VEpMOVdrVnhNc0VSUVE?oc=5",
-     "date": "2026-08-24",
-     "press": "한국시사경제",
-     "related": [
-      "서프라이즈뉴스"
      ]
     },
     {

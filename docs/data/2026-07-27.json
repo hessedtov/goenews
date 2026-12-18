@@ -3,6 +3,66 @@
  "built_at": "2026-07-27T14:01:38+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "이주배경학생 20만명 시대…정책은 아직도 ‘초등학교’에 머물러 있나",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyY1VTUEFfNFdnaTFLNi1nY0wyQ2tKRlUzWjVSZ3RKRHpFbENrLUlqbjliUjZ6aTU3SWpUclhoWjQ4ZmRpZHlsZ24wdnNGbk9lMk9DVWVwb0lYd9IBX0FVX3lxTE90b0JmOU0wWDJaZW0wSlE5UmplWlRneHFZYjRGNFdENlhSRTR1U3o2bVU2SlIwRXZZc1JxR0JzUFVtQ2JObmJZR1RJQ1FaZDBTalRGUWRYVU5pdnU1V29z?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "내신·학생부·수능 다 챙겨야… ‘고교학점제’ 학생 부담 키웠다",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wZXU3OWMzX1hlM3g2LVBFSUxXS1FhYjRNMnNBdjlvTEV0dGlsMUNTM1BnM2Z3TFhMdTA3azZWbzVZX3BZUGNodE84Wi02ZUlyYlIyWWhLcXc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "학교-학원 접근성 우수… 학부모 눈길 끄는 단지는",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNUdEamtlcFhJc3lmVmhEWFFoeXlQNVAwaUpnUmVBWHR5X184REpyOGpwSllaYkxrRkI3eVMtRXVnREhuMzU3cFU1bkx3SVhIMHBrcVVQcDgzUHRPbWlLeVRCZ3MzX3prZ0U0WmFXdzVNc2Y5dFHSAWZBVV95cUxQbllNdFM0TnZpQVNHcUZ3bDhoSjdQbFZTZlpwVzFWeVNiMS1RMzNTVTEzNV9DaFlzbkxGXzczSDlDUXN1U2hUamxJdUdwVzNTWDlndkE3c3RiWWJCNzgwQlhIcGM2b2c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "여명학교, 옛 염강초에 안착…통일부·서울교육청·현대차 맞손",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92MWROWHZNMGs2Q0o4Qm1RUFpIbTNUWjFoQ1B4VUdJdmlLSlBMSWpNcVVKLVk5cElZcDdQTmJtbjZXMDlmb3k3RVRVU1lmajZvYndxcDlxTjVqT2NKZ0VDc1pTQ0ZpYUR0eHJuSWp3WVM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "수업 중 코고는 줄 알았는데 심정지?…응급환자 살려낸 고3 학생·교사들",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnVWxseDAtUkdHWGtBUGkzMjJlVDk2eml4N2hqdlU4Y1NSWUFFZkQyeU41TG9RYUh1WnlXRnI4MHVaQnpJRXdZU3FFUklEVFNERTBpeDJPOW3SAVRBVV95cUxOV3ZmYW12S2xZV1FtOHluV0tWdHpiTW9WWmFSX3h6YXV2UXkydDNPc1hSamF2VU1YUjFTajF3aWo4d2h5RzEwMlRCUXdoc0dpamI1QkE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "검찰, ‘수능 모의고사 문항 거래’ 현우진에 징역 1년 구형",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVhMVk9GM0xWZjF0SGpmTVpMRGVkMnp3YmxoRDRBX2N6MWVaVGNtRVFDTkVwbmhNMEhlXzlYX0Y3Z29EWkxiMDVhbUpkX3NhVVpJY2NaTUc5VFBMaGJZYVRGa2hfbW02akw1ODZNRmtOWTNwQ1g3Z3pFZmNVY0xVVU5EOE5ya0k?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "중학교 방학 추천도서에 ‘李 자서전’…민원 폭발하자 결국",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wQVQwRDZuQzRIcVp4aFQ5WnF5MXFtbUdNU3IxN21JWXVkS1VReTNxZkVPR3NGWXF6S01URnlnOHpvbW5FUjdVZHJDZWxBNTA1Q2Z0SXRn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "미국서 ‘AI 로봇 교사’ 도입 무산…“성인용품 관련 회사 제품을 왜”",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sR3hJbkhHbW5TQm50eWRxVURPSGhucXVmbS0tb0FEV0lmeUhnUy0wSlpTTnk4RFFTaEc0ck1Ga1RBZUY1eHpuVkc0bHNIc0NHUDVzWWFYWjFkREFQMXJ2S0hqYXAyazVwTWN5MWhkdw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "서울 중학교 추천도서에 '李 자서전'… 민원 폭탄에 \"재검토\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fcVlTNGpxcFVMSkZIczRlaTNQdHJvNmhlYjBnWlpBaXNiSU9KN0pQTmNmYjNUa3RhdjM5ejZWR0p4aHg1RVROdmVaeGdYSlNiNmtXSVRlcFVjNnBZRFVobGNQaUN3WDgtUFM1aXp30gFzQVVfeXFMUDd0UjR3UnZXdFBHUVU5RWZMTmpjRTF1SVdyX0VrNDQ5VWQ1WExrcHpnRFY1ZXl4bXRsbW5SdGV3X3NZTEhkM2FObTdydFh6OVRNR1ZjNXpObkRyRVZ6ZXhpUXRHZ0JRYlo3eko4NE9DdlByYw?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [
@@ -103,6 +163,37 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "성남교육지원청, '교육 AI 대전환' 물꼬 튼다… 초·중등 교원 디지털 마스터 연수 추진 - 경기in",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HRThDWTBLYUhPbjVNZXJBMUs0Nk85dko1ZFRMWmxHMmRWQlRMTWI1X2ZhQnZycmxUUHVpSnNrdnZtWkU?oc=5",
+     "date": "2026-07-27",
+     "press": "경기in",
+     "related": [
+      "일간투데이"
+     ]
+    },
+    {
+     "title": "\"주말엔 안되나요?\" 군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방한다 - 경기in",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ucXVMMjB6NWJiLWNZSlBtajhiY0VxVV9KQXRyMmhqbVZ2Q2c2bS1hbFhab0ZnNkY1cEpfdlJOa2FoTHc?oc=5",
+     "date": "2026-07-27",
+     "press": "경기in",
+     "related": [
+      "경기핫타임뉴스"
+     ]
+    },
+    {
+     "title": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작…학교 업무부담 경감",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363732420",
+     "date": "2026-07-27",
+     "press": "중부일보",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -150,24 +241,6 @@
      "press": "시민행정신문",
      "related": [
       "중부시사신문"
-     ]
-    },
-    {
-     "title": "성남교육지원청, '교육 AI 대전환' 물꼬 튼다… 초·중등 교원 디지털 마스터 연수 추진 - 경기in",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HRThDWTBLYUhPbjVNZXJBMUs0Nk85dko1ZFRMWmxHMmRWQlRMTWI1X2ZhQnZycmxUUHVpSnNrdnZtWkU?oc=5",
-     "date": "2026-07-27",
-     "press": "경기in",
-     "related": [
-      "일간투데이"
-     ]
-    },
-    {
-     "title": "\"주말엔 안되나요?\" 군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방한다 - 경기in",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ucXVMMjB6NWJiLWNZSlBtajhiY0VxVV9KQXRyMmhqbVZ2Q2c2bS1hbFhab0ZnNkY1cEpfdlJOa2FoTHc?oc=5",
-     "date": "2026-07-27",
-     "press": "경기in",
-     "related": [
-      "경기핫타임뉴스"
      ]
     },
     {
@@ -238,13 +311,6 @@
      "title": "“현장 부담 너무 크다”… 경기도교육청, 고3 운전면허 취득비 지원 사업 중단 - 중부일보",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZXy01MW4tUUdXcEpqZFo2TXFBQ3lPTnVJSlBENHBJSWxYQy1aZTJTaGY5anJURV9qcUtSTkpBRXpmN0pwSzBhWTVyR3BnMFVpXzhLTmJvRmx1bVRjdkRIeXBWVlNTei1OTjd0YzVxYw?oc=5",
      "date": "2026-07-26",
-     "press": "중부일보",
-     "related": []
-    },
-    {
-     "title": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작…학교 업무부담 경감",
-     "url": "https://www.joongboo.com/news/articleView.html?idxno=363732420",
-     "date": "2026-07-27",
      "press": "중부일보",
      "related": []
     }

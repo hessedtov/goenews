@@ -3,6 +3,60 @@
  "built_at": "2026-12-08T16:36:32+09:00",
  "sections": [
   {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "‘흉기 사건’ 중학교 다시 등교…교육청·경찰 ‘학생 안정’ 도와",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FLTZzbEdTeWNjN08zRXlzVzZQQUxYb2RiR1E5T29aNk8wYVloODlhTWx0c3VoR01WaGlfVm9NU1E0UG1la0RZcmhXZzFzZ2h5TlZfN3EtNFVlQQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "대학생들 내년부터 AI 구독 무료… 정부-대학이 400억 지원",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjcll5RUJkT2wzLTd2bGM0dlI3aU80SGlSNUlTbWpIQzd0QVdBSXc0T2pacUxjdmRqZEFHR0FZYXFacnNod3VVN2VudTR5cmpWTVNKVTFMbzB2ZUsycWs5dVdUb2FxWXNRZTVBVjVNWkVndmJlVnfSAWZBVV95cUxOUXozOWNlMjhFRUJuQVZBTkh3d0FZbV9wYUZxZUZhOFFrSkxXZ3hObkNYZDRaTk5tZmhfQkFZMDNQQjFvUGh3UTA3dFR6cjY0X3JlRWgxNlBJcFdPdG5NdEk0Qm9Lc1E?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "경기도교육청, 조리종사자 460명 증원 추진…안심 급식·종사자 건강권 보장",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWndnZnFjcDc4OEpKQllBXzU4OUhYVnAzelNIN1AxV0pIb3RwY085TkRtaXZ6RjdxRmtsX2NaaHVjaFFBZl9vak8zcDZyTFZyQkdJc0xraTlCZG1GaEpNOGsxc2tuMjNxUExTdHJWeGZURXpTaXZ5UnAtcDhGdkxLWmkyWQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "[정책 이슈 알려줘] “AI 구독료, 학교가 내드립니다”… 대학생 공동구독 200억 지원",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pTjUzeF9rOXl5a2hYUEU4czJabG1zcUJjZ1RJWHdPVFhZVXRqNkItN0NuczdPVXkxRERJbUQxcUx0NUJPY3JBeUI4a0tJTDVWVjJzOUJoTWTSAVRBVV95cUxQZGRfSjNleE9CM0tjUnRNX25mcDRjb1BSdHlKVWZTaFhDYVp5V3RieDZOVE9KTnNaNG13djc5VDZYeVNJd19Cc1B1dUVzMy1MT1JoOUs?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "경찰·교육부, 학교 내 긴급 경찰 출동 ‘비상벨’ 설치 추진",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSXljRndOOHV5VDgtNXd6ajNUS1N2bXRieV9FN3NuWFF3M2RXQU1uQjBlWDhyN2FlbVI3Nlk0anV5M1QzTEtScjVMYmR4WkpjWmZ0MDJyM3F0XzB1LUs2OEJfVmhpU0xrWExkdUZEbHJtU0xxQUtITGNHUnlzT05EcFE5ckcyUQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“학교보안관, 급식조리사 더 뽑아야 하는데”…교육감들 “정부, 인건비 보태라”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qMzBFQ1I4VnN5X0ZyYnZsaG5vTGdmSHBheFY0Sl9JLUh3eXZHaTNNNEthZmNLdlJKOTZhcVY2ekZRbU93b0RDYnhnV0JjelUxS3N1WUVn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "학교에 경찰 출동 ‘비상벨’ 설치된다",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0eUc3ckh3ZFZlVy1oaWpyUndYZXlTT1pINTI3bU02cGRiR3J4X3NuTEtsakgwU2lFQ3hFRWRWMmpjLUtvcklOM2RnNXFQb1UyNzNRdWhvSzV5RUVsclQ3b0ZpZjRfZlpyM3R0eHBNVXN0UQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "전남광주교육청, 학교 업무 교육청이 먼저 맡는다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54X1hRbGtLbHg4dU1GOTMxd20zWktUSXlQQktrWWttQml0bVR1dTcyUjJWcGFJX3RUVHBCMC1Fa0xCcmhuWF9XZGN5cXU2YWp1RVd6UGxPbmFFcmk1QzUyZmpjYl84S1p6T3FCYWxB0gFzQVVfeXFMTy1veGNCeEVvT19FUGZ2MDg3cE1KaEcyUXRJYjJSTDdZOGg2MHhnZ1F5dUZFZVdkb1Z2dmx1RTA3a1I4OXVCRUdJTUdycGN5WkdBR0FiZGhIN29KOTA0U0E3LTJpeDNzWkthWVpsOUFmNTZ6Zw?oc=5",
+     "approx": false
+    }
+   ]
+  },
+  {
    "name": "경기도교육청",
    "note": null,
    "items": [

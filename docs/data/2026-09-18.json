@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "SUV의 공간에 세단의 주행감 담았다…볼보 전기차 ES90 타보니",
-     "url": "https://www.khan.co.kr/article/202609180000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "교육부, ‘경쟁률 확인 후 지원’ 3명에 접수 취소 권고",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BZzM4UWxjRlVjbDhUcDVZSzVDZEduZXVxaGRIcHp4VlJua3NOS0VxUXVXdS13M3N3TjFueEZZelIwRTl4Rk1zamJkVktfckJuUS1nVEZwQ0laQQ?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "지창욱 vs 배용준… 누구 스캔들이 더 요란할까",
-     "url": "https://www.donga.com/news/Culture/article/all/20260918/134692360/2",
-     "approx": true
+     "title": "수능 서술-논술형 도입? 학교 수업 먼저 글쓰기 위주로 바꿔야[기고/이보미]",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KVlBlOENGVW5wckw5T2dvMlEyM3ZjaWZ0ck9MLXVYMHFoYklLdUhCSEFMZEN5eVlzWmhIaXJUZElJeHZEd3l2X2dIbVFPZFFFRktoNVY3cUhoUFdFRDZrQnpRVE9OQ2VaV1B0MmRTRlZaVEctamfSAWZBVV95cUxOQTJwWXBGTDRQLWNWUjU2VFJJN0g1c1gxU0pQVFZTMlJ4aXo5OFoxZ1hRRHdOM1hHSG9sSjVzVHBlMGgyWnFaTS04MmtCT0NVaE45d0dBUGpTTjZIaTVabWJFQmxZTkE?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "美, 3년 만에 기준금리 인상…글로벌 긴축 시계 다시 돈다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260918001006",
-     "approx": true
+     "title": "탈북 청소년 ‘여명학교’ 건립 반대하는 주민들",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XNDkxX0tDTWlvenhTekllRkgxWUhOWXpydEVtR3BKdkxYSjllVXBIMjZyN2MySWw5MHRtRjZmQlRZb0l1MGt2Q2lUYzdzTVZlNHRnSnFoeENZNXJHSUdHZmxJaFJVVjJRTDQ4SmQ4NA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "서울 유일 탈북청소년학교, 지역민 반발에 또 떠돌게 되나",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iUVZDVno0Y0V5THo1UnhGR200elFLSk1kbWFPanZTc0lTOEJaek1zNi1KYTRRRUF3azVpRk5LNFZaQl9LR0RNeWc1bHJVdUxrOHdRSjh6NUPSAVRBVV95cUxORXhWODF2T1ExNEJjR0hFZFYwaDJVREpYV3luWGRXU084WDdTOHZjYU5YVURSdHp2UWtteXJLbXhQYmFvQmlUZzVnVERjSzJFVG5PSng?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "교사 폭행한 초등생 학부모, 아동학대 혐의로 교사 등 고소",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMEVSekwwWFJKQTZ6bDE2S29VekhnWmV0dzNUWVZhd1E0ZlJ2NHZPaktneU1JUk9LOEhMbXJMZTQxNi1Oem1xX0FzWnVBNEJPUnVSUHgwd2p0anEtY2FURE5GbU5qN0VrV05Zd2RwY180SW1iM1pDY1NOeGpCMWZWakNpZHJpcUFiVHVYeUdUREZtdVFwdlE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "교사 머리채 잡은 초등생…학부모는 학교 측 고소했다, 왜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nMGlyNktmSkV6R1kzVV9kWDc1QmI3U0lIcjhoekRydmdlMFhZZkZPam5rTmRFX0JTN25DcjYtSE0yVXRQUHZGR3BLNlNQWVlmejRrR2RB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "서강대 RISE사업단,한국핀테크지원센터와 함께 외국인 대학원생 핀테크 인턴십 운영",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cXNBTkpXeWZBVF9NYWJ2d2lZYVM1U1BoSmUtekVoWHhZeHdzX0pOUFZMeU9WWnpVYmJIZ3VXSmYzazNjNHZXLU1INEtRZm5IS0JwZkJ3ejNFbnUwX0h4SnZYcXFzU1k?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'품질 논란' 수업용 태블릿 교과서, 알고보니 '650억' 입찰 담합",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yemtRZE0tVnJ4MTFHQzZBWWE4MENQaGpOYUVGajY4S2tvQmZ2X0FlVWZLNEhnQ2c4ZnItdDlmSkNfLXptU0E4UWdOVHFocG1kTS1MOHFXTnRveWlKU0ljaUdYQ29DQUxuVmd5RVVB0gFzQVVfeXFMT3JVWS0wczA0RnNOU3pzTFJSUTNQSXhwYUtvYVdyS0ZXYmZ1a0Y5Q3BEYXh6cE85dklBSjAyNXZESEdpQnN6UmtNMkFwNkZWUHRtREFwNGV6cEtqQkpERkt0UHlqQ1lEbWhLdURORVFGTWlFOA?oc=5",
+     "approx": false
     }
    ]
   },
@@ -49,17 +79,6 @@
      "related": [
       "경기탑뉴스",
       "화성인터넷신문",
-      "웹이코노미"
-     ]
-    },
-    {
-     "title": "경기도교육청, AI·디지털로 달라지는 미래 교실 체험관 운영 - 경기평화신문",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MY1BFMVBSN2kxNzU1c0ZOd25kUk5vMmt1cG16ZXdwVXk3Y1cyWThOc3pyZ1VDYmFEMEU3eGEtMjlYUURHQmVNTFpB?oc=5",
-     "date": "2026-09-17",
-     "press": "경기평화신문",
-     "related": [
-      "누리일보",
-      "서울뉴스통신",
       "웹이코노미"
      ]
     },
@@ -117,6 +136,39 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, AI·디지털로 달라지는 미래 교실 체험관 운영 - 경기평화신문",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MY1BFMVBSN2kxNzU1c0ZOd25kUk5vMmt1cG16ZXdwVXk3Y1cyWThOc3pyZ1VDYmFEMEU3eGEtMjlYUURHQmVNTFpB?oc=5",
+     "date": "2026-09-17",
+     "press": "경기평화신문",
+     "related": [
+      "누리일보",
+      "서울뉴스통신",
+      "웹이코노미"
+     ]
+    },
+    {
+     "title": "안성교육지원청, AI·디지털로 이주배경학생 맞춤수업 디자인하다 - 경기헤드뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnY3IyVVdmLU9fX3paenFzWTR6Qk1sNXVJb0VZUW9yWU9fMUdNNVRaMDNjNm43emlGYTFVQkIyWDhSZVB1QVc3MHdTeHRLQ1o4VFZmdzg0djR0Zw?oc=5",
+     "date": "2026-09-17",
+     "press": "경기헤드뉴스",
+     "related": [
+      "한국글로벌뉴스"
+     ]
+    },
+    {
+     "title": "경기도 직업계고 학생 취·창업 지원 팔 걷었다… 15~16일 킨텍스서 박람회 개최 - AI경기방송",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBldVJYcUItbU5kc1pXSFJweUg0NFRqMzhzdzJ0WldZS3pZcFpQeGdxZ1V6dThWWXZaMHI4VkVyUl9sdFhsVXljcC1KMTRYcXFIcHc?oc=5",
+     "date": "2026-09-17",
+     "press": "AI경기방송",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -149,26 +201,10 @@
      ]
     },
     {
-     "title": "안성교육지원청, AI·디지털로 이주배경학생 맞춤수업 디자인하다 - 경기헤드뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnY3IyVVdmLU9fX3paenFzWTR6Qk1sNXVJb0VZUW9yWU9fMUdNNVRaMDNjNm43emlGYTFVQkIyWDhSZVB1QVc3MHdTeHRLQ1o4VFZmdzg0djR0Zw?oc=5",
-     "date": "2026-09-17",
-     "press": "경기헤드뉴스",
-     "related": [
-      "한국글로벌뉴스"
-     ]
-    },
-    {
      "title": "금상 6명에 16명 단체 금상까지…경기도 농생명산업계고 전국무대 빛냈다 - 월드장애인사랑뉴스",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HaGdUUGt3a0tvNnBoQ0UzSGJCNDBGUjVVeVhyMUVsbXpiRUVWVDBBNUNxTGlnY2VLY1B3TXYxR1hia2MzdndBR05hUGI1UUVIRm44S0NfTkFTZm5yOWd4cGo5Rm5NUGZxcjZXbkNlTQ?oc=5",
      "date": "2026-09-17",
      "press": "월드장애인사랑뉴스",
-     "related": []
-    },
-    {
-     "title": "경기도 직업계고 학생 취·창업 지원 팔 걷었다… 15~16일 킨텍스서 박람회 개최 - AI경기방송",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBldVJYcUItbU5kc1pXSFJweUg0NFRqMzhzdzJ0WldZS3pZcFpQeGdxZ1V6dThWWXZaMHI4VkVyUl9sdFhsVXljcC1KMTRYcXFIcHc?oc=5",
-     "date": "2026-09-17",
-     "press": "AI경기방송",
      "related": []
     },
     {

@@ -183,21 +183,41 @@ class Classifier:
         return S_FIELD
 
 # ── 주요언론 교육 헤드라인 (9개 종합지) ──────────────────────
-def headlines(day, conf) -> list[dict]:
+def headlines(day, conf, past: bool = False) -> list[dict]:
     """중앙 9개지가 전날~오늘 아침 사이 낸 교육 기사 중 대표 1건씩 고른다.
 
     각 사 종합 피드는 정치·사회 기사가 섞여 교육과 무관한 머릿기사가 뽑혔다.
     그래서 구글뉴스에 'site:도메인 + 교육 검색어'로 물어 그 신문의 교육 기사만
     받고, 제목의 교육 핵심어 점수가 가장 높은 기사(같으면 최신)를 대표로 세운다.
     overrides/<날짜>.json 에 손으로 적어두면 그쪽이 우선한다.
+
+    past=True 는 지난 지면을 다시 만들 때 쓴다. 구글뉴스는 지난 기사의 시각을
+    주지 않아서 'after:/before:' 날짜 검색으로 받고 날짜 단위로 거른다
+    (월요일 지면은 금~일, 그 밖에는 전날 기사).
+    전날 지면에 이미 실린 헤드라인은 다시 고르지 않는다.
     """
     hc = conf['헤드라인']
-    hi = day.replace(hour=hc['마감시각'], minute=0, second=0, microsecond=0)
-    lo = hi - timedelta(hours=hc['범위_시간'])
+    query = hc['질의']
+    if past:
+        back = 3 if day.weekday() == 0 else 1
+        d0 = (day - timedelta(days=back)).date()
+        query = re.sub(r'when:\S+', f'after:{d0 - timedelta(days=1)} before:{day.date() + timedelta(days=1)}', query)
+        lo = datetime.combine(d0, datetime.min.time(), KST)
+        hi = datetime.combine(day.date() - timedelta(days=1), datetime.max.time(), KST)
+    else:
+        hi = day.replace(hour=hc['마감시각'], minute=0, second=0, microsecond=0)
+        lo = hi - timedelta(hours=hc['범위_시간'])
     strong, weak = hc['핵심어'], hc['보조어']
     drop = re.compile('|'.join(re.escape(w) for w in hc['제외어']))
     skip = re.compile(r'^\[?(사설|칼럼|사진|포토|영상|부고|인사|오늘의|속보)')
     tmpl = conf['구글뉴스']['틀']
+
+    used = set()                                     # 직전 지면의 헤드라인
+    prev = [f for f in sorted(DATA.glob('20*.json')) if f.stem < f'{day:%Y-%m-%d}']
+    if prev:
+        for sec in json.loads(prev[-1].read_text(encoding='utf-8'))['sections']:
+            if sec['name'] == HEADLINE:
+                used = {i['title'] for i in sec['items']}
 
     def score(t: str) -> int:
         t = t.replace('대학교', '대학').replace('대학원', '대학')   # '학교'·'학원' 오인 방지
@@ -205,7 +225,7 @@ def headlines(day, conf) -> list[dict]:
 
     def pick(name_v):
         name, v = name_v
-        url = tmpl.format(q=quote(hc['질의'].format(domain=v['도메인'])))
+        url = tmpl.format(q=quote(query.format(domain=v['도메인'])))
         best = None
         for e in fetch(url):
             link, when = getattr(e, 'link', ''), parse_when(e)
@@ -218,7 +238,7 @@ def headlines(day, conf) -> list[dict]:
             t = re.sub(r'\s*[｜|]\s*[^｜|]{1,8}$', '', t)   # 끝의 "｜퍼가기" 같은 꼬리 떼기
             if not (t and link and when) or not (lo <= when <= hi):
                 continue
-            if skip.match(t) or drop.search(t):
+            if skip.match(t) or drop.search(t) or t in used:
                 continue
             sc = score(t)
             if sc < 2:
@@ -343,6 +363,22 @@ def collect(day: datetime, conf: dict) -> dict:
             'sections': sections}
 
 
+def save_index():
+    """발행본 전체로 index.json(날짜 목록)·search.json(검색용)을 다시 쓴다."""
+    index, flat = [], []
+    for f in sorted(DATA.glob('20*.json'), reverse=True):
+        one = json.loads(f.read_text(encoding='utf-8'))
+        index.append({'issue': one['issue'],
+                      'n': sum(len(s['items']) for s in one['sections'])})
+        for sec in one['sections']:
+            for it in sec['items']:
+                flat.append([one['issue'], sec['name'], it['title'],
+                             it.get('press', ''), it.get('date', ''), it.get('url', '')])
+    (DATA / 'index.json').write_text(json.dumps(index, ensure_ascii=False), encoding='utf-8')
+    (DATA / 'search.json').write_text(json.dumps(flat, ensure_ascii=False), encoding='utf-8')
+    return index, flat
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date')
@@ -370,17 +406,7 @@ def main():
     (DATA / f"{issue['issue']}.json").write_text(
         json.dumps(issue, ensure_ascii=False, indent=1), encoding='utf-8')
 
-    index, flat = [], []
-    for f in sorted(DATA.glob('20*.json'), reverse=True):
-        one = json.loads(f.read_text(encoding='utf-8'))
-        index.append({'issue': one['issue'],
-                      'n': sum(len(s['items']) for s in one['sections'])})
-        for sec in one['sections']:
-            for it in sec['items']:
-                flat.append([one['issue'], sec['name'], it['title'],
-                             it.get('press', ''), it.get('date', ''), it.get('url', '')])
-    (DATA / 'index.json').write_text(json.dumps(index, ensure_ascii=False), encoding='utf-8')
-    (DATA / 'search.json').write_text(json.dumps(flat, ensure_ascii=False), encoding='utf-8')
+    index, flat = save_index()
     print(f"· 저장 docs/data/{issue['issue']}.json  (누적 {len(index)}일 / {len(flat)}건)")
 
 

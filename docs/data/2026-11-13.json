@@ -8,15 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "전격전 ‘뜨거운 감자’ 전력…메가프로젝트 ‘심장’은 뛸 수 있을까?",
-     "url": "https://www.khan.co.kr/article/202611130600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "[이상한 책을 보았다]학교 전설 100개 알면 죽는다는데, 왜 알고 싶지?",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHWGVkbVJFWTU5d3UzM3YtTFBmdU1aNGhxVVkxZWsxZGs4cWt2ZGhDUXRKSDc0aWRVV09XOThJSUJXc19kQnRlclRyYThVMVhTZXVtbUxsQjg4dw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "수능 끝나면 온천으로⋯수험표 내면 워터파크 1만원",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOOU5sZ1JSV2JmOVVkOU8tWWpfaUNjelBrS2FXNi04akJCQkZYYVpsOTVPZEgydXBuMjc5R1luTjI3a2haMXhiMnpaVXotTkQ5cmdybHNITG8?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "학교 화장실 불법촬영 고교생, 스터디카페 화장실서 또…",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3X2FNdnJsaF9XeGlhVGZWeWJ5VmZrVnBYUHhEeEZKUi0xT1puRlgyMU04dzdUZjBFLUJnX25DNzAxWHAwa2dHNW9oTEZJbExCNHR6czdNVnQ2cFdTQ19vcGNsMmxGd2NMUUR4OTdIQklzLXZyVmfSAWZBVV95cUxPRktTQkVWNUJ4SHRZYnFJZERRNVVFYWpVak42UWFPRlRYR2VTT3Y4bFd1bk1IeFRUcVdKYmtfZXlGWXkwRUNRTHo3TFRKWm5pazBpVVRtaUM1bmtXckdiblB0cUlqTWc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "새벽 2~4시 도로 위 시한폭탄… 화물차 사고 치사율, 승용차의 2.7배",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261113010002",
-     "approx": true
+     "title": "경희사이버대학교, AI·XR 교육 본격화… 실습·체험형 학습 강화",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdnRZaXZELW40MTVKOXdhYTU3Y2ItS3BOUGpNcHdrYk55X1o1Q29MMkN1R1E1RDhtRXR5UlBpcG03NUNPdF93bXlFZVNqWDNTeWpOdTZnYURfbHczRkg2VHExbmFVZExFODFIR0ZPbkxmM1FHc1JaVGtudk5aOHZUbVRLYw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "“12년의 배움 믿으라”…안민석 경기교육감, 수능 앞두고 격려 편지",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LY1IzUlk4eEJiR0pVR2NUcExDZ3AyUURmYV9VVVF5TGNqU3E5VDNFa1BtdF83Z1F3OTZ3RjVCX3gyRWVRS2lJRld5SWhxM0d0clFuaUdaN0jSAVRBVV95cUxQczhMOGpSeGFyNW1WSktuVUpuR3NFeVNsS0xGX3JlaFlLbGhwd2VkXzNNR3J1aWF1TzVUU3RibHBieEsxaG9RTlhHbzh2ekZDR0RPbkc?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "역사 강사 황현필, 경기교육청 초청 강연서 사실 오류 논란… 도의회 \"검증 부실\"",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVFpaUWtzOVhSVmwxUUx6R2Y4ZEhpREFqOXpicVoyNDBnd1FjekFfdURoeWpNNVpsU2t1OG1RbTZaSjJVdE1NeTdRM3EwZmZybWpaM1Y2TzdPTXdsSHBXVDhncmFHZDJkRnNicUt4aXVnc3h6VXQ1QzVHdm1kakJqS0pSaVRPQ1R4b0JlYmx5YXU?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "경상북도교육청, ‘2026 AI·디지털교육 축제’ 21일 경주서 개최",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mWmk5RlB0VEZRWl9laWwzTmh4VUZ6dV9DazFuNVRuYVQwdTJFajl0ZFZEYktFWURnVTNrUTJySGl2T202a1AySmZVUFNmMDRFVVNKcjBn?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "사관학교 통합 ‘급선회’…육·해·공사 남고, 본교 하나 더 짓는다",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkc3hLR2Y5RGdJWk5GNENfN3E1TVB1M2J1N051UW1WVFlaLXlUSzlUMjVKQXc5eGZGR0tPdW5pMUxqT0ZDWFdpcVRHOG13TWRPc2hpeXNZVmFrUlA3b1BoT0dBVURBd2VsUGd3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"수험표 들고 과학관으로\"… 국립대구과학관, 수능 수험생 무료 입장",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2JSaW1CODhNcFoyRnBRWnAyalFhUVNISklCeUlXdGkxWU84cldIYXBuX3hqQzVqSUQ3R0gyQmNCMngxMlotTFVjV2FOajFITTA0RGNFTXM5U09mZTltMzB3eHpDQnJkbUExd2lR0gFzQVVfeXFMTmlCd1dLUGFOV2tjTHZsTHRySGtVd2E1a01QNW9xbmxZYXFPcThhWXRRZkowN0o2SlJrMi1HdXdERUdzbm44Y0ZBWjY3dWs3UFNsaVcwRXpfZDRfUng0eExqSWlmZ05uakJqYklBV1Jzc09ucw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -106,6 +148,26 @@
    ]
   },
   {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "시흥 서해초 학부모회, AI 활용 인성 그림책 출간 - 한국교육신문",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01eDJZOFh5ZDhKMXVFVExDd3ZieGdyOHdKR3Z1ektnalEzd3ZyUDhoNmtoenpNNGQ1Q3dxSllnTVM2bXVSelVwZV82c2o2OEh6N21ScmlfbzJYenAyREpz?oc=5",
+     "date": "2026-11-12",
+     "press": "한국교육신문",
+     "related": []
+    },
+    {
+     "title": "안양과천교육지원청 AI로 넓히는 배움의 가능성, RAS 특수교육의 미래를 열다 - 누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IcEQ1OGZIZlpJVE84THFNOGEtaHFFYnlKOHRvb2hSRERfYTV2RlNnUFVuNXNKeTZaYUhaMkVEbDhZUUhsYkhvT3RtOFVrdkdrWFZtbFMtU0xXN21a?oc=5",
+     "date": "2026-11-12",
+     "press": "누리일보",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -117,13 +179,6 @@
      "related": [
       "타임뉴스"
      ]
-    },
-    {
-     "title": "시흥 서해초 학부모회, AI 활용 인성 그림책 출간 - 한국교육신문",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01eDJZOFh5ZDhKMXVFVExDd3ZieGdyOHdKR3Z1ektnalEzd3ZyUDhoNmtoenpNNGQ1Q3dxSllnTVM2bXVSelVwZV82c2o2OEh6N21ScmlfbzJYenAyREpz?oc=5",
-     "date": "2026-11-12",
-     "press": "한국교육신문",
-     "related": []
     },
     {
      "title": "용인 서원초, 학생·학부모가 함께 만든 등굣길 ‘스마트폰은 잠시 OFF, 즐거운 일상은 ON!’ - 경인신문",
@@ -186,13 +241,6 @@
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHMHcwSkI2d1VqdmdQSkNLeEpRSzNYR2NOTzB1LXVQa0ZicFRrSUFPOUpYMXhSRHAyYXJtWlJITTAwYXZDMXlfSWlKbnkxaEtvckpodGxOLXJURjZMNG5qaDMwOTVRWmdvelFVNFdqM0FCZ9IBckFVX3lxTFBHMHcwSkI2d1VqdmdQSkNLeEpRSzNYR2NOTzB1LXVQa0ZicFRrSUFPOUpYMXhSRHAyYXJtWlJITTAwYXZDMXlfSWlKbnkxaEtvckpodGxOLXJURjZMNG5qaDMwOTVRWmdvelFVNFdqM0FCZw?oc=5",
      "date": "2026-11-12",
      "press": "경인종합일보",
-     "related": []
-    },
-    {
-     "title": "안양과천교육지원청 AI로 넓히는 배움의 가능성, RAS 특수교육의 미래를 열다 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IcEQ1OGZIZlpJVE84THFNOGEtaHFFYnlKOHRvb2hSRERfYTV2RlNnUFVuNXNKeTZaYUhaMkVEbDhZUUhsYkhvT3RtOFVrdkdrWFZtbFMtU0xXN21a?oc=5",
-     "date": "2026-11-12",
-     "press": "누리일보",
      "related": []
     },
     {

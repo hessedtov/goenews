@@ -8,9 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "조작기소 특검법, 오늘 국무회의 상정…이 대통령 순방 중 총리 주재 의결",
-     "url": "https://www.khan.co.kr/article/202611170743001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "수능 코앞인데 추가 대책?···교육부 ‘통신 차단’ 밝혔다 철회 “현행법상 사실상 불가능”",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeVFNaVdIeEZUdUZUeVFFcUlxeERIUExFRlp5VE41MkFXR2VQNkZ6OE5Yb3FUb2hMajJja3Y1bVJjVXpmc0YyaUw5QnQtSkVfMDNQSzFaaWt4UQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "“미래 수능서 AI 쓰게 하자” 7개월 전 서울대 교수의 제안, 왜?",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJRmZhOV9EMm5QaHB6WjF0QjY3OGtQbEFSZ2ZjMmZsUnp0WFBYQmQwNzJrb1dJcGQ2X18zdTNHdGxYODQ2TEpKSkRScmc4VWxUdG9Nc3ppSWY?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "교육부 “수능 연기 없다…초소형 카메라 대책 마련할 것”",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13bWYxODRRMlFrQzQ5V1ZDWU1rRjM3U083WW4xMUFqbXVRWkE0bW1jM0JCdmVUMi1UN1BCd0ZINjZXVzVlSVRQTFFPd3VXNHJ5WUR3eE5XRzFTRlVTamw1VU8wZGtXWXJRbldvUWxwSWZvOThqZlHSAWZBVV95cUxOTGpDU2c3WExjMGI0eWFYc2JyYUhya1NRbTRJU1lXbWh5RDFZNC1VZ0xzRFV2YU1yY0pucHdPVG9UekE5YkhRT1k4RnNCZTRIbmQtdXJCMjZVbW1XWVp0YkR2MDk4b2c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "교육부 “수능 연기 없다…AI 부정행위 추가 대책 검토”",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnVaZHhJZ21PdllPdmZZZTRTQ3lmNWUxUnBJazFacG5xQlkzV1o5TUhvVjRYc1FaWUxmbV80TmVFc3lWZXpPckZhU1pSSVgydnRKbE9zNHQzWThQaWdOUjRJOXQ4bkZHZndDR3BiVHhpOXRnVnA2ZTRtNE91TzdmZUx2TQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "“거기 안경 좀 봅시다”…최교진 교육부 장관, 수능 시험장 준비 점검 [한강로 사진관]",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBieWx5VDZ6MDZZbzIxQWltVUlpbEU4RTBuWGdIN3dRWUQ4NUM0Umk3TGFGYTAzVmg1TnkwWEtoWFU0VGxUNjhXZWd5V3FYNWJZSVhSMWVlUDXSAVRBVV95cUxPRWhUX0t5S1ZEdTFMVVZCOEM3ZTRyYWZWZl81YzM0R2N5SGlWeWd0bEpxa1JxejZCeVloQkJwajRJTnEwaEZvTlZyVlF4a2xGaFdUdGw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "\"훈련도 공부도 포기 못 한다\"…대한체육회, 수능 앞둔 국가대표 학생선수 4명 격려",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSC1vVTFiN1RnbjYyMXA0WlQ3YmhqV0lYT0F1cVI4cElHLXl6VUNfRGpnS2JveExzVTZDZXB4b2hNSzNyWEhHbloxTm1QdjFsZmJHNFRjNktFRlJwS2tMR3hMUFRTejhTTGV2X1VjVEs3VTZmVnFscWVXNzdMZmhfNXVIeEFJSmN5NU5v?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "전복 174마리 훔치고 어민들 무고…고교 교사 해임 정당",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41Z0FuSEFka1gzWHNkcFNGREtVTkVDTXhQMTRHZ0VELUwtNVJncm1raXhZdy1wYTJYS2NEc3dmWkVhSmxxM2E4M1ZpSVF2VmlpWUNvUHJ3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "최교진 교육장관 “수능 시험장 통신 차단 검토…과기부와 협의 중”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZRTc0cmJMTHdyTXVEaFVmdzA0VnZnVnQyWm5QdGVlTEZJajE2V3c2c0xUTV9ub2JQdG5iMzRtZzBjQXVIREZEOTFhWFJTcHo5SjdrUVpFU2l0bTJyWjJZc0toVVJjLXB6b2c?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'처벌 대신 대화'… 울산교육청, '관계 회복 숙려제'로 학폭 해법 찾았다",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HOENpdlFJeGk5OTBhN25RYTBwM2dvUXdCWFFhdWZXYlJtZ0d2djNVQ1RBR3lIT21RSVZaUFFGOGFlLTBNbWxZX1NZclBWaHZPeWc2SXBiSjRjMS1KR0JLcUI3OW5qYlpiX0pCSkVR0gFzQVVfeXFMTlJCT1VkMmkzNjJGVWxDUXV3d3dMYk9FaXNtRUxnejNQOG5RTjlRQnNBQTR2d0tsOHRuTm1TU1lNT2QxSEdvMHUxYXFreUVHcjZZYzhzQTFrRHhqYXl6M1VBY0tPS05KUjg3bldsSDZEcXNHbw?oc=5",
+     "approx": false
     }
    ]
   },
@@ -18,17 +66,6 @@
    "name": "경기도교육청",
    "note": null,
    "items": [
-    {
-     "title": "경기도교육청 \"2027학년도 수능 ‘AI·스마트안경’ 부정행위 원천 차단 총력\" - 주간한국",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uazBmak1UZkpRbWh4MlJieHZDUEduQlVSaDhseDNBbl82dGtkQndJN1FWOUhQZFNCSDlObkYyQ0dESXVILXdxQkY2SXNQakMxaW9SRUxqa2F4cV82clVNRE1Ib0ZxRHZ3eUxzSDBaZnRfZzdE0gF0QVVfeXFMTW5rMGZqTVRmSlFtaHgyUmJ4dkNQR25CVVJoOGx4M0FuXzZ0a2RCd0k3UVY5SFBkU0JIOU5uRjJDR0RJdUgtd3FCRjZJc1BqQzFpb1JFTGprYXhxXzZyVU1ETUhvRnFEdnd5THNIMFpmdF9nN0Q?oc=5",
-     "date": "2026-11-16",
-     "press": "주간한국",
-     "related": [
-      "아이뉴스24",
-      "파주에서신문",
-      "더코리아"
-     ]
-    },
     {
      "title": "경기도교육청, 디지털 수업 우수 사례 100선 발굴 - 글로벌뉴스통신GNA",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5NjM2dlpzVVYzMHJaX2tMbHpLbEtwOU85S1llcFRfNVAwcGZYblF2NkNvamdQbzQ3T1hfcHA0aVNmQWtXY003bXBNSGdBU2V3Y2NwM3pJRHB2WVJHd0RlYzNoZ25XbkxVQlA4TGpMeWtOOVpX?oc=5",
@@ -48,16 +85,6 @@
      "related": [
       "동방일보",
       "전국매일신문"
-     ]
-    },
-    {
-     "title": "경기도교육청, 수능 'AI 스마트안경' 부정행위 차단…702명 투입 - 신아일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qR2pHTFZWZ1VGU2Y5ZkJmdFVoRkJMWU5tWGpBb1hoMkN2UXdON25CNWhzUXdsVF9lVVNobVp2Sy0xc3BHOVVOYkcxY3Eta0NqNUxHMjNoeTQtNUI5Qk05NEFUMlBDdFYzbkticmVUYm0?oc=5",
-     "date": "2026-11-16",
-     "press": "신아일보",
-     "related": [
-      "메트로신문",
-      "내외뉴스통신"
      ]
     },
     {
@@ -98,6 +125,24 @@
      "related": [
       "코리아투데이뉴스",
       "서울뉴스통신"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청 \"2027학년도 수능 ‘AI·스마트안경’ 부정행위 원천 차단 총력\" - 주간한국",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uazBmak1UZkpRbWh4MlJieHZDUEduQlVSaDhseDNBbl82dGtkQndJN1FWOUhQZFNCSDlObkYyQ0dESXVILXdxQkY2SXNQakMxaW9SRUxqa2F4cV82clVNRE1Ib0ZxRHZ3eUxzSDBaZnRfZzdE0gF0QVVfeXFMTW5rMGZqTVRmSlFtaHgyUmJ4dkNQR25CVVJoOGx4M0FuXzZ0a2RCd0k3UVY5SFBkU0JIOU5uRjJDR0RJdUgtd3FCRjZJc1BqQzFpb1JFTGprYXhxXzZyVU1ETUhvRnFEdnd5THNIMFpmdF9nN0Q?oc=5",
+     "date": "2026-11-16",
+     "press": "주간한국",
+     "related": [
+      "아이뉴스24",
+      "파주에서신문",
+      "더코리아",
+      "신아일보"
      ]
     }
    ]

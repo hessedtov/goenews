@@ -7,10 +7,52 @@
    "note": null,
    "items": [
     {
+     "press": "경향신문(서울)",
+     "title": "“학부모는 ‘고객’이 아냐”···일본판 교권보호국? ‘학부모 악성 민원 지침’ 만든 일본 정부",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sU082cWJiVTRXTlptNjY4SGJZWmpIREZJc1dHMl9xZW9yck5yYjNBN1hCbkxCck1CeFBjdDdFSFFpWXBMa2RaWU83aExKUzNXWFpORHFVX3NpUdIBX0FVX3lxTE9GMGVuZVVuX1ZxMzJwNjcxS2QwNHZfRmJWX25zcTFlcGFNTFNCUlk0Rno0ci04RzhlNndtZU80MnZhVmhGSmhXMmJ4Ql9tcUM3UjNfNkJzV2lXWjQwNUY0?oc=5",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "총격범 찾아 조명 쏘며 돌진…美학교에 ‘방어 드론’ 배치 확산",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wMWZiem5UTWtyeHQyWU5xMGwyNFBwX0hudm5jUVZadmg5VWh3czNCUmE2YkJFUEdyeFNCUGtmUHk2VjJ1U0tyamMxMWNmSHlhdEZqdi1CQ2NJdEthR3piTjNIYVByZTFTTUF0MXVnS0F1bWPSAWZBVV95cUxOYWtyZVdRSzVxd0QwVE4wRldUUy1tRDZMUWFSZGJ5YmJpSUdpblZwaS1ISVJJSWJpYmNjcUFLS3RMT1VEZnBXYWs4aFFkemoyV3dCYkUxYXJ5SHdVdWhPQjQ5WW5NSlE?oc=5",
+     "approx": false
+    },
+    {
      "press": "서울신문(서울)",
-     "title": "[서울데이터랩] 나스닥 급등…엔비디아 8%대 강세에 반도체주 랠리",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260828500009",
-     "approx": true
+     "title": "서강대, 교육부 ‘2026년 인문사회 학술지원 집단연구’ 5개 과제 선정",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42dFRIZERjMXZ6dnlQQ3IxMjRHRHd2VjJzRkJjemVUMW9henRZc0FjSUxQNHpWZXdHVjZOLXozaWJMNlhWYXh0WkxqMV9NNmh0ZHpqVHpuT1hGbWY5YlRBbDB5RXotNkxKdWNjSF9SRQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "손훈모 순천시장 “의대 후보 대학, 교육부가 직접 평가하고 결정하라”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82bW1XQW5kNC1SdjNIWTNPMGU5WUwyZmlmNTd0cGY5aElJYzNPMnJMRXBaREd4ZFAzVHJLVzB6YzhBUlIwdEFTYmFIR21iNXlTeEpocGZ4TWjSAVRBVV95cUxNVlp5N0pjcGE3elV4UWJxZDhYT0FCNDc5c01YUDNkQnF3YnpkRjhxVS1kMGd0N3ZkQ0h1OXkwRVU1LUloSjhXSzBFSkNFdDJaMlpwRWg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "‘해직교사 특채’ 김석준 부산교육감 2심 무죄…검찰 상고",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU1VqN3pLSDhMdlRoYl8xM2RqTUtOYWtWQVh4Rm1NX0J4dVFWdG9Ja1FyU3c3Vmw1OFRRd2k2NXNfbEVMZUYta0otV0xqblRLN2JidzNWN2wxZHJxY1lTdHRGRUNsUV92aWZ0OW9VRGJsLTZZTkN6OEgtRWhtSWotMHplTTFtdw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘초등 1·2학년 오후 3시 하교’…교원단체, 교사들이 반대하는 이유는",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wS3NEVTRPVnVKVkgzTzREX2FONGlpTnNzZkJ0MXk5SzIxNjJNT3VCS2x1NDdsVW1tNzB1bWlWeXRnbEZsWnEya0hCbDUxQkhfdkxqN29n?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "서울과학기술대학교, ‘2027학년도 대학입시설명회’ 성황리 마무리",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XUzdhLVdMY2d5QnlSb1JTSDVDbzZGUHlHLTdneVNoWkIwWGM2UWhUQnNKY0V0QzMwRzIyX1htZnZPOWlmTnl4M1owbGFXQk9CTjl1ZWU2bktOektDQkxSbG96dl9SNjg?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "학종(창의인재)전형대폭 늘려 256명 모집학생부 교과우수자전형만수능최저학력기준 적용",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FVWFXVU1udTlqSFZXbGpCYkdXTzBJUF9ZNVlTS2ZqNERCLTRSQjJLLWFCb2Z6MVpibG5VTTE2T1ZMSnpWWjBmaTRUeFZRbzF1dVhJbkhCVUhwaVV1bHRXZTlWcUZ0clo2SFdLazJB0gFzQVVfeXFMTzBLbVQxUk9sWDE1ZHlvMDN1QXFkYktXM1dFOXNiVUpBeVNVbjZqcWs2YXNxVXFmZEFQbDkzYXJQMmtlalFmNzMzM1dLRW1OZk8tNDNwdHlySWhBWGlmVGY3LVlNSGxDd3Z5RWhjS3lUTmtqVQ?oc=5",
+     "approx": false
     }
    ]
   },

@@ -8,21 +8,51 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "케이크는 하나, 주인공은 N명…요즘 세대의 생일 축하법",
-     "url": "https://www.khan.co.kr/article/202609110600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "[단독]전남광주교육청, 교육부 가이드북 ‘성소수자 차별금지 제외’ 찬성했다",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ydmxwUGJwdTROMkN2V3VKeUpqdm10OFltNF9KWGhhVTN2UVRoSlNtcWZINDJiNWoyemxyVFBjNUtoRnZOOTZaTUdmN21ZU0NKTUdDOU9lalZEQdIBX0FVX3lxTFB2N2FyUlhwUWRFZGtJQ0pmbGRsRUd2aWVzbGdZcktVRkptMUpCNjRJV0dmWTFsRFlJV2dIZFNKVnY2Y2VzanJVVlJ6NUV5V1ZuMmhIbDJNUXlxX2ZKQVBz?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "“한국영화, 개봉 150일 뒤 OTT로” 문체부 추진 ‘홀드백’ 표류",
-     "url": "https://www.donga.com/news/Culture/article/all/20260911/134647137/2",
-     "approx": true
+     "title": "고려대안암병원, 정신건강 입원학생 위한 ‘다숨교실’ 열어",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xR1VPOVBmVldrcVI4MGNrTmpLLVdWSUNFc0ZOSVMybWhUeWNoSzhjTlRscTJKM2NuXzRMM1JxZnp6Q2d4Ukl6bkRfbGtRUDYtdktRUmpUemZJeFRWTDd5eEdlOVQ4Mk9DVjdQRzdQTkZ6dlRCbmfSAWZBVV95cUxPaGZtMGRPbTdoSXExNTZmZlNDamZCTjl3YjVlcmtKalk2WEJ0M2xqYjc4TGxCZERWaHJYTm1LQ3d0Z096TFhVQW5xVkpIMW5lTUpWalFlRFpkVk9leTczbC05eV85RGc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "압수한 기기서 통째로 복제·저장… 검찰 ‘저격용 히든카드’ 논란",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260911003002",
-     "approx": true
+     "title": "학폭 피해 9만명 ‘역대 최고’… 초등 교실 덮친 잔혹한 ‘야차룰’",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZWlNURmxjOW9tVnkxYkg0VmxfakFHWVhxRWZQOXl0LTNZLXlSUGFrdEM3VkU3bjJzY3pfZVd3TXBVaHFEYVV4dVZuem1WOWZvTDZIOV9ESHJtTTE4XzNfeVBUMGpheDJhUlprSw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "전북교육청 추경 256억 의회서 삭감… 교육시설환경개선기금 683억 조정",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BQ2drNi1yNlU2Sy1aVXl6d21sdDE5SW01UTVIQUU4LWJJM0NxNHQ0cl9mTVdEVEtscWVpSm1HZkE2R0lZMGc0c3pMdVJCU045cDhVWmlmekbSAVRBVV95cUxNcS1fMi1McEJweGVhWkNUNmE1VUFFQVZ2aHhwOGVHc3V4dlRBMEF5VldrWHlFUkJPOFc4WUtGdjFyMHVkcE5HUmY2VUtlODVTY0g4Q3A?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "서울특별시체육회↔서울시교육청, 학교체육 활성화 위해 손잡다..강태선 회장, 정근식 교육감 만나 학생 신체활동 증진·전국체육대회 지원 방안 논의",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSHdaSjZzSFJGVUpzQ0xmYUh1YzJSUkgtZERCZThpaWJ0bXU0cmpybHFFOFRFY09MOXhqcUVPa05veWZuQ1h3Wm1VM0w0SHBnS1lWWDhHNEpLbl9mUXFuTzRMbGxPV2hpTzlrMC1UVDNEbjBzeWpRWDRQN1MxNDQtRXBIZkNaamJvNHN3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "“촉법소년이라 괜찮다” 지적장애 동급생 폭행한 중학생 결국",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2TmN5aERmSXQ2QmFxelF1TmpfRGhmTERDY3ZBZDloMl9xMFUzbHAzN3lzNF9BdEhlekY3aWt1VFZPcExDdmVydHhwS29ERGs0OGtHRVdR?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "경북교육청 해양수련원 비상객실은 고위직 무료 별장?",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Pc0xoNGxpQlJaeGM5M0gzai1TSUZIcWQ5S2E4bE1RZFozN2pZMW1LNjN6LUU2RzRwSUJjLWNwZlVTWUE4Q0JTMXZpWFRkMm1wYkRJZ3drR05rcU51XzhldXB2UjY?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "고려대 안암병원, 정신건강 입원 학생 위한 '병원 학교' 열어",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FVGRuTkVtWVNXN2VhTklFWFV0Qjk3QXlXYnBYVy1FQ0Fidm1fR3RzTG41R0RZN3lvSnA3dXNSRlBHekVQXzBYbk1YVWtDWnN4OG5WRndfaU5JdEZTb00zZV84LTM4ZU04eFdIUjB30gFzQVVfeXFMTTBZMmdGWEJOaFVLSHVuS3dlZmlQZ0oxb1o5SFh0WHpjSF9UMkgzaXVNdDVLV29pQVVRUTBOdy1vU21senUxaTRQbWNoaHR0T2ZnRTl5ZENYN1A4QUVYaGlDUUhGR3B5M0szWHdlQlhKWXZnTQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -54,16 +84,6 @@
      ]
     },
     {
-     "title": "경기도의회 이윤승 의원, 미디어교육 현장 점검...AI시대 학생 체감형 교육 확대 강조 - HKBC환경방송",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3VDRYa0VzME95N0RXT3AxQXZHa0MtUUlqT2VpeUlsWkVhdUdaXzc1NWVkNThDM0tFaHVYSzNmcE9UelNPN1cyZ0UxaWozazd6OFNtVThFa05UdWdTZHp5T21KX1lEY0nSAWdBVV95cUxQd1Q0WGtFczBPeTdEV09wMUF2R2tDLVFJak9laXlJbFpFYXVHWl83NTVlZDU4QzNLRWh1WEszZnBPVHpTTzdXMmdFMWlqM2s3ejhTbVU4RWtOVHVnU2R6eU9tSl9ZRGNJ?oc=5",
-     "date": "2026-09-10",
-     "press": "HKBC환경방송",
-     "related": [
-      "경기탑뉴스",
-      "엔디엔뉴스"
-     ]
-    },
-    {
      "title": "경기교육청, 2026년 학교폭력실태 조사결과 발표 - 환경일보",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RMXZHUDVIOVkyTUw3WEJqcUhzUVptZGxDZDh0ZHZHMEljVjQtQmhPZEIzelExNGRWekV2SnJ6emQ5bkhGMjFXV1FpSVpva1E1MXJEaEI5bDhnbEpFbUU4YnBMNUo3dVA5?oc=5",
      "date": "2026-09-10",
@@ -84,16 +104,6 @@
      ]
     },
     {
-     "title": "안민석 경기교육감, 'AI 딥페이크·악플 추방' 선언식 참석 - 신아일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01UHQ3N3Y3ZTl2QWZZdjVlMGtuOVcyMFQ4RWlhSFZzZUdVVWpCWXV3Ni1DVVkxczRvZ2d2WTM3ZDdKS05SQkk1VnVMazZRQ25YQU9Fd1g5cjZKd0RXTFhGSm5lbDJZM0p2Yjh0c0ZRQTU?oc=5",
-     "date": "2026-09-10",
-     "press": "신아일보",
-     "related": [
-      "atpaju.com",
-      "환경일보"
-     ]
-    },
-    {
      "title": "경기도교육청여주가남도서관, 읽고 쓰고 체험까지…세대공감 ‘평생 독서교육’ [꿈꾸는 경기교육] - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BNDMtZ3B2RHNYeHVseVE3T0VEWmlwa0RqNnNETzJnZU8yQ1ZjSi1xOGRiVFlHaUMzcXplMERIamlzNHc1NjU2WF84bEkzQUtyU180Umd6RHpYMHc?oc=5",
      "date": "2026-09-10",
@@ -109,6 +119,32 @@
      "press": "퍼블릭뉴스통신",
      "related": [
       "광역행정신문"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도의회 이윤승 의원, 미디어교육 현장 점검...AI시대 학생 체감형 교육 확대 강조 - HKBC환경방송",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3VDRYa0VzME95N0RXT3AxQXZHa0MtUUlqT2VpeUlsWkVhdUdaXzc1NWVkNThDM0tFaHVYSzNmcE9UelNPN1cyZ0UxaWozazd6OFNtVThFa05UdWdTZHp5T21KX1lEY0nSAWdBVV95cUxQd1Q0WGtFczBPeTdEV09wMUF2R2tDLVFJak9laXlJbFpFYXVHWl83NTVlZDU4QzNLRWh1WEszZnBPVHpTTzdXMmdFMWlqM2s3ejhTbVU4RWtOVHVnU2R6eU9tSl9ZRGNJ?oc=5",
+     "date": "2026-09-10",
+     "press": "HKBC환경방송",
+     "related": [
+      "경기탑뉴스",
+      "엔디엔뉴스"
+     ]
+    },
+    {
+     "title": "안민석 경기교육감, 'AI 딥페이크·악플 추방' 선언식 참석 - 신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01UHQ3N3Y3ZTl2QWZZdjVlMGtuOVcyMFQ4RWlhSFZzZUdVVWpCWXV3Ni1DVVkxczRvZ2d2WTM3ZDdKS05SQkk1VnVMazZRQ25YQU9Fd1g5cjZKd0RXTFhGSm5lbDJZM0p2Yjh0c0ZRQTU?oc=5",
+     "date": "2026-09-10",
+     "press": "신아일보",
+     "related": [
+      "atpaju.com",
+      "환경일보"
      ]
     }
    ]

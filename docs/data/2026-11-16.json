@@ -8,21 +8,57 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "월 2만원 내던 아파트 수선비, 초고층은 20만원…그래도 사실 건가요?[올앳부동산]",
-     "url": "https://www.khan.co.kr/article/202611160600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "가스라이팅에 더 취약한 ‘가정·학교 밖 청소년’…범죄 경계선에 보호체계 빈틈없나",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NM1dqNzBuLWMwRXNIMnhFUEszSVRoaXE3aHJLY1JsaFVNak44Qm93b0ZwQmdfQXk0TVpVenBwcTFDRmVTTk1EcG1nT3BONDZvVzJudTl5RVp2Zw?oc=5",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "靑 “수능 AI 부정행위 막기 위해 열감지카메라 등 총동원”",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40X0tCbjZiaUVsakt0TGNwNjJROU5OanlfQWNUU0hrSXY1TXhnUWZGY2ZuVmVQNDR1ZGtlQTdDdUFscmFIM0d6aXZYbmgtWThaZTJwSm5zYUs?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "美 항공마비 사태에…트럼프 “바이든 정부가 낡은 시스템 악화시켜”",
-     "url": "https://www.donga.com/news/Inter/article/all/20261116/135029313/1",
-     "approx": true
+     "title": "한글 떼고 71세에 새내기…횡성소망이룸학교 첫 대학생 배출",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4walZFcktmeDBISk1ZZmhMd3Z3dDgxWjVLUkp2N1Fka25EMjUta3ZUb1VKWjJoaThjSDZHTWs0V2ZVb2V1bnplUVl4ZzZYLV96ZHA3UXpvajVWNmFYa3lLcDg3VGtuZFN4VldLTzdRRDlLbXdlbFHSAWZBVV95cUxQT09mMjVweDEtekcybjF2dWlvbUJ6T3JVeWhVQ1hXUWp0bzBYckZjVllMQ0F0cHJRNDZaOWNWbl81ZDd2MzBaLTFSR3hNMXozeENBTjZUVENubTNpdHdmLUUyczJhNnc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "“너무 통탄스럽다” 당당했던 ‘세무사 차석’…“당신이 진짜 수석” 120만 뷰 대박 터졌다",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261116500004",
-     "approx": true
+     "title": "“고양 학교용지 돌려받았지만…교육부 회신 누락”의혹",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvZUViU1haNHdya2poSE5hT3djT2N2VU9tdGI1TDZWNUJMeEhYZnlwRXFoOERmNVFnOHBQSUg5UHpadTlLSEVmUmpqTjJ2UTN2blA3ajRqdkVPZEhNemt2amlnc0plWVN2aXJ3eTA4NA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "남양주, 수능 당일 수험생 무료 택시 운영",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EVFpGU3Z2cnhQWi10U2owaEx4VkE1Q09lOWRFRVphYVQ5OEZxdURSU1F3WWZTM3F2ZmFlc2RZXzNxcXAzcTBmdU5FNjMxaThrUHNIZmk4c2vSAVRBVV95cUxNNGRiaVBGVmtZZHp6dzhDYTdEN2VqQzNIMzJyRDRiUC1sbVFjVlpKaU5pcnlzR2xDMlVVRDV3dmVxc3ptbVh0Qzg0QTZiblpzM2FqRTM?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "대만 자이현 특수교육방문단, 대구 장애인체육시설 견학…국제 교류 확대 기대",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZG91eUd3UE5oS2hZNFFFUFY5RlRNdE9KSU9UaFU4SEpKNmxmdzRtWlZ6UVFUODd0MEh1NXFEUkxjVHBRWVA1emV2YlFjdmRUdW9tdWYzcWZBQndxbW10OXNLUlhjRzBWbVlpQ096Wkx5MlZ2V0F0UjBrTUh0NjZJNzI5TVBlSmsxOGhB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "교육부장관, 수능시험장 준비상황 점검…“부정행위자 무관용”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrOFNaNWFHN2h0NUtLaUNXdENFSDY3a0pNR0NPbm5YMERrR25ESERtSUNyOGpmZTJQLU1oUThJTnQ2TkRvSlh3MkZ3T3NSZHZNQllIeGl3?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "코앞 다가온 수능…성적보다 먼저 살펴야 할, ‘불안해도 괜찮다’는 마음 [건강한겨레]",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hbS1GVkdvSGJiUjBBcWlTUXdDT2ZqN21DZGJPMW5jZnpzT1l6Zmx6TDNKdVlkZGdNSkJhY3hzZHZ3ZmZlR1lsWnhYN3E3cWVEaEdVZ3BvVnc5c1BSX3FDREpGMUoxd3Z1YWFFMFhtenI2UQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "고교생 4명 중 1명, 하루 5시간도 못 자고 학교 간다... 우울감↑",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWdVR1ci1TdW54NkptM0VjRmU0SHJLaWI4Z2txZUt4MGZsX1NVLUxCVzNlUE1qUmMxbW5RTG4zcmRVckk5QmloMTE3OW51RXFtR1lULVJlNDhwQlk4TnlJaEkyU1ZBRFIydTh5LXpB0gFzQVVfeXFMTlVELXlsbTN5UXM0dlczOHZuV19jQmdvY005LUNPQTVBM3lzb2VrVzdBTUxHMTU5dkIwX1AyaFN1Y1hCWW9kMlRmclVsWmpET0FSWGpMa29vdE1lazBqclFvWFB0bHJaWDAxY2FGSUl1V0hMRQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -112,6 +148,26 @@
      "related": [
       "서울뉴스통신"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "수능장 AI 안경 단속 ‘난항’ 예고…후폭풍도 우려 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RYXctNmxJUWdaZ0VxTlptWUJVbWZhemxFSlVNdzU5czY5RDJZeFdORnZ6X21ZRmQyTHMyVFQwWnk5eG1aOXF2QlBPbkNGM0RWTFRnYzctZ1h2bk5pZ3RibXZR?oc=5",
+     "date": "2026-11-15",
+     "press": "경기신문",
+     "related": []
+    },
+    {
+     "title": "세무사 수석 합격자 ‘AI 부정행위’ 고백에...수능 D-3 경기도교육청 ‘초비상’ - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XalBXSnRxRHdwWVpjUm4xZVRUelI3YWZwSmtEQzJjSklhTjVfNjlzYWhneG9JUzNsVjJUYy1ES2p1eUZCTG52ZzV6VnI4amJFYUo2VTNmb01wRGc?oc=5",
+     "date": "2026-11-16",
+     "press": "경기일보",
+     "related": []
     }
    ]
   },
@@ -255,20 +311,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPS2FyME5rN2h6S3dpeThUSTcyM2YycXkyMDdlNGItUzRvamRkUjFfMHpYQmRLY0pNQW51UlN2T1R6TlI4TTczd1ctUlhiaGRQSFZ4Q0xEdUhRWWVlVUR0aG9Oa1hmcGdxUXR3?oc=5",
      "date": "2026-11-15",
      "press": "한국사회복지저널",
-     "related": []
-    },
-    {
-     "title": "수능장 AI 안경 단속 ‘난항’ 예고…후폭풍도 우려 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RYXctNmxJUWdaZ0VxTlptWUJVbWZhemxFSlVNdzU5czY5RDJZeFdORnZ6X21ZRmQyTHMyVFQwWnk5eG1aOXF2QlBPbkNGM0RWTFRnYzctZ1h2bk5pZ3RibXZR?oc=5",
-     "date": "2026-11-15",
-     "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "세무사 수석 합격자 ‘AI 부정행위’ 고백에...수능 D-3 경기도교육청 ‘초비상’ - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XalBXSnRxRHdwWVpjUm4xZVRUelI3YWZwSmtEQzJjSklhTjVfNjlzYWhneG9JUzNsVjJUYy1ES2p1eUZCTG52ZzV6VnI4amJFYUo2VTNmb01wRGc?oc=5",
-     "date": "2026-11-16",
-     "press": "경기일보",
      "related": []
     }
    ]

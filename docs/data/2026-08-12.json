@@ -8,21 +8,45 @@
    "items": [
     {
      "press": "경향신문(서울)",
-     "title": "기후특위 17개월 성적표…발언 53.6% ‘원론적·기후 대응 역행’, 통과 법안 0건",
-     "url": "https://www.khan.co.kr/article/202608120001001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-     "approx": true
+     "title": "‘스마트폰 청정 학교’ 실험 통할까···강원도교육청, 13개 초·중·고·유치원 대상 시범 운영",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zak40MF9OVWtaT1BRbDd6anRIZmEzazdWRXlzdF8wLVRIRF9ZU2VDOXctYmg2QTNtTHgtMU9rakdOaEt5Q0pNNnNQMU5ZVURERmJINmM2eDFTd9IBX0FVX3lxTE41WGVlSkNzX1FJQWRpS0gwSFNfNUdObEJmaW9jZjlzNTFxWnNqNWZGdENZTTdhd2tlT3djSjZ6U3MyVlhyR0V5NFB2QldVRDY5X0twem40b2FhdDc4V1Nv?oc=5",
+     "approx": false
     },
     {
      "press": "동아일보(서울)",
-     "title": "경상국립대 ‘우주항공-방산’ 2900억 국책사업 도전",
-     "url": "https://www.donga.com/news/Society/article/all/20260812/134459967/2",
-     "approx": true
+     "title": "2027학년도 수능 원서접수 24일 시작…온라인 20일부터",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SYklvY0NCTFhqcHBIWVQyanBkMjRYTkRwM1dvNmlPRDQ1aTNOWWhoVTJDd2RreXk3OW1xbVNnUk0tZlQ5SEw0Y3I1VHRvbEJwakwxN19LZGJ0MnlxaDZqM0VKYjByQzh6a1EtUlIwQTN0dG1BNGfSAWZBVV95cUxON3lJOWlabGhZT3hRckpXTUM4VXRGVHdnazdsMlpTTHRrSEtJQWNHQVF1cThxOWQxdng3ZDRiYmJYTl9MXzg4WkhibEtRRnktSTVVd3NETnNXZWJjWTBKZnZoWFFYUmc?oc=5",
+     "approx": false
     },
     {
      "press": "서울신문(서울)",
-     "title": "[단독] 수능 서·논술형, 30~40%로 절충 검토",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20260812001004",
-     "approx": true
+     "title": "[단독] 수능 ‘서·논술형’ 비중 30~40% 검토…학교 내신과 맞춘다",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdFQ1dkpqQ2JFN0xTMzJFbVk5TktoeThpNlhKWHNYc0JIZk01MERLdXUyX0NjNzRqb2dBdDRDcmJlSUR2SmZaUlJaQko2cEF0LXRNWFpHZFdoV01NRlJlSUVoNjlldEVva21vSVlpb1RZUF9zQnFFNnBmWUgxaWY2eGdsNA?oc=5",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "‘폰 없는 학교’가 괴로운 미성년 당뇨 환자들",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2VNYnU0Q2ZGV2VrbWhzdXo1WE55aGRrVllCUEtQNkcxQjFMUmstV1pibFM3aVYxSDN3bFFBSzFBekxMUjhtcjhCLTB2dTJGR2RUajR2ZUJSd2ZGbXM1UmhtVTNpUGxrblpONDNzOXRUQW8yc1dTUEdJZm14dWQ4Z0xZTDhTSkNXa2xaNWowWQ?oc=5",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "숙명여대, 교육부 ‘대학혁신지원사업 평가’ 3년 연속 S등급",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFT2gxQ2RTampTZmZScnU4by1LRjVzakdDOXlvYllNaFdFUF9NZzFBaF90M2toZzRyM1QzNzBvZnZ0WklHNmN2QjItWnBMemZVOS1GY0hB?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "국교위 “AI, 수능 서·논술형 1차 채점…교사가 검토해 확정”",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NWVFYSG1WMmR2ZlBqeTMwX0hHbXpzcFdDMlJ0ZmhvOXVoMkdadHVVTE14ZkJnVDFjMGRKZ2ZOWkRSbnQzX3Q0enhHMGpnTENqb1BMNmpWTDdTMFFsXzVQYkZfZW03aXZKYUE?oc=5",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "\"신생아 난청 '1-3-6 원칙' 중요…학교 청력검사 개선 시급\"",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xaVptMWFDRURxVGEzVVJpbGk5Qnd6VFN5MmJFWk5GTzh2SmNFRWJFSXFKTEE5SGQyVVNqOXRQTWYyVXdfQlZQOV8wWFlmdGJwemlabzhmMFBQTGVaRVhUYWRJeEp3eVRXRWJSZFlB0gFzQVVfeXFMTkwtVEgzMGxldE90UFF0VUFVTFlSdWFKQzNuaHN4ckhHWnZscTIxNERjVDZ0MmV1aTRxZ3pwMGhvS1RMdVdyem1KQWtVY3dQbk90a3VzOTZQdms4by1vaFppb0xuRnFxaFdCZTVHblYwcVhPTQ?oc=5",
+     "approx": false
     }
    ]
   },
@@ -96,17 +120,6 @@
      ]
     },
     {
-     "title": "‘제8회 교육 공공데이터 AI활용대회’ 경기도교육청, 학생 9개 팀 수상 - IPC종합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0UUdBTVpkSnZVM21pb1E2d19PM2FtZlhXZy0xSkU4amxfWmIyUjNFWl9hZ1R1OEdzbHZwbU9xajRPVW91VGk4UjdTa05jZ2x1SHBUanRVaHdNeUNEYjAzN1NkWVYyN1Aw?oc=5",
-     "date": "2026-08-11",
-     "press": "IPC종합뉴스",
-     "related": [
-      "웹이코노미",
-      "뉴스잡",
-      "thekorea.kr"
-     ]
-    },
-    {
      "title": "경기도교육청, '경기형 영유아 중심 가치' 실현 위해 전문가 양성 지원 - 경기신문",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15TWZicUtsSWdTQmp3dHRYNkk1Zk5ITzlQNDY4M0dQakFPZzhsVk84MFAtT1RtWFliWEt4X01KblVjNHhFSGxYLXlyWUI0NlREU0o2bF9SMXNOZDlrVXNLQ3pn?oc=5",
      "date": "2026-08-11",
@@ -124,6 +137,23 @@
      "related": [
       "뉴스핌",
       "모닝투데이"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "‘제8회 교육 공공데이터 AI활용대회’ 경기도교육청, 학생 9개 팀 수상 - IPC종합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0UUdBTVpkSnZVM21pb1E2d19PM2FtZlhXZy0xSkU4amxfWmIyUjNFWl9hZ1R1OEdzbHZwbU9xajRPVW91VGk4UjdTa05jZ2x1SHBUanRVaHdNeUNEYjAzN1NkWVYyN1Aw?oc=5",
+     "date": "2026-08-11",
+     "press": "IPC종합뉴스",
+     "related": [
+      "웹이코노미",
+      "뉴스잡",
+      "thekorea.kr"
      ]
     }
    ]
