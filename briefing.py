@@ -21,6 +21,7 @@ import requests, yaml
 
 ROOT = Path(__file__).parent
 DATA = ROOT / 'docs' / 'data'
+DAILY_LIMIT = False   # 하루 무료 한도를 다 쓰면 True (지난 지면 채우기를 멈춤)
 API = 'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
 
 # 후보를 찾는 섹션과 순서 (앞쪽일수록 우선)
@@ -99,8 +100,19 @@ def ask_gemini(cands: list[dict], model: str, key: str) -> dict:
     items = '\n'.join(lines)
     body = {'contents': [{'parts': [{'text': PROMPT.format(items=items)}]}],
             'generationConfig': {'temperature': 0.2, 'responseMimeType': 'application/json'}}
-    r = requests.post(API.format(model=model), json=body, timeout=180,
-                      headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
+    global DAILY_LIMIT
+    for attempt in range(4):
+        r = requests.post(API.format(model=model), json=body, timeout=180,
+                          headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
+        if r.status_code in (429, 500, 503) and attempt < 3:
+            if r.status_code == 429 and 'PerDay' in r.text:          # 하루 한도를 다 씀 → 오늘은 그만
+                DAILY_LIMIT = True
+                break
+            wait = 65 if r.status_code == 429 else 20               # 분당 한도 → 1분 쉬고 다시
+            print(f'  {model} {r.status_code}, {wait}초 쉬고 다시 시도', file=sys.stderr)
+            time.sleep(wait)
+            continue
+        break
     if r.status_code != 200:
         raise RuntimeError(f'{model} {r.status_code} {r.text[:200]}')
     text = r.json()['candidates'][0]['content']['parts'][0]['text']
@@ -156,6 +168,8 @@ def make(issue: dict, c: dict | None = None, verbose=True) -> dict | None:
         tried, discovered = [], False
         queue = list(models)
         while queue or not discovered:
+            if DAILY_LIMIT:
+                break
             if not queue:                                  # 정해 둔 모델이 다 안 되면 쓸 수 있는 모델을 찾아 이어서
                 discovered = True
                 found = [m for m in flash_models(key) if m not in tried][:3]
@@ -182,8 +196,14 @@ def make(issue: dict, c: dict | None = None, verbose=True) -> dict | None:
     return out
 
 
-def attach(path: Path, c: dict, dry=False) -> None:
+def attach(path: Path, c: dict, dry=False, keep_ai=False) -> bool:
+    """keep_ai: 이미 AI 브리핑이 있으면 건너뛰고, 새로 만든 게 AI가 아니면 기존 것을 지키지 않음(없을 때만 규칙으로).
+    돌려주는 값: AI 호출을 실제로 했는지."""
     issue = json.loads(path.read_text(encoding='utf-8'))
+    old = issue.get('briefing') or {}
+    if keep_ai and old.get('by') == 'ai':
+        print('· 이미 AI 브리핑 있음, 건너뜀')
+        return False
     b = make(issue, c)
     if dry:
         print(json.dumps(b, ensure_ascii=False, indent=1))
@@ -193,6 +213,7 @@ def attach(path: Path, c: dict, dry=False) -> None:
     else:
         issue['briefing'] = b
     path.write_text(json.dumps(issue, ensure_ascii=False, indent=1), encoding='utf-8')
+    return True
 
 
 def main():
@@ -200,16 +221,22 @@ def main():
     ap.add_argument('--date')
     ap.add_argument('--from', dest='frm')
     ap.add_argument('--dry', action='store_true')
-    ap.add_argument('--pause', type=float, default=7.0, help='여러 날을 돌 때 사이 쉬는 초 (무료 한도)')
+    ap.add_argument('--pause', type=float, default=15.0, help='여러 날을 돌 때 사이 쉬는 초 (무료 한도)')
+    ap.add_argument('--force', action='store_true', help='이미 AI 브리핑이 있는 날도 다시 만들기')
     a = ap.parse_args()
     c = conf()
     if a.frm:
         days = sorted(p for p in DATA.glob('20*.json') if p.stem >= a.frm)
         for i, p in enumerate(days):
             print(p.stem, end=' ')
-            attach(p, c, a.dry)
-            if i < len(days) - 1:
+            called = attach(p, c, a.dry, keep_ai=not a.force)
+            if DAILY_LIMIT:
+                print('! 오늘 무료 한도를 다 썼습니다. 내일 같은 명령으로 이어서 채우면 됩니다.')
+                break
+            if called and i < len(days) - 1:
                 time.sleep(a.pause)
+        left = [p.stem for p in days if (json.loads(p.read_text(encoding='utf-8')).get('briefing') or {}).get('by') != 'ai']
+        print(f'· AI 브리핑이 없는 날: {len(left)}일 {left[:10]}')
     else:
         day = a.date or datetime.now().strftime('%Y-%m-%d')
         attach(DATA / f'{day}.json', c, a.dry)
