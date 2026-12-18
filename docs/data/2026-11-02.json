@@ -209,15 +209,6 @@
      ]
     },
     {
-     "title": "화천교육지원청, 제4회 화천교육장배 어린이 파크골프대회 개최 - 대한민국교육신문",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBueXRqY2RWOTdfdWttTzRkbmNId1RtYVRxWENfRWg4aGEyR3BNMDRadG10VTRRbnJhdEt2VFJmU3BJWWRScG0wUDI5amhURG84VXh3RmFOenhaS0pTN2ZTS18tVQ?oc=5",
-     "date": "2026-11-01",
-     "press": "대한민국교육신문",
-     "related": [
-      "강원타임즈"
-     ]
-    },
-    {
      "title": "수원교육지원청, 학교와 마을을 잇는 ‘2026 수원 마을E:음 FESTA, RAS:ON’운영 - 경기인터넷신문",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54TGpWUC14VzJPU2JGVGE4NzVJSkZBNXVlbGJhWE0ycXJHa0U1VDRTTVJabVZDcHZuUWdFSHB4ekdJMG5PSHdSdQ?oc=5",
      "date": "2026-11-01",
@@ -248,24 +239,10 @@
      "related": []
     },
     {
-     "title": "강원특별자치도교육청 홍천교육지원청, ‘2026 홍천 온마을유학 가족캠프’ 개최 > 뉴스 - 더코리아",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HamhaLW8tdXJfRGJMdXUtOVlXV3JZMldLbHRTc0JHNHhiSXlPVTdSbFNlQ25jV2ljdXZQcDU5bk9ReWRmZ0hYbE51NmdpWVpVQ0o1Zkx1bmxWeGtNZkRQNUxVV2VNNWtFdXdSZHdaQS1kUQ?oc=5",
-     "date": "2026-10-31",
-     "press": "더코리아",
-     "related": []
-    },
-    {
      "title": "동두천양주교육지원청, 현장 호응에 힘입어 토론수업 역량강화 연수 추가 운영 - 교육연합신문",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03TU9NcmhXXzlMa3haVmZqa0pTanB4Y1Exd0taMW5KZG5kbTA4R3hjUUdDTlRlQlRRMXJpZU9uX2tCZTBhUzBSckN4SGo5UVRGQWRfR2ZPdGN0OHk4?oc=5",
      "date": "2026-10-31",
      "press": "교육연합신문",
-     "related": []
-    },
-    {
-     "title": "강원특별자치도교육청 화천교육지원청, 제4회 화천교육장배 어린이 파크골프대회 개최 > 뉴스 - 더코리아",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWWdSVWhaMTY2R0VTMjdKam5UckpHUjRoakRZb2VfVTAzVjhwbmM3Nmx0NWJkb0FmZmtsaHFCSHFIVElJY1lOZDRLQzhMcTBjV1JYeWx0MDh6T0UwcWpEbk53aTlqaFFuS1BqRmQzcFFOZw?oc=5",
-     "date": "2026-10-31",
-     "press": "더코리아",
      "related": []
     },
     {
@@ -339,18 +316,8 @@
       "서울경제",
       "동아일보",
       "Chosunbiz",
-      "조선일보"
-     ]
-    },
-    {
-     "title": "LG유플러스, 교육부·티오리한국과 청소년 보안 인재 육성 - NSP통신",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TWHc0VFlDcS1CVGVrWGVmZ1l2MEpXWTdPTEs0U09rOF9pYXNtOFh1NFFnVVc3NUtfMXFSOWlBMmpoTjNlOE1rekpqZmhhUGN3WDBJZGxPM19pZ25RZnNYRw?oc=5",
-     "date": "2026-11-01",
-     "press": "NSP통신",
-     "related": [
-      "서울타임즈뉴스",
-      "퍼블릭뉴스통신",
-      "뉴스웍스"
+      "조선일보",
+      "미주중앙일보"
      ]
     },
     {
@@ -360,7 +327,8 @@
      "press": "파이낸셜포스트",
      "related": [
       "이로운넷",
-      "핀포인트뉴스"
+      "핀포인트뉴스",
+      "NSP통신"
      ]
     },
     {
@@ -384,6 +352,15 @@
      ]
     },
     {
+     "title": "강원특별자치도교육청 화천교육지원청, 제4회 화천교육장배 어린이 파크골프대회 개최 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWWdSVWhaMTY2R0VTMjdKam5UckpHUjRoakRZb2VfVTAzVjhwbmM3Nmx0NWJkb0FmZmtsaHFCSHFIVElJY1lOZDRLQzhMcTBjV1JYeWx0MDh6T0UwcWpEbk53aTlqaFFuS1BqRmQzcFFOZw?oc=5",
+     "date": "2026-10-31",
+     "press": "더코리아",
+     "related": [
+      "대한민국교육신문"
+     ]
+    },
+    {
      "title": "강민국 의원, 진주지역 3개 학교 교육환경 개선 특별교부금 33억 5900만원 확보 - 쿠키뉴스",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RQ2g3aE5wU0tMc2F2dU9HanB5NjByUjJiVUxVeDU3YVU4dGJOVWRfTDF2X0pnTTJza29WaEJZU0RNV2lNdU5Ed1I1OXk5U0FRVVZONFBsWk1JVzg1MEU4bGgwYw?oc=5",
      "date": "2026-11-01",
@@ -402,15 +379,6 @@
      ]
     },
     {
-     "title": "박지향 동북아재단 이사장 업무 유지…교육부 즉시항고도 기각 - 미주중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJZ3p3QnJselRpYXZ1LW9sYVA0NDVaX01SeXRCNFMxRmlMUnlWNTZDaUs2eVppb0Y4bG9oWkdEVjBxYXdTUDRuNXhjNkZqYjVRVzhudW5RbXZZeXlBRDh4eTNR?oc=5",
-     "date": "2026-11-01",
-     "press": "미주중앙일보",
-     "related": [
-      "중앙일보"
-     ]
-    },
-    {
      "title": "LG유플러스, 교육부·티오리한국과 AI 시대 청소년 정보보안 전문가 육성 - 데일리e뉴스",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84QWtfWXA3SXBTNVNjdEVWQ09fSXgyUlo2NmotVWd4SV9aNEFRZ01vWEFERlhWTHZSVlRWb3hJdVFhQkF1WW83bHhIQ05NYTROMGh3NENSZGpoYW1rd3NUeEZLaVFueklTRGhraTNpWQ?oc=5",
      "date": "2026-11-01",
@@ -418,6 +386,13 @@
      "related": [
       "메트로신문"
      ]
+    },
+    {
+     "title": "강원특별자치도교육청 홍천교육지원청, ‘2026 홍천 온마을유학 가족캠프’ 개최 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HamhaLW8tdXJfRGJMdXUtOVlXV3JZMldLbHRTc0JHNHhiSXlPVTdSbFNlQ25jV2ljdXZQcDU5bk9ReWRmZ0hYbE51NmdpWVpVQ0o1Zkx1bmxWeGtNZkRQNUxVV2VNNWtFdXdSZHdaQS1kUQ?oc=5",
+     "date": "2026-10-31",
+     "press": "더코리아",
+     "related": []
     },
     {
      "title": "\"집은 짓고 학교는 왜 안 짓나\"...지축·덕은 신규택지 고교 신설 '시급' | - 바른지역언론연대",

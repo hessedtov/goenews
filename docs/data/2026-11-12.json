@@ -138,6 +138,19 @@
    ]
   },
   {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "의정부교육지원청, 경기 최초 영유아 교육기관 학교시설 사용 협력 체계 추진 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zNEtlbFdnTFVMQnhycEFhZlJURmJUbWF4cHJmNmJNbDZhek8zM0FtSVpfcGw3YkxFOERnSWwyT1ktdnNva3lQX3BXYzFGbEJmSmtOYUNHcFp4UnVkSkhXcWNB?oc=5",
+     "date": "2026-11-11",
+     "press": "경기신문",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "경기교육 AX·AI",
    "note": null,
    "items": [
@@ -159,15 +172,6 @@
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
-    {
-     "title": "강북교육지원청, 농소중에서 학생자치회와 학교 폭력 예방 활동 펼쳐 - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JOFo0WmRWclA2dHpKS1VxZjhVcnBqUF9GT1R1bnE3OTNXZm1lMXRxVU0yWHlHTVdXaEpoMTBhODRiTElabHJGLVdVT0NnOXNsVWkzdUdwZHFwd1RoOG16a3hRaw?oc=5",
-     "date": "2026-11-11",
-     "press": "경기뉴스원",
-     "related": [
-      "저널25방송"
-     ]
-    },
     {
      "title": "이천교육지원청, 11일 ‘RAS-sports 라이스홀 축제’ 개최 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtWWxiZ0FocmJHWlNSRmlQd1VWaWRGN0dSRjBPck9FWGVXcGlnS3NCeE12dms5NXRrUTBSdk9QQ0Q3eFlEYUc5QWphQVFRY2VBbXRWYmNMNTZBd0k?oc=5",
@@ -208,34 +212,6 @@
      "related": []
     },
     {
-     "title": "의성교육지원청, 교육부 주관 온동네 초등돌봄·교육 우수사례 공모 ‘최우수상’ 수상 - 다경뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiWTdCanpNU0FpZUlMWmMzLVFxakVvUnVuUlhYY1FNX2xVZUtqUFVIY0k0Y21VRjNQX3p4SkhPX0FBeWwt?oc=5",
-     "date": "2026-11-11",
-     "press": "다경뉴스",
-     "related": []
-    },
-    {
-     "title": "아산교육지원청·학부모단체, 월랑초서 교통안전·학교폭력 예방 캠페인 - 아산데일리",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kSS1MMjlsNGtxLVdOQ1NPVko1eEdSTVNUa3pRb05ydVhGbFFSVXY4MnhRZnB1MTdSRjcycjJCeWw1cUtLZ09MUVowUks2QjJ6OXEw?oc=5",
-     "date": "2026-11-11",
-     "press": "아산데일리",
-     "related": []
-    },
-    {
-     "title": "대구시의회 교육위, 5개 교육지원청 감사서 학생 안전·교육격차 점검 - 서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3bWpsVnNoYVJWUWx6V0JoRGNKdzVKSkcxNGU4V2ctVExlOVdRTjF4ODFfblBPdVVXdDNpaHpOQjFndnYzODZ5SVVnZHdZRng0S0RHVzFEZk92Y0JsNHVLMGJSNU4?oc=5",
-     "date": "2026-11-11",
-     "press": "서울경제TV",
-     "related": []
-    },
-    {
-     "title": "강북교육지원청, 농소중서 학생자치회와 학교 폭력 예방 캠페인 - 웹이코노미",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBabENqN185Mng3T1dYaE9yOHgxbExaSVRscm1rLTRzdWpsaDlBTm1jOTVtakV3X3VQUndJa3pZUnhhTGF5SUdqZlZLWGdIb3NpVDY4Nk9lTmNvd1J5YVgxVHBxOTBXaWdZU2lNdzE0b1ZOQQ?oc=5",
-     "date": "2026-11-11",
-     "press": "웹이코노미",
-     "related": []
-    },
-    {
      "title": "광명 T.O.P 고교학점제 온마을캠퍼스 ‘온:페스티벌’ 개최 - 경기신문",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sbG85eEp4LXk1cnJnMG41b2loLV91MmZHaEducmYwS3hBQXpOVjRuZ2Uwcm9BVHIxenN4bjY5bGo2Xy1IX1lUV09LVHpBdHVOMkFJbTd0ZDVuNWpYeEFkTXFn?oc=5",
      "date": "2026-11-11",
@@ -247,13 +223,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BazI0QUNCVGVySV9yWDJGV2taN1ZuTkhzUVFVOEt0ZnBGOEZxLWNYNXdVZWp4eU9mRERVcGhCeFVsb0t3TDV4LU52SEh4VDhkVmxlaGtlQ3QyaEdESXpDa2w4bVg0cE9faWZN?oc=5",
      "date": "2026-11-11",
      "press": "한강타임즈",
-     "related": []
-    },
-    {
-     "title": "의정부교육지원청, 경기 최초 영유아 교육기관 학교시설 사용 협력 체계 추진 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zNEtlbFdnTFVMQnhycEFhZlJURmJUbWF4cHJmNmJNbDZhek8zM0FtSVpfcGw3YkxFOERnSWwyT1ktdnNva3lQX3BXYzFGbEJmSmtOYUNHcFp4UnVkSkhXcWNB?oc=5",
-     "date": "2026-11-11",
-     "press": "경기신문",
      "related": []
     },
     {
@@ -330,6 +299,15 @@
      ]
     },
     {
+     "title": "강북교육지원청, 농소중서 학생자치회와 학교 폭력 예방 캠페인 - 웹이코노미",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBabENqN185Mng3T1dYaE9yOHgxbExaSVRscm1rLTRzdWpsaDlBTm1jOTVtakV3X3VQUndJa3pZUnhhTGF5SUdqZlZLWGdIb3NpVDY4Nk9lTmNvd1J5YVgxVHBxOTBXaWdZU2lNdzE0b1ZOQQ?oc=5",
+     "date": "2026-11-11",
+     "press": "웹이코노미",
+     "related": [
+      "경기뉴스원"
+     ]
+    },
+    {
      "title": "김석기·천창수 전 울산교육감 \"교육교부금 개편 반대\" - 뉴시스",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5YnpueU41QzM2UnZPTzFHQTZRQTU2U1c2YnRfQnduWFBFM0dyVl9PYlNEcmxYNF9iZEtiLW5jX2xYN3pSYXpxd1NTbjMxMnUyTHRXLXRYS1JkRFlhM0dOeW8tNE1KTHduQjB6a0V6RU9DbjJkdGdBWtIBeEFVX3lxTFA5YnpueU41QzM2UnZPTzFHQTZRQTU2U1c2YnRfQnduWFBFM0dyVl9PYlNEcmxYNF9iZEtiLW5jX2xYN3pSYXpxd1NTbjMxMnUyTHRXLXRYS1JkRFlhM0dOeW8tNE1KTHduQjB6a0V6RU9DbjJkdGdBWg?oc=5",
      "date": "2026-11-11",
@@ -382,6 +360,27 @@
      "related": [
       "서울Pn"
      ]
+    },
+    {
+     "title": "의성교육지원청, 교육부 주관 온동네 초등돌봄·교육 우수사례 공모 ‘최우수상’ 수상 - 다경뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiWTdCanpNU0FpZUlMWmMzLVFxakVvUnVuUlhYY1FNX2xVZUtqUFVIY0k0Y21VRjNQX3p4SkhPX0FBeWwt?oc=5",
+     "date": "2026-11-11",
+     "press": "다경뉴스",
+     "related": []
+    },
+    {
+     "title": "아산교육지원청·학부모단체, 월랑초서 교통안전·학교폭력 예방 캠페인 - 아산데일리",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kSS1MMjlsNGtxLVdOQ1NPVko1eEdSTVNUa3pRb05ydVhGbFFSVXY4MnhRZnB1MTdSRjcycjJCeWw1cUtLZ09MUVowUks2QjJ6OXEw?oc=5",
+     "date": "2026-11-11",
+     "press": "아산데일리",
+     "related": []
+    },
+    {
+     "title": "대구시의회 교육위, 5개 교육지원청 감사서 학생 안전·교육격차 점검 - 서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3bWpsVnNoYVJWUWx6V0JoRGNKdzVKSkcxNGU4V2ctVExlOVdRTjF4ODFfblBPdVVXdDNpaHpOQjFndnYzODZ5SVVnZHdZRng0S0RHVzFEZk92Y0JsNHVLMGJSNU4?oc=5",
+     "date": "2026-11-11",
+     "press": "서울경제TV",
+     "related": []
     },
     {
      "title": "[신재훈의 광고썰전 (314)] 드라마 “참교육”의 인기로 광고모델로 변신한 참배우 김무열 - 뉴스투데이",

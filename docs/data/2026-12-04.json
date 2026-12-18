@@ -80,7 +80,8 @@
       "엔디엔뉴스",
       "CNB뉴스",
       "경기헤럴드",
-      "경인종합일보"
+      "경인종합일보",
+      "서울시정일보"
      ]
     },
     {
@@ -97,17 +98,6 @@
       "엔디엔뉴스",
       "투데이안산",
       "더코리아"
-     ]
-    },
-    {
-     "title": "[경기도교육청] 고등학교 19개 선택 과목 ‘경기 성취평가 표준화 평가도구’ 개발·보급 - 서울시정일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxdklrdktnY1VONDVFaHE5QTA2WldhR1FlcTZQSnhKV2FfNWp6X1VPVmdmS3g3dXRXX3Vpd2RxdVZDbUhPZXJubWg0Nm1RMXFMMTBzYms3Z3hDbklSam5FaVYyc0I3bHdRNUJ3UVJ2d9IBb0FVX3lxTFBxdklrdktnY1VONDVFaHE5QTA2WldhR1FlcTZQSnhKV2FfNWp6X1VPVmdmS3g3dXRXX3Vpd2RxdVZDbUhPZXJubWg0Nm1RMXFMMTBzYms3Z3hDbklSam5FaVYyc0I3bHdRNUJ3UVJ2dw?oc=5",
-     "date": "2026-12-03",
-     "press": "서울시정일보",
-     "related": [
-      "www.newsq.kr",
-      "누리일보",
-      "산경일보"
      ]
     },
     {
@@ -160,6 +150,21 @@
      "related": [
       "팍스경제TV",
       "매일일보"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시 - 누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTllEcm1ERW9zeHk1bFFLMG1xNjZxcHI2VHJZbU96SGhTOGZ3bTJPcXZWNmVuMy1KLXp4SW5IWnk1N2FZWjhtbWV4aTRvWDhqM1NFOVpNMU1ORWlhUTQ0?oc=5",
+     "date": "2026-12-03",
+     "press": "누리일보",
+     "related": [
+      "일간투데이"
      ]
     }
    ]
@@ -218,25 +223,8 @@
      "date": "2026-12-03",
      "press": "인천일보",
      "related": [
-      "웹이코노미"
-     ]
-    },
-    {
-     "title": "경기 광주시, 광주광남중 등굣길서 학교폭력 예방 캠페인 - CNB뉴스",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ReHFuNkgyYURkZFJuRE1RNWJsMzFjbm1udG9LNjREcnZPaHlSRDRLc3Q2azJwSGszZS1VamxNeGl5NEpKdjMyQkpydkllbnJkclNLY09nOF96dGNLWGZTMHRJNkZObjNJUWdV?oc=5",
-     "date": "2026-12-03",
-     "press": "CNB뉴스",
-     "related": [
-      "일간경기"
-     ]
-    },
-    {
-     "title": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTllEcm1ERW9zeHk1bFFLMG1xNjZxcHI2VHJZbU96SGhTOGZ3bTJPcXZWNmVuMy1KLXp4SW5IWnk1N2FZWjhtbWV4aTRvWDhqM1NFOVpNMU1ORWlhUTQ0?oc=5",
-     "date": "2026-12-03",
-     "press": "누리일보",
-     "related": [
-      "일간투데이"
+      "웹이코노미",
+      "CNB뉴스"
      ]
     },
     {
@@ -388,6 +376,15 @@
      ]
     },
     {
+     "title": "교육교부금 ‘내국세 연동’ 55년 만에 폐지 - 국제신문",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzdsYlFKNXhfWHBoX0ZWT2Q2V2VqeTQtVC1uWWhhM2RsUTg1cHlnTkx3T0oxS2JSNjJYT2RWdC1tMXBDcDlBejJ1Z2ItdnNxeXY2M3Q0REs4WmtBVW5aX056WVA1Y1MwVVdRU1NfZldEWHlTWnVrWXFGYTAyNE92emVzdVBGMEhBeDVUUFF3?oc=5",
+     "date": "2026-12-03",
+     "press": "국제신문",
+     "related": [
+      "경향신문"
+     ]
+    },
+    {
      "title": "제주교육청 “지방교육재정교부금 개편 법안 통과에 깊은 유감” - 제주의소리",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyM2tLWFY1Nm11dHM3V3Y3STJTdDlMM0tLbmhqeGdVTWE0a2o1M3VNOVRtWmgyLWhNZVlWdkRaVk5EanlPWUMxa0hqSFQ1X0lLNDVZcmV4VlNKR0NxV0xkQlI2dExMRmdkb05N?oc=5",
      "date": "2026-12-04",
@@ -467,20 +464,6 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41LVliUTZENTlIV1k5ODhPMmpzblFSNWxDTHNJcjA1UWdDd203MU4wa3lUV3plSUd3R3M3T2JyU0ZDd0VHMzl1YTg5UWFuVnFENW9fakE0MnJZbzZNeFFiUnpwakFzWTJVWkZhRndfdU80bmxK?oc=5",
      "date": "2026-12-03",
      "press": "글로벌뉴스통신GNA",
-     "related": []
-    },
-    {
-     "title": "교육교부금, 내국세 연동…결국 폐지 - 경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkVKU3NlWnVkSlV1NWNVbV83bGl4RU5mdnh1ZHJwbWVOLUpEYUVWc1NXTWFRMnc0eFpiUHVVa291V19EaTF0dy1HQjNmb0dMREt0Z1M2VjBQU015ZXFyOWRyc2lzQ2NiaTdHUm1yc1otek1RSzVGNEZaRk9YVXRrRHFIQVd0SWg4NXZQUjE3QnBHZVJiX1Y3NlMzTmFKUzhBNE0tYWZjY3RMQQ?oc=5",
-     "date": "2026-12-03",
-     "press": "경향신문",
-     "related": []
-    },
-    {
-     "title": "교육교부금 ‘내국세 연동’ 55년 만에 폐지 - 국제신문",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzdsYlFKNXhfWHBoX0ZWT2Q2V2VqeTQtVC1uWWhhM2RsUTg1cHlnTkx3T0oxS2JSNjJYT2RWdC1tMXBDcDlBejJ1Z2ItdnNxeXY2M3Q0REs4WmtBVW5aX056WVA1Y1MwVVdRU1NfZldEWHlTWnVrWXFGYTAyNE92emVzdVBGMEhBeDVUUFF3?oc=5",
-     "date": "2026-12-03",
-     "press": "국제신문",
      "related": []
     }
    ]

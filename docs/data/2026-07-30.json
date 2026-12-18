@@ -281,27 +281,6 @@
      "date": "2026-07-29",
      "press": "경기신문",
      "related": []
-    },
-    {
-     "title": "교권보호전담관 50명 모집에 1823명 지원…경쟁률 36:1 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZREl1Znl1eVlHQldDYnpfamd6SEFoT043elpxMTAycExwZEUtckg4VEQydGxzYjExSEh5VEZ5b0NXeFhrbW1zTmJGUWZmQ1dxSkFLamoyLVB6d3dOSGQza0RR?oc=5",
-     "date": "2026-07-29",
-     "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "경북교육청, 22개 교육지원청에 교육활동보호 전담 기구 설치 - 열린뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2MFF5ZGUzMG95MnRWZk00aUg0ZV9Zbk9nODR3cW5fVHZlem9CTHc3aC1uZGxyLVRJNi1FdTRKdXViVUhJYWFaTWFSTUtIWUlRbEFkUFFrYXlqU2FzMW5ibTZJMlVSUQ?oc=5",
-     "date": "2026-07-29",
-     "press": "열린뉴스통신",
-     "related": []
-    },
-    {
-     "title": "경북교육청, 22개 교육지원청에 교육활동보호 전담 기구 설치 추진 - metroseoul.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05UV95R3pMNlVaTE5LdjRRNFhVdXZhSlJHdmJJblE2a1FFRTVVRWFxY2k2eXo4MDNCRUtnRE56cTVxUU9mM1BVOUVhUmN0RTBReERjOEdpc3lRN3BCVmpjTw?oc=5",
-     "date": "2026-07-29",
-     "press": "metroseoul.co.kr",
-     "related": []
     }
    ]
   },
@@ -330,7 +309,8 @@
      "related": [
       "내외경제TV",
       "중도일보",
-      "부산경제"
+      "부산경제",
+      "미디어인뉴스"
      ]
     },
     {
@@ -383,6 +363,15 @@
      "related": [
       "매일타임즈",
       "뉴스파이어"
+     ]
+    },
+    {
+     "title": "경북교육청, 22개 교육지원청에 교육활동보호 전담 기구 설치 - 열린뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2MFF5ZGUzMG95MnRWZk00aUg0ZV9Zbk9nODR3cW5fVHZlem9CTHc3aC1uZGxyLVRJNi1FdTRKdXViVUhJYWFaTWFSTUtIWUlRbEFkUFFrYXlqU2FzMW5ibTZJMlVSUQ?oc=5",
+     "date": "2026-07-29",
+     "press": "열린뉴스통신",
+     "related": [
+      "metroseoul.co.kr"
      ]
     },
     {
@@ -458,22 +447,11 @@
      ]
     },
     {
-     "title": "부산 학교운영위원회·학부모회 \"교육교부금 개편 철회해야\" - 미디어인뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GV2wtai1QM0tuSExuVERKN2dFdnJmT2ZkZ3FkTzlMMDdjSHJHMXcwa3EzWkFZRzh2eGkyT2VIOVNvbC1vWmE4YUU2MktLdFdzcDZEMTM0Q3J6SVFqSFRjU1pyOE5zeWNhT19KVEF3?oc=5",
+     "title": "교권보호전담관 50명 모집에 1823명 지원…경쟁률 36:1 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZREl1Znl1eVlHQldDYnpfamd6SEFoT043elpxMTAycExwZEUtckg4VEQydGxzYjExSEh5VEZ5b0NXeFhrbW1zTmJGUWZmQ1dxSkFLamoyLVB6d3dOSGQza0RR?oc=5",
      "date": "2026-07-29",
-     "press": "미디어인뉴스",
-     "related": [
-      "뉴스핌"
-     ]
-    },
-    {
-     "title": "부산 학교운영위·학부모회, 교육재정교부금 개편 철회 촉구 - v.daum.net",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NQ3hLaXktM1hYM0taZ1RRckJQSDU2NnZiVEM5YTBtdzBlVGZ4UEZqektRNnBqOHZQTzRrUUdTZnVFZmhFRkNUSTRrVjBRZW8?oc=5",
-     "date": "2026-07-29",
-     "press": "v.daum.net",
-     "related": [
-      "파이낸셜뉴스"
-     ]
+     "press": "경기신문",
+     "related": []
     }
    ]
   },

@@ -161,6 +161,19 @@
    ]
   },
   {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도안성교육지원청, 2026 하반기 안성 교육행정실장 통합협의회 실시 - 안성투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hWkd3ZzVfM09MOTFJTXBvbWR0dEdrWmtXV2hRaS1PN3dCbkE2cUhabTBBZkYxbE9SdjlJc2VjNjhFQ1lmdngzcmY4aURucVc4ck1Ea1VtYnJEalhUYm8zYUJkNm9EWmx4X2liM0NVQmE?oc=5",
+     "date": "2026-09-30",
+     "press": "안성투데이",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "경기교육 AX·AI",
    "note": null,
    "items": [
@@ -203,15 +216,6 @@
      ]
     },
     {
-     "title": "세종초, 폰프리 토론회 개최 - 여주저널",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9saUtoejN1QnhyNWNSWmNNZUJMR1prTENFcmxxODdyeF9kVXFCUXVmWGRTYWFDaGNyd0xyaE9hSGdabk1wdkNqWTlpZm5wR1JZUkNZbl9BTmhRaTEyWkVaQ3E3X29PWXlZSDVCRkhpSQ?oc=5",
-     "date": "2026-09-30",
-     "press": "여주저널",
-     "related": [
-      "여주신문"
-     ]
-    },
-    {
      "title": "연천교육지원청·연천경찰서, 연천초등학교서 '찾아가는 학교폭력예방 캠페인' 실시 - 경기인터넷신문",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZenNVU29OaUczdVVmcEFtRUs1UjB0M0xTY3dOZVdTREZiZGd1NUc5cXFHcHpWUVF2R0ZYdkI0RnFreDhYOUJsVw?oc=5",
      "date": "2026-09-30",
@@ -236,6 +240,15 @@
      "press": "경기연합뉴스",
      "related": [
       "누리일보"
+     ]
+    },
+    {
+     "title": "\"스마트폰 끄고 배움 켠다\"…고양교육지원청, ‘폰프리 스쿨’ 실천학교 100개교 선정 - 경기도정신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UY1pFaGhHVUZSd3JJRUlVTllhbHotNUN0N2hiTHpkMkg5X3E1YzlKVHVpeU9HT1EzbTQ1aGFKeWloT0pGektaMEZvak95ZlgwTm02QlAxazVfZ2RrRkxMdXRhcElSbnc?oc=5",
+     "date": "2026-09-30",
+     "press": "경기도정신문",
+     "related": [
+      "뉴스파노라마"
      ]
     },
     {
@@ -268,27 +281,6 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZczlDakNieEl3cFpub2gtNUVJZldlZkJUXzQwSmM2RzdGamxoU0x4SlBDYTVpbU13clJpUWVNMFhSQ0ZBd3M5V29xSTdPNkhyRzM0aTBBazhCblF5aktHS0c5VXNaSURWaEdJbHkyTGc?oc=5",
      "date": "2026-09-30",
      "press": "더코리아",
-     "related": []
-    },
-    {
-     "title": "경기도안성교육지원청, 2026 하반기 안성 교육행정실장 통합협의회 실시 - 안성투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hWkd3ZzVfM09MOTFJTXBvbWR0dEdrWmtXV2hRaS1PN3dCbkE2cUhabTBBZkYxbE9SdjlJc2VjNjhFQ1lmdngzcmY4aURucVc4ck1Ea1VtYnJEalhUYm8zYUJkNm9EWmx4X2liM0NVQmE?oc=5",
-     "date": "2026-09-30",
-     "press": "안성투데이",
-     "related": []
-    },
-    {
-     "title": "\"스마트폰 끄고 배움 켠다\"…고양교육지원청, ‘폰프리 스쿨’ 실천학교 100개교 선정 - 경기도정신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UY1pFaGhHVUZSd3JJRUlVTllhbHotNUN0N2hiTHpkMkg5X3E1YzlKVHVpeU9HT1EzbTQ1aGFKeWloT0pGektaMEZvak95ZlgwTm02QlAxazVfZ2RrRkxMdXRhcElSbnc?oc=5",
-     "date": "2026-09-30",
-     "press": "경기도정신문",
-     "related": []
-    },
-    {
-     "title": "\"스마트폰을 내려놓고, 배움과 주도성을 잇다\" 고양교육지원청, 폰프리 스쿨 실천학교 100교 선정 - 뉴스파노라마",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfY1EyU1liV3VFUWdmLUROcEx6emlSVWNzX1BPUG13X0U0T2o0YV9PVkN2QjlEblNoS1hjMnc2VjVrSGw5anVxT01jNVZ0ZnVpY0ZzdFJhZXA4WUNRWUFsV3QwT1R3TGNnOV9LUnZXdw?oc=5",
-     "date": "2026-09-30",
-     "press": "뉴스파노라마",
      "related": []
     },
     {
@@ -373,7 +365,8 @@
      "press": "금강일보",
      "related": [
       "충청타임즈",
-      "굿모닝충청"
+      "굿모닝충청",
+      "중도일보"
      ]
     },
     {
@@ -384,6 +377,15 @@
      "related": [
       "뉴스체인지",
       "시사팩트"
+     ]
+    },
+    {
+     "title": "세종초, 폰프리 토론회 개최 - 여주저널",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9saUtoejN1QnhyNWNSWmNNZUJMR1prTENFcmxxODdyeF9kVXFCUXVmWGRTYWFDaGNyd0xyaE9hSGdabk1wdkNqWTlpZm5wR1JZUkNZbl9BTmhRaTEyWkVaQ3E3X29PWXlZSDVCRkhpSQ?oc=5",
+     "date": "2026-09-30",
+     "press": "여주저널",
+     "related": [
+      "여주신문"
      ]
     },
     {
@@ -438,15 +440,6 @@
      "press": "v.daum.net",
      "related": [
       "경향신문"
-     ]
-    },
-    {
-     "title": "목원대, 산학협력 우수사례 교육부장관상 수상 - 중도일보",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIM1pnR0FFVHpjRXA3NEZuTUtuTU1KaVhyT3JYRllvdUNMcVY5aE9uVVNKMzhWNzRPVjBBUGJRalltVUltc3lMVTJNUTlHQTI5VWo3SFc2X3I3LWVObDk2NkE3NUY?oc=5",
-     "date": "2026-09-30",
-     "press": "중도일보",
-     "related": [
-      "v.daum.net"
      ]
     },
     {

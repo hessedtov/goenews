@@ -33,9 +33,11 @@ body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Ma
 .masthead { display:flex; align-items:baseline; gap:10px; border-bottom:2.5pt solid #0e4da4;
             padding-bottom:5px; margin-bottom:4px; }
 .masthead .day { font-size:10pt; font-weight:700; string-set: issue-date content(); }
-.masthead h1 { margin:0 auto 0 0; font-size:19pt; font-weight:800; letter-spacing:-.5pt;
+.masthead .day { flex:none; }
+.masthead h1 { flex:none; white-space:nowrap;
+               margin:0 auto 0 0; font-size:19pt; font-weight:800; letter-spacing:-.5pt;
                color:#0e4da4; }
-.masthead .hint { font-size:8pt; color:#777; }
+.masthead .hint { font-size:8pt; color:#777; text-align:right; }
 .banner { margin:8px 0 14px; padding:9px 12px; background:#0e4da4; color:#fff;
           border-radius:2px; font-size:13pt; font-weight:800; letter-spacing:-.4pt; }
 .banner span { font-weight:400; font-size:9.5pt; opacity:.85; margin-left:8px; }

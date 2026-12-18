@@ -82,19 +82,6 @@
      ]
     },
     {
-     "title": "경기도교육청, 9월 1일 자 신규 교(원)장 및 교육전문직원 임명장 수여 - 파주에서신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52bzBnZVpmYkxaNUpscHFod3BCUkhMUzB6VUhfSzFVb3RxV2NsRUd1YWVNTGxtTW1aa05Jbk9sM0s5UGJXcFpBWjZYZ2lhVktYOEtpVlI5cmtLMXdiLUgtaE01eHZlUDQ?oc=5",
-     "date": "2026-08-26",
-     "press": "파주에서신문",
-     "related": [
-      "뉴스 따옴",
-      "뉴스신",
-      "오산인터넷뉴스",
-      "경기시사투데이",
-      "팝콘뉴스"
-     ]
-    },
-    {
      "title": "경기도교육청특수교육원, 1,792개 진로자원 담은 '진로자원맵' 구축 - 경기탑뉴스",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HSUg0OTh6NEtMZlBxOWlTbm9EQjR2YzJTSFBRbDFScDNzVXZvTFByeVg5eGtWZ3lNNURUTGtCcnNhQWI1LVN4cUhaMXZpdWZhRldJMGxBR05BM3FWNkpGU093?oc=5",
      "date": "2026-08-26",
@@ -160,9 +147,22 @@
    ]
   },
   {
-   "name": "교육지원청 및 학교",
+   "name": "경기교육 인사",
    "note": null,
    "items": [
+    {
+     "title": "경기도교육청, 9월 1일 자 신규 교(원)장 및 교육전문직원 임명장 수여 - 파주에서신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52bzBnZVpmYkxaNUpscHFod3BCUkhMUzB6VUhfSzFVb3RxV2NsRUd1YWVNTGxtTW1aa05Jbk9sM0s5UGJXcFpBWjZYZ2lhVktYOEtpVlI5cmtLMXdiLUgtaE01eHZlUDQ?oc=5",
+     "date": "2026-08-26",
+     "press": "파주에서신문",
+     "related": [
+      "뉴스 따옴",
+      "뉴스신",
+      "오산인터넷뉴스",
+      "경기시사투데이",
+      "팝콘뉴스"
+     ]
+    },
     {
      "title": "“함께한 시간, 빛나는 헌신” 파주교육지원청, 교육공무직원 정년퇴임식 열어 - mediatoday.asia",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHdlRkpoWnRrSEJ0WHJhU2xEc0czRm13YXNWNy1aeWtCZnhGYmJnZERlZk9WWlZFLTJSUFJlOXBkTzBubXI5OV9xMW1YV240Z0ZxUVpuLVBMVk1kYlIxVDRGOXF3a0tsR0ctdExKazVvRUs4SlJFQTlzdFl1aWZ3SlFyMzVSSUFqUmJ5XzlBampSdXlneC1xXw?oc=5",
@@ -173,7 +173,13 @@
       "뉴스후",
       "중부시사신문"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "교육지원청 및 학교",
+   "note": null,
+   "items": [
     {
      "title": "'함께해서 더 빛나는 광명 청소년' 광명교육지원청, 학생이 만드는 '폰프리 스쿨' 실천과제 본격 추진 - 경기인터넷신문",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ERk1nRHNJYU9vLTNKOXk2MWNEY2UxNXpfM2ZHdm1NR0k3UllSRlc5azIzdUhhTXlvWW5penN3NDJFRUtnckdWUQ?oc=5",
@@ -215,15 +221,6 @@
      ]
     },
     {
-     "title": "인천북부교육지원청, 학교관리자 학교폭력 예방·사안처리 연수 개최 - 미디어타임즈",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92SjBHT0FfYV9GMGowNTBEVm1fODdPS3U2M2E3bzdOV0VWNG9XRzBSN0FrYkZIZHRiNEdIMU4wb0I0MUE?oc=5",
-     "date": "2026-08-26",
-     "press": "미디어타임즈",
-     "related": [
-      "웹이코노미"
-     ]
-    },
-    {
      "title": "평택시·평택교육지원청 26일 업무협약…11월 ‘학생통학 순환버스’ 개통 - 인천일보",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Od0xFenREQ3h0WmdLMXRzTGpCT2k0SDRjOWtTcm1iajZlNzlfN3V3c1puNUhVLU1RYXAzNG00RWNPSzdZTGlTS1lxM2NHODBTamR0SXBuRlJwMDRwZWFsSzh2QjhyLV9PYmpwem1SdFA?oc=5",
      "date": "2026-08-26",
@@ -249,45 +246,10 @@
      "related": []
     },
     {
-     "title": "“휴대전화 없이 뭐 하지?” 학생 질문에서 시작한 광주·하남 ‘폰 프리 스쿨’ - 중부일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjSHg5TFdHeUc1cjJ2WnNvdXJ3M2JNWGNUdmlXOE9JYzJTdlM2Y2kyWGFyX25iVVdia3FRMEIyRmFkYUpHcERjdHhHNWVaRXF2ekdCNmt1LVhBWUlIUDNjX0lRR2dBLXZZemRReXRoMA?oc=5",
-     "date": "2026-08-26",
-     "press": "중부일보",
-     "related": []
-    },
-    {
      "title": "평택교육지원청, 체육관에서 RAS 교육을 꽃피우다 바닥은 반짝! 체육활동은 활짝! - 경인경제",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fNFNhem9MdU9KYk1vY1k2VW1WdFR5NXNfSTBOODJwY2pDcjdRd2dnSjFOYzBKR0ZPSWhVRVhuYzJhZWg3Rk9rYjJjX2ZrRmR1WENXNFhzZXk2bVY1b1ItMHdnMUd2RG1O?oc=5",
      "date": "2026-08-26",
      "press": "경인경제",
-     "related": []
-    },
-    {
-     "title": "대진대 연기예술학과 이정빈 학생, 거창세계대학연극제 '교육부장관상' 수상 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vWDhjT21yRklXLWJhWE1LX1llMllYdTI1cWt2MFhjXzFoUlZ2eEs0aW1KWW9qNlJBdS1rSTRMdnhkV2dmNTZpa3M0TWMyYmZyWVlSUldNOTlYRU5waTQ2WGJR?oc=5",
-     "date": "2026-08-26",
-     "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "포항교육지원청, 학교폭력 심의 역량 강화…전담조사관 등 100여 명 참여 - 시사경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZeF9JYklxZURVazFqZGdEQkRldEt1LXJ5aGxrTFJxX0F6LUotcjM4QWtySG9GSFdqZUFEd3lSblp4LXNyVHBZbGprZ0tMT1JNTDQyS2x5NWRvNDdLNVBLNWRTTE1NMzNYOFHSAWxBVV95cUxQLWRVYnd2andNZEpuc0h6MXU3dnZ0am92UGFoQ1NjOEtRUGxpaW1RSE03TUxoRUdkQ0d5dVp3Y0VweG4wSUFQNmdoWk0wOHBJS3ZSWmtqYmRuOGJSN1RFSDhpekNkQkNsVUF3Qzk?oc=5",
-     "date": "2026-08-26",
-     "press": "시사경제신문",
-     "related": []
-    },
-    {
-     "title": "포항교육지원청, 2026학년도 상반기 학교폭력 현황 보고 및 역량 강화 연수 개최 - 다경뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10aTR4VjU1UjRtdkpLR2JCNkRwcGE3OG81dkMtbHhqUWs3TE5YSHFSb2Q2dEUwOVhBYTRvRGJqWmF4dGJNS084TXdQR283akFwTUFYVzZxbE00RXNtbEE?oc=5",
-     "date": "2026-08-26",
-     "press": "다경뉴스",
-     "related": []
-    },
-    {
-     "title": "포항교육지원청, 학교폭력 사안 처리 전문성 강화 연수 - 대경일보",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQOFdLaVJoT0pWYUNYT1JoUDVZQWoyNXZYSFI5ZlVfWlRWUUhIZFplNjByX3A0dEp0UzdENi1odEgwSmVxcm1kSDVGZ29VcHJjbG1RekFiTU9aTHNtWE4zTmhHYU9qVUs4?oc=5",
-     "date": "2026-08-26",
-     "press": "대경일보",
      "related": []
     }
    ]
@@ -296,13 +258,6 @@
    "name": "경기교육 이런일이",
    "note": null,
    "items": [
-    {
-     "title": "지방교육교부금 개편안에 '1014억 재정 부족' 우려…경남도교육청 보완 촉구 - newfilenews.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaGhkeDRXcjFCektsM1NHSkJkNG5YQWFVWExOX09kRW5Fa1BmSndRTFVXckFRelRyME10V3JPcXF4QUFMdTdtVTFXRUF6SzZUUGF3OHkyanVKTnRicU5qa2tnSElsNkN5ZE96VE53?oc=5",
-     "date": "2026-08-26",
-     "press": "newfilenews.com",
-     "related": []
-    },
     {
      "title": "“갈등을 넘어 화해로”... 고양교육지원청, 학교폭력 책임교사와 함께 ‘함·성’을 높이다. 2026 하반기 학교폭력 책임교사 연수 개최 - 메트로타임즈",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HOEg0SmtPYUtpX3pBT3ZpM3pzM1ZOY1pydmlaWVRkemxoTHRRV0haMDhmT2NNMThzMk9qUzlQb2dRX3QzSnFOVG9kczZzcGVSajl0UEsyLS0?oc=5",
@@ -315,13 +270,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWX2MtTm5wNzFKbzk0a1FhTk5GZzhMdTEyVG4zWmpoWldObTlyZnU3ME9uQzJhRDdpUndueHJiamlhZ29BM3pLUmJ3NFZvcURGelE0V2luZnMzcGs?oc=5",
      "date": "2026-08-26",
      "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "“폭언·반복민원에 교실 흔들려선 안 된다” 정읍교육지원청, 학교 현장 보호 나섰다 - 전북도민일보",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BWFhYYm5FU3dQX3U3S290d0Y2VkRkRVZpOXI5ZV8xU3lEYTNRV2xFd2RUUDJVOUtPRTg2aTRPcjJ6ZlJ0Z1V5T3pFemNIbGUyZkswbngxZXc4TkpiQy12N3dYUGpEUjB2eTFF?oc=5",
-     "date": "2026-08-27",
-     "press": "전북도민일보",
      "related": []
     }
    ]
@@ -359,6 +307,15 @@
      "related": [
       "핀포인트뉴스",
       "한국대학신문"
+     ]
+    },
+    {
+     "title": "인천북부교육지원청, 학교관리자 학교폭력 예방·사안처리 연수 개최 - 미디어타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92SjBHT0FfYV9GMGowNTBEVm1fODdPS3U2M2E3bzdOV0VWNG9XRzBSN0FrYkZIZHRiNEdIMU4wb0I0MUE?oc=5",
+     "date": "2026-08-26",
+     "press": "미디어타임즈",
+     "related": [
+      "웹이코노미"
      ]
     },
     {
@@ -477,6 +434,55 @@
      "related": [
       "전라매일"
      ]
+    },
+    {
+     "title": "“휴대전화 없이 뭐 하지?” 학생 질문에서 시작한 광주·하남 ‘폰 프리 스쿨’ - 중부일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjSHg5TFdHeUc1cjJ2WnNvdXJ3M2JNWGNUdmlXOE9JYzJTdlM2Y2kyWGFyX25iVVdia3FRMEIyRmFkYUpHcERjdHhHNWVaRXF2ekdCNmt1LVhBWUlIUDNjX0lRR2dBLXZZemRReXRoMA?oc=5",
+     "date": "2026-08-26",
+     "press": "중부일보",
+     "related": []
+    },
+    {
+     "title": "대진대 연기예술학과 이정빈 학생, 거창세계대학연극제 '교육부장관상' 수상 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vWDhjT21yRklXLWJhWE1LX1llMllYdTI1cWt2MFhjXzFoUlZ2eEs0aW1KWW9qNlJBdS1rSTRMdnhkV2dmNTZpa3M0TWMyYmZyWVlSUldNOTlYRU5waTQ2WGJR?oc=5",
+     "date": "2026-08-26",
+     "press": "경기신문",
+     "related": []
+    },
+    {
+     "title": "포항교육지원청, 학교폭력 심의 역량 강화…전담조사관 등 100여 명 참여 - 시사경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZeF9JYklxZURVazFqZGdEQkRldEt1LXJ5aGxrTFJxX0F6LUotcjM4QWtySG9GSFdqZUFEd3lSblp4LXNyVHBZbGprZ0tMT1JNTDQyS2x5NWRvNDdLNVBLNWRTTE1NMzNYOFHSAWxBVV95cUxQLWRVYnd2andNZEpuc0h6MXU3dnZ0am92UGFoQ1NjOEtRUGxpaW1RSE03TUxoRUdkQ0d5dVp3Y0VweG4wSUFQNmdoWk0wOHBJS3ZSWmtqYmRuOGJSN1RFSDhpekNkQkNsVUF3Qzk?oc=5",
+     "date": "2026-08-26",
+     "press": "시사경제신문",
+     "related": []
+    },
+    {
+     "title": "포항교육지원청, 2026학년도 상반기 학교폭력 현황 보고 및 역량 강화 연수 개최 - 다경뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10aTR4VjU1UjRtdkpLR2JCNkRwcGE3OG81dkMtbHhqUWs3TE5YSHFSb2Q2dEUwOVhBYTRvRGJqWmF4dGJNS084TXdQR283akFwTUFYVzZxbE00RXNtbEE?oc=5",
+     "date": "2026-08-26",
+     "press": "다경뉴스",
+     "related": []
+    },
+    {
+     "title": "포항교육지원청, 학교폭력 사안 처리 전문성 강화 연수 - 대경일보",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQOFdLaVJoT0pWYUNYT1JoUDVZQWoyNXZYSFI5ZlVfWlRWUUhIZFplNjByX3A0dEp0UzdENi1odEgwSmVxcm1kSDVGZ29VcHJjbG1RekFiTU9aTHNtWE4zTmhHYU9qVUs4?oc=5",
+     "date": "2026-08-26",
+     "press": "대경일보",
+     "related": []
+    },
+    {
+     "title": "지방교육교부금 개편안에 '1014억 재정 부족' 우려…경남도교육청 보완 촉구 - newfilenews.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaGhkeDRXcjFCektsM1NHSkJkNG5YQWFVWExOX09kRW5Fa1BmSndRTFVXckFRelRyME10V3JPcXF4QUFMdTdtVTFXRUF6SzZUUGF3OHkyanVKTnRicU5qa2tnSElsNkN5ZE96VE53?oc=5",
+     "date": "2026-08-26",
+     "press": "newfilenews.com",
+     "related": []
+    },
+    {
+     "title": "“폭언·반복민원에 교실 흔들려선 안 된다” 정읍교육지원청, 학교 현장 보호 나섰다 - 전북도민일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BWFhYYm5FU3dQX3U3S290d0Y2VkRkRVZpOXI5ZV8xU3lEYTNRV2xFd2RUUDJVOUtPRTg2aTRPcjJ6ZlJ0Z1V5T3pFemNIbGUyZkswbngxZXc4TkpiQy12N3dYUGpEUjB2eTFF?oc=5",
+     "date": "2026-08-27",
+     "press": "전북도민일보",
+     "related": []
     }
    ]
   },

@@ -61,31 +61,6 @@
    "note": null,
    "items": [
     {
-     "title": "경기도교육청, '2026 하반기 지방공무원 정기인사 상담' 운영 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12eW0tMUd0bjB3enlQeUN3eDdtd2RCUFJfTFQzOVNGVXdzSzdVTW45aFJObENxUmVUMXFBNTNFT1dYNFVVMzFaMHRMS01VVFlPckpDVFlvX1RMckJoM1NZ?oc=5",
-     "date": "2026-10-19",
-     "press": "누리일보",
-     "related": [
-      "뉴스인오늘",
-      "메트로신문",
-      "시사팩트",
-      "엔디엔뉴스",
-      "글로벌뉴스통신GNA",
-      "더코리아",
-      "웹이코노미",
-      "화성인터넷신문",
-      "www.newszoom.kr",
-      "경기평화신문",
-      "성남포커스",
-      "CNB뉴스",
-      "메이킹뉴스",
-      "정도일보",
-      "투데이안산",
-      "스포츠서울",
-      "모닝투데이"
-     ]
-    },
-    {
      "title": "경기도의회 이주현 의원, '경기도교육청 적정규모학교 육성 지원기금 조례' 제정 추진 - HKBC환경방송",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TckFPcmVaakZfYUZTbTM3MDBPRGFOcDJOS2Z2VFNPczFJMHc3MEUxSGJfd0pZVkI4aGQwX2dScURURWZzWkJsblhaZE9wNkhJSWt2aHBVSTVQdFNxLXMyMy13Z1o0UmfSAWdBVV95cUxPU3JBT3JlWmpGX2FGU20zNzAwT0RhTnAyTktmdlRTT3MxSTB3NzBFMUhiX3dKWVZCOGhkMF9nUnFEVEVmc1pCbG5YWmRPcDZISUlrdmhwVUk1UHRTcS1zMjMtd2daNFJn?oc=5",
      "date": "2026-10-19",
@@ -156,16 +131,6 @@
      ]
     },
     {
-     "title": "경기도교육청, 지방공무원 인사 상담 확대…거점 6곳 운영 - 뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vbXRxZ1lZNHBKVTF2WmpJRExLb1dKdnFjNzRxMW40OGsxb2YzSFRnZi15ZUhlZzFfWHdJbWFUSkRES2I2bEU4UWlZQW91WDJjTzBEYm13?oc=5",
-     "date": "2026-10-19",
-     "press": "뉴스1",
-     "related": [
-      "오늘뉴스",
-      "뉴스티앤티"
-     ]
-    },
-    {
      "title": "경기도의회 정석원 의원, 경기도교육청 정책기획관 면담...양주시 발전을 위한 교육혁신선도지역 선정 실무 논의 - 경기연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBick0tZEY4UzFWZk9UM2sxVVFHdV9VVjlhbWFqVFJTRS0zOXRRM1VGYXJoc2VmNFk2Z3lacWh6NXJFdnFIMnRSTTJaQ1NPSG5oOXFxcTd3Rkw1c0hGeEwxY29SSWZ2aE3SAWdBVV95cUxQYnJNLWRGOFMxVmZPVDNrMVVRR3VfVVY5YW1halRSU0UtMzl0UTNVRmFyaHNlZjRZNmd5WnFoejVyRXZxSDJ0Uk0yWkNTT0huaDlxcXE3d0ZMNXNIRnhMMWNvUklmdmhN?oc=5",
      "date": "2026-10-19",
@@ -178,7 +143,24 @@
    ]
   },
   {
-   "name": "교육지원청 및 학교",
+   "name": "경기교육 인사",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 지방공무원 인사 상담 확대…거점 6곳 운영 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vbXRxZ1lZNHBKVTF2WmpJRExLb1dKdnFjNzRxMW40OGsxb2YzSFRnZi15ZUhlZzFfWHdJbWFUSkRES2I2bEU4UWlZQW91WDJjTzBEYm13?oc=5",
+     "date": "2026-10-19",
+     "press": "뉴스1",
+     "related": [
+      "오늘뉴스",
+      "뉴스티앤티",
+      "누리일보"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
    "note": null,
    "items": [
     {
@@ -192,6 +174,19 @@
       "중앙뉴스타임스"
      ]
     },
+    {
+     "title": "오산시, 운암중 체육관 증축 사업 교육부 특별교부금 35억 8천만 원 확보 - 서울매일",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRzlhcU8wdkRsVlV5Y1g3RmYxSTdOQjgzWXd1YVpYaEpmN3hYWWlDX0YwREc1ZkFYQkNKTzA4YnJfZzBvdUp0dTczN1pGaTZsLU05S0Q5X2FCcFYyU1Z0aWMyTkk1bkZkS2530gFrQVVfeXFMUHFHOWFxTzB2RGxWVXljWDdGZjFJN05CODNZd3VhWlhoSmY3eFhZaUNfRjBERzVmQVhCQ0pPMDhicl9nMG91SnR1NzM3WkZpNmwtTTlLRDlfYUJwVjJTVnRpYzJOSTVuRmRLbnc?oc=5",
+     "date": "2026-10-19",
+     "press": "서울매일",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육지원청 및 학교",
+   "note": null,
+   "items": [
     {
      "title": "성남교육지원청, 학부모정책지원단 위촉식 및 역량강화 연수 개최 - 경기연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRlFtb0NfdVdmdi1UaEo1Ums3TGZzUXFTY1FFYzhDT3dKTUtVRVRPRUhnc2xsaHE0NkkwNm96aDIzdnk4ZjhpbVRRQVIydkRBN1dFLTV2OV9TVkRzb0E0WktHanlESGPSAWdBVV95cUxPcUZRbW9DX3VXZnYtVGhKNVJrN0xmc1FxU2NRRWM4Q093Sk1LVUVUT0VIZ3NsbGhxNDZJMDZvemgyM3Z5OGY4aW1UUUFSMnZEQTdXRS01djlfU1ZEc29BNFpLR2p5REhj?oc=5",
@@ -210,16 +205,6 @@
      "related": [
       "뉴스클레임",
       "매일일보"
-     ]
-    },
-    {
-     "title": "화성오산교육지원청, 저경력 공무원 울릉도·독도 역사문화 연수 실시 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5taF9oV0NERHE0RFQ2cUw4UVJLVWg0amR2VHp2eHdCSFd1akI5YXFNN293dUhtOC05OS1NMTlkTDZXd3ZtV2phdzJDbmZOLWlySFBtTXgxQUMxTlk?oc=5",
-     "date": "2026-10-20",
-     "press": "누리일보",
-     "related": [
-      "리버럴미디어",
-      "화성저널"
      ]
     },
     {
@@ -275,13 +260,6 @@
      "related": []
     },
     {
-     "title": "“야차룰 한판” 학생 망치는 SNS 도마…‘폰프리스쿨’ 가속도 시선 - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYMTFhOEFuZ3hxWE5fSmY3dWw3Y3RSYWtXeHdoMmlHQXBOU0RoMjduYk9BLUhSaGtILUZERE51S2dTeEM2aVpZY2tEQmpHd0RNSF9GdlZYYng2SUU?oc=5",
-     "date": "2026-10-19",
-     "press": "경기일보",
-     "related": []
-    },
-    {
      "title": "부천교육지원청, ‘마을옆학교’ 벽깨기 마을 축제 개최 - ibs뉴스",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYMWNSYThibXFmbUhSNm0zYk5tTmgyendnaGVHY2NfaV8wamZaVUNVcWg2elU2bVVpWU85MjEwZVF6TW5VTTFiMw?oc=5",
      "date": "2026-10-19",
@@ -301,33 +279,6 @@
      "date": "2026-10-19",
      "press": "국제뉴스",
      "related": []
-    },
-    {
-     "title": "오산시, 운암중 체육관 증축 사업 교육부 특별교부금 35억 8천만 원 확보 - 서울매일",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRzlhcU8wdkRsVlV5Y1g3RmYxSTdOQjgzWXd1YVpYaEpmN3hYWWlDX0YwREc1ZkFYQkNKTzA4YnJfZzBvdUp0dTczN1pGaTZsLU05S0Q5X2FCcFYyU1Z0aWMyTkk1bkZkS2530gFrQVVfeXFMUHFHOWFxTzB2RGxWVXljWDdGZjFJN05CODNZd3VhWlhoSmY3eFhZaUNfRjBERzVmQVhCQ0pPMDhicl9nMG91SnR1NzM3WkZpNmwtTTlLRDlfYUJwVjJTVnRpYzJOSTVuRmRLbnc?oc=5",
-     "date": "2026-10-19",
-     "press": "서울매일",
-     "related": []
-    }
-   ]
-  },
-  {
-   "name": "경기교육 이런일이",
-   "note": null,
-   "items": [
-    {
-     "title": "도성훈 “학생 줄어도 학교는 부족”..교부금 축소 안돼 - 일간경기",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LOUNVSVpiVTlBQjh4U2lQNG1JeWdreE5EaGdoV1kyQUptQjFXa0JOVXdCekFvVXRMeGpXX3RHSVhqa0Y4MXVlcWtuaHdoZUJOTmpYMkpJYTR6bERNQW82UTdrcjRkZDly?oc=5",
-     "date": "2026-10-19",
-     "press": "일간경기",
-     "related": []
-    },
-    {
-     "title": "보은교육지원청, 일손 부족 대추 농가 찾아 구원투수 자처 - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IdGNOSl9NckRIYVVfOXB2UWluNmV5bU1ORnJyMXMwa09hTUVPeDllc2tBR0s5MU8zVmZyNUxEWnBMWHduemsxb0dEanctY2tfRExJVFRFcHZDcS1KcnBYdWZXaw?oc=5",
-     "date": "2026-10-19",
-     "press": "경기뉴스원",
-     "related": []
     }
    ]
   },
@@ -335,6 +286,16 @@
    "name": "교육계",
    "note": null,
    "items": [
+    {
+     "title": "화성오산교육지원청, 저경력 공무원 울릉도·독도 역사문화 연수 실시 - 누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5taF9oV0NERHE0RFQ2cUw4UVJLVWg0amR2VHp2eHdCSFd1akI5YXFNN293dUhtOC05OS1NMTlkTDZXd3ZtV2phdzJDbmZOLWlySFBtTXgxQUMxTlk?oc=5",
+     "date": "2026-10-20",
+     "press": "누리일보",
+     "related": [
+      "리버럴미디어",
+      "화성저널"
+     ]
+    },
     {
      "title": "대한민국교육감협의회, 국회의장 예방… 지방교육재정 안정성 확보 위한 국회 역할 요청 - 엔디엔뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YZ2U4YVdaZUxvTHctaUtycl92TXZNQklHaWlKZTVXMTJGeWlaVTUweUloUlN1VThrOE1CMkVWdVdzeDdweVVUci1zVFVaMmNZRTZXNE9JaTVFQ1J1cEJHY2t4ZXZDZzdKZ3JtSk5RVm5zd9IBckFVX3lxTE1YZ2U4YVdaZUxvTHctaUtycl92TXZNQklHaWlKZTVXMTJGeWlaVTUweUloUlN1VThrOE1CMkVWdVdzeDdweVVUci1zVFVaMmNZRTZXNE9JaTVFQ1J1cEJHY2t4ZXZDZzdKZ3JtSk5RVm5zdw?oc=5",
@@ -388,6 +349,27 @@
      "related": [
       "서프라이즈뉴스"
      ]
+    },
+    {
+     "title": "“야차룰 한판” 학생 망치는 SNS 도마…‘폰프리스쿨’ 가속도 시선 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYMTFhOEFuZ3hxWE5fSmY3dWw3Y3RSYWtXeHdoMmlHQXBOU0RoMjduYk9BLUhSaGtILUZERE51S2dTeEM2aVpZY2tEQmpHd0RNSF9GdlZYYng2SUU?oc=5",
+     "date": "2026-10-19",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "도성훈 “학생 줄어도 학교는 부족”..교부금 축소 안돼 - 일간경기",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LOUNVSVpiVTlBQjh4U2lQNG1JeWdreE5EaGdoV1kyQUptQjFXa0JOVXdCekFvVXRMeGpXX3RHSVhqa0Y4MXVlcWtuaHdoZUJOTmpYMkpJYTR6bERNQW82UTdrcjRkZDly?oc=5",
+     "date": "2026-10-19",
+     "press": "일간경기",
+     "related": []
+    },
+    {
+     "title": "보은교육지원청, 일손 부족 대추 농가 찾아 구원투수 자처 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IdGNOSl9NckRIYVVfOXB2UWluNmV5bU1ORnJyMXMwa09hTUVPeDllc2tBR0s5MU8zVmZyNUxEWnBMWHduemsxb0dEanctY2tfRExJVFRFcHZDcS1KcnBYdWZXaw?oc=5",
+     "date": "2026-10-19",
+     "press": "경기뉴스원",
+     "related": []
     },
     {
      "title": "가족과 함께 차리는 존중·배려의 밥상 - 대한급식신문",

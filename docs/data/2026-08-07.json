@@ -185,15 +185,6 @@
      ]
     },
     {
-     "title": "신동화 시장, GH 이전·교육지원청 신설 집중…\"서울편입 철회합니다\" - 네이트",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xMUlheW5XOE54R3dZenVvQS1lZ1dDOUUzbHNSblZNTzAxS3htNnZvSUVOa2tKT3lTQ2dROGhQVW9sYW4yNFhfb2JpdE5SYml3VU1vWll1ZUw5SHJWSEt1SA?oc=5",
-     "date": "2026-08-06",
-     "press": "네이트",
-     "related": [
-      "머니투데이"
-     ]
-    },
-    {
      "title": "경기도고양교육지원청, 교육발전특구 지역협력 방과후 신나는 여름 방학 캠프 프로그램 운영 - nuriilbo.com",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fd2tadGJRd2JJTW1OeW5hRldncmQtTW40LUU2VmpWc2ktcVRNMTlLVDJuY1lPNzl5a2RuQmRHZmVIMjQ3VTdDYzQzUXB2ZTFSR2c5VlpQMW9Mc0U?oc=5",
      "date": "2026-08-06",
@@ -273,13 +264,6 @@
      "date": "2026-08-06",
      "press": "news1.kr",
      "related": []
-    },
-    {
-     "title": "청주교육지원청·상당경찰서, 교권침해 피해 교직원 보호 맞손 - 충청일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qS3RIUGpHVjk1cEhEY2NNRzM5VThnaGo1WEswdHBSa3B5eXNFNTZkdVZCejJpTnItVEFpaEpnZHBxZzNha1VJaW1TYUFaY3lnMkFsSkNvRWlpbTZ6ZmREUXRiSXNOMER4RTEzSENDdw?oc=5",
-     "date": "2026-08-06",
-     "press": "충청일보",
-     "related": []
     }
    ]
   },
@@ -292,13 +276,6 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81UERndHFISDFtel9vcW9VVGJlTVlSVjB1VThtUnZlaTltY1FTV1lINmFkVjFkZ1lNNUMtcUFXUUhiYnR0VEh0RjhrUVpSa21JUUJZTC02MEs4YzBKV01N?oc=5",
      "date": "2026-08-06",
      "press": "더팩트",
-     "related": []
-    },
-    {
-     "title": "문경교육지원청, 2026년 을지연습 사전교육 실시 - ggnews1.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PZnVPdk9hSzBnNFVkYjh2WnRrYTdQVllkejlPMFIwSjhEYjNkMEVYVWdSR1d2cmxFck1TSnVDYkRHZ2lYZWM3cnZMWlQ4Tm1ad2RPX19fQ1BuaTFmWnh1TVYyMA?oc=5",
-     "date": "2026-08-06",
-     "press": "ggnews1.co.kr",
      "related": []
     },
     {
@@ -348,6 +325,15 @@
      "related": [
       "아시아뉴스전북",
       "아시아뉴스통신"
+     ]
+    },
+    {
+     "title": "신동화 시장, GH 이전·교육지원청 신설 집중…\"서울편입 철회합니다\" - 네이트",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xMUlheW5XOE54R3dZenVvQS1lZ1dDOUUzbHNSblZNTzAxS3htNnZvSUVOa2tKT3lTQ2dROGhQVW9sYW4yNFhfb2JpdE5SYml3VU1vWll1ZUw5SHJWSEt1SA?oc=5",
+     "date": "2026-08-06",
+     "press": "네이트",
+     "related": [
+      "머니투데이"
      ]
     },
     {
@@ -421,6 +407,20 @@
      "related": [
       "네이트"
      ]
+    },
+    {
+     "title": "청주교육지원청·상당경찰서, 교권침해 피해 교직원 보호 맞손 - 충청일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qS3RIUGpHVjk1cEhEY2NNRzM5VThnaGo1WEswdHBSa3B5eXNFNTZkdVZCejJpTnItVEFpaEpnZHBxZzNha1VJaW1TYUFaY3lnMkFsSkNvRWlpbTZ6ZmREUXRiSXNOMER4RTEzSENDdw?oc=5",
+     "date": "2026-08-06",
+     "press": "충청일보",
+     "related": []
+    },
+    {
+     "title": "문경교육지원청, 2026년 을지연습 사전교육 실시 - ggnews1.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PZnVPdk9hSzBnNFVkYjh2WnRrYTdQVllkejlPMFIwSjhEYjNkMEVYVWdSR1d2cmxFck1TSnVDYkRHZ2lYZWM3cnZMWlQ4Tm1ad2RPX19fQ1BuaTFmWnh1TVYyMA?oc=5",
+     "date": "2026-08-06",
+     "press": "ggnews1.co.kr",
+     "related": []
     },
     {
      "title": "6천491세대 품은 장항·방송영상밸리…2030년 ‘방송영상밸리초’ 문 연다",

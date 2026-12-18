@@ -67,18 +67,6 @@
    "note": null,
    "items": [
     {
-     "title": "경기도교육청, 안도현 시인 명예교육감 위촉…읽기·쓰기 교육 자문 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUQ2xFWXpwUmRkT05YUldUTlR4ZEprZVZpczJ4U1dSVlV4c0Q5LVdIYnpGMzhOczZIQkZwNjlRSGhmbE5NeV9uUHBrWnUzY095c292dThTakNjT0FEdzE0NjZn?oc=5",
-     "date": "2026-12-09",
-     "press": "경기신문",
-     "related": [
-      "인천일보",
-      "시사 앤 뉴스",
-      "웹이코노미",
-      "메트로신문"
-     ]
-    },
-    {
      "title": "경기도교육청, 안도현 시인 명예교육감 위촉…독서교육 자문 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoYnh4RmhmNU03Y05Nb3V2UnRNWm1COE44MGtFNVlnRC1vU1pReHZ4TEdoN0t1RGVodXJiQTlUYUNGZ21kMmhLUWhvbDBjTk8zVlExZXZsTkp5N2M?oc=5",
      "date": "2026-12-09",
@@ -86,7 +74,8 @@
      "related": [
       "대한경제",
       "세계일보",
-      "오늘경제"
+      "오늘경제",
+      "경기신문"
      ]
     },
     {
@@ -163,30 +152,12 @@
    "note": null,
    "items": [
     {
-     "title": "공주교육지원청, 공주중·공주여중 통합이전 학부모 설명회 - 세종매일",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uSTM1emVJTzh2azRvNmxlQ1NXWm5sRjNiSWdMc2dWb183b0tmM3AwTHBlLWJEWnNSLWxaM3BXY2wwd2k3RUVhTFFzY3NYWFN0YXJLam5GSjJIVEV3OUpmZTBQNXEwM0HSAWpBVV95cUxNUXQ3clVvOUxzNHMwLUlCODBGV2s3dnpnMFVjOWMzOThhR1J4eXN0ek8xUU0waFhYM3VFc3Vsank3OU5SdHdMZlZXMzA4UURTaU9QeHR2N1F6XzJ5eER1X2RtYWRMV2lCUVlR?oc=5",
-     "date": "2026-12-09",
-     "press": "세종매일",
-     "related": [
-      "충청메트로"
-     ]
-    },
-    {
      "title": "김포교육지원청, ‘2026 학교폭력전담조사관 및 학교폭력업무담당자 컨퍼런스’ 개최 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zd1pZaktNUXhaOXJSQ2ZvZVRhN04xclNYWktpRzV5anlUMTVCcV8yZTFuRXZ2T2p3OGpJQm5xRkJTWEx1VWVxTXlRSUVhcVpDdVJUbm5wMmN3d2c?oc=5",
      "date": "2026-12-09",
      "press": "경기일보",
      "related": [
       "김포데일리"
-     ]
-    },
-    {
-     "title": "천안교육지원청, 학교폭력대책심의위원회 정기회의 개최 - 전국매일신문",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yb3ZVQmI5SlhiY3pLRDBicXM2b1JFdngzQXFqZVNDUEpsSlRkTTBUbThpd1Q4TkQ5WUNucmtSWXZ0SlJrOU5nb29KcjZuYjVDNzdCSFpUZjJSeUVzXy1FQ3NhM2lWZ0x2bVB6LXF3?oc=5",
-     "date": "2026-12-09",
-     "press": "전국매일신문",
-     "related": [
-      "데일리한국"
      ]
     },
     {
@@ -224,31 +195,10 @@
      "related": []
     },
     {
-     "title": "울산 강북교육지원청 직원들, 헌혈로 생명 나눔 실천 - 울산종합일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCLU5Jem5sZ0FCdmlWLWh5MFoxamR2N2hBdmVKQlVha2g0Qmx1UDRSakV2S2xwMDRseWxrdlBmc3BjNTRFQVRlZnVqSFMxUi1tSUlTOXdsakJZWDlrckVwWDVhcVdJNWdCVDVvem9B?oc=5",
-     "date": "2026-12-09",
-     "press": "울산종합일보",
-     "related": []
-    },
-    {
      "title": "[김투PICK] 세계 52개국 25만 7천 명이 배우는 한국어… 교육부 9일 발표, 그리고 김포의 한국어 교실 - Naver Blog",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcXZoLTZ1cUFqTWN4ekxYcS1LU3hYZHFSbUl4c3lmVVRkTTg1UlJuTmZPaHBEYmFzT0hFSDBpSjIybGNEU2JHNHh2SW53dThJMlBJYUlEeFhFcjluT0p5YWNlQ3ViYnprbUZmdGp0RTl5NTlYSGhJVnI1MzMwSXA4SjR6M09YNVR1WlNLTkpkSmtuQQ?oc=5",
      "date": "2026-12-09",
      "press": "Naver Blog",
-     "related": []
-    },
-    {
-     "title": "경주교육지원청, 2026학년도 학교폭력 전담조사관제 운영 성과 공유회 개최 - 다경뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBmYTV2b2NhbWlrZHd4aWtqVnlQc0F3dDcwZkJZR3dVSTQwUGRuVEhZdHE2VG5iM0xtOENOVjYxZGJ2YzVP?oc=5",
-     "date": "2026-12-09",
-     "press": "다경뉴스",
-     "related": []
-    },
-    {
-     "title": "경주교육지원청, 학교폭력 예방 캠페인 실시 - 서라벌신문",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtbnRiSXF2SklzbWVVZFFlam5SWUJGbGJIbkJPYkZxc3ptZjE3aG1XTlhXTU1ZcGFPbUkzdk9nY1NFY0tLcVRLWXRIWTU3cG5E?oc=5",
-     "date": "2026-12-09",
-     "press": "서라벌신문",
      "related": []
     },
     {
@@ -263,20 +213,6 @@
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95VjdoVVh1NmdSSVhxN2lRUXM2ZWRJQWpzMXJtbU5QRU5Udm1IT0N3QTZ4ajRWUVlyOXBLVldQN3F3c2xMQ3JfejBUZF8?oc=5",
      "date": "2026-12-09",
      "press": "모닝투데이",
-     "related": []
-    },
-    {
-     "title": "당진교육지원청, 학교폭력 책임교사 실무 역량 강화 나서 - 충청일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ibWdhTkRYZFFkNmU5QVpiV3FuaF85RWRkanhxa0pjU0M3d3hLNkVoQUJBMDR0dGRYa2xoZTQwYV82c3dOYjVaV1JQX2s2aHMxVTJ1ancwVVBGTjBvQWxRUWhTREprYTl2ODRKbGpyRmY?oc=5",
-     "date": "2026-12-09",
-     "press": "충청일보",
-     "related": []
-    },
-    {
-     "title": "천안교육지원청, 학교폭력 심의 역량 강화 - 투데이충남",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4VVBwR2Q4Y19qR1Y4YjI4eGNOejF0Y3hOTEs3ekhlU0hMM29tWnFabGwwd2pWR1JGTV8xaDNGRDdBcnk5bjNWVk52QzB4SHVKSm9CMXFud3l4cE5HUzBGTXNPZFBxWXNKdFlGbV9KVTY4UQ?oc=5",
-     "date": "2026-12-09",
-     "press": "투데이충남",
      "related": []
     }
    ]
@@ -367,6 +303,24 @@
      ]
     },
     {
+     "title": "공주교육지원청, 공주중·공주여중 통합이전 학부모 설명회 - 세종매일",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uSTM1emVJTzh2azRvNmxlQ1NXWm5sRjNiSWdMc2dWb183b0tmM3AwTHBlLWJEWnNSLWxaM3BXY2wwd2k3RUVhTFFzY3NYWFN0YXJLam5GSjJIVEV3OUpmZTBQNXEwM0HSAWpBVV95cUxNUXQ3clVvOUxzNHMwLUlCODBGV2s3dnpnMFVjOWMzOThhR1J4eXN0ek8xUU0waFhYM3VFc3Vsank3OU5SdHdMZlZXMzA4UURTaU9QeHR2N1F6XzJ5eER1X2RtYWRMV2lCUVlR?oc=5",
+     "date": "2026-12-09",
+     "press": "세종매일",
+     "related": [
+      "충청메트로"
+     ]
+    },
+    {
+     "title": "천안교육지원청, 학교폭력대책심의위원회 정기회의 개최 - 전국매일신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yb3ZVQmI5SlhiY3pLRDBicXM2b1JFdngzQXFqZVNDUEpsSlRkTTBUbThpd1Q4TkQ5WUNucmtSWXZ0SlJrOU5nb29KcjZuYjVDNzdCSFpUZjJSeUVzXy1FQ3NhM2lWZ0x2bVB6LXF3?oc=5",
+     "date": "2026-12-09",
+     "press": "전국매일신문",
+     "related": [
+      "데일리한국"
+     ]
+    },
+    {
      "title": "충남교사노조 \"교권침해 학부모 고발 환영…상시 제도 정착해야\" - 연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92amFGYmpwTUVIWmZEaXRBdE5FUnJ1VzdiN3FnTU9UYnIxbVZPNGVhNFlPSC14Smk1bWFnQjFZeWp1YjRkUm1KWTJDZlZqeGZIRjJidXdOZEZELWfSAWBBVV95cUxPc3NBaVJwNmY1NUNrQS1aUFFOQndTYzJSRndLRGJTX0x6WDhVUlFERnNHQmJrR1hVb3Q2R3JfQXU3OUN4SG1ZVFFZRjFNU0FyN19Ja0Y1WHhLeDNQOXppR28?oc=5",
      "date": "2026-12-09",
@@ -446,6 +400,41 @@
      "related": [
       "중앙일보"
      ]
+    },
+    {
+     "title": "울산 강북교육지원청 직원들, 헌혈로 생명 나눔 실천 - 울산종합일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCLU5Jem5sZ0FCdmlWLWh5MFoxamR2N2hBdmVKQlVha2g0Qmx1UDRSakV2S2xwMDRseWxrdlBmc3BjNTRFQVRlZnVqSFMxUi1tSUlTOXdsakJZWDlrckVwWDVhcVdJNWdCVDVvem9B?oc=5",
+     "date": "2026-12-09",
+     "press": "울산종합일보",
+     "related": []
+    },
+    {
+     "title": "경주교육지원청, 2026학년도 학교폭력 전담조사관제 운영 성과 공유회 개최 - 다경뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBmYTV2b2NhbWlrZHd4aWtqVnlQc0F3dDcwZkJZR3dVSTQwUGRuVEhZdHE2VG5iM0xtOENOVjYxZGJ2YzVP?oc=5",
+     "date": "2026-12-09",
+     "press": "다경뉴스",
+     "related": []
+    },
+    {
+     "title": "경주교육지원청, 학교폭력 예방 캠페인 실시 - 서라벌신문",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtbnRiSXF2SklzbWVVZFFlam5SWUJGbGJIbkJPYkZxc3ptZjE3aG1XTlhXTU1ZcGFPbUkzdk9nY1NFY0tLcVRLWXRIWTU3cG5E?oc=5",
+     "date": "2026-12-09",
+     "press": "서라벌신문",
+     "related": []
+    },
+    {
+     "title": "당진교육지원청, 학교폭력 책임교사 실무 역량 강화 나서 - 충청일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ibWdhTkRYZFFkNmU5QVpiV3FuaF85RWRkanhxa0pjU0M3d3hLNkVoQUJBMDR0dGRYa2xoZTQwYV82c3dOYjVaV1JQX2s2aHMxVTJ1ancwVVBGTjBvQWxRUWhTREprYTl2ODRKbGpyRmY?oc=5",
+     "date": "2026-12-09",
+     "press": "충청일보",
+     "related": []
+    },
+    {
+     "title": "천안교육지원청, 학교폭력 심의 역량 강화 - 투데이충남",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4VVBwR2Q4Y19qR1Y4YjI4eGNOejF0Y3hOTEs3ekhlU0hMM29tWnFabGwwd2pWR1JGTV8xaDNGRDdBcnk5bjNWVk52QzB4SHVKSm9CMXFud3l4cE5HUzBGTXNPZFBxWXNKdFlGbV9KVTY4UQ?oc=5",
+     "date": "2026-12-09",
+     "press": "투데이충남",
+     "related": []
     },
     {
      "title": "교육감協 “필수 교육경비 국가 책임 강화하라” - 한국교육신문",

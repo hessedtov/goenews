@@ -148,7 +148,7 @@
    ]
   },
   {
-   "name": "경기교육 AX·AI",
+   "name": "교육행정",
    "note": null,
    "items": [
     {
@@ -161,7 +161,13 @@
       "엔디엔뉴스",
       "하나뉴스"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
     {
      "title": "“디지털 미디어 중독 예방부터 AI 건강 측정까지”…의정부서 열린 ‘학생건강증진 한마당’ - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hZC1Ka2xBUHNtVllPZFJmeVEtSzVfNW5LNkFueW1oNFg0ZURmSUhTZzNRaW9XRWdrNnN2aEpaUkpLb2hMOFFSTDBVcGM2NXRvMVZUbndtWkpYNTg?oc=5",
@@ -183,17 +189,6 @@
    "note": null,
    "items": [
     {
-     "title": "대구남부교육지원청, 중학생·학부모 대상 ‘찾아가는 학부모 진로·진학 특강’ 운영 - 경남포스트",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tMHZVc0FhOGxFY2tVZzlMQm1hSWVhN3Fuam1JcTlmRVFTTmtEcjFCd1YwaW53aWd4cDB2ZXZwT3lENGFMbTZXeUpNMHZWWU8z?oc=5",
-     "date": "2026-12-02",
-     "press": "경남포스트",
-     "related": [
-      "경기뉴스원",
-      "누리일보",
-      "시사뉴스"
-     ]
-    },
-    {
      "title": "파주교육지원청, 2026 폰프리 페스타 개최 \"관계, 배움, 쉼으로 채운 100일, 우리들의 이야기\" - 경기뉴스원",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ib09wQ2hCNnlMcEZSY1p2LS05azBvMDZ6cjY0V3lZZ0QxeDJEMHhnbmNueVNTbDFBOVZZX2Z3bTEyZk1tZEVQSVJxN0czNzdZVFB2ZHdhMWltMi1Zc1JEM1RnTQ?oc=5",
      "date": "2026-12-02",
@@ -201,16 +196,6 @@
      "related": [
       "누리일보",
       "세계로컬타임즈"
-     ]
-    },
-    {
-     "title": "아산교육지원청, 방학 앞두고 찾아가는 학교폭력 예방 교실 운영 - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtRGJFS0d4MTRHWm5ETU4ybUU2WGRRUjdWMUk4N2tNOUsyMkNDUGg4SkdlTHM0Y1dLRUs2a3I3d1BxM2tmUDlJWWU1N2s3dFo3ZFFSNHBETWsycWxqS1V2U193aw?oc=5",
-     "date": "2026-12-02",
-     "press": "경기뉴스원",
-     "related": [
-      "타임뉴스",
-      "경인투데이뉴스"
      ]
     },
     {
@@ -229,15 +214,6 @@
      "press": "뉴스Q",
      "related": [
       "세계로컬타임즈"
-     ]
-    },
-    {
-     "title": "춘천교육지원청, 2026 춘천 생활교육 사례나눔 및 평가회 개최 - https://www.kgdm.kr/",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sZ2NSeHlaRUYzd2pWSGFaY1NobUNjM2pUdnFPUk1rakhYV1B4RWlRTW56cmdoSm0xcElqdEhLMHFIa2VVM0JnVzFFR25oTkZNTHFiSVlEWlpXdUFvbFR1bDZHRlZhQQ?oc=5",
-     "date": "2026-12-02",
-     "press": "https://www.kgdm.kr/",
-     "related": [
-      "엔디엔뉴스"
      ]
     },
     {
@@ -343,6 +319,17 @@
    "note": null,
    "items": [
     {
+     "title": "대구남부교육지원청, 중학생·학부모 대상 ‘찾아가는 학부모 진로·진학 특강’ 운영 - 경남포스트",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tMHZVc0FhOGxFY2tVZzlMQm1hSWVhN3Fuam1JcTlmRVFTTmtEcjFCd1YwaW53aWd4cDB2ZXZwT3lENGFMbTZXeUpNMHZWWU8z?oc=5",
+     "date": "2026-12-02",
+     "press": "경남포스트",
+     "related": [
+      "경기뉴스원",
+      "누리일보",
+      "시사뉴스"
+     ]
+    },
+    {
      "title": "대전 충남고, 학교급식 분야 2년 연속 교육부장관상 - 뉴스티앤티",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYnYwbzJQTkJQQVRueXRZcURjQklsRXBTT05NbVlyT19wTHA2SFl0TW9RbDhPNzJXanl3ZzZaMi14M3BrSXJnUy0yRkZNSHZlLS03UjBSVDBlaWlUUGtId1RvblFxdlVRMHc?oc=5",
      "date": "2026-12-02",
@@ -354,13 +341,23 @@
      ]
     },
     {
-     "title": "충북예술고, 전국 학업중단 예방 우수사례 공모전 교육부장관상 수상 - 동양일보",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRb0laNmJEby1UNW5CUlRBR2JmNnNEZ1FhSEh5M2J2d0RIYlN0ZjVybTc0d0ZvclZmSmhxWlRGclo4MC1HbGgwNWpFOW14amQtcmppeC1GSm9ZT0tadm1sSFFWeFo5SmRtNFd3?oc=5",
+     "title": "아산교육지원청, 방학 앞두고 찾아가는 학교폭력 예방 교실 운영 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtRGJFS0d4MTRHWm5ETU4ybUU2WGRRUjdWMUk4N2tNOUsyMkNDUGg4SkdlTHM0Y1dLRUs2a3I3d1BxM2tmUDlJWWU1N2s3dFo3ZFFSNHBETWsycWxqS1V2U193aw?oc=5",
      "date": "2026-12-02",
-     "press": "동양일보",
+     "press": "경기뉴스원",
      "related": [
-      "충청매일",
-      "Naver Blog"
+      "타임뉴스",
+      "경인투데이뉴스"
+     ]
+    },
+    {
+     "title": "충북예고 '학업중단 예방 우수사례 공모전' 교육부장관상 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cTdtMVFCYVFRY3RSeEV6OVg1emJSWURib3FDSzllZnpaTTZzeTNoNnNJS0FNV0pKaE5oLWNnaGkxSFRmcGs0ZjNzWGwxUjlyUy1mVTdyWkRrby0wT0Rn?oc=5",
+     "date": "2026-12-02",
+     "press": "뉴스1",
+     "related": [
+      "더퍼블릭",
+      "동양일보"
      ]
     },
     {
@@ -401,6 +398,15 @@
      "related": [
       "이데일리",
       "뉴데일리"
+     ]
+    },
+    {
+     "title": "춘천교육지원청, 2026 춘천 생활교육 사례나눔 및 평가회 개최 - https://www.kgdm.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sZ2NSeHlaRUYzd2pWSGFaY1NobUNjM2pUdnFPUk1rakhYV1B4RWlRTW56cmdoSm0xcElqdEhLMHFIa2VVM0JnVzFFR25oTkZNTHFiSVlEWlpXdUFvbFR1bDZHRlZhQQ?oc=5",
+     "date": "2026-12-02",
+     "press": "https://www.kgdm.kr/",
+     "related": [
+      "엔디엔뉴스"
      ]
     },
     {
@@ -482,15 +488,6 @@
      "press": "충남일보",
      "related": [
       "금강일보"
-     ]
-    },
-    {
-     "title": "충북예고 '학업중단 예방 우수사례 공모전' 교육부장관상 - 뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cTdtMVFCYVFRY3RSeEV6OVg1emJSWURib3FDSzllZnpaTTZzeTNoNnNJS0FNV0pKaE5oLWNnaGkxSFRmcGs0ZjNzWGwxUjlyUy1mVTdyWkRrby0wT0Rn?oc=5",
-     "date": "2026-12-02",
-     "press": "뉴스1",
-     "related": [
-      "더퍼블릭"
      ]
     }
    ]

@@ -85,33 +85,6 @@
      ]
     },
     {
-     "title": "경기도교육청, 종교계와 상생협력 ‘벽깨기’로 RAS 교육 등 경기교육대전환 추진 - 뉴스 따옴",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPZkdXa1VnNzlxeXNlQWx1cUVuWmVBam13TFBiSDQ0UDltdG5UcklialJqSVJsZ1NPT1I2aFpYaVdidWptYUs0TUNGRUMwUzNMVjhMMklDbGpmMGtqYTdEUi0tR3k3M1JwNWJuLTgzMmFKd9IBckFVX3lxTFBPZkdXa1VnNzlxeXNlQWx1cUVuWmVBam13TFBiSDQ0UDltdG5UcklialJqSVJsZ1NPT1I2aFpYaVdidWptYUs0TUNGRUMwUzNMVjhMMklDbGpmMGtqYTdEUi0tR3k3M1JwNWJuLTgzMmFKdw?oc=5",
-     "date": "2026-10-13",
-     "press": "뉴스 따옴",
-     "related": [
-      "성남신문",
-      "성남포커스",
-      "더코리아",
-      "부천포커스",
-      "서프라이즈뉴스",
-      "팝콘뉴스"
-     ]
-    },
-    {
-     "title": "학교 행정의 똑똑한 진화 경기도교육청, 현장 제안 ‘행정 자동화 서식’ 공개 - 뉴스 따옴",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DTTdBODh4SjNsVFpLWGlPUU1fSlpmZkhZMkZOUnB1NWt3RFFBWkg5OGctMjdENHRtSFpCT25COWlVZTczWTgxVEJsR2RDN181UVlaMHdDblh2aTNkd2FwQlhFeXNGWDkweFc4NmtJb9IBckFVX3lxTE5Wek1FOVJ0Ym84ZE9QWTk3VWY5YTROQWplV1hsT2tnVW9qSm5VcWFDYzJZRFF1V0RxeXc3ZXEwX1BxemtFd0dZNkVtUWROT2ZjVTJ1WW1HMzJCczBCVG9fYmotZHpjVVlrLVAyTFVWUzlvZw?oc=5",
-     "date": "2026-10-13",
-     "press": "뉴스 따옴",
-     "related": [
-      "뉴스인오늘",
-      "성남포커스",
-      "수원인터넷뉴스",
-      "웹이코노미",
-      "더코리아"
-     ]
-    },
-    {
      "title": "경기도교육청, 대학과 ‘벽깨기’ 나선다… 경기교육 상생 협력 확대 > 뉴스 - 더코리아",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qTmVBZndkSklkMXJuX2Vtc1FUbTY5dDBHNG9TTDlFejJRSWpaTWZ2aEFVcmhaV2dHQ25iWVAyYk9TVWgxMVNxVTFzOHhSS3luOEQ0OVNvRUlJeG44M2psT1cwZy1Rek12aE1NRnVEYjM?oc=5",
      "date": "2026-10-13",
@@ -142,7 +115,8 @@
      "press": "데일리연합",
      "related": [
       "뉴뉴스",
-      "뉴스잡"
+      "뉴스잡",
+      "뉴스 따옴"
      ]
     },
     {
@@ -153,6 +127,34 @@
      "related": [
       "새한일보",
       "웹이코노미"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "학교 행정의 똑똑한 진화 경기도교육청, 현장 제안 ‘행정 자동화 서식’ 공개 - 뉴스 따옴",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DTTdBODh4SjNsVFpLWGlPUU1fSlpmZkhZMkZOUnB1NWt3RFFBWkg5OGctMjdENHRtSFpCT25COWlVZTczWTgxVEJsR2RDN181UVlaMHdDblh2aTNkd2FwQlhFeXNGWDkweFc4NmtJb9IBckFVX3lxTE5Wek1FOVJ0Ym84ZE9QWTk3VWY5YTROQWplV1hsT2tnVW9qSm5VcWFDYzJZRFF1V0RxeXc3ZXEwX1BxemtFd0dZNkVtUWROT2ZjVTJ1WW1HMzJCczBCVG9fYmotZHpjVVlrLVAyTFVWUzlvZw?oc=5",
+     "date": "2026-10-13",
+     "press": "뉴스 따옴",
+     "related": [
+      "뉴스인오늘",
+      "성남포커스",
+      "수원인터넷뉴스",
+      "웹이코노미",
+      "더코리아"
+     ]
+    },
+    {
+     "title": "동두천양주교육지원청 교육부 특조금 17억원 확보…학교시설 개선 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UWGhDYlVtWkc2RDcxaXpNVGdOckJfUE9vNVN1Vkt0Xzh4R0JNMW40dGk3cWVHTXZabmxtdEVRRzhDcHh3QVZZU0hhdm1IM200ZHBvbkNldEowWnM?oc=5",
+     "date": "2026-10-13",
+     "press": "경기일보",
+     "related": [
+      "경기in"
      ]
     }
    ]
@@ -208,42 +210,6 @@
      ]
     },
     {
-     "title": "박해철 의원, 와동초·석수중 체육관 증축 교육부 특별교부금 61억여 원 확보 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uSHB5bkVwZkRUWVl5S0l0YnFZQWVoSThmS2pMQ096TTVhUUZIVFNZZ1RRdXRMOUR3TFlHTWdnUlk4UmpMN0QtdEpQbWdwdXREVzREUUdieTd1UURrS1lSaHY0Qmo?oc=5",
-     "date": "2026-10-13",
-     "press": "경기신문",
-     "related": [
-      "경기종합뉴스"
-     ]
-    },
-    {
-     "title": "동두천양주교육지원청, 쾌적한 학교시설 조성을 위한 특별교부금 17억 원 확보 - 경기in",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zdjc5d3dhS3FvcDEwR195bjk3b3ZoaFM2WDBNUjM0NlVRREZmZDk1Y3Fkc3JZU2x1dzc0MmtxeE5rSkU?oc=5",
-     "date": "2026-10-13",
-     "press": "경기in",
-     "related": [
-      "비전21뉴스"
-     ]
-    },
-    {
-     "title": "해남교육지원청, 신종 학교폭력 ‘야차룰’ 예방 등굣길 캠페인 - 뉴스라운드",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SZUQzekVvOWZ6bG9YMVE2Nlgzc1lockRGeDVHc0Y0VWJfVVdZTmYzd1lXNE9XU2w5THpzejI5ajc1Wk9RX0piRDVObGlGWGVVQ3hjQ0dWNi1rbzBfMHlxaEFtblR5blkyeTc1Y9IBcEFVX3lxTE9uaHp4MUFIcFd6V2s5Y2ZTMF9LZzY4eHRhVXdPRVB0RHpVWDdzenZhanBqby15YXRPRmdDUXNvMEZTN09wN3JWNHAtbzhyc0VDVkJuaWt3YlNJRi1JdHF1M21zNGwxeXV4dkpUcXJQR0s?oc=5",
-     "date": "2026-10-13",
-     "press": "뉴스라운드",
-     "related": [
-      "더코리아"
-     ]
-    },
-    {
-     "title": "울산 강북교육지원청, 농서초에서 학생자치회와 학교폭력 예방 활동 - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDNFdzS04zZ201TTllRGJzQVpBMEJPaFBCMFk4YUt3SXAwR1RfRk1tWi1WSkJmOEZxSUZyRkVFRUx1aFhwVElOTHNDVFhqazRQT2tpYl92dnVweEFUVl9RZXlPNA?oc=5",
-     "date": "2026-10-13",
-     "press": "경기뉴스원",
-     "related": [
-      "한국시사경제"
-     ]
-    },
-    {
      "title": "용인교육지원청, 도내 최초 교직원 공동사택 조성사업 본격 추진 - 인천일보",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nNlRaUE1yZjNxVDdKbGpycTY3NXVOcnFxMC1uYVZDRGhHd291OHBBOVlEd3dsUkI4M2tPNU1JMVh3WTRKSUJSb1hCVGpNWnB4cG8wNy0yQ0FFRHRNNU1iRENwbFpZTF9rNHpkZ3FmSEE?oc=5",
      "date": "2026-10-13",
@@ -291,20 +257,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UTlB0MVQ0N0hPaXhRSmN0eFNkRFFaZmVHUDEwc0xSQXFNRnJGUW55c0Q3cUw4SmV6ZzZBM0p6X3AzVzBReFcwNWxZWl9SdzFzenIyMURZUWVYVFk5UnY1NUNJMEF4b1nSAWtBVV95cUxOMHdVeHdKcVZuNzJuVVdTYnc3TGJhWVp0cENlOGJCZzNfRHlOWDRMVUVkTUh3VHpjX0JyWWM3WG1oa0p0RE1JMkZVaXNqcVpRZnRaZ3RRaUZUaDFGT0VZUGNMY284YUZfRGoyMA?oc=5",
      "date": "2026-10-13",
      "press": "양평시민의소리",
-     "related": []
-    },
-    {
-     "title": "동두천양주교육지원청 교육부 특조금 17억원 확보…학교시설 개선 - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UWGhDYlVtWkc2RDcxaXpNVGdOckJfUE9vNVN1Vkt0Xzh4R0JNMW40dGk3cWVHTXZabmxtdEVRRzhDcHh3QVZZU0hhdm1IM200ZHBvbkNldEowWnM?oc=5",
-     "date": "2026-10-13",
-     "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "대경대, 교육부 '전문대학 특성화 선도대학 육성사업' 최종 선정… 문화콘텐츠 특성화 대학 도약 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14S1Q2cElKMno0dnZDcjd5SmhpejJrYjNlSEwwLTVYbDVBNkNnZW1JQ1psN0YwTWYtY2toNDZRWDdTTUpFTmhlNjZ3bXV4Q1BXZ0dPUnpMQzJ1ZFo4c2ljcFFFZG4?oc=5",
-     "date": "2026-10-13",
-     "press": "경기신문",
      "related": []
     }
    ]
@@ -375,6 +327,33 @@
      "related": [
       "한국경제",
       "한국대학신문"
+     ]
+    },
+    {
+     "title": "박해철 의원, 와동초·석수중 체육관 증축 교육부 특별교부금 61억여 원 확보 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uSHB5bkVwZkRUWVl5S0l0YnFZQWVoSThmS2pMQ096TTVhUUZIVFNZZ1RRdXRMOUR3TFlHTWdnUlk4UmpMN0QtdEpQbWdwdXREVzREUUdieTd1UURrS1lSaHY0Qmo?oc=5",
+     "date": "2026-10-13",
+     "press": "경기신문",
+     "related": [
+      "경기종합뉴스"
+     ]
+    },
+    {
+     "title": "해남교육지원청, 신종 학교폭력 ‘야차룰’ 예방 등굣길 캠페인 - 뉴스라운드",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SZUQzekVvOWZ6bG9YMVE2Nlgzc1lockRGeDVHc0Y0VWJfVVdZTmYzd1lXNE9XU2w5THpzejI5ajc1Wk9RX0piRDVObGlGWGVVQ3hjQ0dWNi1rbzBfMHlxaEFtblR5blkyeTc1Y9IBcEFVX3lxTE9uaHp4MUFIcFd6V2s5Y2ZTMF9LZzY4eHRhVXdPRVB0RHpVWDdzenZhanBqby15YXRPRmdDUXNvMEZTN09wN3JWNHAtbzhyc0VDVkJuaWt3YlNJRi1JdHF1M21zNGwxeXV4dkpUcXJQR0s?oc=5",
+     "date": "2026-10-13",
+     "press": "뉴스라운드",
+     "related": [
+      "더코리아"
+     ]
+    },
+    {
+     "title": "울산 강북교육지원청, 농서초에서 학생자치회와 학교폭력 예방 활동 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDNFdzS04zZ201TTllRGJzQVpBMEJPaFBCMFk4YUt3SXAwR1RfRk1tWi1WSkJmOEZxSUZyRkVFRUx1aFhwVElOTHNDVFhqazRQT2tpYl92dnVweEFUVl9RZXlPNA?oc=5",
+     "date": "2026-10-13",
+     "press": "경기뉴스원",
+     "related": [
+      "한국시사경제"
      ]
     },
     {
@@ -493,6 +472,13 @@
      "related": [
       "한국공공정책신문"
      ]
+    },
+    {
+     "title": "대경대, 교육부 '전문대학 특성화 선도대학 육성사업' 최종 선정… 문화콘텐츠 특성화 대학 도약 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14S1Q2cElKMno0dnZDcjd5SmhpejJrYjNlSEwwLTVYbDVBNkNnZW1JQ1psN0YwTWYtY2toNDZRWDdTTUpFTmhlNjZ3bXV4Q1BXZ0dPUnpMQzJ1ZFo4c2ljcFFFZG4?oc=5",
+     "date": "2026-10-13",
+     "press": "경기신문",
+     "related": []
     },
     {
      "title": "자는 학생 깨웠다가... 서울 고교서 \"선생님 죽이겠다\" 흉기 위협 - 한국일보",

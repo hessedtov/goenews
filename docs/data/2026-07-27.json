@@ -79,7 +79,8 @@
       "모닝투데이",
       "이뉴스투데이",
       "KPI뉴스",
-      "메트로신문"
+      "메트로신문",
+      "경기북부탑뉴스"
      ]
     },
     {
@@ -105,7 +106,8 @@
      "related": [
       "네이트",
       "데일리안",
-      "v.daum.net"
+      "v.daum.net",
+      "시흥저널"
      ]
     },
     {
@@ -117,28 +119,6 @@
       "OBS경인TV",
       "news.sbs.co.kr",
       "네이트"
-     ]
-    },
-    {
-     "title": "경기도교육청, 학생 주도 '폰 프리 스쿨 실천학교' 300곳 운영 - 시흥저널",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zTlN5V2xlbUxvWVFfcU5CdUtQWHRGSlRWTHI1TDhyMXdCalowUVRKQ3pRZ0swWXc1c0xuZTUxMExJazM2c1dSbTZ1Yzh1RGRQalJmWkJzaTJpUzBVZmM2S0w2Y25PTU0?oc=5",
-     "date": "2026-07-27",
-     "press": "시흥저널",
-     "related": [
-      "파주에서신문",
-      "천지일보",
-      "웹이코노미"
-     ]
-    },
-    {
-     "title": "경기도교육청미래과학교육원, 중·고등학생 대상 '2026 융합과학토론 UI챌린지' 개최 - 경기북부탑뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95YWRuYlFUZVB0eXZtSmVRNnI1eXR0aDdUMEJIbHBLQldqSDlZUG44S2h1Z3gzUTY0aGtGQm01a2dZWlhQbVVoSUlzT3Bkdk80LXg1R3dWX0dKYkdCV3JkUWo1c0RoT3NSTUFFSA?oc=5",
-     "date": "2026-07-27",
-     "press": "경기북부탑뉴스",
-     "related": [
-      "아시아뉴스통신",
-      "엔디엔뉴스",
-      "인디포커스"
      ]
     },
     {
@@ -163,18 +143,9 @@
    ]
   },
   {
-   "name": "경기교육 AX·AI",
+   "name": "교육행정",
    "note": null,
    "items": [
-    {
-     "title": "성남교육지원청, '교육 AI 대전환' 물꼬 튼다… 초·중등 교원 디지털 마스터 연수 추진 - 경기in",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HRThDWTBLYUhPbjVNZXJBMUs0Nk85dko1ZFRMWmxHMmRWQlRMTWI1X2ZhQnZycmxUUHVpSnNrdnZtWkU?oc=5",
-     "date": "2026-07-27",
-     "press": "경기in",
-     "related": [
-      "일간투데이"
-     ]
-    },
     {
      "title": "\"주말엔 안되나요?\" 군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방한다 - 경기in",
      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ucXVMMjB6NWJiLWNZSlBtajhiY0VxVV9KQXRyMmhqbVZ2Q2c2bS1hbFhab0ZnNkY1cEpfdlJOa2FoTHc?oc=5",
@@ -183,7 +154,13 @@
      "related": [
       "경기핫타임뉴스"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
     {
      "title": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작…학교 업무부담 경감",
      "url": "https://www.joongboo.com/news/articleView.html?idxno=363732420",
@@ -293,13 +270,6 @@
      "date": "2026-07-26",
      "press": "중부일보",
      "related": []
-    },
-    {
-     "title": "박홍근 “교육교부금 20.79% 연동 깰 것…교육부 협의 후 개편 법안 발의” - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15RTdXWk5xaE5ZM0tJa2tDd19uc1pNdFZZQklIdDhfNk04RUUwSEJYamVrQ0NNTDkzMXZMbVJnWDM5VHRUOWhWdGs2bUZ4OUtsTVNMR0g0akhHVlE?oc=5",
-     "date": "2026-07-26",
-     "press": "경기일보",
-     "related": []
     }
    ]
   },
@@ -330,18 +300,8 @@
       "파이낸셜뉴스",
       "전파신문",
       "뉴스핌",
-      "뉴스에듀신문"
-     ]
-    },
-    {
-     "title": "박홍근 \"교육교부금 20.79% 연동 깨는 방안 마련 중\" - v.daum.net",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZeE9VcVd3Y01Eam9nSVJqOEFGQnRnSmhWNzhFd2s0S0ZveF82Ym9ka2FPSVBxSk5QN3FDeW1neUM3c0xGMWNwM09INVdnT28?oc=5",
-     "date": "2026-07-26",
-     "press": "v.daum.net",
-     "related": [
-      "네이트",
-      "이투데이",
-      "헤럴드경제"
+      "뉴스에듀신문",
+      "v.daum.net"
      ]
     },
     {
@@ -356,13 +316,13 @@
      ]
     },
     {
-     "title": "인천시의회 '지방교육재정교부금 개편 중단하라' - 포커스인천",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02dkstdHVCZzVZLTJJWnozVFA1S1BKLXE3WXl5WFUzQU9kakZVWmJhQnhQbXR6RDgxbmhGVmV6R0xtWFJXRlh5c1h0NW5zTnhBWHNxeDJuOGxDd0dHNjlwMWFQM0tJbXZORnJlVNIBcEFVX3lxTE4tUkI4WnJhWFI1LU95LVNHaEJ0N3FYT2RBWVdXbVpEeGxudHRQOWhNSnJCM3FkSzBzdng3eHZ3Z1o0X1NId3RrbTdnV3NEWUNPTkNZQTk0b21DZVdaX1RtRnMtS0NBNzYyZEFCYmV1dHQ?oc=5",
-     "date": "2026-07-25",
-     "press": "포커스인천",
+     "title": "인천 정치권·교육계 “지방교육재정교부금 개편 중단하라” - 기호일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03a1QtRmpzODQydk1PZkFBVnYwRFI1NHZERjlQekhWU0dMQ0ZlQzdJRmg4bEFneXBKS3dNUk1OamJaZzBQQUc1VTF0LXZUVDF1MFhyUFVKcl93RkVpZ3JWbnRYeDZiWk01em9mc2dGaw?oc=5",
+     "date": "2026-07-26",
+     "press": "기호일보",
      "related": [
-      "미디어생활",
-      "세정포커스"
+      "v.daum.net",
+      "포커스인천"
      ]
     },
     {
@@ -373,6 +333,26 @@
      "related": [
       "네이트",
       "노컷뉴스"
+     ]
+    },
+    {
+     "title": "'인도 Z세대' 바퀴벌레당, 교육부 장관 퇴진에 시위 마무리 - OBS경인TV",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUczZ1Rk5sZjY2Y2V3UkJuVXNXTjRlaHJpUnNKUTFzeGZLVE52MENfSmNBNW5sal84R2dIRXUySFZiN3hKbXBUYkpqcXVKSVFId2ZMVTNZeE9PYUFTcFBNTGhsMDRvdlVyVnRMZ3VB?oc=5",
+     "date": "2026-07-26",
+     "press": "OBS경인TV",
+     "related": [
+      "네이트",
+      "v.daum.net"
+     ]
+    },
+    {
+     "title": "천안동남경찰서, '제2회 학교폭력·청소년 도박 예방 포스터·웹툰 공모전' 시상식 - 중도일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWXzREMkF2R1d0dzhNaXZjY3JqTWRnaWVDY1RhTGt2SHRUc1VBNXBId3FIY2RBd3MyTUhkSnpiMVhqMjh5SHJjeHM2bm9ZNVBtRHBiYkY4eENCbGdxYURFSXVQSlBYd1VEcFgtMA?oc=5",
+     "date": "2026-07-26",
+     "press": "중도일보",
+     "related": [
+      "시사일보",
+      "충청매일"
      ]
     },
     {
@@ -414,42 +394,6 @@
      ]
     },
     {
-     "title": "박홍근 기획처 장관 \"교육교부금 20.79% 연동 깨는 안 마련…조만간 법안 발의\" - 네이트",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80VDlvbG5qVENrWllaNU9VbDAtelZGbWRtUVNybFVwS3dvZ3pCUm1nd01QUVRGM3pIUERKbllWZUNfX2tlb0VJU1kwZ2JHd1UwTy1n?oc=5",
-     "date": "2026-07-26",
-     "press": "네이트",
-     "related": [
-      "Chosunbiz"
-     ]
-    },
-    {
-     "title": "인천 정치권·교육계 “지방교육재정교부금 개편 중단하라” - 기호일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03a1QtRmpzODQydk1PZkFBVnYwRFI1NHZERjlQekhWU0dMQ0ZlQzdJRmg4bEFneXBKS3dNUk1OamJaZzBQQUc1VTF0LXZUVDF1MFhyUFVKcl93RkVpZ3JWbnRYeDZiWk01em9mc2dGaw?oc=5",
-     "date": "2026-07-26",
-     "press": "기호일보",
-     "related": [
-      "v.daum.net"
-     ]
-    },
-    {
-     "title": "'인도 Z세대' 바퀴벌레당, 교육부 장관 퇴진에 시위 마무리 - v.daum.net",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95elVKVnhrV3lTUEpBMWVwZTd5ODQ4UjdRT194cFQ0TXZRSjVjeDdxUjA2UTBvOXU1LWthQUpqQ09nTG1PSUJ3NUlxaGcyUjJTQlBXQQ?oc=5",
-     "date": "2026-07-26",
-     "press": "v.daum.net",
-     "related": [
-      "국민일보"
-     ]
-    },
-    {
-     "title": "'인도 Z세대' 바퀴벌레당, 교육부 장관 퇴진에 시위 마무리 - OBS경인TV",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUczZ1Rk5sZjY2Y2V3UkJuVXNXTjRlaHJpUnNKUTFzeGZLVE52MENfSmNBNW5sal84R2dIRXUySFZiN3hKbXBUYkpqcXVKSVFId2ZMVTNZeE9PYUFTcFBNTGhsMDRvdlVyVnRMZ3VB?oc=5",
-     "date": "2026-07-26",
-     "press": "OBS경인TV",
-     "related": [
-      "네이트"
-     ]
-    },
-    {
      "title": "교육부 장관 사퇴에 印 시위 일단락…모디 리더십 상처(종합) - edaily.co.kr",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZzIyUV9oN2FWWWJNOG5aYXFZR19GbGItRnFrbHd0TU5Qak5lV2dCMlNUeS15M0hjZU1kRDVjWjZ1cUY4eWZCZ3JEVVBIam0xcFY5bUFkUVloZzBKUkxveUZnQ0tXSHZQNmozVEh0ZktRTTAyZEZxUDlPMDZWak5UVA?oc=5",
      "date": "2026-07-26",
@@ -459,22 +403,20 @@
      ]
     },
     {
-     "title": "천안동남경찰서, 학교폭력·청소년 도박 예방 공모전 시상 - 충청매일",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1acWRRRmItZTE5ajUybV9IVEV6dldobFZfZnBocGJTaVplTGNDR3hOUTBIQ0ljbVRyS29jaENJTVQ4NzFsdnBPUVJYeWFaWi0zbWJqRkdVV2E1THFlT0xveWcwTzBsbW05Unc?oc=5",
-     "date": "2026-07-26",
-     "press": "충청매일",
+     "title": "성남교육지원청, '교육 AI 대전환' 물꼬 튼다… 초·중등 교원 디지털 마스터 연수 추진 - 경기in",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1HRThDWTBLYUhPbjVNZXJBMUs0Nk85dko1ZFRMWmxHMmRWQlRMTWI1X2ZhQnZycmxUUHVpSnNrdnZtWkU?oc=5",
+     "date": "2026-07-27",
+     "press": "경기in",
      "related": [
-      "천지일보"
+      "일간투데이"
      ]
     },
     {
-     "title": "천안동남경찰서, '제2회 학교폭력·청소년 도박 예방 포스터·웹툰 공모전' 시상식 - 중도일보",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWXzREMkF2R1d0dzhNaXZjY3JqTWRnaWVDY1RhTGt2SHRUc1VBNXBId3FIY2RBd3MyTUhkSnpiMVhqMjh5SHJjeHM2bm9ZNVBtRHBiYkY4eENCbGdxYURFSXVQSlBYd1VEcFgtMA?oc=5",
+     "title": "박홍근 “교육교부금 20.79% 연동 깰 것…교육부 협의 후 개편 법안 발의” - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15RTdXWk5xaE5ZM0tJa2tDd19uc1pNdFZZQklIdDhfNk04RUUwSEJYamVrQ0NNTDkzMXZMbVJnWDM5VHRUOWhWdGs2bUZ4OUtsTVNMR0g0akhHVlE?oc=5",
      "date": "2026-07-26",
-     "press": "중도일보",
-     "related": [
-      "시사일보"
-     ]
+     "press": "경기일보",
+     "related": []
     }
    ]
   },

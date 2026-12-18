@@ -153,7 +153,7 @@
    ]
   },
   {
-   "name": "교육지원청 및 학교",
+   "name": "경기교육 인사",
    "note": null,
    "items": [
     {
@@ -166,6 +166,50 @@
       "경인매일"
      ]
     },
+    {
+     "title": "이문구 경기도연천교육지원청 교육장 취임 - newszoom.kr",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56eVZUWlQtOFcyenphc0t0QkxjLS1YR2Rva1UxSGdXRHNCSGVNLV9lUmhzN1N6dXBiRnVJTjlhLWw4S0RSRmc?oc=5",
+     "date": "2026-09-01",
+     "press": "newszoom.kr",
+     "related": [
+      "비전21뉴스"
+     ]
+    },
+    {
+     "title": "'1호 오디션 교육장' 권성규, 김포교육지원청 교육장 취임 - 노컷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CYzI3MGdMb2JwT2JQd25VQkJUbjhHbXltSGpmSGxReFJpQ2dhalFSLWFKTkhfRHVGYURreG0tVW1wVmM2ZmFub2VQMFdLSWlKYWc?oc=5",
+     "date": "2026-09-01",
+     "press": "노컷뉴스",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "광주하남교육지원청, 전 직원 청렴 실천 선언으로 ‘신뢰받는 교육행정’ 다짐 - gginews.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9IanFrdUVDbk1pb2pTSnVEQmZfRktvanhyR0Jxbjd5ZU5YMFdpSXpHZEprUWM4RU5XQ1cyY0w2blJVTjFzY2hj?oc=5",
+     "date": "2026-09-01",
+     "press": "gginews.co.kr",
+     "related": [
+      "중부시사신문"
+     ]
+    },
+    {
+     "title": "도교육청, ‘교사 행정업무 제로(ZERO) 시범교육지원청’ 선정 - 경기인저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53YkJpanB0QkI2QzNZb0RRSGNQdU10cGpTYk9UNHdSc3M1eGdPdU01YnMyNkxIU1VlbXFYMU9xbGczcjlabzV2c1Y0TTllQU1DS1k4YWpGQmJxWUZndTFoaGtndWc?oc=5",
+     "date": "2026-09-01",
+     "press": "경기인저널",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육지원청 및 학교",
+   "note": null,
+   "items": [
     {
      "title": "권성규 교육장, 김포교육지원청 제29대 교육장으로 취임 - 경기매일",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4weEpzOHBYU0J4by03U1pmNlZValNaaUFZcDY5Qnk0cjNhRzRvVHNEOVRsT0VleC1HTzI5eHNJZFpoUzIyeHBBSUVuMndrRXVWRjl3ekUzOERVTXlyeFFodWg0ZnNnbVk?oc=5",
@@ -184,15 +228,6 @@
      "related": [
       "성남포커스",
       "수원뉴스"
-     ]
-    },
-    {
-     "title": "이문구 경기도연천교육지원청 교육장 취임 - 비전21뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGYnJYZmpVRS16MWpNOVBwYlpBTVpGTWNla0E3aVRoVHBwN21Kd2hDc2lQbUFDUTRHTGdzZXVxM3JYUDBqYWZnNGxNbjEtOEJZbmtqUEYzVkU3QUNVcWNDRA?oc=5",
-     "date": "2026-09-01",
-     "press": "비전21뉴스",
-     "related": [
-      "중앙뉴스미디어"
      ]
     },
     {
@@ -223,15 +258,6 @@
      ]
     },
     {
-     "title": "광주하남교육지원청, 전 직원 청렴 실천 선언으로 ‘신뢰받는 교육행정’ 다짐 - gginews.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9IanFrdUVDbk1pb2pTSnVEQmZfRktvanhyR0Jxbjd5ZU5YMFdpSXpHZEprUWM4RU5XQ1cyY0w2blJVTjFzY2hj?oc=5",
-     "date": "2026-09-01",
-     "press": "gginews.co.kr",
-     "related": [
-      "중부시사신문"
-     ]
-    },
-    {
      "title": "안성시의회, 안성교육지원청 신임 교육장과 소통 간담회 개최 - gginews.co.kr",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4tRjhlMjhPaWZyWFRUakg3REw5WEd6ODNIU2xiXzJnbTVBaG9JcGxfU2tCYVZPOFpUUmdadmJoampPcFdENEhhcQ?oc=5",
      "date": "2026-09-01",
@@ -248,13 +274,6 @@
      "related": []
     },
     {
-     "title": "이문구 경기도연천교육지원청 교육장 취임 - newszoom.kr",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56eVZUWlQtOFcyenphc0t0QkxjLS1YR2Rva1UxSGdXRHNCSGVNLV9lUmhzN1N6dXBiRnVJTjlhLWw4S0RSRmc?oc=5",
-     "date": "2026-09-01",
-     "press": "newszoom.kr",
-     "related": []
-    },
-    {
      "title": "경기도교육청, 학부모 지원체계 개편…교육지원청까지 확대 - 디스커버리뉴스(DISCOVERYNEWS)",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04bkxEVHdMbWpkMjVFTFN4Tzl4NkNZbVZIZldfUURsSi1sa1dralloMnFQakRiU01MQnZnLXF2WHlLRm1keGRKTkhHQVlKZVBEby1NNmNnY2JuRlUxTVpiZUlXb05ST3VrOGpER0xmaUV0dw?oc=5",
      "date": "2026-09-01",
@@ -262,24 +281,10 @@
      "related": []
     },
     {
-     "title": "도교육청, ‘교사 행정업무 제로(ZERO) 시범교육지원청’ 선정 - 경기인저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53YkJpanB0QkI2QzNZb0RRSGNQdU10cGpTYk9UNHdSc3M1eGdPdU01YnMyNkxIU1VlbXFYMU9xbGczcjlabzV2c1Y0TTllQU1DS1k4YWpGQmJxWUZndTFoaGtndWc?oc=5",
-     "date": "2026-09-01",
-     "press": "경기인저널",
-     "related": []
-    },
-    {
      "title": "[새얼굴] 강현주 제28대 고양교육지원청 교육장 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52RGYyLW5STV9fWnAtS2YxRjNDMHpTU1VibDNrVnRaSkNYMUVTTnB1eEFBSnlnWm5UX1BiNGotVDNGYXEzd3VnQlRtamxpa0xVcFpwaDIzWU9laW8?oc=5",
      "date": "2026-09-01",
      "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "'1호 오디션 교육장' 권성규, 김포교육지원청 교육장 취임 - 노컷뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CYzI3MGdMb2JwT2JQd25VQkJUbjhHbXltSGpmSGxReFJpQ2dhalFSLWFKTkhfRHVGYURreG0tVW1wVmM2ZmFub2VQMFdLSWlKYWc?oc=5",
-     "date": "2026-09-01",
-     "press": "노컷뉴스",
      "related": []
     }
    ]
@@ -366,6 +371,16 @@
      ]
     },
     {
+     "title": "중학교 교과서 속 '거꾸로 태극기'…교육부 \"일주일 내 전량 교체\" - 네이트",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OeUJxSnVyLUxXOGJkOUpoWUdMSV9ic084azZxVzhoai1HR01CREl4UXl4LVZscEgxTHdadFBVSVpvTVE1bG1PYXhWLXJXWUxqcFFJ?oc=5",
+     "date": "2026-09-01",
+     "press": "네이트",
+     "related": [
+      "머니투데이",
+      "노컷뉴스"
+     ]
+    },
+    {
      "title": "내국세 연동 첫 폐지된 교육교부금 10%↑...대학엔 3조 더 쓴다 - 머니투데이 - 머니투데이",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNWk1yMWo2d3VKVWc5NGxTNVhreUIzRE1GWVdlTWdyQmxuRkZ6V1ltR3IzTk5QQnlES1JmWWZpUGFXdENwTUliT0FWYWlIVV9NUmNONDhHUEJjaXVYeU85VHRObmpra1plbnNWeDhUWdIBb0FVX3lxTFBNWk1yMWo2d3VKVWc5NGxTNVhreUIzRE1GWVdlTWdyQmxuRkZ6V1ltR3IzTk5QQnlES1JmWWZpUGFXdENwTUliT0FWYWlIVV9NUmNONDhHUEJjaXVYeU85VHRObmpra1plbnNWeDhUWQ?oc=5",
      "date": "2026-09-01",
@@ -444,24 +459,6 @@
      "press": "네이트",
      "related": [
       "asiatoday.co.kr"
-     ]
-    },
-    {
-     "title": "중학교 교과서에 '엉터리 태극기'…교육부 \"1주일 내 전량 교체\" - 노컷뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoZ010cmFrMXdyQXI5b1N6Z3pQNHFTdVMtWE9pWGtVam5DMEZRVW5IY3BBVktrSGp1MEo3em5iWVE5LTdqczViSURnMUUzaXFGa0E?oc=5",
-     "date": "2026-09-01",
-     "press": "노컷뉴스",
-     "related": [
-      "KBS 뉴스"
-     ]
-    },
-    {
-     "title": "중학교 교과서 속 '거꾸로 태극기'…교육부 \"일주일 내 전량 교체\" - 네이트",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OeUJxSnVyLUxXOGJkOUpoWUdMSV9ic084azZxVzhoai1HR01CREl4UXl4LVZscEgxTHdadFBVSVpvTVE1bG1PYXhWLXJXWUxqcFFJ?oc=5",
-     "date": "2026-09-01",
-     "press": "네이트",
-     "related": [
-      "머니투데이"
      ]
     },
     {

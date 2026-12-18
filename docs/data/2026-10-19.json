@@ -74,7 +74,8 @@
      "related": [
       "메트로신문",
       "스포츠서울",
-      "웹이코노미"
+      "웹이코노미",
+      "경기평화신문"
      ]
     },
     {
@@ -96,16 +97,6 @@
      "related": [
       "유스연합",
       "아주경제"
-     ]
-    },
-    {
-     "title": "경기도교육청,‘존중 한 끼, 배려 한 상’ 가족과 함께하는 인성밥상 운영 - 경기평화신문",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSEx6WUZaem1pa2IwLXJqTVlWT0JDYWE4OUJsRTh1cnp5aWpXa0ROSmtVNGM3akhWM0pBTERmV1hHQ21DdGdYU05BdnJiXzJ1YWR2NXpuT2dUdlQ3ekFlcGFaN1Fpb1FZeGhvU1FaTnZhN0J4d3d1aGQ4Nzg3c0pXMWVCLTlTcHhMZFVhNWp0M1FMNVdoWlE?oc=5",
-     "date": "2026-10-18",
-     "press": "경기평화신문",
-     "related": [
-      "수도권지역뉴스",
-      "더코리아"
      ]
     },
     {
@@ -147,6 +138,19 @@
    ]
   },
   {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "오산시, 운암중 체육관 증축 사업에 교육부 특별교부금 35억 8천만 원 확보 - 동방일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rU2taTHlzTlkxVWlSNDVuQ1NlelN4bXVMbGgxMmM4blJiY1g5Q2haNGpPcmdjTnM1cGpFbjJ1aWRnc0pLaTV0cnh6bS1uN3R3TGdZbUxES2p3TmNpS0x2LXlfa25UVm1oRlo5MVdnaE81azA?oc=5",
+     "date": "2026-10-18",
+     "press": "동방일보",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "경기교육 AX·AI",
    "note": null,
    "items": [
@@ -155,13 +159,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkbGtqdksydVR6YzFHNmx6d0Q0UU5oOWlUMkt4TTVvTkFxVTdYbml4T01CRnlLVDQ3cU0tMGcyVzNKWGdONXY3bGdSRUF1UjU1MEtSVG05bUJKWXdPNjVVMXlFYzhnT1nSAWtBVV95cUxNWjBPd3BMa1l4Z1NFOW9jQmFBWk02RTJWc1pqdFQ4OTVlZ2oxX21uYzdfaHZTWDl3VGNrekNTSnBYcWVMZXh3Um05RXNXNjdMNnBYXzM5bmpndERwanp5aGJQcUVHS1VtX0JsOA?oc=5",
      "date": "2026-10-18",
      "press": "시사통신",
-     "related": []
-    },
-    {
-     "title": "AI 안경 부정 잇따라 적발…수능 한 달 앞두고 '비상' - 광주타임즈",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ud3p6MEh6TWdyandaN2dqaEtRYjVGVnFCSXRPUFlaQjBkcnJYa0NsQ2U0ZTlicGJNWUhtN3VGTE5nZS1FOVdRbTllU2N1Qm1YcWRaei1KSV9uOUlrQzFQLWFSTGxNUFpKNmc?oc=5",
-     "date": "2026-10-18",
-     "press": "광주타임즈",
      "related": []
     }
    ]
@@ -180,15 +177,6 @@
      ]
     },
     {
-     "title": "영주교육지원청, 학교 폭력 예방을 위한 '마음 위(Wee)로 치유 캠프' 실시 - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96T0l3SkhseW9POS1RSGx0el8zRVNpUlY1Um11SHZEZ2ZhUXc0M2dHSW9ZVnE1VWJWN3dONVVnR2FKVlJNQm5ieS03REF0TklIWHZJWmh6M3ZxNmlFWXVPdzFiMA?oc=5",
-     "date": "2026-10-18",
-     "press": "경기뉴스원",
-     "related": [
-      "미디어투데이"
-     ]
-    },
-    {
      "title": "추미애, 부천 화재 소방관 순직 애도...\"참담하고, 비통한 마음...온 정성 다해 예우\" - 글로벌경제신문",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDMGVnUWJLOHNOM1kwVHd2WDdLRWo1WDNIRnlmMlUzaTNtNXNIcFFPWUt2d1o0YndUOF9ldDd4RTAtNXFXREhUY1pDUHZNcHJfR1RNLVgxb2FEZlFHeTUyajRaZGNvRUtZTzNUMTZKRlfSAXBBVV95cUxQQzBlZ1FiSzhzTjNZMFR3dlg3S0VqNVgzSEZ5ZjJVM2kzbTVzSHBRT1lLdndaNGJ3VDhfZXQ3eEUwLTVxV0RIVGNaQ1B2TXByX0dUTS1YMW9hRGZRR3k1Mmo0WmRjb0VLWU8zVDE2SkZX?oc=5",
      "date": "2026-10-17",
@@ -200,13 +188,6 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QeG9KVTZVckdBdXJMaW1NMEdqX2xYX0xXZy1ybEdscWZNRWZ4TDI3VmltUUZ6ektCRjlmMVVndjdxdURScHZqZ0h0dS12Wm9pd0FidHotOWZTZG1B?oc=5",
      "date": "2026-10-17",
      "press": "교육연합신문",
-     "related": []
-    },
-    {
-     "title": "이솔초, 스마트폰 OFF!독서 ON! - 화성저널",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlMmRtNE9aQ2RFczFFSVZXeVFNMExuTTA2NEg3MWV4ZUlFejR4aC1ieXhsc3BhMzVRMUNOMHdSczV5UXBOV19XRlpsYkpDWGI0UTFFRHIyRk1HM3lYbVE0NW13aEpxZw?oc=5",
-     "date": "2026-10-17",
-     "press": "화성저널",
      "related": []
     },
     {
@@ -257,20 +238,6 @@
      "date": "2026-10-18",
      "press": "국민기자뉴스",
      "related": []
-    },
-    {
-     "title": "포항교육지원청, 2026 Wee클래스 상담사례 컨설팅 실시 - 시사통신",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZ1ZjLWo0VU9SallfbWdBQXNobEtqZ3ItdUlwZTNjbjNiSTFLeE5XZmZjUllaakZ6Vm96SVJEVzBiNzVJXzBJeldILTdXSTlDYlBuUnNNRGRhZWlFUW45Uk1HVnFpRWFw0gFrQVVfeXFMUHBmOEZRWHBJeERvaFR6cFZCbUpPcFM1RFBndjRRSS1pcnRLbU5BMTZtWUFua2V0V0FPV21WcVZGbDd0QVVXVmd5RVI3ekNzTnNoQWs0UlZDMjFPYkdSOHBfUnJKLUxGMmlOT3M?oc=5",
-     "date": "2026-10-18",
-     "press": "시사통신",
-     "related": []
-    },
-    {
-     "title": "오산시, 운암중 체육관 증축 사업에 교육부 특별교부금 35억 8천만 원 확보 - 동방일보",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rU2taTHlzTlkxVWlSNDVuQ1NlelN4bXVMbGgxMmM4blJiY1g5Q2haNGpPcmdjTnM1cGpFbjJ1aWRnc0pLaTV0cnh6bS1uN3R3TGdZbUxES2p3TmNpS0x2LXlfa25UVm1oRlo5MVdnaE81azA?oc=5",
-     "date": "2026-10-18",
-     "press": "동방일보",
-     "related": []
     }
    ]
   },
@@ -291,13 +258,6 @@
      "date": "2026-10-18",
      "press": "뉴스폼",
      "related": []
-    },
-    {
-     "title": "알고보니 피해자 보호는 뒷전이었다…갑질 민원 피신고 기관에 이송 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Zbk1HWE96d1ZIQlF6blI1SUU1aDZyRWc4cmlwU0tWY25ZcmNiZUNTekpBVGxvMjFPVEtESjg4M1BuQVhOOXJzNFlkM2hsejRiWER6bTYtdTNrV3o3akphS0s5SUM?oc=5",
-     "date": "2026-10-18",
-     "press": "경기신문",
-     "related": []
     }
    ]
   },
@@ -305,6 +265,15 @@
    "name": "교육계",
    "note": null,
    "items": [
+    {
+     "title": "영주교육지원청, 학교 폭력 예방을 위한 '마음 위(Wee)로 치유 캠프' 실시 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96T0l3SkhseW9POS1RSGx0el8zRVNpUlY1Um11SHZEZ2ZhUXc0M2dHSW9ZVnE1VWJWN3dONVVnR2FKVlJNQm5ieS03REF0TklIWHZJWmh6M3ZxNmlFWXVPdzFiMA?oc=5",
+     "date": "2026-10-18",
+     "press": "경기뉴스원",
+     "related": [
+      "미디어투데이"
+     ]
+    },
     {
      "title": "충북교육청, 대청호마라톤서 ‘올(All)바른 학교 만들기’ 홍보 - 웹이코노미",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtekFPOTAxMFdTcG9IbFh6WlF4Rkd6TnBzR25vS2dQelBCbnZQTjlxSDdNME5XRHFWYXFLTjhaUDQtVmtYdHcyMFRHTGZJQzMwZW1vcGx6cUM5ekFsM0k5cEtzWWc5QTNfQ1NfOHhhaWwzUQ?oc=5",
@@ -322,6 +291,13 @@
      "related": [
       "한경일보"
      ]
+    },
+    {
+     "title": "이솔초, 스마트폰 OFF!독서 ON! - 화성저널",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlMmRtNE9aQ2RFczFFSVZXeVFNMExuTTA2NEg3MWV4ZUlFejR4aC1ieXhsc3BhMzVRMUNOMHdSczV5UXBOV19XRlpsYkpDWGI0UTFFRHIyRk1HM3lYbVE0NW13aEpxZw?oc=5",
+     "date": "2026-10-17",
+     "press": "화성저널",
+     "related": []
     },
     {
      "title": "기능보다 화면부터 익히고 싶은 분을 위한 더킹 바카라 - Calgary Roughnecks",
@@ -419,6 +395,27 @@
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PM2Vid25WNUhncldpT2NjaTNscEFwNUVhNTZ6YndDaVJzQlZQVHZ0V0lvVldDdFUyRmNsOWZrWTlTSVJ3VWVlWHQySQ?oc=5",
      "date": "2026-10-17",
      "press": "브런치",
+     "related": []
+    },
+    {
+     "title": "AI 안경 부정 잇따라 적발…수능 한 달 앞두고 '비상' - 광주타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ud3p6MEh6TWdyandaN2dqaEtRYjVGVnFCSXRPUFlaQjBkcnJYa0NsQ2U0ZTlicGJNWUhtN3VGTE5nZS1FOVdRbTllU2N1Qm1YcWRaei1KSV9uOUlrQzFQLWFSTGxNUFpKNmc?oc=5",
+     "date": "2026-10-18",
+     "press": "광주타임즈",
+     "related": []
+    },
+    {
+     "title": "포항교육지원청, 2026 Wee클래스 상담사례 컨설팅 실시 - 시사통신",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZ1ZjLWo0VU9SallfbWdBQXNobEtqZ3ItdUlwZTNjbjNiSTFLeE5XZmZjUllaakZ6Vm96SVJEVzBiNzVJXzBJeldILTdXSTlDYlBuUnNNRGRhZWlFUW45Uk1HVnFpRWFw0gFrQVVfeXFMUHBmOEZRWHBJeERvaFR6cFZCbUpPcFM1RFBndjRRSS1pcnRLbU5BMTZtWUFua2V0V0FPV21WcVZGbDd0QVVXVmd5RVI3ekNzTnNoQWs0UlZDMjFPYkdSOHBfUnJKLUxGMmlOT3M?oc=5",
+     "date": "2026-10-18",
+     "press": "시사통신",
+     "related": []
+    },
+    {
+     "title": "알고보니 피해자 보호는 뒷전이었다…갑질 민원 피신고 기관에 이송 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Zbk1HWE96d1ZIQlF6blI1SUU1aDZyRWc4cmlwU0tWY25ZcmNiZUNTekpBVGxvMjFPVEtESjg4M1BuQVhOOXJzNFlkM2hsejRiWER6bTYtdTNrV3o3akphS0s5SUM?oc=5",
+     "date": "2026-10-18",
+     "press": "경기신문",
      "related": []
     }
    ]

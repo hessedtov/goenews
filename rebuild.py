@@ -9,8 +9,8 @@
   · 주요언론 헤드라인: 네이버 신문보기에서 그날 9개 종합지 1면 머릿기사를 다시 받는다.
     한 신문도 못 받은 날은 기존 헤드라인을 그대로 둔다.
   · 나머지 섹션: 그날 실렸던 기사를 지금 분류 규칙으로 다시 나눈다.
-    (예: '경기교육 AX·AI'가 생기기 전 지면의 AI 기사를 그 섹션으로 옮김)
-    재분류로 기사가 빠지는 일은 없게, 다른 섹션 판정이 나와도 AX·AI만 옮긴다.
+    (예: 새로 생긴 AX·AI·인사·교육행정 섹션으로 옮기고, 타 시도 기사는 교육계로)
+    새 규칙이 판정하지 못한 기사는 원래 섹션에 두고, 같은 사안은 다시 묶는다.
   · PDF는 여기서 만들지 않는다. 다 돌린 뒤 올리고 깃헙 Actions에서
     '경기교육 뉴스 수집'을 all_pdf 켜고 실행하면 모든 날짜 PDF가 새로 만들어진다.
 """
@@ -20,42 +20,45 @@ import argparse, json, sys, time
 from datetime import datetime
 
 sys.path.insert(0, __import__('os').path.dirname(__file__))
-from collect import (DATA, HEADLINE, KST, ORDER, S_AX, S_OPINION, Classifier,  # noqa: E402
+from collect import (DATA, HEADLINE, KST, ORDER, S_OPINION, Classifier,  # noqa: E402
                      cfg, cluster, headlines, save_index)
 
-MOVABLE = set(ORDER) - {HEADLINE, S_OPINION, S_AX}             # 기획·사설 지면은 손대지 않음
+MOVABLE = set(ORDER) - {HEADLINE, S_OPINION}                   # 기획·사설 지면은 손대지 않음
 
 
 def reclassify(issue: dict, clf: Classifier, rules: dict) -> int:
+    """그날 실렸던 기사를 지금 규칙으로 다시 나눈다. 판정이 없으면(None) 제자리에 둔다."""
+    moved = 0
     secs = {s['name']: s for s in issue['sections']}
-    moved = []
+    pool: dict[str, list[dict]] = {}
     for s in issue['sections']:
         if s['name'] not in MOVABLE:
             continue
-        keep = []
         for it in s['items']:
-            (moved if clf.section(dict(it, from_opinion=False)) == S_AX else keep).append(it)
-        s['items'] = keep
+            new = clf.section(dict(it, from_opinion=False)) or s['name']
+            if new != s['name']:
+                moved += 1
+            pool.setdefault(new, []).append(it)
     if not moved:
         return 0
 
-    old = secs.get(S_AX, {'items': []})['items']
-    th = (rules.get('섹션별_묶음_유사도') or {}).get(S_AX, rules['묶음_유사도'])
-    pool = old + moved
-    leads = cluster(pool, th, rules['대표우선순위'])
-    # 이미 묶여 있던 언론사 목록(related)을 잃지 않게 합친다
-    by_title = {it['title']: it for it in pool}
-    for lead in leads:
-        rel = list(dict.fromkeys(by_title[lead['title']].get('related', []) + lead['related']))
-        lead['related'] = [p for p in rel if p != lead['press']]
-    leads.sort(key=lambda x: (-len(x['related']), x['date']))
+    rel_by_title = {it['title']: it.get('related', []) for items in pool.values() for it in items}
+    for name, items in pool.items():
+        th = (rules.get('섹션별_묶음_유사도') or {}).get(name, rules['묶음_유사도'])
+        leads = cluster(items, th, rules['대표우선순위'])
+        for lead in leads:                                     # 이미 묶여 있던 언론사 목록을 잃지 않게
+            rel = list(dict.fromkeys(rel_by_title[lead['title']] + lead['related']))
+            lead['related'] = [p for p in rel if p != lead['press']]
+        leads.sort(key=lambda x: (-len(x['related']), x['date']))
+        secs[name] = {'name': name, 'note': None, 'items': leads}
+    for name in MOVABLE:
+        if name not in pool and name in secs:
+            secs[name]['items'] = []
 
-    sections = [s for s in issue['sections'] if s['items'] and s['name'] != S_AX]
-    sections.append({'name': S_AX, 'note': None, 'items': leads})
     rank = {n: i for i, n in enumerate(ORDER)}
-    sections.sort(key=lambda s: rank.get(s['name'], 50))      # 기획지면은 맨 뒤 그대로
-    issue['sections'] = sections
-    return len(moved)
+    issue['sections'] = sorted((s for s in secs.values() if s['items']),
+                               key=lambda s: rank.get(s['name'], 50))   # 기획지면은 맨 뒤 그대로
+    return moved
 
 
 def main():
@@ -92,7 +95,7 @@ def main():
             time.sleep(1)                                     # 한꺼번에 몰아서 묻지 않게
 
         n = reclassify(issue, clf, rules)
-        msg.append(f'AX·AI {n}건 이동')
+        msg.append(f'재분류 {n}건 이동')
 
         f.write_text(json.dumps(issue, ensure_ascii=False, indent=1), encoding='utf-8')
         print(f'· {f.stem}  ' + ', '.join(msg), flush=True)

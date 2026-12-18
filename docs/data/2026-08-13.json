@@ -61,48 +61,6 @@
    "note": null,
    "items": [
     {
-     "title": "경기도교육청, 9월 1일자 교원·교육전문직 1천500여 명 인사 - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEc2pOa29WUENHRE9ENU96WkZuWjhDREhUYVB2UG9yVVhNNmx1dGNENzNCbnVTYUlwWDNXOU1ab2FFUHlUYmtjU3EwcXNhMzlFZmNNbFRSSElXcmM?oc=5",
-     "date": "2026-08-12",
-     "press": "경기일보",
-     "related": [
-      "더코리아",
-      "월드장애인사랑뉴스",
-      "비즈월드",
-      "웹이코노미",
-      "한국사회복지저널",
-      "아이뉴스24",
-      "이뉴스투데이",
-      "산경일보"
-     ]
-    },
-    {
-     "title": "경기도교육청, 교원·교육전문직원 1504명 인사",
-     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1329498",
-     "date": "2026-08-13",
-     "press": "인천일보",
-     "related": [
-      "모닝투데이",
-      "내외뉴스통신",
-      "메트로신문",
-      "incheonilbo.com",
-      "네이트",
-      "더팩트"
-     ]
-    },
-    {
-     "title": "경기도교육청, 9.1.자 공립 교원(교(원)장, 교(원)감, 교사) 및 교육전문직원 1,504명 인사 단행 - 경기헤드뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrQzhFTzJ6b25aZkhIRldRNHdCRVBHdmZnWDM1ZWFZY0tObnZkalcycnhuSk1ZSnFYNV9pMG04dFJqYlNWbHFySVhOcDAzU09ZeG9qcnRKRXVaZw?oc=5",
-     "date": "2026-08-12",
-     "press": "경기헤드뉴스",
-     "related": [
-      "성남포커스",
-      "IPC종합뉴스",
-      "경기시사투데이",
-      "서프라이즈뉴스"
-     ]
-    },
-    {
      "title": "경기도교육청 안민석 교육감, 백산 안희제 선생 ‘발해농장’ 독립운동 유적지 방문 - 뉴스잡",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzRVFpUldDeGJaN1FwMVpxaW9SOTJfZUg0SVgxN2pVOHgtdGRBM2RtTzVnZ3pWbXI5NXlyc0E1Z2Y5NzZaQUoxVlF2T19JNWE1X2JCelJTMkRqbTBMZHNyZEZMZHY5cEHSAWtBVV95cUxPY2JNaHNMa2MwdlVIYXYxTnc5NXpZQkVDS3lWZ2tENnBHeVhJZXVNLW13aUFyZ3lyLUhaRlI3MEFScU96X01KTjZyQ3VZSEJGNS1vRndyd0ZoaXlueDlqWVJlcmNzRmtVQl9yQQ?oc=5",
      "date": "2026-08-12",
@@ -145,6 +103,56 @@
       "경기북부탑뉴스",
       "엔디엔뉴스",
       "v.daum.net"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 인사",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 9월 1일자 교원·교육전문직 1천500여 명 인사 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEc2pOa29WUENHRE9ENU96WkZuWjhDREhUYVB2UG9yVVhNNmx1dGNENzNCbnVTYUlwWDNXOU1ab2FFUHlUYmtjU3EwcXNhMzlFZmNNbFRSSElXcmM?oc=5",
+     "date": "2026-08-12",
+     "press": "경기일보",
+     "related": [
+      "더코리아",
+      "월드장애인사랑뉴스",
+      "비즈월드",
+      "웹이코노미",
+      "한국사회복지저널",
+      "아이뉴스24",
+      "이뉴스투데이",
+      "산경일보",
+      "인천일보"
+     ]
+    },
+    {
+     "title": "경기도교육청, 9.1.자 공립 교원(교(원)장, 교(원)감, 교사) 및 교육전문직원 1,504명 인사 단행 - 경기헤드뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrQzhFTzJ6b25aZkhIRldRNHdCRVBHdmZnWDM1ZWFZY0tObnZkalcycnhuSk1ZSnFYNV9pMG04dFJqYlNWbHFySVhOcDAzU09ZeG9qcnRKRXVaZw?oc=5",
+     "date": "2026-08-12",
+     "press": "경기헤드뉴스",
+     "related": [
+      "성남포커스",
+      "IPC종합뉴스",
+      "경기시사투데이",
+      "서프라이즈뉴스"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도고양교육지원청, 초등 교과용 도서 배부용역비 지원으로 학교 행정업무 경감 - 경기헤드라인",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SVHBxZXJiNE95X1JoUzJMVGtBQnI2ZlNhWjVaLXU5NUZ3cWJwNm5BSFN2bjByQWNfNlVJSWQyUFFqd2RFaXI3emxPQUl5TG5DZHRnZTBFVGF6bmR5X3B5cWxiLU54UQ?oc=5",
+     "date": "2026-08-12",
+     "press": "경기헤드라인",
+     "related": [
+      "이런뉴스"
      ]
     }
    ]
@@ -201,15 +209,6 @@
      ]
     },
     {
-     "title": "경기도고양교육지원청, 초등 교과용 도서 배부용역비 지원으로 학교 행정업무 경감 - 경기헤드라인",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SVHBxZXJiNE95X1JoUzJMVGtBQnI2ZlNhWjVaLXU5NUZ3cWJwNm5BSFN2bjByQWNfNlVJSWQyUFFqd2RFaXI3emxPQUl5TG5DZHRnZTBFVGF6bmR5X3B5cWxiLU54UQ?oc=5",
-     "date": "2026-08-12",
-     "press": "경기헤드라인",
-     "related": [
-      "이런뉴스"
-     ]
-    },
-    {
      "title": "장경임 경기도의원, 광주하남교육지원청·경기도교육청 업무보고 받고 초월고 현장 점검 - 한국사회복지저널",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Zb0FQNXJmOEgyc3hrVjFRZlNJTVRSU2NzYkVQOG9JOG1GUzVxRFhSYkswcm4ya2tiNVV3ME1XWV9GMmJDLVg2VW1pOXNscW5QUTJDMldzN1FzcWx5TjlrRjZMVFh0SjBmRE40?oc=5",
      "date": "2026-08-12",
@@ -231,13 +230,6 @@
      "related": []
     },
     {
-     "title": "스마트폰 내려놓자 ‘사람’이 보였다…덕소고, 450여 명 함께한 특별한 하루 - 경기포커스",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXOTlXWXlvV2Q2dEIyNDRSbDhjMzdReDVHU3BUN3Q3SnN1UHpHVHZJcHRVNzBoaUgyQUl5THg4MzY0eGp5aGpHNmlZYklNZE1NbE9aazJVcGp5MGZIOTNVZG93dE11bkZrVE85cQ?oc=5",
-     "date": "2026-08-12",
-     "press": "경기포커스",
-     "related": []
-    },
-    {
      "title": "군포의왕교육지원청‘폰 끄고 RAS 가족 캠프’운영:경찰연합신문 - koreapolicenews.com",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CZFVGdkNRRVMwQ2RZMURVTmRaVkNxSGdHZ2dnMXJMdmo1MUpYSEtsckd0MDdSVGVPcUNhLXFCMVpHSXUzeTlmb1Q3WEJrNjdJVWtFQ210Z0NiU1FaTXZkNExRdFlhOE5RVE9mSNIBbEFVX3lxTE5CZFVGdkNRRVMwQ2RZMURVTmRaVkNxSGdHZ2dnMXJMdmo1MUpYSEtsckd0MDdSVGVPcUNhLXFCMVpHSXUzeTlmb1Q3WEJrNjdJVWtFQ210Z0NiU1FaTXZkNExRdFlhOE5RVE9mSA?oc=5",
      "date": "2026-08-12",
@@ -249,41 +241,6 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jUGtBZ01BcVlHUzBSZEtlMmpSX0NRX0FSWGloYnA3SFZ3Tm13Q01rQWtmTXdndloyTWM5RXMydWtCRi1lVEdHeGVXVGFteFlybG1UbDR0d3JLMTA4MVUzNFFFXzh2cE5pdGxhVktadzdoTF9iTEphemhVc3M?oc=5",
      "date": "2026-08-12",
      "press": "자치안성신문",
-     "related": []
-    },
-    {
-     "title": "성동광진교육지원청·푸른나무재단, 28개교 3572명 대상 학교폭력 예방교육 마무리 - mediainnews.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMVJiWlNlcmZXUWJYWEtnQ1dZYl84MnNOSUtNRVBZNzdkNTlDZk9tNThvNXZQd1RNd1NqeDVURTBmNnRKbU0yREp6NEYzSzJRaWo0QnVxbXIwT0tfTHMxYWVkdWpUNVpRMWhMX0Vn?oc=5",
-     "date": "2026-08-12",
-     "press": "mediainnews.com",
-     "related": []
-    },
-    {
-     "title": "의성교육지원청, 2026년 폭력예방교육(성희롱·성폭력·성매매·가정폭력) 실시 - 다경뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYRVk3TXZPNlpZOURNeThzZ2RVY0djYTRmOE8xWG9IS1I4Y1EyWGVCVWN4U2Nqb0kyZ0t1VUhTNFNDeFZkaFR3MmN3dDBNSURvdW43T1h0VG9QOEQzcnc?oc=5",
-     "date": "2026-08-12",
-     "press": "다경뉴스",
-     "related": []
-    },
-    {
-     "title": "아산교육지원청, 2026년 하반기 학폭대책심의위원 역량강화 배움자리 개최 - 뉴스파고",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lQmlXMXVUajZuY0VxWGVaVVFBQnN3bE82YzVaZ21ERF9YRU1QRFptRGR2SENCY3VyZjNfd0RsUUZkYjlw?oc=5",
-     "date": "2026-08-12",
-     "press": "뉴스파고",
-     "related": []
-    },
-    {
-     "title": "성동광진교육지원청·푸른나무재단, 3572명 학생 대상 맞춤형 학교폭력 예방교육 성료 - 내외뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Fb2FfSUxhdHVFd2VfNzAzZzJ5UXlmZGh6TGZveVBIUHZYdVBrUHZxZF9zaTdCckJVNk9VVEVzU0RseGlEVE5MMmFXMzZVbEtQczZLWXNsbU1la05xenI0TjNuZ2FlSFQ2cDVFRtIBcEFVX3lxTE9MVV9Zc0F5dFpuNFpoMHdiei1xbFVmQXJDRG0yLWJwalh5XzZ5UXlJdGlEOWtkTUxzbjl5dzN2YWl1dUdZTnRTdEZRV01qM0ppWXJIaWZWcUhCRklVdnRwT19oalhxZ2JhODRrbnVvRnY?oc=5",
-     "date": "2026-08-12",
-     "press": "내외뉴스통신",
-     "related": []
-    },
-    {
-     "title": "인하대 늘봄학교 교육 강사 심화 연수 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14dWFVNVktenlkdWMtaXg3RXQ1UG9OSXpvdlRLTG52NHFJaXVPX09EV3J1OVZlYzdLaURPRXc1SDhWd19zMEctZVhUQjRFVWVqdGFkTGtZX0xXeVBOajFKbkpn?oc=5",
-     "date": "2026-08-12",
-     "press": "경기신문",
      "related": []
     }
    ]
@@ -299,15 +256,6 @@
      "press": "바른지역언론연대",
      "related": [
       "인천투데이"
-     ]
-    },
-    {
-     "title": "부산교육청, 5개 교육지원청에 '교육활동보호센터' 설치…교권 침해·악성 민원 대응 - 네이트",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lbkE4b3FHRHBCb3ZlTHhDUVl2dlZFSXptcHdHdWhzSHBFMS1CTl9TUWpsUE5ubkMyaUJwb3VHMjBOWDZXWDVzaTJQRTIxNzdYd1lJ?oc=5",
-     "date": "2026-08-12",
-     "press": "네이트",
-     "related": [
-      "서울신문"
      ]
     },
     {
@@ -351,7 +299,8 @@
       "fnewstv.com",
       "시사미래신문",
       "파이낸셜뉴스",
-      "네이트"
+      "네이트",
+      "뉴시스"
      ]
     },
     {
@@ -363,7 +312,8 @@
       "뉴스1",
       "세계일보",
       "v.daum.net",
-      "네이트"
+      "네이트",
+      "매일신문"
      ]
     },
     {
@@ -411,28 +361,6 @@
      ]
     },
     {
-     "title": "교육위원장 \"수능 서·논술형 도입하면 학원 필요없어…독서로 충분\" - 네이트",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WTlBzMGdZd2VyN3JBUGZZck5DbVhmUnh0amcyMjNaNFBYR3FGdHRSWmhZbmM2aXRHSlBhSkxfeHEtUFNkSHV4ODNmTzBCUlh3eWw4?oc=5",
-     "date": "2026-08-12",
-     "press": "네이트",
-     "related": [
-      "이코리아",
-      "동아일보",
-      "국민일보"
-     ]
-    },
-    {
-     "title": "국가교육위원장 \"수능에 서·논술형 도입하면 학원 필요 없어…독서면 충분\" - 매일신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtTEQ2em5TV04xS3dHTWIxajl0bklvZElqUnZIQ0ozNkVZdnBHdVhPck9yTjFaYU5IQkE4aVNxbjJRTFFsZkc3SUlZZ0ozckg1SWFwdjFxTGdBa1F0VFRmT3Vn?oc=5",
-     "date": "2026-08-12",
-     "press": "매일신문",
-     "related": [
-      "네이트",
-      "한겨레",
-      "중앙일보"
-     ]
-    },
-    {
      "title": "최교진 \"교부금 재원으로 영유아·고등·평생교육 투자\" [TF사진관] - v.daum.net",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWVNtX0tnUUNES0dfekYtRmpxSC1WanJ6YXd4c1pxVkFFZnpodzVzUHN6ZW9Kek1TT1h0eHJYckdhdmNiUTU0V0Q4aw?oc=5",
      "date": "2026-08-12",
@@ -473,6 +401,24 @@
      ]
     },
     {
+     "title": "성동광진교육지원청·푸른나무재단, 28개교 3572명 대상 학교폭력 예방교육 마무리 - mediainnews.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMVJiWlNlcmZXUWJYWEtnQ1dZYl84MnNOSUtNRVBZNzdkNTlDZk9tNThvNXZQd1RNd1NqeDVURTBmNnRKbU0yREp6NEYzSzJRaWo0QnVxbXIwT0tfTHMxYWVkdWpUNVpRMWhMX0Vn?oc=5",
+     "date": "2026-08-12",
+     "press": "mediainnews.com",
+     "related": [
+      "내외뉴스통신"
+     ]
+    },
+    {
+     "title": "부산교육청, 5개 교육지원청에 '교육활동보호센터' 설치…교권 침해·악성 민원 대응 - 네이트",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lbkE4b3FHRHBCb3ZlTHhDUVl2dlZFSXptcHdHdWhzSHBFMS1CTl9TUWpsUE5ubkMyaUJwb3VHMjBOWDZXWDVzaTJQRTIxNzdYd1lJ?oc=5",
+     "date": "2026-08-12",
+     "press": "네이트",
+     "related": [
+      "서울신문"
+     ]
+    },
+    {
      "title": "부산 교육활동보호센터 5곳 추가 운영 - 네이트",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUN2tFXzhhNVV1Z2FWSzdVSm4wek9OcXBQOGFHSkRZZ0R6elg0QUlHbXpmQ29haFdxcTN5NUZLZU1EMml1NS0taTI2dHJQazFONWlR?oc=5",
      "date": "2026-08-12",
@@ -491,15 +437,6 @@
      ]
     },
     {
-     "title": "배경훈 부총리, 카자흐스탄 과학고등교육부 장관 면담…AI·과학 협력 확대 - 뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FbUs1eWZqYUdUb2d0czh4aXBqeDFpbHZnSldoMnpycmJ4MjVUMVNzZVBZQndkcHMxRllvSU5nNFBHTDVmaDRjQXB5aXRudGhNSzBDaWtVd2JvX3BJZm10V9IBeEFVX3lxTE90NXFfcTFYU043NEJWOHpvM2dLSUdJMU5GOFN5U3dadTFlZVNFdElPQjR6MThoT2QwNHgtUTREdHMtR3dPR0RCeU9WeUlmWGNTNWFiWHM0OTBxbTNwSHItSFM0M2xMbGRVcmVhLWhEWlloZmxoTEJJWA?oc=5",
-     "date": "2026-08-12",
-     "press": "뉴시스",
-     "related": [
-      "전자신문"
-     ]
-    },
-    {
      "title": "전국 고교생 200명 연세대서 AI 프로젝트 도전…교육부·서울교육청 'AI 꿈키움 캠프' - 뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oRzBodTUzb1JZSjVLWnpHVnZqN3BGb3F5Zk1YRXYwQW1oSmZEQUMwblh5TGtiS3ZfXzFqTzByOTNfSUN6NGZoa2RPeVNYeE1fVjlIeEF6ekNVQdIBX0FVX3lxTFBwMXJ6dE1OakRqblpMTmhNV2JaOWNlc0RmQlhvaU54RTV5eTJ0aGs0MGVnMC1SM2xHMDJYYmt2eUptTjBxblZ0TnJjaGdrSTlONkJxdW0tYmpvVUY0cDRN?oc=5",
      "date": "2026-08-12",
@@ -507,6 +444,34 @@
      "related": [
       "v.daum.net"
      ]
+    },
+    {
+     "title": "스마트폰 내려놓자 ‘사람’이 보였다…덕소고, 450여 명 함께한 특별한 하루 - 경기포커스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXOTlXWXlvV2Q2dEIyNDRSbDhjMzdReDVHU3BUN3Q3SnN1UHpHVHZJcHRVNzBoaUgyQUl5THg4MzY0eGp5aGpHNmlZYklNZE1NbE9aazJVcGp5MGZIOTNVZG93dE11bkZrVE85cQ?oc=5",
+     "date": "2026-08-12",
+     "press": "경기포커스",
+     "related": []
+    },
+    {
+     "title": "의성교육지원청, 2026년 폭력예방교육(성희롱·성폭력·성매매·가정폭력) 실시 - 다경뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYRVk3TXZPNlpZOURNeThzZ2RVY0djYTRmOE8xWG9IS1I4Y1EyWGVCVWN4U2Nqb0kyZ0t1VUhTNFNDeFZkaFR3MmN3dDBNSURvdW43T1h0VG9QOEQzcnc?oc=5",
+     "date": "2026-08-12",
+     "press": "다경뉴스",
+     "related": []
+    },
+    {
+     "title": "아산교육지원청, 2026년 하반기 학폭대책심의위원 역량강화 배움자리 개최 - 뉴스파고",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lQmlXMXVUajZuY0VxWGVaVVFBQnN3bE82YzVaZ21ERF9YRU1QRFptRGR2SENCY3VyZjNfd0RsUUZkYjlw?oc=5",
+     "date": "2026-08-12",
+     "press": "뉴스파고",
+     "related": []
+    },
+    {
+     "title": "인하대 늘봄학교 교육 강사 심화 연수 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14dWFVNVktenlkdWMtaXg3RXQ1UG9OSXpvdlRLTG52NHFJaXVPX09EV3J1OVZlYzdLaURPRXc1SDhWd19zMEctZVhUQjRFVWVqdGFkTGtZX0xXeVBOajFKbkpn?oc=5",
+     "date": "2026-08-12",
+     "press": "경기신문",
+     "related": []
     }
    ]
   },

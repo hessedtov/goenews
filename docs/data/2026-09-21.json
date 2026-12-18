@@ -75,7 +75,9 @@
       "v.daum.net",
       "천지일보",
       "매일타임즈",
-      "여성종합뉴스"
+      "여성종합뉴스",
+      "nbnnews.co.kr",
+      "경기시사투데이"
      ]
     },
     {
@@ -90,41 +92,12 @@
      ]
     },
     {
-     "title": "[포토] 경기도교육청과천도서관, ‘제32회 독서문화상’ 문체부 장관상 수상 - nbnnews.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6UlhycWZrSXRCRlJVRnFXQWhEWUNTTS1IU3NIVTFiaVp3ZHNBemRkeVZMWk43Y0dUaVNNdUo0VlpVcDRGZnVER1dVRUM3bzF6czlwa3pha2cyOFBqM3RnX25FTVlaaGVrXzhCZEZReUfSAXBBVV95cUxQelJYcnFma0l0QkZSVUZxV0FoRFlDU00tSFNzSFUxYmlad2RzQXpkZHlWTFpON2NHVGlTTXVKNFZaVXA0RmZ1REdXVUVDN28xenM5cGt6YWtnMjhQajN0Z19uRU1ZWmhla184QmRGUXlH?oc=5",
-     "date": "2026-09-20",
-     "press": "nbnnews.co.kr",
-     "related": [
-      "kgdm.kr",
-      "뉴스잡"
-     ]
-    },
-    {
-     "title": "경기도교육청과천도서관, 제32회 독서문화상 ‘문화체육관광부 장관상’ 수상 - 경기시사투데이",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhdGloanNvYXVPWmJiWC1HMVZMNDZLcmxZcklSM3M2bUUxNUxEVWt1SHFUc28xMFhKSFBoSmZSUnBDYnVmUnJSVlAxRDJFUFo1S09Sd2hwdGtucVNZRURlV2dnZDFWMUJId0E?oc=5",
-     "date": "2026-09-20",
-     "press": "경기시사투데이",
-     "related": [
-      "경기평화신문",
-      "더코리아"
-     ]
-    },
-    {
      "title": "경기도교육청, 영유아 체조영상 'RAS해바스' 보급…전인적 발달 지원 - 컨슈머타임스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjRzVMUE54aXY0bVE3ZjRPUk1LZkEta0Q2SGVscmh1Wmk5RFJTZEc5UFIzQlRaT0ZuaWgtMTZ2MFVad0RqVUZ4bmozVWdvSE54cElhT2txajYwWHJWbW5FWDh1MTMyY29Qd1E?oc=5",
      "date": "2026-09-20",
      "press": "컨슈머타임스",
      "related": [
       "굿타임즈"
-     ]
-    },
-    {
-     "title": "경기도교육청-노동조합 공정하고 청렴한 경기교육 실현 위해 ‘맞손’ - 수도권지역뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DSHVmS0RWWDgyT0pvY3hJaHJySnNaRlh6SDlmVFdqMnJocDN5NWNQSzhLbUhyUkpfcUhJWEpuTVB4dGNMVlo3SVlSWDlxaC1IMVlLaEo5TXRLR3J4aHlQSFZtOE9RV3Fw?oc=5",
-     "date": "2026-09-20",
-     "press": "수도권지역뉴스",
-     "related": [
-      "분당신문"
      ]
     },
     {
@@ -148,6 +121,21 @@
    ]
   },
   {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청-노동조합 공정하고 청렴한 경기교육 실현 위해 ‘맞손’ - 수도권지역뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DSHVmS0RWWDgyT0pvY3hJaHJySnNaRlh6SDlmVFdqMnJocDN5NWNQSzhLbUhyUkpfcUhJWEpuTVB4dGNMVlo3SVlSWDlxaC1IMVlLaEo5TXRLR3J4aHlQSFZtOE9RV3Fw?oc=5",
+     "date": "2026-09-20",
+     "press": "수도권지역뉴스",
+     "related": [
+      "분당신문"
+     ]
+    }
+   ]
+  },
+  {
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
@@ -158,15 +146,6 @@
      "press": "메트로신문",
      "related": [
       "시사통신"
-     ]
-    },
-    {
-     "title": "[화보] 섬과 도시 잇고 음악으로 꿈 키우고…전남광주의 특별한 교실 - 뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tMjhtSjNjdURkM3BScmdXeXFkdFBNSEV5Ni1aSE9Lb0F0S0lKdnNlSzJmd3dxUXJ1NG5TdEtwNmY2WjZVaENHMm1LZXVXby1PMWJNLXRQVWVKalg5TEN0SktXUErSAWRBVV95cUxOLTI4bUozY3VEZDNwUnJnV3lxZHRQTUhFeTYtWkhPS29BdEtJSnZzZUsyZnd3cVFydTRuU3RLcDZmNlo2VWhDRzJtS2V1V28tTzFiTS10UFVlSmpYOUxDdEpLV1BK?oc=5",
-     "date": "2026-09-20",
-     "press": "뉴스1",
-     "related": [
-      "v.daum.net"
      ]
     },
     {
@@ -186,13 +165,6 @@
      "related": [
       "더코리아"
      ]
-    },
-    {
-     "title": "고흥교육지원청, 내고장 학교 보내기 설명회 성료 > 뉴스 - 더코리아",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HUFZvVzVTWEZaN1VqQkpISzBoTVdybVR3YjJDc2xXN01jTU4tUWtkZ3hzMy1uUk14Y3JoVVRwTk1ndFd2dktYU0xtcnNzZUtLbVdYZF9EV0RTWjE3MDhXR09hck0zcFpnb0FqUmZSNkw?oc=5",
-     "date": "2026-09-19",
-     "press": "더코리아",
-     "related": []
     },
     {
      "title": "고양교육지원청, RAS와 함께 교원의 일상에 쉼을 더하다 - 뉴스파노라마",
@@ -249,20 +221,6 @@
      "date": "2026-09-20",
      "press": "경기신문",
      "related": []
-    },
-    {
-     "title": "한신대, 교육부 TOPIK PBT 신규 시행기관 지정 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BUFQ0cTQ3aThBOE1vZzBxRy1tNDJqNzdhcmFkNU5JUXJlNnZOQ2x0WC05RVdVWm4wOUh4alNPWUNVLVlvLWV1T1B2LUFtM3plSmJpdjBNZzI1WmNGbjJMS1gzdDQ?oc=5",
-     "date": "2026-09-20",
-     "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "글로벌역량지원센터, 당진교육지원청 학교장 대상 ‘글로벌 교육·행정 역량 연수’ 운영 - 지금제주",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kU2loemcwN0YxV0hicEliZDV6N1drT19iUERaWHZIeG1feVlXVXFLa09kc0Z4dFJ4Q1ZVbXZQNkdoMEEyQnhZWWpqSDhCWjViTU1DakZBc3ZmajZ2MkZKNFl2VkUyZmVUQjVwVXVn?oc=5",
-     "date": "2026-09-20",
-     "press": "지금제주",
-     "related": []
     }
    ]
   },
@@ -281,21 +239,22 @@
      ]
     },
     {
-     "title": "친구 밀어 다치게 한 초1...대법 \"학교폭력 아니다\" - 조선일보",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclVFdGVOa1htT3pZdHkya2xNc240R0N4Z2JHZ01KUFRYTXlVQ1JFTjlrR05JZXVEMHhuTFRhN0pwVGVSZzg1c0VSaDJaZXhCUXlaZ1hmdExVREE0RngydndmSlM2U3FrN1dGY0lNVHplMHpBWU81amdsS3UxRzZxOUlTb0tWclk?oc=5",
-     "date": "2026-09-20",
-     "press": "조선일보",
-     "related": [
-      "세계일보"
-     ]
-    },
-    {
      "title": "친구 밀어 다치게 한 초1…대법 \"학교폭력 아냐, 연령도 고려\" - 연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BRnR6ek5oOU9GM2VNSXdDbXUzck9tZG0tQnB1bDVyNzZkbktqMTRQN2RCYUEzUC14cEZaRnJKVXJvVENINHBQTmFsajEyMUNpZEdBcHRRLW0xbGPSAWBBVV95cUxQZDlCalh2Zmh6VkwtcE9MMkJ2WFlkZ0xJWlhoTXNwVVN6UEFhbXNGMUYzbzNhbkl0U2VlT0tCRXdFbFVnR3BqM1pfaE1hVnhnRDJLb3NOS2xkaHVHNHRwLXY?oc=5",
      "date": "2026-09-20",
      "press": "연합뉴스",
      "related": [
-      "news.sbs.co.kr"
+      "news.sbs.co.kr",
+      "조선일보"
+     ]
+    },
+    {
+     "title": "[화보] 섬과 도시 잇고 음악으로 꿈 키우고…전남광주의 특별한 교실 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tMjhtSjNjdURkM3BScmdXeXFkdFBNSEV5Ni1aSE9Lb0F0S0lKdnNlSzJmd3dxUXJ1NG5TdEtwNmY2WjZVaENHMm1LZXVXby1PMWJNLXRQVWVKalg5TEN0SktXUErSAWRBVV95cUxOLTI4bUozY3VEZDNwUnJnV3lxZHRQTUhFeTYtWkhPS29BdEtJSnZzZUsyZnd3cVFydTRuU3RLcDZmNlo2VWhDRzJtS2V1V28tTzFiTS10UFVlSmpYOUxDdEpLV1BK?oc=5",
+     "date": "2026-09-20",
+     "press": "뉴스1",
+     "related": [
+      "v.daum.net"
      ]
     },
     {
@@ -333,6 +292,13 @@
      "related": [
       "일간스포츠"
      ]
+    },
+    {
+     "title": "고흥교육지원청, 내고장 학교 보내기 설명회 성료 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HUFZvVzVTWEZaN1VqQkpISzBoTVdybVR3YjJDc2xXN01jTU4tUWtkZ3hzMy1uUk14Y3JoVVRwTk1ndFd2dktYU0xtcnNzZUtLbVdYZF9EV0RTWjE3MDhXR09hck0zcFpnb0FqUmZSNkw?oc=5",
+     "date": "2026-09-19",
+     "press": "더코리아",
+     "related": []
     },
     {
      "title": "특수교육원, 통합학급 교사 대상 긍정적행동지원 연수 운영 등 - 사회적경제뉴스",
@@ -395,6 +361,20 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83WUU0aC1HX0NHN0ZULVk4SzFFNVJOSExfYkpZVV9oZVY5dTN0MHBabTVneFBWVUhOTkl1S1I3aXlaeENxR29jSGtBeE1KSmx6d1c0SnhVNzI1eEF2NF9WTDlDQ0NvVnMyak05YWdWYV8?oc=5",
      "date": "2026-09-19",
      "press": "한국강사신문",
+     "related": []
+    },
+    {
+     "title": "한신대, 교육부 TOPIK PBT 신규 시행기관 지정 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BUFQ0cTQ3aThBOE1vZzBxRy1tNDJqNzdhcmFkNU5JUXJlNnZOQ2x0WC05RVdVWm4wOUh4alNPWUNVLVlvLWV1T1B2LUFtM3plSmJpdjBNZzI1WmNGbjJMS1gzdDQ?oc=5",
+     "date": "2026-09-20",
+     "press": "경기신문",
+     "related": []
+    },
+    {
+     "title": "글로벌역량지원센터, 당진교육지원청 학교장 대상 ‘글로벌 교육·행정 역량 연수’ 운영 - 지금제주",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kU2loemcwN0YxV0hicEliZDV6N1drT19iUERaWHZIeG1feVlXVXFLa09kc0Z4dFJ4Q1ZVbXZQNkdoMEEyQnhZWWpqSDhCWjViTU1DakZBc3ZmajZ2MkZKNFl2VkUyZmVUQjVwVXVn?oc=5",
+     "date": "2026-09-20",
+     "press": "지금제주",
      "related": []
     }
    ]

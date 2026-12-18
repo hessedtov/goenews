@@ -74,7 +74,8 @@
      "related": [
       "매일일보",
       "웹이코노미",
-      "더코리아"
+      "더코리아",
+      "nbnnews.co.kr"
      ]
     },
     {
@@ -84,7 +85,9 @@
      "press": "컨슈머타임스",
      "related": [
       "모닝투데이",
-      "경기타임스 e"
+      "경기타임스 e",
+      "웹이코노미",
+      "onulnews.com"
      ]
     },
     {
@@ -94,33 +97,6 @@
      "press": "기호일보",
      "related": [
       "열린뉴스통신"
-     ]
-    },
-    {
-     "title": "경기도교육청, 2027학년도 고교 평준화 학생 배정 방안 발표 - nbnnews.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0UFF5Q2h6anF6NnlpdXBiR2o2R2hCSmlxbWtDb0tGNlVXMVYyTzVwV2JuMzNucGRlamhXTFB3V1hpcFZJckszQWFOMDVoeWVoaWFKZmJsTGFjVnc3bGMwOFhpXzBxUllHek1XYmw0WjDSAXBBVV95cUxQdFBReUNoempxejZ5aXVwYkdqNkdoQkppcW1rQ29LRjZVVzFWMk81cFdibjMzbnBkZWpoV0xQd1dYaXBWSXJLM0FhTjA1aHllaGlhSmZibExhY1Z3N2xjMDhYaV8wcVJZR3pNV2JsNFow?oc=5",
-     "date": "2026-08-19",
-     "press": "nbnnews.co.kr",
-     "related": [
-      "onulnews.com"
-     ]
-    },
-    {
-     "title": "경기도교육청, 학교 냉난방 설비 긴급출동 지원 체계 구축 - onulnews.com",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFByTVgxMmpEZWtUVzlVZXluRDNTanowNC1JTUdTZGdoVmlDb0Q1OFBXeVJBRDlzUnQzeWtHenQwcE1tLU9a?oc=5",
-     "date": "2026-08-19",
-     "press": "onulnews.com",
-     "related": [
-      "nbnnews.co.kr"
-     ]
-    },
-    {
-     "title": "경기도교육청, 학교 냉난방 설비 긴급출동 지원 위해 민간 전문기업과 협약 - 웹이코노미",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fMmVfYk1KVmZpa1JZOVYwTzFCZGw4aFJoRnktcGJkNHk1cFV5VkRrYTJGb3hYRm9GZldkNjBnSFhtdFhXaWNOelg4c2VLU01rYmVFSzYteEZjYUIwLVhYTTlIeDduby15V1czdUNOUUZkQQ?oc=5",
-     "date": "2026-08-19",
-     "press": "웹이코노미",
-     "related": [
-      "경기탑뉴스"
      ]
     },
     {
@@ -144,6 +120,26 @@
    ]
   },
   {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도평택교육지원청, AI 행정혁신 거점학교 연수 - ptsisa.com",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWUhSTzhQZGtWWVdlTEh4dWNRTnlVWlFDcElobFI3ZTZfaWRndlNYdHVpYU54ZE1penFRMkI3b2NwUUsxR09RbHNrTjVzM3EyMUVKTGhXRkxFM2p0RkJaV1FWNDFaeWPSAWtBVV95cUxQVUNoUmVzaEZ0Vk5TZHZMRzdCTk9tekR0WTV2c19jeTcwMzhNZmhYanUxcUNzdXpvQUFRUHJUSEJQRE5XMnRtTXJobWZheGRzVTBWYmlQMXh4ZXlPazhvb2tGdXZ2QnNfa1NfYw?oc=5",
+     "date": "2026-08-19",
+     "press": "ptsisa.com",
+     "related": []
+    },
+    {
+     "title": "평택교육지원청 10월 신청사 이전…38년 만에 분산 부서 한곳으로 - 인천일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QZGRpM01FeEdpdkxYLXIzZFZLN0JQNmdSZG0xRDRxYmFLQ01VdTUyeHlkRTZNRklVS3dFMWJ4XzNIbTYzNFFBb2JtWE0zYmFLczdWRGc3SnBldXlYczlSZmxaWkZXdTMzc2ROM19GNlc?oc=5",
+     "date": "2026-08-19",
+     "press": "인천일보",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "경기교육 AX·AI",
    "note": null,
    "items": [
@@ -152,13 +148,6 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmN2luZldRR1REdGcwQlZ1SWt4TzZpYWVuMTcxNnVaSVphNENscFNQZ1FkRllUSGM5ZU03R3ZmS2h3ZW1xR2FzTVJORXpFX0pibi1ZUFQ4RXAzejNTcGdPa1VsemNxWjYxY3hv?oc=5",
      "date": "2026-08-19",
      "press": "포천신문",
-     "related": []
-    },
-    {
-     "title": "경기도평택교육지원청, AI 행정혁신 거점학교 연수 - ptsisa.com",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWUhSTzhQZGtWWVdlTEh4dWNRTnlVWlFDcElobFI3ZTZfaWRndlNYdHVpYU54ZE1penFRMkI3b2NwUUsxR09RbHNrTjVzM3EyMUVKTGhXRkxFM2p0RkJaV1FWNDFaeWPSAWtBVV95cUxQVUNoUmVzaEZ0Vk5TZHZMRzdCTk9tekR0WTV2c19jeTcwMzhNZmhYanUxcUNzdXpvQUFRUHJUSEJQRE5XMnRtTXJobWZheGRzVTBWYmlQMXh4ZXlPazhvb2tGdXZ2QnNfa1NfYw?oc=5",
-     "date": "2026-08-19",
-     "press": "ptsisa.com",
      "related": []
     },
     {
@@ -175,24 +164,19 @@
    "note": null,
    "items": [
     {
+     "title": "경기도고양교육지원청, 청소년교육의회·학생자치회 리더십 캠프 운영 - 경인매일",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93WllmWHhzSDVSdlFpZ0tGXzd4VEFxeWl2dG1kc1MxNkJkVXgwYUdRcHNoVEktb19XWTVIOTRBZnpTZ19NNENid1B3dFpJN1dFT1h5ajdRcDk5a2E3RGRqYmx4emozbFpZ?oc=5",
+     "date": "2026-08-19",
+     "press": "경인매일",
+     "related": [
+      "timess.co.kr"
+     ]
+    },
+    {
      "title": "경기도 평준화고 배정 손질…‘가습기살균제 피해 학생’ 선배정 - 경기신문",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtMXNzaVp3MTJLOFB3NGlxRElhVTUwVzlRUmJpN0sxLWpnclBwUG5iZGRpSW54TnpvQ1F5cGFwZWtMYi0tdzE2S25WdkphdVVKaW1ReGJMUTlkR1otcDdrYVV3?oc=5",
      "date": "2026-08-19",
      "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "고양교육지원청, 2026 고양 청소년교육의회·학생자치회 리더십 캠프 운영 - timess.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02c2V5UTdZekQtSlowZjlTc0RrSmY2ZTBXT3VjaFhtSnRIdHNyc2hqWDJucktfYU1GR3R6bjZWdDFPT180R2d2MEstT0Zmd0NuWnotZ2dYaGhjTUNQaEl5SXFB?oc=5",
-     "date": "2026-08-19",
-     "press": "timess.co.kr",
-     "related": []
-    },
-    {
-     "title": "대광초등학교, ‘온-동네·종일 초등돌봄교육’ - 연천뉴스",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TMS1WVlFGck1YTHlsUEFIX2tEZ0NpaW81Rkt2VDk2XzNvS1ZZTDVVOXNQZDFmOWNOWHJGalpsNEZ2V3JUUmxPQXRxRnpRMlV0Vk1sb3Z1MEF3ZzNDdThpbmxOMmVnM1BTRmQ5OGNWVQ?oc=5",
-     "date": "2026-08-19",
-     "press": "연천뉴스",
      "related": []
     },
     {
@@ -203,24 +187,10 @@
      "related": []
     },
     {
-     "title": "전남광주 교육주체들, 자란 곳에서 배우고 성장하는 '교육 지산지소' 실현 다짐 - 전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wNWdleEozVVRpejhGeHRzcGZocnlLVjlrODdON3l0ZWtWXzBJOHkyaWw2aWp2MkRZY1htMFVRTHhpV0VPalBGSE9PTUlVdw?oc=5",
-     "date": "2026-08-19",
-     "press": "전자신문",
-     "related": []
-    },
-    {
      "title": "이천 다산고, '고교학점제 공간조성·특별교부금' 39억 통합 집행 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KdTkwSzBVMEJENExTZVRJZHpqdENtZ2E4T3pFRUI5SU9icjRWZlFmVzQxQm0zRGhKSnhiM1g0UldHTE16YUZucHRic1hYM3RiWWNlbTMwS2ZSdDg?oc=5",
      "date": "2026-08-19",
      "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "경기도고양교육지원청, 청소년교육의회·학생자치회 리더십 캠프 운영 - 경인매일",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93WllmWHhzSDVSdlFpZ0tGXzd4VEFxeWl2dG1kc1MxNkJkVXgwYUdRcHNoVEktb19XWTVIOTRBZnpTZ19NNENid1B3dFpJN1dFT1h5ajdRcDk5a2E3RGRqYmx4emozbFpZ?oc=5",
-     "date": "2026-08-19",
-     "press": "경인매일",
      "related": []
     },
     {
@@ -250,13 +220,6 @@
      "date": "2026-08-19",
      "press": "경기in",
      "related": []
-    },
-    {
-     "title": "평택교육지원청 10월 신청사 이전…38년 만에 분산 부서 한곳으로 - 인천일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QZGRpM01FeEdpdkxYLXIzZFZLN0JQNmdSZG0xRDRxYmFLQ01VdTUyeHlkRTZNRklVS3dFMWJ4XzNIbTYzNFFBb2JtWE0zYmFLczdWRGc3SnBldXlYczlSZmxaWkZXdTMzc2ROM19GNlc?oc=5",
-     "date": "2026-08-19",
-     "press": "인천일보",
-     "related": []
     }
    ]
   },
@@ -283,20 +246,6 @@
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fdEhIRk51QjhCVm92d0d2aXVPOFJJQ3h2Y09keElqNlYxa0Q1a3hBWVZjajhyYl9mMnAxNHJqQmo3RzdVbDFrdV9wbjd6eUR2SU91S0tpbWZQcm9xZXhidWVtWEZJMVlOLUE?oc=5",
      "date": "2026-08-19",
      "press": "컨슈머타임스",
-     "related": []
-    },
-    {
-     "title": "교육교부금 '20.79% 룰' 흔들리나..교육감들 집단 반발 - 일간경기",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91dmtuR2MtVHZkQ2JIYXBFeWU0cnRzT1hEbGN0cU1NNVRvYUgwUEF6RnZzNURWM1JvUlBlSmdTc1JvWl9YTU9yeEN6Yl9lRG1PR05kM1NKVEZFWFFaUTI4TW5zVDM1MGxJ?oc=5",
-     "date": "2026-08-19",
-     "press": "일간경기",
-     "related": []
-    },
-    {
-     "title": "전남광주특별시, 순천대 의대 단독 추진계획서 반려…교육부 마감 앞두고 갈등 만 증폭 - 글로벌경제신문",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QWmZRbXpiTzZsS0YwTjBaR3FfLWlqWmZqWnZQdXpyVEd6X0gxSlBxcEs5UDNscTg4X2hVd1kzcExBcDhIZ1lzT1VVbkpHdFZVcjBlcUVPOFV5enJRbERXNHlZdEdoWUJIX0hjZ2pIMWXSAXBBVV95cUxOUFpmUW16Yk82bEtGME4wWkdxXy1palpmalp2UHV6clRHel9IMUpQcXBLOVAzbHE4OF9oVXdZM3BMQXA4SGdZc09VVW5KR3RWVXIwZXFFTzhVeXpyUWxEVzR5WXRHaFlCSF9IY2dqSDFl?oc=5",
-     "date": "2026-08-19",
-     "press": "글로벌경제신문",
      "related": []
     }
    ]
@@ -453,6 +402,34 @@
      "related": [
       "스마트비즈"
      ]
+    },
+    {
+     "title": "대광초등학교, ‘온-동네·종일 초등돌봄교육’ - 연천뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TMS1WVlFGck1YTHlsUEFIX2tEZ0NpaW81Rkt2VDk2XzNvS1ZZTDVVOXNQZDFmOWNOWHJGalpsNEZ2V3JUUmxPQXRxRnpRMlV0Vk1sb3Z1MEF3ZzNDdThpbmxOMmVnM1BTRmQ5OGNWVQ?oc=5",
+     "date": "2026-08-19",
+     "press": "연천뉴스",
+     "related": []
+    },
+    {
+     "title": "전남광주 교육주체들, 자란 곳에서 배우고 성장하는 '교육 지산지소' 실현 다짐 - 전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wNWdleEozVVRpejhGeHRzcGZocnlLVjlrODdON3l0ZWtWXzBJOHkyaWw2aWp2MkRZY1htMFVRTHhpV0VPalBGSE9PTUlVdw?oc=5",
+     "date": "2026-08-19",
+     "press": "전자신문",
+     "related": []
+    },
+    {
+     "title": "교육교부금 '20.79% 룰' 흔들리나..교육감들 집단 반발 - 일간경기",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91dmtuR2MtVHZkQ2JIYXBFeWU0cnRzT1hEbGN0cU1NNVRvYUgwUEF6RnZzNURWM1JvUlBlSmdTc1JvWl9YTU9yeEN6Yl9lRG1PR05kM1NKVEZFWFFaUTI4TW5zVDM1MGxJ?oc=5",
+     "date": "2026-08-19",
+     "press": "일간경기",
+     "related": []
+    },
+    {
+     "title": "전남광주특별시, 순천대 의대 단독 추진계획서 반려…교육부 마감 앞두고 갈등 만 증폭 - 글로벌경제신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QWmZRbXpiTzZsS0YwTjBaR3FfLWlqWmZqWnZQdXpyVEd6X0gxSlBxcEs5UDNscTg4X2hVd1kzcExBcDhIZ1lzT1VVbkpHdFZVcjBlcUVPOFV5enJRbERXNHlZdEdoWUJIX0hjZ2pIMWXSAXBBVV95cUxOUFpmUW16Yk82bEtGME4wWkdxXy1palpmalp2UHV6clRHel9IMUpQcXBLOVAzbHE4OF9oVXdZM3BMQXA4SGdZc09VVW5KR3RWVXIwZXFFTzhVeXpyUWxEVzR5WXRHaFlCSF9IY2dqSDFl?oc=5",
+     "date": "2026-08-19",
+     "press": "글로벌경제신문",
+     "related": []
     }
    ]
   },

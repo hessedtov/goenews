@@ -67,18 +67,6 @@
    "note": null,
    "items": [
     {
-     "title": "경기도교육청의정부도서관, '도서관에서는 폰 OFF, 책 ON' 폰-프리 도서관 운영 - 경기연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93a0lhMkF0VkU0WUFmeWE4b2p1NUlYeDFqX3hvb09lbm9RNVpSVjlJTFhIRmx4cWplWF8yMWVvNW4wU0JoS1lOOUF4ODJmVGZuc1BkQ3NnU1N0dGFqNkhWNjdMc1FUcmPSAWdBVV95cUxPd2tJYTJBdFZFNFlBZnlhOG9qdTVJWHgxal94b29PZW5vUTVaUlY5SUxYSEZseHFqZVhfMjFlbzVuMFNCaEtZTjlBeDgyZlRmbnNQZENzZ1NTdHRhajZIVjY3THNRVHJj?oc=5",
-     "date": "2026-09-02",
-     "press": "경기연합뉴스",
-     "related": [
-      "광흥타임즈",
-      "성남포커스",
-      "경기평화신문",
-      "아시아뉴스통신"
-     ]
-    },
-    {
      "title": "경기도교육청평생학습관, 이주배경 학생 및 학부모 교육프로그램 운영 - 검경일보",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BTC1DTXctNjhUdGtxRDVLOVdCUHlvM3FrUElSN054X29Rb2ZaY3d6S3dFS2xjMXNuYUNoNm9JSl92WkRLcGhSYzY3WXkybllxSEYtOTV2c0ZUcHZpX3AtdlhPWmZ5UQ?oc=5",
      "date": "2026-09-02",
@@ -87,7 +75,8 @@
       "경기연합뉴스",
       "경기중앙신문",
       "팝콘뉴스",
-      "queen.co.kr"
+      "queen.co.kr",
+      "내외뉴스통신"
      ]
     },
     {
@@ -98,7 +87,8 @@
      "related": [
       "네이트",
       "뉴스핌",
-      "더코리아"
+      "더코리아",
+      "경기연합뉴스"
      ]
     },
     {
@@ -111,30 +101,12 @@
      ]
     },
     {
-     "title": "경기도교육청평생학습관, 이주배경 학생·학부모 맞춤형 교육 운영 - 내외뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHTU82M25yRzQwUjlrU2dTT3NIVVp0WFlwN2VMUWk5b0ZnVmFLMjZkcG5xV2cxcExXM3dqWDd4b3I1UFRjQkNkX3V0OTBBeURtVDIxS01wWHpRVnF6UTFteVlNR0I5YVNXSW11ctIBcEFVX3lxTFBEeFFrb2I1cGxaR3RWamRHTnQtZE9WZTlFdGdqTnpUa2Uzb0I2NHV5Z1JhQUJWYXVnZ2NyQTlELVlHYTFYVU4yQXhkemU5WEEzVXhSc0V0cUVTQUpld2poeS1VRGhrMnF2T0hMQW9DTFk?oc=5",
-     "date": "2026-09-02",
-     "press": "내외뉴스통신",
-     "related": [
-      "신문고뉴스"
-     ]
-    },
-    {
      "title": "경기도의회 김한슬 의원, “학생 주소·학교 규모가 대입 기회 좌우해선 안 돼” - 광흥타임즈",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WY1J5cUZSMWJpZWtJc3FZRlpsY1lVV1BzcGdxSnFRVlNKNVRNX1ZqT3NoOUwzOUlOVDZtREI5WUcxRUx0eEFLUlJZTjhWOHRHS1RqckcwLUlwb0NRUUhV?oc=5",
      "date": "2026-09-02",
      "press": "광흥타임즈",
      "related": [
       "네이트"
-     ]
-    },
-    {
-     "title": "이기형 김포시장, 신임 교육장 만나 협력 강화 - 경기in",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1NMmRyV0VRNUdTTlZ5NWxSRW1VSVlKTGVScE5FRGxtR1RLeW5jajJUelJ5aF9SVDQtZDIyOXVyNUhEV2c?oc=5",
-     "date": "2026-09-02",
-     "press": "경기in",
-     "related": [
-      "경기탑뉴스"
      ]
     },
     {
@@ -145,6 +117,44 @@
      "related": [
       "네이트"
      ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 인사",
+   "note": null,
+   "items": [
+    {
+     "title": "이기형 김포시장, 신임 교육장 만나 협력 강화 - 경기in",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1NMmRyV0VRNUdTTlZ5NWxSRW1VSVlKTGVScE5FRGxtR1RLeW5jajJUelJ5aF9SVDQtZDIyOXVyNUhEV2c?oc=5",
+     "date": "2026-09-02",
+     "press": "경기in",
+     "related": [
+      "경기탑뉴스"
+     ]
+    },
+    {
+     "title": "강현주 고양교육지원청 제28대 교육장 취임 - 현대일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ncUdUTlVyUk5CbFprVm9KczYtVlVZa2RNVlJTdldyV0J5bkJ2anhlWUp4Rm5OazI1Y251TEI4Y0k1aTJvN2JjNWJFVzhKYmRnZFl4TGJROFBLTFB5OHJJOUh0bkh1ZW85U2ROcExR?oc=5",
+     "date": "2026-09-02",
+     "press": "현대일보",
+     "related": [
+      "경기도정신문"
+     ]
+    },
+    {
+     "title": "화성오산교육지원청, 제31대 김영기 교육장 취임 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tNHVfdG9udTc3dkVPZm5oZUNDTEFQb2I0T1ZxaVF3WThFbVRROTU3UG43b19Xa1FhT3M3YTFlUHdScmJCN1NrTmxFTFNvVTQ1MjFFaVdB0gFbQVVfeXFMUHppb1ZoWjhxOWk4VTNxem56c0x6VkY3X01kUlVSanVleTB6Uk1BaG40WVBrXzhCU1F1MmtSbkk0SDRkb1lQaC1Kd1JzaWd4MVZ5eHRhSy1kTjVHcw?oc=5",
+     "date": "2026-09-02",
+     "press": "뉴스1",
+     "related": []
+    },
+    {
+     "title": "김범진 안성교육장 취임…“학교·마을·지역의 벽부터 허물겠다” - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ta056QXY0LXBNMGltSzF3bzhPVGk1VElaRHo3TnRnQl9wMXFsUm1GeldIdG9KM0Z4N0dVQ0xUZ1A3NFJKaEFZa0pmOUJuTk43bUcwTDV5U1Q5N1AyU3h2a3V3?oc=5",
+     "date": "2026-09-02",
+     "press": "경기신문",
+     "related": []
     }
    ]
   },
@@ -195,7 +205,8 @@
      "date": "2026-09-02",
      "press": "시사일보",
      "related": [
-      "중부시사신문"
+      "중부시사신문",
+      "timess.co.kr"
      ]
     },
     {
@@ -208,15 +219,6 @@
      ]
     },
     {
-     "title": "전남광주통합특별시보성교육지원청 하반기 등굣길 학교폭력 예방 캠페인 전개 > 뉴스 - 더코리아",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZTBhc2pXR1pvUFhFRm83QjRkdGhLX3VXRjRzajE4THA5UTAybDNSNVBQak9xT08taEVzaUtMcXJjWjkya1lHeU94d2s3bGpPc1FrXzFIY1dkYnBiQ3BXSE5ua2E3RUpYNThPU2FFLUs?oc=5",
-     "date": "2026-09-03",
-     "press": "더코리아",
-     "related": [
-      "저널25방송"
-     ]
-    },
-    {
      "title": "경기도의회 최미금 의원, “가상체험학습으로 안전하고 공정한 미래교육 기회 넓혀야” - 경기탑뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoc3U4UnA4b0ZkeU1PVWlUS1FyOE9SRkxxUFE4UjRKUEpuaVZXS18wNTB0aHVZZ2VXNE1VQjdjbXVlYVJla2tsclJORDc5dFdtRFZYYkhXTVhDMGVzc3RmRnNwV0tqZw?oc=5",
      "date": "2026-09-02",
@@ -224,38 +226,10 @@
      "related": []
     },
     {
-     "title": "화성오산교육지원청, 제31대 김영기 교육장 취임 - 뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tNHVfdG9udTc3dkVPZm5oZUNDTEFQb2I0T1ZxaVF3WThFbVRROTU3UG43b19Xa1FhT3M3YTFlUHdScmJCN1NrTmxFTFNvVTQ1MjFFaVdB0gFbQVVfeXFMUHppb1ZoWjhxOWk4VTNxem56c0x6VkY3X01kUlVSanVleTB6Uk1BaG40WVBrXzhCU1F1MmtSbkk0SDRkb1lQaC1Kd1JzaWd4MVZ5eHRhSy1kTjVHcw?oc=5",
-     "date": "2026-09-02",
-     "press": "뉴스1",
-     "related": []
-    },
-    {
      "title": "안산시 농수산물도매시장, 추석 앞두고 휴업일 영업 승인 - 경기탑뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NeGJOWnVMUldTbVVFUHJmZ1hJaER4aFh2OFd0czZPMzJfTTMzSGQ3MWZXeWV6Y0hJX0ZPUDVJYmNuelA4Nm5ucmNZMzJOYkhvLVRBaGZ5NXBTTWlJcHF3OWpWelZBdw?oc=5",
      "date": "2026-09-02",
      "press": "경기탑뉴스",
-     "related": []
-    },
-    {
-     "title": "고양교육지원청, 제28대 강현주 교육장 취임... \"폰프리·문예체 교육 안착 총력\" - 경기도정신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lQjZhWmlwbFd1SjNoR3dxcUhaZ0RCNVhtaEJYSHFnWm9iNmFSQkpBcXN4bFpYenFiYTdpenZwckduM1JWaGVMRjlodWZzQk0xT19hRnNWbkd2Y29BVlJ5bnVhdkRkWFE?oc=5",
-     "date": "2026-09-02",
-     "press": "경기도정신문",
-     "related": []
-    },
-    {
-     "title": "강현주 고양교육지원청 제28대 교육장 취임 - 현대일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ncUdUTlVyUk5CbFprVm9KczYtVlVZa2RNVlJTdldyV0J5bkJ2anhlWUp4Rm5OazI1Y251TEI4Y0k1aTJvN2JjNWJFVzhKYmRnZFl4TGJROFBLTFB5OHJJOUh0bkh1ZW85U2ROcExR?oc=5",
-     "date": "2026-09-02",
-     "press": "현대일보",
-     "related": []
-    },
-    {
-     "title": "김범진 안성교육장 취임…“학교·마을·지역의 벽부터 허물겠다” - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ta056QXY0LXBNMGltSzF3bzhPVGk1VElaRHo3TnRnQl9wMXFsUm1GeldIdG9KM0Z4N0dVQ0xUZ1A3NFJKaEFZa0pmOUJuTk43bUcwTDV5U1Q5N1AyU3h2a3V3?oc=5",
-     "date": "2026-09-02",
-     "press": "경기신문",
      "related": []
     },
     {
@@ -270,13 +244,6 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hbThvQlNKS3ZXY2RtR193SXdfUVdxMXV1RkJZbmxCaFJVaDRFUGpjM0lqLVV2MXV0NjAyamk2Q2ptU2hWdDRTMlB4bHJYZkpsWk5FM1B0UW1tc2szcVBR?oc=5",
      "date": "2026-09-02",
      "press": "경기신문",
-     "related": []
-    },
-    {
-     "title": "동두천양주교육지원청, 2026학년도 제2회 학교폭력대책심의위원회 총회 개최 - timess.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RYnoxbkVxbXdLam1SS2ZBRFRUN1FyRXJ5X1V4MGJFZUxBX0pocks1UUNHWlNReWgySHdNdzJkdlpLcWp3WUpVUXJFTGJvZXdRaTRMMTkyM0lhM0MyVFNaQjlR?oc=5",
-     "date": "2026-09-02",
-     "press": "timess.co.kr",
      "related": []
     }
    ]
@@ -293,24 +260,10 @@
      "related": []
     },
     {
-     "title": "전국 시·도교육감, 정부 ‘지방교육재정교부금 개편’에 집단 반발…“교육재정 후퇴” - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwY3dZOXNscHdzREVSVGpkcm4tcEVHNnVzNVVDcUJZbV83QkMyVjdPZW9pNWNDNl82ckI5OFRjQ3Ewek9BMVlyVXVXaWtuak9xNkNaTlZIZFpoN3M?oc=5",
-     "date": "2026-09-02",
-     "press": "경기일보",
-     "related": []
-    },
-    {
      "title": "경기교육 '교부금 축소' 비상 - 중도일보",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NOV9YR3pocUs5ZWtzc0drXzdHM2FoaEhlLTFWM0h3R1JKTFhDaU5zZm5fVmxxaUJBU2JTLXNWV01EVVNPNWZZWU5WSUNEUnpXb0JUQ2ZhQ214TWxnQlNBck13RWs?oc=5",
      "date": "2026-09-02",
      "press": "중도일보",
-     "related": []
-    },
-    {
-     "title": "‘김천 학생 900명이 한목소리로!’… 김천교육지원청 브랜드데이 성료, 스타디움 투어‧팬 사인회 등 다양한 행사 진행 - besteleven.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05WERZSUpJQlJwWG9ZZ1RGZTZRSV9xRnU3eWJfYVhnSEtJQ2JZa0RCSEliU1dudWJRTi16TkowRV91SEl3YlctWktzamJEZTUtQ0ZKSUNKVXJoU3haQXlkb19XVjlMdG5wMHphWWFB?oc=5",
-     "date": "2026-09-02",
-     "press": "besteleven.com",
      "related": []
     },
     {
@@ -471,6 +424,29 @@
      "related": [
       "저널25방송"
      ]
+    },
+    {
+     "title": "전남광주통합특별시보성교육지원청 하반기 등굣길 학교폭력 예방 캠페인 전개 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtZTBhc2pXR1pvUFhFRm83QjRkdGhLX3VXRjRzajE4THA5UTAybDNSNVBQak9xT08taEVzaUtMcXJjWjkya1lHeU94d2s3bGpPc1FrXzFIY1dkYnBiQ3BXSE5ua2E3RUpYNThPU2FFLUs?oc=5",
+     "date": "2026-09-03",
+     "press": "더코리아",
+     "related": [
+      "저널25방송"
+     ]
+    },
+    {
+     "title": "전국 시·도교육감, 정부 ‘지방교육재정교부금 개편’에 집단 반발…“교육재정 후퇴” - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwY3dZOXNscHdzREVSVGpkcm4tcEVHNnVzNVVDcUJZbV83QkMyVjdPZW9pNWNDNl82ckI5OFRjQ3Ewek9BMVlyVXVXaWtuak9xNkNaTlZIZFpoN3M?oc=5",
+     "date": "2026-09-02",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "‘김천 학생 900명이 한목소리로!’… 김천교육지원청 브랜드데이 성료, 스타디움 투어‧팬 사인회 등 다양한 행사 진행 - besteleven.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05WERZSUpJQlJwWG9ZZ1RGZTZRSV9xRnU3eWJfYVhnSEtJQ2JZa0RCSEliU1dudWJRTi16TkowRV91SEl3YlctWktzamJEZTUtQ0ZKSUNKVXJoU3haQXlkb19XVjlMdG5wMHphWWFB?oc=5",
+     "date": "2026-09-02",
+     "press": "besteleven.com",
+     "related": []
     }
    ]
   },

@@ -23,11 +23,13 @@ UA = {'User-Agent': 'Mozilla/5.0 (compatible; GyeonggiEduNews/1.0)'}
 HEADLINE = '주요언론 헤드라인'
 S_DOE = '경기도교육청'
 S_AX = '경기교육 AX·AI'
+S_HR = '경기교육 인사'
+S_ADMIN = '교육행정'
 S_LOCAL = '교육지원청 및 학교'
 S_ODD = '경기교육 이런일이'
 S_FIELD = '교육계'
 S_OPINION = '사설 및 칼럼'
-ORDER = [HEADLINE, S_DOE, S_AX, S_LOCAL, S_ODD, S_FIELD, S_OPINION]
+ORDER = [HEADLINE, S_DOE, S_HR, S_ADMIN, S_AX, S_LOCAL, S_ODD, S_FIELD, S_OPINION]
 
 
 # ── 유틸 ────────────────────────────────────────────────────
@@ -123,18 +125,37 @@ class Classifier:
         pats = [rf'(?<![A-Za-z]){re.escape(w)}(?![A-Za-z])' for w in latin]
         pats += [re.escape(w) for w in hangul]
         self.ax_re = re.compile('|'.join(pats)) if pats else None
+        # 교육행정·인사: 낱말 하나가 아니라 표현(정규식)으로 판정한다
+        self.admin_re = self._any(rules.get('교육행정어'))
+        self.hr_re = self._any(rules.get('인사표현'))
+        self.council_re = self._any(rules.get('의회어'))
+        self.other_re = self._any(rules.get('타지역'))
+
+    @staticmethod
+    def _any(pats):
+        return re.compile('|'.join(f'(?:{p})' for p in pats)) if pats else None
+
+    @staticmethod
+    def bare(t: str) -> str:
+        """판정용 제목: 구글뉴스 제목 끝 ' - 언론사'를 뗀다 ('월드장애인사랑뉴스'가 '인사'로 걸리지 않게)."""
+        return re.sub(r'\s+-\s+[^-]+$', '', t)
 
     SCHOOL = re.compile(r'[가-힣]{2,6}(초등학교|중학교|고등학교|유치원|초교|여고|여중|[초중고](?![등가-힣]))')
 
     def is_edu(self, t: str) -> bool:
         return any(w in t for w in self.r['교육어']) or bool(self.SCHOOL.search(t))
 
+    LONE_DOE = re.compile(r'(?<![가-힣])도교육청')       # '충남도교육청'이 아닌 그냥 '도교육청'
+
     def is_gyeonggi(self, t: str) -> bool:
+        # 다른 시도 표시(전남광주·부산·함평…)가 있고 '경기'가 없으면 경기 기사가 아니다
+        if self.other_re and self.other_re.search(t) and '경기' not in t:
+            return False
         return (any(w in t for w in self.r['경기지역'])
-                or '교육지원청' in t or '도교육청' in t)
+                or bool(self.LONE_DOE.search(t)))
 
     def section(self, it: dict) -> str | None:
-        t = it['title']
+        t = self.bare(it['title'])
 
         # 1) 기획 지면 — 지면 브랜드명이 제목 앞에 붙는 신문이 있다
         for brand, press in self.planned.items():
@@ -150,36 +171,49 @@ class Classifier:
         if not self.is_edu(t):
             return None
 
-        doe = any(w in t for w in
-                  ('경기도교육청', '경기교육청', '도교육청', '경기교육감',
-                   '경기도교육감', '안민석', '경기교육 대전환', '경기교육'))
+        doe = (any(w in t for w in
+                   ('경기도교육청', '경기교육청', '경기교육감', '경기도교육감',
+                    '안민석', '경기교육 대전환', '경기교육'))
+               or bool(self.LONE_DOE.search(t)))
         gy = self.is_gyeonggi(t) or doe
+        critical = gy and any(w in t for w in self.r['문제제기'])
+        council = bool(self.council_re and self.council_re.search(t))
 
-        # 3) 경기교육 AX·AI — 경기 교육 사안 중 AI·디지털 전환 기사
+        # 3) 인사·교육행정 — 경기 사안이면서 비판 기사도, 도의회·의원 기사도 아닐 때
+        if gy and not critical and not council:
+            if self.hr_re and self.hr_re.search(t):
+                return S_HR
+            if self.admin_re and self.admin_re.search(t):
+                return S_ADMIN
+
+        # 4) 경기교육 AX·AI — 경기 교육 사안 중 AI·디지털 전환 기사
         if gy and self.ax_re and self.ax_re.search(t):
             return S_AX
 
-        # 4) 비판·문제제기 (경기 사안일 때만)
-        if gy and any(w in t for w in self.r['문제제기']):
+        # 5) 비판·문제제기 (경기 사안일 때만)
+        if critical:
             return S_ODD
 
-        # 4) 지원청 소식은 본청보다 먼저 걸러낸다
+        if not gy:
+            return S_FIELD
+
+        # 6) 지원청 소식은 본청보다 먼저 걸러낸다
         if '교육지원청' in t:
             return S_LOCAL
 
-        # 5) 본청 정책 — 도교육청·교육감이 주어인 기사
+        # 7) 본청 정책 — 도교육청·교육감이 주어인 기사
         if doe:
             return S_DOE
 
-        # 6) 지역지가 쓴 경기 지역 학교 소식
+        # 8) 지역지가 쓴 경기 지역 학교 소식
         if gy and (it['press'] in self.local or self.SCHOOL.search(t)):
             return S_LOCAL
 
-        # 7) 그 밖의 경기 교육 사안
+        # 9) 그 밖의 경기 교육 사안
         if gy:
             return S_DOE
 
-        # 6) 전국 단위 교육 이슈
+        # 10) 전국 단위 교육 이슈
         return S_FIELD
 
 # ── 주요언론 헤드라인 (9개 종합지 1면 머릿기사) ─────────────────
@@ -242,6 +276,17 @@ def headlines(day, conf) -> list[dict]:
     return items
 
 
+def recent_titles(day, section: str, n: int) -> list[str]:
+    """발행일 직전 n개 지면에서 그 섹션에 실렸던 제목 (' - 언론사' 뗀 것)."""
+    prev = [f for f in sorted(DATA.glob('20*.json')) if f.stem < f'{day:%Y-%m-%d}'][-n:]
+    out = []
+    for f in prev:
+        for sec in json.loads(f.read_text(encoding='utf-8'))['sections']:
+            if sec['name'] == section:
+                out += [Classifier.bare(i['title']) for i in sec['items']]
+    return out
+
+
 # ── 수집 ────────────────────────────────────────────────────
 def collect(day: datetime, conf: dict) -> dict:
     pub = conf['발행']
@@ -251,6 +296,10 @@ def collect(day: datetime, conf: dict) -> dict:
     back = pub['주말_소급일수'] if day.weekday() == 0 else pub['평일_소급일수']
     lo = (day - timedelta(days=back)).replace(hour=0, minute=0, second=0, microsecond=0)
     hi = day.replace(hour=23, minute=59)
+    # 인사 섹션만 더 길게 본다 (인사 기사는 매일 있지 않다)
+    lo_hr = (day - timedelta(days=pub.get('인사_소급일수', back))).replace(
+        hour=0, minute=0, second=0, microsecond=0)
+    lo_any = min(lo, lo_hr)
 
     domains = {v['도메인']: k for k, v in local_cfg.items()}
     domains |= {v['도메인']: k for k, v in nat_cfg.items()}
@@ -283,7 +332,7 @@ def collect(day: datetime, conf: dict) -> dict:
             when = parse_when(e)
             if not title or not link or not when:
                 continue
-            if not (lo <= when <= hi):
+            if not (lo_any <= when <= hi):
                 continue
             key = re.sub(r'[^가-힣A-Za-z0-9]', '', title)[:40]
             if key in seen:
@@ -296,15 +345,22 @@ def collect(day: datetime, conf: dict) -> dict:
                 'press': press_of(e, link, press_hint, domains),
                 'from_opinion': is_op,
                 'related': [],
+                'old': when < lo,                # 인사 섹션에만 쓸 수 있는 기사
             })
     print(f'· 원본 {len(pool_items)}건 확보')
 
     clf = Classifier(rules, local_presses, planned)
+    shown_hr = recent_titles(day, S_HR, pub.get('인사_소급일수', back))
     buckets: dict[str, list[dict]] = {}
     for it in pool_items:
         sec = clf.section(it)
-        if sec:
-            buckets.setdefault(sec, []).append(it)
+        if not sec:
+            continue
+        if it.pop('old') and sec != S_HR:
+            continue
+        if sec == S_HR and any(similar(clf.bare(it['title']), t) >= 0.6 for t in shown_hr):
+            continue                                 # 직전 지면에 이미 실린 인사 기사
+        buckets.setdefault(sec, []).append(it)
 
     sections = []
     caps = rules['최대건수']

@@ -78,16 +78,6 @@
      ]
     },
     {
-     "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청 2026. 9. 1자 조직개편 단행 - 경기인터넷신문",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11eVlpVzNIaElNR1pVeFd2d25NMmFnUjFHbGcwajZzTHpDSnk0WFpoRmVRTVJWczloRlpDdjQySy1PckJ4S1M5Yg?oc=5",
-     "date": "2026-08-13",
-     "press": "경기인터넷신문",
-     "related": [
-      "하나뉴스",
-      "뉴스잡"
-     ]
-    },
-    {
      "title": "경기도의회 조병진 의원, 경기도교육청 출자·출연 기관 투명성·공공성 대폭 강화한다 - 경기북부탑뉴스",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlUUlzNHlILWg2SWNYd3JPbWdpTmhzbF9PcFBzMFJFVXdpUG8wVXplRXRCX1I0Q3JmVTlTa0FaOWVFMGptRFhMckY4Zk15RHlQem1KR3l4UmxUOERQS19LMzduVURheEE3MDd3UA?oc=5",
      "date": "2026-08-13",
@@ -106,6 +96,24 @@
       "v.daum.net",
       "네이트"
      ]
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청 2026. 9. 1자 조직개편 단행 - 경기인터넷신문",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11eVlpVzNIaElNR1pVeFd2d25NMmFnUjFHbGcwajZzTHpDSnk0WFpoRmVRTVJWczloRlpDdjQySy1PckJ4S1M5Yg?oc=5",
+     "date": "2026-08-13",
+     "press": "경기인터넷신문",
+     "related": [
+      "하나뉴스",
+      "뉴스잡",
+      "m-i.kr",
+      "네이트"
+     ]
     },
     {
      "title": "경기도교육청 조직개편 단행... 라스교육과·민주시민교육과 신설 - 퍼블릭뉴스통신",
@@ -117,22 +125,11 @@
      ]
     },
     {
-     "title": "경기도교육청, 9월 1일자 조직개편 단행… ‘경기교육 대전환, 크게 제대로’ - m-i.kr",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zNElJSVEtV1Q5RC1aSndxNmZsVUdpOXd6OTZqTmF5bm1iWVFDX0I0eGM1QU5wTGQ4TkJVa0RkSzJCanBnZ0lXeGJGNVQ3Y1UzY0o5TnpSZWh3dlpQdGhmTjd2bw?oc=5",
+     "title": "평택교육지원청, 지방공무원 AI 행정혁신 실무역량 강화 - 신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NRU55UEFYckVPcmFMOHZRclV3OEVpRTZIT29sdXNwMUxieEh2WlQtWTFkanZaWFF3Vmh3WGZQZlhmNUdLb21MNE16TnFsSVhObFBkM015eEFaM2RNN3BfczdsS0ZibTk5WTlOblA4MVk?oc=5",
      "date": "2026-08-13",
-     "press": "m-i.kr",
-     "related": [
-      "스포츠서울"
-     ]
-    },
-    {
-     "title": "경기도교육청, 교육 대전환 위한 조직개편 단행 - 네이트",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LVmFQa1FuQ2ZaVFJpbEp6UGd5X1dWNmN0dlRJdlNKMTRYNHd4TFpaOVdfcy1wWmNiNHZOcFFEVXNoQXFCWm1WZ0R2T1FvNXc2NkpF?oc=5",
-     "date": "2026-08-13",
-     "press": "네이트",
-     "related": [
-      "브릿지경제"
-     ]
+     "press": "신아일보",
+     "related": []
     }
    ]
   },
@@ -148,13 +145,6 @@
      "related": [
       "네이트"
      ]
-    },
-    {
-     "title": "평택교육지원청, 지방공무원 AI 행정혁신 실무역량 강화 - 신아일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NRU55UEFYckVPcmFMOHZRclV3OEVpRTZIT29sdXNwMUxieEh2WlQtWTFkanZaWFF3Vmh3WGZQZlhmNUdLb21MNE16TnFsSVhObFBkM015eEFaM2RNN3BfczdsS0ZibTk5WTlOblA4MVk?oc=5",
-     "date": "2026-08-13",
-     "press": "신아일보",
-     "related": []
     }
    ]
   },
@@ -173,12 +163,12 @@
      ]
     },
     {
-     "title": "봉화교육지원청, 학생 행복 위한 학교폭력 예방·대응 방안 공유 - KNS뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORGRTYnlIX09LZXQyWVpMakFkeC1UNUY5blo5aUlLZXhPVnVSMXVSQmNnYmdxSXh0ZE5qN2FNUDB1T1pIdjFQZjlGVHIwSm9CcVNsMENIMVI3SGFYMEFHMk5Kb1Q?oc=5",
+     "title": "양주시, 교육부 ‘교육혁신선도지역’ 공모 참여 총력… 동두천양주교육지원청과 맞손 - 경기도정신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlSEF0Z3ZPOF9KT3JtWjVTdklJQ0tSVXVGRnV5eWh3LXpFTXZVbkFjU1JGUWl2bmJkbWdIYzZXMmJBS3NBTjNGU0w2U1dvdHNQdHJMZVJtX3drYVJoZ05tUl9KeEV0eUE?oc=5",
      "date": "2026-08-13",
-     "press": "KNS뉴스통신",
+     "press": "경기도정신문",
      "related": [
-      "경기뉴스원"
+      "뉴스핌"
      ]
     },
     {
@@ -210,55 +200,6 @@
      "related": []
     },
     {
-     "title": "양주시, 교육부 ‘교육혁신선도지역’ 공모 참여 총력… 동두천양주교육지원청과 맞손 - 경기도정신문",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlSEF0Z3ZPOF9KT3JtWjVTdklJQ0tSVXVGRnV5eWh3LXpFTXZVbkFjU1JGUWl2bmJkbWdIYzZXMmJBS3NBTjNGU0w2U1dvdHNQdHJMZVJtX3drYVJoZ05tUl9KeEV0eUE?oc=5",
-     "date": "2026-08-13",
-     "press": "경기도정신문",
-     "related": []
-    },
-    {
-     "title": "양주시, 동두천양주교육지원청과 '교육혁신선도지역' 공모 준비 나서 - 뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44S2Fobi1hZnZSRXlKUjZCZU5ITFdtT0NWRGRIcmd3N1lnN3hjakFiMmVRMUxtWDY3MF9lbG90aEhuSDRCQnZDcU1saVVVTVotM0VUdEtXSmZXbERO?oc=5",
-     "date": "2026-08-13",
-     "press": "뉴스핌",
-     "related": []
-    },
-    {
-     "title": "봉화교육지원청, 학교폭력대책심의위 상반기 운영 점검 - dkilbo.com",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qeWNyeTJVMUZuYUp6MXZKY1lXUTFzcTB5SnMyZWR6LUFYbUVodGZRV2FYUmJaaVp0ZEUtSkVGZTlFT2cxREVsMDNPTjlidzJqYWxPRFp3MVk1VldvMk9GSHEyS3Z6NXMy?oc=5",
-     "date": "2026-08-13",
-     "press": "dkilbo.com",
-     "related": []
-    },
-    {
-     "title": "봉화교육지원청, 2026학년도 학교폭력대책 보고회 개최…사안 처리·예방체계 점검 - 경상투데이",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pbWh0YjZlbWFMUUhpNlo5VGxTLXVDZFNSQi1FbzR6UjhIbXV6a3E5QTNtOXRvelZ1aWwyckNwanJycllmZXFuUDZVR1pEMkNDYU1GWVNOdzlQWUZUYThFMUJaa0hQdk0?oc=5",
-     "date": "2026-08-13",
-     "press": "경상투데이",
-     "related": []
-    },
-    {
-     "title": "봉화교육지원청, 상반기 심의위원회 보고회 개최 - gukjenews.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02SlRvR0ZQR3RTWGM1V0p2cnl0ajNQUm9IbXh5QlhTZ1NScnV6QnNpMHp0Q09URzd0Y2pnREhSQ1NXTV85VU1BWjVWaVRuWHl4M21Hb2tvcWdKT2Z3dGlEalh0SWZ1djhjckdnbVJ3?oc=5",
-     "date": "2026-08-13",
-     "press": "gukjenews.com",
-     "related": []
-    },
-    {
-     "title": "괴산증평교육지원청, 2학기 개학 맞아 학교폭력 예방교육 실시 - cbnews.kr",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtSl9sVTJ0Y1NFVnd6dGpCX1pYQTZNemd6RXNVbk5IX05NUm9nQjNUb1RCR1BPakF1TnZFLU1LbkRxWU0zQmxTOTlDZEtpSjFXdHZUNG5tc1lRY2JzMzJNRHY0bnZaeEk?oc=5",
-     "date": "2026-08-13",
-     "press": "cbnews.kr",
-     "related": []
-    },
-    {
-     "title": "괴산증평교육지원청, 2학기 개학기 맞아 학교폭력 예방 ‘선제 대응’ - 세계뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JYzhsVkYzTWsyOUhwNHdwT3NNN0F4YXhleG1kNDZFTFdYQTBvQXdxb0tmeFFjTnhjSklLWXVhNnpsWThvMFF3SXhvODN5SnpyNVNuMEpqSWlydVBqUlM1Y215MGljdDlMUFRSVkxCLXcxQl9z?oc=5",
-     "date": "2026-08-13",
-     "press": "세계뉴스통신",
-     "related": []
-    },
-    {
      "title": "경기도구리남양주교육지원청-굿네이버스 경기동부사업본부 위기학생 지원사업비 전달식 개최 - 일간투데이",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FOGJzVlhHbWFRMGVfYXFOUjUwWmotaHFlUFVCTG5USlhGUVZNUHk3WkJURnNZQlk1ZWtwbldHR2ZTZTluSmdMMnlqbGs5ckFsMlEzMHAxenpVN25sNnkwdTltRTdlNWU0bHhv?oc=5",
      "date": "2026-08-13",
@@ -276,13 +217,6 @@
      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1sSUNnWWM2TjhSQ3hhaTJUV1VOVkpZcFpDN29BeTNpbWZyOUJsUThQUkZpMVE3TGQzZG13cDJVdlQ1Vkowa3c?oc=5",
      "date": "2026-08-13",
      "press": "v.daum.net",
-     "related": []
-    },
-    {
-     "title": "당진교육지원청, 2026년 을지연습 대비 사전교육 실시 - 중부시사신문",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mejBDTE5ZSk9VeTZqaG8zc2JIOWJManJUYnhPTkhYUGtLVXJVVHVDLUtaRmxSZ28td3ZsUU9GMVpYS2lPQ3hWMjFQcGhkRnh5WDBNQ1FYamgxR2JiQ0FiZjhUbw?oc=5",
-     "date": "2026-08-13",
-     "press": "중부시사신문",
      "related": []
     },
     {
@@ -365,7 +299,26 @@
      "date": "2026-08-13",
      "press": "네이트",
      "related": [
-      "뉴스핌"
+      "뉴스핌",
+      "KB Think"
+     ]
+    },
+    {
+     "title": "봉화교육지원청, 학생 행복 위한 학교폭력 예방·대응 방안 공유 - KNS뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBORGRTYnlIX09LZXQyWVpMakFkeC1UNUY5blo5aUlLZXhPVnVSMXVSQmNnYmdxSXh0ZE5qN2FNUDB1T1pIdjFQZjlGVHIwSm9CcVNsMENIMVI3SGFYMEFHMk5Kb1Q?oc=5",
+     "date": "2026-08-13",
+     "press": "KNS뉴스통신",
+     "related": [
+      "경기뉴스원"
+     ]
+    },
+    {
+     "title": "괴산증평교육지원청, 2학기 개학 맞아 학교폭력 예방교육 실시 - cbnews.kr",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtSl9sVTJ0Y1NFVnd6dGpCX1pYQTZNemd6RXNVbk5IX05NUm9nQjNUb1RCR1BPakF1TnZFLU1LbkRxWU0zQmxTOTlDZEtpSjFXdHZUNG5tc1lRY2JzMzJNRHY0bnZaeEk?oc=5",
+     "date": "2026-08-13",
+     "press": "cbnews.kr",
+     "related": [
+      "세계뉴스통신"
      ]
     },
     {
@@ -384,15 +337,6 @@
      "press": "뉴시스",
      "related": [
       "세계일보"
-     ]
-    },
-    {
-     "title": "박홍근 \"교부금 개편, 미래대응기금 방안에 포함…막바지 협의 중\" - KB Think",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVTFSekF4Nlh4NHprWkloaWY0RlVKRldwRWl0aVBMcDJ3c0NPTWN5SkJyN2lCOVFtQ3lpTUxNTWYya0FZZnVuUXJKLU9OX1ZzSHdEZFk5TDFUMzBwRzBnbGpGdFU5bmZIclUtS0NZSjV4dw?oc=5",
-     "date": "2026-08-13",
-     "press": "KB Think",
-     "related": [
-      "news.einfomax.co.kr"
      ]
     },
     {
@@ -457,6 +401,34 @@
      "related": [
       "포커스인천"
      ]
+    },
+    {
+     "title": "봉화교육지원청, 학교폭력대책심의위 상반기 운영 점검 - dkilbo.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qeWNyeTJVMUZuYUp6MXZKY1lXUTFzcTB5SnMyZWR6LUFYbUVodGZRV2FYUmJaaVp0ZEUtSkVGZTlFT2cxREVsMDNPTjlidzJqYWxPRFp3MVk1VldvMk9GSHEyS3Z6NXMy?oc=5",
+     "date": "2026-08-13",
+     "press": "dkilbo.com",
+     "related": []
+    },
+    {
+     "title": "봉화교육지원청, 2026학년도 학교폭력대책 보고회 개최…사안 처리·예방체계 점검 - 경상투데이",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pbWh0YjZlbWFMUUhpNlo5VGxTLXVDZFNSQi1FbzR6UjhIbXV6a3E5QTNtOXRvelZ1aWwyckNwanJycllmZXFuUDZVR1pEMkNDYU1GWVNOdzlQWUZUYThFMUJaa0hQdk0?oc=5",
+     "date": "2026-08-13",
+     "press": "경상투데이",
+     "related": []
+    },
+    {
+     "title": "봉화교육지원청, 상반기 심의위원회 보고회 개최 - gukjenews.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02SlRvR0ZQR3RTWGM1V0p2cnl0ajNQUm9IbXh5QlhTZ1NScnV6QnNpMHp0Q09URzd0Y2pnREhSQ1NXTV85VU1BWjVWaVRuWHl4M21Hb2tvcWdKT2Z3dGlEalh0SWZ1djhjckdnbVJ3?oc=5",
+     "date": "2026-08-13",
+     "press": "gukjenews.com",
+     "related": []
+    },
+    {
+     "title": "당진교육지원청, 2026년 을지연습 대비 사전교육 실시 - 중부시사신문",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mejBDTE5ZSk9VeTZqaG8zc2JIOWJManJUYnhPTkhYUGtLVXJVVHVDLUtaRmxSZ28td3ZsUU9GMVpYS2lPQ3hWMjFQcGhkRnh5WDBNQ1FYamgxR2JiQ0FiZjhUbw?oc=5",
+     "date": "2026-08-13",
+     "press": "중부시사신문",
+     "related": []
     }
    ]
   },

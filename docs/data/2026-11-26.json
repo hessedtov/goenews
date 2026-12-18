@@ -153,6 +153,19 @@
    ]
   },
   {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "가평교육지원청, 교직원 주거복지와 행정혁신으로 경기교육대전환 실현 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45aVdCaG9WcHRwem9iWWxBbElKem51dVk5X050OFFYb0MyczdObTViWmZJbVJ3ZTFTalFTUl8wdHg5VGhNS1NxY3BUbEVUYzBRZnpodllxRmRpaTY2eU9KOUNR?oc=5",
+     "date": "2026-11-25",
+     "press": "경기신문",
+     "related": []
+    }
+   ]
+  },
+  {
    "name": "경기교육 AX·AI",
    "note": null,
    "items": [
@@ -218,15 +231,6 @@
      ]
     },
     {
-     "title": "공주교육지원청, 학교스포츠클럽 어울림축전 개최 - 세종매일",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zZGlHUG1FMDEtSmRZVk1KOTRXZ01CeGtoRGdpb0NaM2syTUJGSHNlUWg4QVdTblg3MkQyOU1JR3N5QnlkYUctRGs1aEpzbWdMTzZjUWlvd3NONkVReE9pb1d2U1JURU3SAWpBVV95cUxQYVRYX0tHTWY5SzRSWDBVcVc5SlhSa3RJRVM5T1NDN1NsZndmZW1CdEFWSlNyZkgwN2dfdU5OWEw0ZHpUblFpNER5c2FDTDV1UkNwMUxKQVdUclh1MEZmbUtITUd0cXpkb1R3?oc=5",
-     "date": "2026-11-25",
-     "press": "세종매일",
-     "related": [
-      "충청매일"
-     ]
-    },
-    {
      "title": "파주교육지원청, 2026 11월 교(원)감 성(장)공(감)아카데미 운영 - 메트로타임즈",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15TEFUMmZLN1NndEY2b29ZT1BSbHZDOWhWbDA3VC1hMF9aMDd2ZXItZzFJSnlsb19XMHVROGtMdldsOEo4cFZVYUdmUnRYX1RidmRnZU1QczA?oc=5",
      "date": "2026-11-25",
@@ -240,13 +244,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTWJLMEVTQzkwWm1CNXBLVHNKWWtiSUc2NzJocGpuVFZ5YVpCemxqRWJhb1V4S0t1akgzdDJrUVlhT1dnZkFzaUZLU2ZEU0ZRcFRJZmRMb0NCNDJWV25YejBlaGg?oc=5",
      "date": "2026-11-25",
      "press": "매일일보",
-     "related": []
-    },
-    {
-     "title": "가평교육지원청, 교직원 주거복지와 행정혁신으로 경기교육대전환 실현 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45aVdCaG9WcHRwem9iWWxBbElKem51dVk5X050OFFYb0MyczdObTViWmZJbVJ3ZTFTalFTUl8wdHg5VGhNS1NxY3BUbEVUYzBRZnpodllxRmRpaTY2eU9KOUNR?oc=5",
-     "date": "2026-11-25",
-     "press": "경기신문",
      "related": []
     },
     {
@@ -269,20 +266,6 @@
      "date": "2026-11-25",
      "press": "세계로컬타임즈",
      "related": []
-    },
-    {
-     "title": "구미교육지원청, 학교 10곳 찾아 법률 상담 연수…교권침해 대응 역량 강화 - 경북매일",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IZnZJSEdIcWtIZmNIdmdJc0xvUkZEaTJSM1hKYzFpb1N0RzVJdlBGQURrV3hINWtCUTJCLW1OU3F4UTR6Zm1nWHVpX3Z3akJJeU1pMEtGT0JGZw?oc=5",
-     "date": "2026-11-25",
-     "press": "경북매일",
-     "related": []
-    },
-    {
-     "title": "서천교육지원청, 학교폭력 사안처리.위기지원 대응 교원 역량강화 연수 실시 - 뉴스스토리",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTHo1bmRILXM3X0JYSlM1ZUhtVkIzWjh1RGN1YWdtdnZoTEdpaUVISlVrSGdGd1pnYzZWTzdrS1RZTnJDOFoyLVp1MzNiS1RTdHVJZUJiU2xIMjVvN1FBRVM2QlNTTEt1RVJUZnNR?oc=5",
-     "date": "2026-11-25",
-     "press": "뉴스스토리",
-     "related": []
     }
    ]
   },
@@ -299,7 +282,8 @@
       "경기시사투데이",
       "뉴스인오늘",
       "성남포커스",
-      "더코리아"
+      "더코리아",
+      "웹이코노미"
      ]
     },
     {
@@ -312,13 +296,6 @@
       "성남포커스",
       "엔디엔뉴스"
      ]
-    },
-    {
-     "title": "경기도교육청, 교육공무직원 총파업 대비 학생·학부모 불편 최소화 총력 - 웹이코노미",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iZk5Kci0xWFVJNENqaklPQ0g4LXY1d3hzUWQtUHllQ2VNRndNVXJmUnpUbW4wRDc4MlpMMDlrelVhbGtMVGNnR19zaUF4cF9xUzMxNmpnY3A5dFN5VTlfT3FlMlRxLU9aa0JJTFVXaGFwZw?oc=5",
-     "date": "2026-11-25",
-     "press": "웹이코노미",
-     "related": []
     },
     {
      "title": "경기도교육청, 교복 입찰 담합 의혹 수사 의뢰 추진 - 서울일보",
@@ -388,13 +365,13 @@
      ]
     },
     {
-     "title": "작년 수능 시험장 233곳 시험지 폐기…교육부, 5년 보관 추진 - 경북일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNV2hhbVVSV0dMaWE2YmtyY0daNXd2WmZlNTlPNFNGOVEyWEVDTzFHY2ozUUdWc1AyZnYwcjEtNlpRZWo3eDQ5UGxMSFpTZGdwYnl4UEtXeVA3MHlaNnRaSHRpVkt0a2tVVW9SUU8tZw?oc=5",
+     "title": "작년 수능시험장 18%는 시험지 폐기…교육부, 5년 보관 추진(종합) - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYzc2blhaenNpTjIwT0ctX3luWEMxUDgzNGl5azVNMGkzczVpZVM4ejhSNUVaOGZIelpEd1YwUy00WkdxclU5dC11SFFybzBTekRRMTY3UVhVSVHSAWBBVV95cUxONmlKRzFwRklCQTl1RUtILXRUUGFMcmJvVkZEa0JpS2NMNy1uNmNPbkhHeTY5RkFMSV9aM2xQcXhuODZDVGRqeExLbklTaEs4RUhzM0lnODVqdHpLdm9tN3k?oc=5",
      "date": "2026-11-25",
-     "press": "경북일보",
+     "press": "연합뉴스",
      "related": [
-      "동양일보",
-      "매일일보"
+      "파이낸셜뉴스",
+      "경북일보"
      ]
     },
     {
@@ -448,6 +425,15 @@
      ]
     },
     {
+     "title": "공주교육지원청, 학교스포츠클럽 어울림축전 개최 - 세종매일",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zZGlHUG1FMDEtSmRZVk1KOTRXZ01CeGtoRGdpb0NaM2syTUJGSHNlUWg4QVdTblg3MkQyOU1JR3N5QnlkYUctRGs1aEpzbWdMTzZjUWlvd3NONkVReE9pb1d2U1JURU3SAWpBVV95cUxQYVRYX0tHTWY5SzRSWDBVcVc5SlhSa3RJRVM5T1NDN1NsZndmZW1CdEFWSlNyZkgwN2dfdU5OWEw0ZHpUblFpNER5c2FDTDV1UkNwMUxKQVdUclh1MEZmbUtITUd0cXpkb1R3?oc=5",
+     "date": "2026-11-25",
+     "press": "세종매일",
+     "related": [
+      "충청매일"
+     ]
+    },
+    {
      "title": "임종식 경북교육감 안정적인 교육재정 확보 촉구 - 경북매일",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82YXFjbTNQVVgwdXBGLWdrbElETzZxUlBPd2lqZTgzbEl4emNSN2UwR1FXd0FxaGQ1OUtBNnZhUDNtOWdmQ2NqendjazhGdDYwZWJWSFQ1MFhOUQ?oc=5",
      "date": "2026-11-25",
@@ -475,15 +461,6 @@
      ]
     },
     {
-     "title": "작년 수능시험장 18%는 시험지 폐기…교육부, 5년 보관 추진(종합) - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYzc2blhaenNpTjIwT0ctX3luWEMxUDgzNGl5azVNMGkzczVpZVM4ejhSNUVaOGZIelpEd1YwUy00WkdxclU5dC11SFFybzBTekRRMTY3UVhVSVHSAWBBVV95cUxONmlKRzFwRklCQTl1RUtILXRUUGFMcmJvVkZEa0JpS2NMNy1uNmNPbkhHeTY5RkFMSV9aM2xQcXhuODZDVGRqeExLbklTaEs4RUhzM0lnODVqdHpLdm9tN3k?oc=5",
-     "date": "2026-11-25",
-     "press": "연합뉴스",
-     "related": [
-      "파이낸셜뉴스"
-     ]
-    },
-    {
      "title": "경북 교사 3명, 교육부 ‘올해의 수업 혁신 교사상’ 수상 - 유스연합",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XNURKSlVUTXo5Z3BERjJVQkJZUHAtZXl3ZFRIYmx4ZUhWV3EtZjNGTklFWHBvZHBpeGYyeFcyZDNEU1htVDFCM3o2Z1dRNW1zUHJz?oc=5",
      "date": "2026-11-26",
@@ -500,6 +477,20 @@
      "related": [
       "에너지신문"
      ]
+    },
+    {
+     "title": "구미교육지원청, 학교 10곳 찾아 법률 상담 연수…교권침해 대응 역량 강화 - 경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IZnZJSEdIcWtIZmNIdmdJc0xvUkZEaTJSM1hKYzFpb1N0RzVJdlBGQURrV3hINWtCUTJCLW1OU3F4UTR6Zm1nWHVpX3Z3akJJeU1pMEtGT0JGZw?oc=5",
+     "date": "2026-11-25",
+     "press": "경북매일",
+     "related": []
+    },
+    {
+     "title": "서천교육지원청, 학교폭력 사안처리.위기지원 대응 교원 역량강화 연수 실시 - 뉴스스토리",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTHo1bmRILXM3X0JYSlM1ZUhtVkIzWjh1RGN1YWdtdnZoTEdpaUVISlVrSGdGd1pnYzZWTzdrS1RZTnJDOFoyLVp1MzNiS1RTdHVJZUJiU2xIMjVvN1FBRVM2QlNTTEt1RVJUZnNR?oc=5",
+     "date": "2026-11-25",
+     "press": "뉴스스토리",
+     "related": []
     }
    ]
   },

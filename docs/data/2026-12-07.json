@@ -87,19 +87,6 @@
      ]
     },
     {
-     "title": "안민석 경기도교육감, ‘동행, 런(Run)’으로 교육공무직원과 소통·화합 다졌다 - ㈜한국탑뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IdnEzaW1nZmJwSjQ4OFVwUFlxQXpENWdicU9HTEpXLXNwX2dMdXRDanhSdTBBZVFMNjJScUZHQkNfblpyc2t4RFRwRlhSWnpMejNJOU1MaXBxS29tcmY1akhB?oc=5",
-     "date": "2026-12-06",
-     "press": "㈜한국탑뉴스",
-     "related": [
-      "경기평화신문",
-      "경인종합일보",
-      "모닝투데이",
-      "정도일보",
-      "사회적경제뉴스"
-     ]
-    },
-    {
      "title": "\"기록으로 크게, 공감으로 제대로\"…경기도교육청, 교육기자단 공감콘서트 개최 - 글로벌에픽",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YUjNqQTd4Y1ptZTBfMTFFV3NTZkViLVFXUEVoODR3aDZmaEZ4MXRkX28zNTZVb2t6VFJ0TTluZHJHRHFsV2pWUG1xUnd2LS0yYndndGFlZE1kbENBMG1lVTNtcHphY21CRmNWNURUc0NnV3RDam16WkQ4NDQ?oc=5",
      "date": "2026-12-06",
@@ -110,18 +97,6 @@
       "뉴스인오늘",
       "모닝투데이",
       "인천교육일보"
-     ]
-    },
-    {
-     "title": "경기도교육청 제3기 교육기자단 ‘미래나래’, 공감콘서트로 활동 마무리 - 기호일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00aUo3eG14NGthc2p5cXNuM2NJd0d4MDBaUi04d0hPSTZlNVplVno2a2VIRTlPWUR6eHlWTC05MHB2RUNKU3dZVGRuQVpMWlJkMG9IV3RhMUdpVTRNNmVNc2VmQlRjUUROVWZnNWlNWQ?oc=5",
-     "date": "2026-12-06",
-     "press": "기호일보",
-     "related": [
-      "내외뉴스통신",
-      "시사 앤 뉴스",
-      "한국IT산업뉴스",
-      "산경일보"
      ]
     },
     {
@@ -141,7 +116,8 @@
      "date": "2026-12-06",
      "press": "경기신문",
      "related": [
-      "팔당유역신문"
+      "팔당유역신문",
+      "기호일보"
      ]
     },
     {
@@ -165,15 +141,34 @@
    ]
   },
   {
-   "name": "경기교육 AX·AI",
+   "name": "경기교육 인사",
    "note": null,
    "items": [
     {
-     "title": "교육부, 대학생 AI 공동구독 지원…내년 3월부터 유료 서비스 부담 줄인다 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DVTVjRWhXemRtRkRhNlRRWWd4T29PN1hPM3ZZMDhQZTRUbzlWaVNOWFVoZVJNM0ZrMEx3QVhlY2hsMVc3YWc0N0dpRXB6ejhSbVZ3T2wwM1N3ZGlQd1MxekxB?oc=5",
+     "title": "“교육공동체와 더불어 지역과 함께 교육자치를 만들어가다”, 안산교육지원청 교육장 임용 면접심사 실시 - 미디어투데이",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVROSVRIOVJranpwTFZmY0VmNVpCVnVtcUtIaE13dzdfZzAtYkd1LW4wTkd3TEdfMFY0M183Z2p1S1hkeEtURjVoVzZwQUhaWk5uU3o4RmxUT3A5UTBHVDJVNlQyenBrS0lLeGt2dU83WHFSYU1TXzBhOWVKWV9SaU4yYWVuWjAxZEVoQnpKamhmVFdINVpEWA?oc=5",
      "date": "2026-12-06",
-     "press": "경기신문",
+     "press": "미디어투데이",
      "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "안민석 경기도교육감, ‘동행, 런(Run)’으로 교육공무직원과 소통·화합 다졌다 - ㈜한국탑뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IdnEzaW1nZmJwSjQ4OFVwUFlxQXpENWdicU9HTEpXLXNwX2dMdXRDanhSdTBBZVFMNjJScUZHQkNfblpyc2t4RFRwRlhSWnpMejNJOU1MaXBxS29tcmY1akhB?oc=5",
+     "date": "2026-12-06",
+     "press": "㈜한국탑뉴스",
+     "related": [
+      "경기평화신문",
+      "경인종합일보",
+      "모닝투데이",
+      "정도일보",
+      "사회적경제뉴스"
+     ]
     }
    ]
   },
@@ -182,31 +177,10 @@
    "note": null,
    "items": [
     {
-     "title": "교육교부금 55년 만에 산정 개편…김대중 교육감 “교실 먼저 지키겠다” - 광주드림",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ucnZxc09YMVNkZEpiRnZkVXVRSlJpWDYwRG1teXdHQmFrazZXU0tXY1lQWkNMSkZUTU9NeUZfMnJqZDlQdWZaY3JjYV9QV25PRmNycVRWRmpfMnRVcGN2VUtYdmh0enFDZkE?oc=5",
-     "date": "2026-12-05",
-     "press": "광주드림",
-     "related": []
-    },
-    {
-     "title": "충주교육지원청, 초·중·고 20개교 참여 ‘교육장기 사제동행 배구대회’ 개최 - 내외뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdDQ3NXR3MW5IaXNwR2FjekZDaEJnejJuYV9UTDc1Y2RxY1dvd2FDbTY1SkVqREdWaVhNWW9xZTZOTkRvY3A0bVhBNTdxWjl3NFIyVU5EdzUzTkVmS1R5dldjc2NRZ1NKNFZDbtIBcEFVX3lxTE1tRFJIVER6cmlVdHhxWm9xMUZERVZwR2NkYWtpZGVraXMtUm5ndVFHLTczcGlPN0IzX04tWU42VHVXVGd3U3lTLXRpR0xza1dXZDdJNUc2V3BxVS1EY2pKUFBIM1RXdHZVajFVNFJ5S3c?oc=5",
-     "date": "2026-12-05",
-     "press": "내외뉴스통신",
-     "related": []
-    },
-    {
      "title": "교복 벗고 방진복 입은 열일곱…‘수백억 클린룸’ 누비는 경기 고교생들 - 경기일보",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpSEx2aTBScTR0emNyQVBZYnBxZXJNOU5lSU1sdGxMakFjV2VtMHdJSldZU1pDcmZsN0xWRTBoX0NsWkhTWlF3Q28yZHlBcXB4VVFEMWdsNUdVakU?oc=5",
      "date": "2026-12-06",
      "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "“교육공동체와 더불어 지역과 함께 교육자치를 만들어가다”, 안산교육지원청 교육장 임용 면접심사 실시 - 미디어투데이",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVROSVRIOVJranpwTFZmY0VmNVpCVnVtcUtIaE13dzdfZzAtYkd1LW4wTkd3TEdfMFY0M183Z2p1S1hkeEtURjVoVzZwQUhaWk5uU3o4RmxUT3A5UTBHVDJVNlQyenBrS0lLeGt2dU83WHFSYU1TXzBhOWVKWV9SaU4yYWVuWjAxZEVoQnpKamhmVFdINVpEWA?oc=5",
-     "date": "2026-12-06",
-     "press": "미디어투데이",
      "related": []
     },
     {
@@ -375,6 +349,20 @@
      ]
     },
     {
+     "title": "교육교부금 55년 만에 산정 개편…김대중 교육감 “교실 먼저 지키겠다” - 광주드림",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ucnZxc09YMVNkZEpiRnZkVXVRSlJpWDYwRG1teXdHQmFrazZXU0tXY1lQWkNMSkZUTU9NeUZfMnJqZDlQdWZaY3JjYV9QV25PRmNycVRWRmpfMnRVcGN2VUtYdmh0enFDZkE?oc=5",
+     "date": "2026-12-05",
+     "press": "광주드림",
+     "related": []
+    },
+    {
+     "title": "충주교육지원청, 초·중·고 20개교 참여 ‘교육장기 사제동행 배구대회’ 개최 - 내외뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DdDQ3NXR3MW5IaXNwR2FjekZDaEJnejJuYV9UTDc1Y2RxY1dvd2FDbTY1SkVqREdWaVhNWW9xZTZOTkRvY3A0bVhBNTdxWjl3NFIyVU5EdzUzTkVmS1R5dldjc2NRZ1NKNFZDbtIBcEFVX3lxTE1tRFJIVER6cmlVdHhxWm9xMUZERVZwR2NkYWtpZGVraXMtUm5ndVFHLTczcGlPN0IzX04tWU42VHVXVGd3U3lTLXRpR0xza1dXZDdJNUc2V3BxVS1EY2pKUFBIM1RXdHZVajFVNFJ5S3c?oc=5",
+     "date": "2026-12-05",
+     "press": "내외뉴스통신",
+     "related": []
+    },
+    {
      "title": "초4 도덕시간에 '北 태양절 학습지' 논란…\"교사 수업권\" - 뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hOG5hdTVJLXpuLXB2V1g1Vzl2SjhJUng1eWtfWmdQQ1lUUFNncmxVZmotQ0ZMVEpvdUdmUlJuWEh2cG4zLTFjeDVoR3BYQ3dNanhoLUp1V1BwSnU5RlZqatIBeEFVX3lxTFBFeVoxOGRYeGo0Z1hGdWpNQTlyS2VqUXVwMlVlRGFQeG84NmtBT2VoNkhPc251YkNfUkVocEJMX1RyQlo1R1VJUlZnZlI2Yy14SjV5cGY1QXdZMFlFOGFXaEVONkdBWjNINWJmV3FyUFhUZ0NLTW41NA?oc=5",
      "date": "2026-12-05",
@@ -449,6 +437,13 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pUVNIZTdGS3RnOUJFVlQwcF9Lcnoza3hzdlI5RTJoenJhQmlHYjEzWGlwOWxvUFBPcnB5cFByc21wSjJzSGJwQ21NelZYeEI5TFUzVUdn?oc=5",
      "date": "2026-12-05",
      "press": "인천타임스",
+     "related": []
+    },
+    {
+     "title": "교육부, 대학생 AI 공동구독 지원…내년 3월부터 유료 서비스 부담 줄인다 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DVTVjRWhXemRtRkRhNlRRWWd4T29PN1hPM3ZZMDhQZTRUbzlWaVNOWFVoZVJNM0ZrMEx3QVhlY2hsMVc3YWc0N0dpRXB6ejhSbVZ3T2wwM1N3ZGlQd1MxekxB?oc=5",
+     "date": "2026-12-06",
+     "press": "경기신문",
      "related": []
     }
    ]

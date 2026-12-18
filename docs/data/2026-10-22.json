@@ -82,16 +82,15 @@
      ]
     },
     {
-     "title": "경기도교육청, '경기 청소년 매니페스토 페스티벌' 개최 - 경기연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53QmFfTGdjaGx3X0QtdktNWldJbU02RU1CYWJHUW5aXzJNM1I5V0dYWGxqdndvckhJd3RESnVhMkhsX0hzYnJDeGlUdkh6RlhRZnluQmlyUm1kanA0SUFTQ1Z1VkNWTDTSAWdBVV95cUxOd0JhX0xnY2hsd19ELXZLTVpXSW1NNkVNQmFiR1FuWl8yTTNSOVdHWFhsanZ3b3JISXd0REp1YTJIbF9Ic2JyQ3hpVHZIekZYUWZ5bkJpclJtZGpwNElBU0NWdVZDVkw0?oc=5",
+     "title": "경기교육청, 24일 '청소년 매니페스토 페스티벌' 개최 - 뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aR2otNE13R0J3Qk4yM0tZR3FMN0RBYmppRGxFQlNBa3pKOTdwdi0zUzBDVUQzUFRaZVYxR3JZT0FjTE8zWFdWVlBqSEt5MG1NUGkxQmhNZXM3NzBUbnR4NHdDMG1SSU9UTDA2WjlLQ0Zubzdrd1B3X9IBeEFVX3lxTE5aR2otNE13R0J3Qk4yM0tZR3FMN0RBYmppRGxFQlNBa3pKOTdwdi0zUzBDVUQzUFRaZVYxR3JZT0FjTE8zWFdWVlBqSEt5MG1NUGkxQmhNZXM3NzBUbnR4NHdDMG1SSU9UTDA2WjlLQ0Zubzdrd1B3Xw?oc=5",
      "date": "2026-10-21",
-     "press": "경기연합뉴스",
+     "press": "뉴시스",
      "related": [
-      "뉴스인오늘",
-      "엔디엔뉴스",
-      "하나뉴스",
-      "www.newszoom.kr",
-      "뉴스잡"
+      "기호일보",
+      "신아일보",
+      "천지일보",
+      "경기연합뉴스"
      ]
     },
     {
@@ -104,28 +103,6 @@
       "경기청소년신문",
       "누리일보",
       "뉴스다"
-     ]
-    },
-    {
-     "title": "경기교육청, 24일 '청소년 매니페스토 페스티벌' 개최 - 뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aR2otNE13R0J3Qk4yM0tZR3FMN0RBYmppRGxFQlNBa3pKOTdwdi0zUzBDVUQzUFRaZVYxR3JZT0FjTE8zWFdWVlBqSEt5MG1NUGkxQmhNZXM3NzBUbnR4NHdDMG1SSU9UTDA2WjlLQ0Zubzdrd1B3X9IBeEFVX3lxTE5aR2otNE13R0J3Qk4yM0tZR3FMN0RBYmppRGxFQlNBa3pKOTdwdi0zUzBDVUQzUFRaZVYxR3JZT0FjTE8zWFdWVlBqSEt5MG1NUGkxQmhNZXM3NzBUbnR4NHdDMG1SSU9UTDA2WjlLQ0Zubzdrd1B3Xw?oc=5",
-     "date": "2026-10-21",
-     "press": "뉴시스",
-     "related": [
-      "기호일보",
-      "신아일보",
-      "천지일보"
-     ]
-    },
-    {
-     "title": "경기도교육청율곡연수원, 경기교육대전환 이끌 ‘5급 승진예정자 과정’ 운영 - 경기연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGdXRtWTF6UTRqRUt3ZGQ1YkM5ZVZGRGtKZWtsR3hsUlJNbGpqdk9uODRNamdXWHVzbzBHbzdlQnNULUxYWkc5WndKMmduLXBEV29iMUh4dVBreU9BeXp0cXAyYlhOYnPSAWdBVV95cUxQRnV0bVkxelE0akVLd2RkNWJDOWVWRkRrSmVrbEd4bFJSTWxqanZPbjg0TWpnV1h1c28wR283ZUJzVC1MWFpHOVp3SjJnbi1wRFdvYjFIeHVQa3lPQXl6dHFwMmJYTmJz?oc=5",
-     "date": "2026-10-21",
-     "press": "경기연합뉴스",
-     "related": [
-      "경기탑뉴스",
-      "경기평화신문",
-      "뉴스잡"
      ]
     },
     {
@@ -148,29 +125,47 @@
       "경향신문",
       "헬로tv뉴스"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "경기교육 인사",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청율곡연수원, 경기교육대전환 이끌 ‘5급 승진예정자 과정’ 운영 - 경기연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGdXRtWTF6UTRqRUt3ZGQ1YkM5ZVZGRGtKZWtsR3hsUlJNbGpqdk9uODRNamdXWHVzbzBHbzdlQnNULUxYWkc5WndKMmduLXBEV29iMUh4dVBreU9BeXp0cXAyYlhOYnPSAWdBVV95cUxQRnV0bVkxelE0akVLd2RkNWJDOWVWRkRrSmVrbEd4bFJSTWxqanZPbjg0TWpnV1h1c28wR283ZUJzVC1MWFpHOVp3SjJnbi1wRFdvYjFIeHVQa3lPQXl6dHFwMmJYTmJz?oc=5",
+     "date": "2026-10-21",
+     "press": "경기연합뉴스",
+     "related": [
+      "경기탑뉴스",
+      "경기평화신문",
+      "뉴스잡"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
     {
      "title": "경기도교육청, ‘교육공무직 인사·복무 담당자 컨설팅’ 운영 - 주간한국",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BMEdfTUxhTm5PMENqb2FRb1lIWTFTVXRoTlA5LVBDZDNURWQ4akhZM1RjZVFMNG1CclJReldXQmhtSE1ZanBTTWJ2MXdKLWtsNEZYdTdoQmdDQU1EV3JxNHlqa214cFByX1lWVExlT0V1QmRX0gF0QVVfeXFMTkEwR19NTGFObk8wQ2pvYVFvWUhZMVNVdGhOUDktUENkM1RFZDhqSFkzVGNlUUw0bUJyUlF6V1dCaG1ITVlqcFNNYnYxd0ota2w0Rlh1N2hCZ0NBTURXcnE0eWprbXhwUHJfWVZUTGVPRXVCZFc?oc=5",
      "date": "2026-10-21",
      "press": "주간한국",
      "related": [
-      "이뉴스투데이"
+      "이뉴스투데이",
+      "경기연합뉴스"
      ]
-    }
-   ]
-  },
-  {
-   "name": "경기교육 AX·AI",
-   "note": null,
-   "items": [
+    },
     {
-     "title": "문경교육지원청, 생성형AI 활용 교원 역량 강화 연수 실시 - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sNjY4eXNPNUYtWVRETGVMV2l4bExjeUYzQkptV2RkS252UWpERDJubGlOU0hRTE92ZTJIazdLYndfOWRlRzBucDJydC1uOEc5S3FSTEJnckJEc1plUE1CUFdIOA?oc=5",
+     "title": "성남교육지원청, 학교 계약현장에 ‘맞춤형 실무 백신’ 처방 - 경기매일",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZDlIT24yRFNxTXJUaTVGM2ZzNjlSNUVCT0ZIMURHdzBqRGJ1OWJVbXptWm53bGhHenEwZFlIWkg4RTA3VHRPd1JfMWlXU092SDUyWmdKUHJRZVEtVGk4Zm9Zd3lfTUU?oc=5",
      "date": "2026-10-21",
-     "press": "경기뉴스원",
+     "press": "경기매일",
      "related": [
-      "경기인터넷신문"
+      "누리일보"
      ]
     }
    ]
@@ -179,18 +174,6 @@
    "name": "교육지원청 및 학교",
    "note": null,
    "items": [
-    {
-     "title": "경기도교육청, ‘교육지원청 교육공무직원 인사·복무 업무담당자 컨설팅’ 운영 - 경기연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WSFNZeUplbWllcDhSWm0zR0g2WVN4YVBPWGczQnAwZnJ1c1VKUzhneEpLZXFyR1ZtVVk1M3lyQUVhM2VaMHBabzlmV2NQWVh5ZENHNUo3cXBKdDlfQ2I3Y09SaTZqdmfSAWdBVV95cUxOVkhTWXlKZW1pZXA4UlptM0dINllTeGFQT1hnM0JwMGZydXNVSlM4Z3hKS2VxckdWbVVZNTN5ckFFYTNlWjBwWm85ZldjUFlYeWRDRzVKN3FwSnQ5X0NiN2NPUmk2anZn?oc=5",
-     "date": "2026-10-21",
-     "press": "경기연합뉴스",
-     "related": [
-      "경기탑뉴스",
-      "누리일보",
-      "뉴스잡",
-      "아시아경제"
-     ]
-    },
     {
      "title": "용인 포곡고 스마트폰은 끄고 친구 사랑은 켜다 - 서프라이즈뉴스",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBydUNhOEx4NU1aTjNRdExHSDBvbmZ4X1piOUdxbkZMOHZiUDd4SWNTYm5FY2htdDhHSHRXRWNtT3Y2VGVldXBDbzVZUlRsb2tvTFppY2k0NHFHZlVIdGRhX21zdWJDMUVMMVN3Y01R?oc=5",
@@ -237,15 +220,6 @@
      ]
     },
     {
-     "title": "성남교육지원청, 학교 계약현장에 ‘맞춤형 실무 백신’ 처방 - 경기매일",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZDlIT24yRFNxTXJUaTVGM2ZzNjlSNUVCT0ZIMURHdzBqRGJ1OWJVbXptWm53bGhHenEwZFlIWkg4RTA3VHRPd1JfMWlXU092SDUyWmdKUHJRZVEtVGk4Zm9Zd3lfTUU?oc=5",
-     "date": "2026-10-21",
-     "press": "경기매일",
-     "related": [
-      "누리일보"
-     ]
-    },
-    {
      "title": "화성오산교육지원청, 화성 발안바이오과학고, ‘2027 경기도교육청 장영실 모델학교’ 선정 - 뉴스 따옴",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZOXEyR1RCX25zQVJHSTQxM3ZqQkZpSzl6UUE2R0MzeWJYam5MY0dmMmpEUTRQb1VBb1J6bWwyU0lqR1RPYjhEY1RuRmpseXJhRUJkNDY2NHRpdWllT2ZlNERlSHdpUHI4TFlkMlU0OVo5Z9IBckFVX3lxTE5ZOXEyR1RCX25zQVJHSTQxM3ZqQkZpSzl6UUE2R0MzeWJYam5MY0dmMmpEUTRQb1VBb1J6bWwyU0lqR1RPYjhEY1RuRmpseXJhRUJkNDY2NHRpdWllT2ZlNERlSHdpUHI4TFlkMlU0OVo5Zw?oc=5",
      "date": "2026-10-21",
@@ -271,27 +245,6 @@
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2aGFFbWV5Y3pUT3hHZlVwaXVGd09ZYTRvLWI3ZXNTd1ZFX2psU0w3dUpJcFNDR25FX0J2cEhSbXFtMFZPUDBnQnVjWExSaHczQzVXc0F5a1pwRXlPdTFoSmxGaW0tQWlu?oc=5",
      "date": "2026-10-21",
      "press": "수도권지역뉴스",
-     "related": []
-    },
-    {
-     "title": "교육부 \"호남삼육중, 지역의사전형 제도 개선 검토\" - KBC광주방송",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUl9lU1Qxak8wdl9xT0FvUzFzNWFHQm5qNFJNQUdGMWZ0Q0UyZzVfYTZ6ODNrd1VSUmo5eDdTUjFYdWVmSkFWSzNSMEd0VkwyMkVMTkxzajhqZFNqY0xVRQ?oc=5",
-     "date": "2026-10-21",
-     "press": "KBC광주방송",
-     "related": []
-    },
-    {
-     "title": "청송교육지원청, 집단상담으로 학교폭력 예방 역량 키운다 - 고향신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XZDdlbG44T3BUQ2EtOEQzalN4enUwcWh2VmFPMURyQUhZWUt0bGJ1Qmx4WThHVmViVU1pLXU5LUJaeERTcFZuNEllMktwdw?oc=5",
-     "date": "2026-10-21",
-     "press": "고향신문",
-     "related": []
-    },
-    {
-     "title": "아산교육지원청·SPO, 신창중 통학로 학교폭력 예방 합동 순찰 - www.cctoday.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZGNDTGdBTHFTdHJDd3k3c0VqbVVOZERQa2xHUEdUa1lPaTY1T28wd1BiN0hZS250bmYwdDZKUzNmU1V0N05YbkhvRUo5c2NvSlByX0lYdF91dUFNdG9fdEJWcVdUSlh1N3dVd1d3?oc=5",
-     "date": "2026-10-21",
-     "press": "www.cctoday.co.kr",
      "related": []
     }
    ]
@@ -346,14 +299,14 @@
    "note": null,
    "items": [
     {
-     "title": "국교위, '중장기 국가교육발전계획' 시안 공개 연기…\"연내 발표\" - 뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMUjJFQ2pRN0NjX2swQmIybWxHQ2N0cnpFbmg5RGl4ZE5KeDRmdlBEaVNmRkc2bVFuOTJudVZXWWZheXFmSVNNOWVFeUt5Q0lkVWNCandYbEs2Q1RHSGtGVjhYcVM4MzN5empoNkwyakhXZDN6OTJKZtIBeEFVX3lxTFBMUjJFQ2pRN0NjX2swQmIybWxHQ2N0cnpFbmg5RGl4ZE5KeDRmdlBEaVNmRkc2bVFuOTJudVZXWWZheXFmSVNNOWVFeUt5Q0lkVWNCandYbEs2Q1RHSGtGVjhYcVM4MzN5empoNkwyakhXZDN6OTJKZg?oc=5",
+     "title": "국교위, 국가교육발전계획 시안 발표 연기…\"연내 마련\" - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oV20zVGYxUGVyTVpWUFdVUWdXZm1jbDB6c3ZlU0tsaWVLOXRlRU5CQ0ZuU19xcGVSNVJwYXVuWjBRODJxc1d2SlVqZ0xmQjRUemVRc3huUmJ1RlkyV3lDUNIBYEFVX3lxTE9oV20zVGYxUGVyTVpWUFdVUWdXZm1jbDB6c3ZlU0tsaWVLOXRlRU5CQ0ZuU19xcGVSNVJwYXVuWjBRODJxc1d2SlVqZ0xmQjRUemVRc3huUmJ1RlkyV3lDUA?oc=5",
      "date": "2026-10-21",
-     "press": "뉴시스",
+     "press": "연합뉴스",
      "related": [
-      "머니투데이",
-      "동아일보",
-      "이데일리"
+      "YTN",
+      "KBS 뉴스",
+      "뉴시스"
      ]
     },
     {
@@ -367,13 +320,12 @@
      ]
     },
     {
-     "title": "국교위, 국가교육발전계획 시안 발표 연기…\"연내 마련\" - 연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oV20zVGYxUGVyTVpWUFdVUWdXZm1jbDB6c3ZlU0tsaWVLOXRlRU5CQ0ZuU19xcGVSNVJwYXVuWjBRODJxc1d2SlVqZ0xmQjRUemVRc3huUmJ1RlkyV3lDUNIBYEFVX3lxTE9oV20zVGYxUGVyTVpWUFdVUWdXZm1jbDB6c3ZlU0tsaWVLOXRlRU5CQ0ZuU19xcGVSNVJwYXVuWjBRODJxc1d2SlVqZ0xmQjRUemVRc3huUmJ1RlkyV3lDUA?oc=5",
+     "title": "문경교육지원청, 생성형AI 활용 교원 역량 강화 연수 실시 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sNjY4eXNPNUYtWVRETGVMV2l4bExjeUYzQkptV2RkS252UWpERDJubGlOU0hRTE92ZTJIazdLYndfOWRlRzBucDJydC1uOEc5S3FSTEJnckJEc1plUE1CUFdIOA?oc=5",
      "date": "2026-10-21",
-     "press": "연합뉴스",
+     "press": "경기뉴스원",
      "related": [
-      "YTN",
-      "KBS 뉴스"
+      "경기인터넷신문"
      ]
     },
     {
@@ -438,6 +390,27 @@
      "related": [
       "뉴스체크"
      ]
+    },
+    {
+     "title": "교육부 \"호남삼육중, 지역의사전형 제도 개선 검토\" - KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUl9lU1Qxak8wdl9xT0FvUzFzNWFHQm5qNFJNQUdGMWZ0Q0UyZzVfYTZ6ODNrd1VSUmo5eDdTUjFYdWVmSkFWSzNSMEd0VkwyMkVMTkxzajhqZFNqY0xVRQ?oc=5",
+     "date": "2026-10-21",
+     "press": "KBC광주방송",
+     "related": []
+    },
+    {
+     "title": "청송교육지원청, 집단상담으로 학교폭력 예방 역량 키운다 - 고향신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XZDdlbG44T3BUQ2EtOEQzalN4enUwcWh2VmFPMURyQUhZWUt0bGJ1Qmx4WThHVmViVU1pLXU5LUJaeERTcFZuNEllMktwdw?oc=5",
+     "date": "2026-10-21",
+     "press": "고향신문",
+     "related": []
+    },
+    {
+     "title": "아산교육지원청·SPO, 신창중 통학로 학교폭력 예방 합동 순찰 - www.cctoday.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZGNDTGdBTHFTdHJDd3k3c0VqbVVOZERQa2xHUEdUa1lPaTY1T28wd1BiN0hZS250bmYwdDZKUzNmU1V0N05YbkhvRUo5c2NvSlByX0lYdF91dUFNdG9fdEJWcVdUSlh1N3dVd1d3?oc=5",
+     "date": "2026-10-21",
+     "press": "www.cctoday.co.kr",
+     "related": []
     },
     {
      "title": "특수교육원, 장애학생 행동중재 전문교사 대상 첫 보수교육 직무연수 실시 등 - 사회적경제뉴스",

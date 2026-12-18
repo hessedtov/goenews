@@ -23,8 +23,9 @@ ROOT = Path(__file__).parent
 def main():
     detail = '--miss' in sys.argv
     conf = yaml.safe_load((ROOT / 'sources.yml').read_text(encoding='utf-8'))
-    # 정답지(2026.7.)에는 AX·AI 섹션이 없어서 채점할 때는 그 규칙을 끈다
-    conf['분류'].pop('AX어', None)
+    # 정답지(2026.7.)에는 AX·AI·인사·교육행정 섹션이 없어서 채점할 때는 그 규칙을 끈다
+    for k in ('AX어', '인사표현', '교육행정어'):
+        conf['분류'].pop(k, None)
     clf = Classifier(conf['분류'], set(conf['지역지']),
                      {b: n for n, v in conf['지역지'].items()
                       for b in v.get('기획지면', [])})

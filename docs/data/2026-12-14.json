@@ -135,7 +135,13 @@
       "대한뉴스방송",
       "중부시사신문"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
     {
      "title": "경기도교육청, 2026 지방공무원 연구·학습조직 운영 성과공유회 개최 - 뉴스후",
      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1GX3RqZkltWWVOZ0JWNmJwU25VWGJENTJINlVmSVFpLWFkcjhGaVpLQTIzd21rOWh6dWpNSmNleHB0b1E?oc=5",
@@ -175,17 +181,19 @@
      ]
     },
     {
+     "title": "여주교육지원청, 학교폭력·생활교육 담당 교사 성장·회복 연수 개최 - 여주저널",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mbnJvZEh2ckpMVm5WUlhqVnhicEZpQWg1Rm5ZWDQ0YVVfLWZ6UlpxVFdQT0FIamRSQVNucmx0eDB1QzFTSVQ1Ykt6Q04ybjJJMzhZcUg4NWhfWS1sYjAyT3g3YV90WFJGRTYtTjF2NA?oc=5",
+     "date": "2026-12-14",
+     "press": "여주저널",
+     "related": [
+      "누리일보"
+     ]
+    },
+    {
      "title": "광주시-유관기관, 학교폭력 대책 지역협의회 개최 - 기호일보",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CMzFaR01KVDhaV01lbXZWd1pPWU55aDI5RFNRamZXbU9HeUpQYUJfdzctejRYbkJaOFZvS25Nc0VlMEV3V0hBNFBwY1hvU1pPcVJ5bFE4X182TmFLdzZLX0Ffbk5sWlNqTFhNNTB3NA?oc=5",
      "date": "2026-12-13",
      "press": "기호일보",
-     "related": []
-    },
-    {
-     "title": "강원특별자치도의회 교육위원회, 양양교육지원청 임시청사 구축 상황 현지확인 - 산경일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1odjhLT0F5VklPaDhrTWFRVjJ4cTlJT0IxZTFYMElSdk9DdlBqY0N0dE9aeWdlS0lJWjBBWUt6LUdudi0yR0JWblVWd1RsdVNmQ3BuU1owUVhNRHgzV2l6ZHhnSzlyZG5zcHZiWm9KWWQ?oc=5",
-     "date": "2026-12-13",
-     "press": "산경일보",
      "related": []
     },
     {
@@ -210,24 +218,10 @@
      "related": []
     },
     {
-     "title": "강천초, 소통과 협력의 2026 교육공동체 만남의 날 개최 - 여주저널",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWVmVzU3dnRXZhVm5NWW5kMmdLX2VDdGNlUllORVBKV01oVHMwY0pEcHN3VERNdThLMjN2TDloWTZfakVUTktRc0JraGFhTmFKRWZyQk1wdXczSXdSYm1UTEhoVjhiLUFyOTRjOEdUbw?oc=5",
-     "date": "2026-12-14",
-     "press": "여주저널",
-     "related": []
-    },
-    {
      "title": "여주 강천초, '2026 교육공동체 만남의 날' 성황리 개최 - 여주신문",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jMmZLbVpxUHJId1Y1SG9leUVjV2dNU0lFWExNNEpSYjlCRTdWdWtBVnNHMzVrUEQ1WktmekkxUVZFSjlTb2QyOV83VTNJQTU0N0FBVjVlcDc4eV9oQXNSTjJUemw5RzlZbVVQaUV3?oc=5",
      "date": "2026-12-14",
      "press": "여주신문",
-     "related": []
-    },
-    {
-     "title": "여주교육지원청, 학교폭력·생활교육 담당 교사 성장·회복 연수 개최 - 여주저널",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mbnJvZEh2ckpMVm5WUlhqVnhicEZpQWg1Rm5ZWDQ0YVVfLWZ6UlpxVFdQT0FIamRSQVNucmx0eDB1QzFTSVQ1Ykt6Q04ybjJJMzhZcUg4NWhfWS1sYjAyT3g3YV90WFJGRTYtTjF2NA?oc=5",
-     "date": "2026-12-14",
-     "press": "여주저널",
      "related": []
     },
     {
@@ -236,34 +230,6 @@
      "date": "2026-12-14",
      "press": "미디어투데이",
      "related": []
-    },
-    {
-     "title": "인천남부교육지원청, 학교폭력 예방·대응체계 강화 - 메트로신문",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZYjR0QlRPUEdOVWRIdDRXSHN4eklRRHk4TFk1MEk0VV80SWx5b0hTNFRXVzNGOTRySkZIcWpDTXBBdWVZTVpLVUhDZ2RlSElpcmx2Ym11NkJfSXRWWVBnaw?oc=5",
-     "date": "2026-12-14",
-     "press": "메트로신문",
-     "related": []
-    },
-    {
-     "title": "원주교육지원청, 학교 안전 강화 위해 지역사회와 힘 모아 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrS0xrSXdKMW1mVWhvdGFIWlB3T2JObk1iNjV5Z3p5U29NT0tUMHZ3NERpTkpfdExtV0ZwTzJDUXM5YVh6WXVFZE5vWlpGUk8xRDZpMkFGcFM1aW1hOWw0?oc=5",
-     "date": "2026-12-14",
-     "press": "누리일보",
-     "related": []
-    },
-    {
-     "title": "여주교육지원청, 학교폭력·생활교육 담당자 '성장·회복 연수'로 회복과 성장 지원 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FNW1abXo1MXZ1WWktMWhzYl81VFhMTXhfb2d4NXBwNUhTTUVnRTRqaUdfdjd1bkx5T09KaHB6emdlMUpYWklQSmkwQmRCaGN6MTRwZWZJcmtoZWpI?oc=5",
-     "date": "2026-12-14",
-     "press": "누리일보",
-     "related": []
-    },
-    {
-     "title": "원주교육지원청, 버들초서 학교폭력 예방 및 통학로 안전 캠페인 펼쳐 - 한국사회복지저널",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KVUdWdVZaaEp0NGJEWUs1WFJYMDRRTlZFS2hZa1Z0NTcyUV8tY0RyOEE4c3N5Mlk0bVN0QVUxblRfeFFQdVE2SXYwRUZBc3JFNzFrV1JhVks5eldYeUV5dlVHcVdjcWxMbkQ0?oc=5",
-     "date": "2026-12-14",
-     "press": "한국사회복지저널",
-     "related": []
     }
    ]
   },
@@ -271,16 +237,6 @@
    "name": "경기교육 이런일이",
    "note": null,
    "items": [
-    {
-     "title": "인천남부교육지원청, 지역사회와 갈등 조정 중심 학교폭력 예방 체계 구축 - 세정포커스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uX2lqWWlDdlpiMFU3Y2lZTzAzUFNRbU1EU1Z1UUE0c09nbjhaV2NkM2dNb3VEUjdFOWpqVWRsdFlPTHdUb2MwSWpyZWtFUm9IMUQ0NmpoekRhQ25NaDRSajh3T3lJZkVkb19RZk1n?oc=5",
-     "date": "2026-12-14",
-     "press": "세정포커스",
-     "related": [
-      "웹이코노미",
-      "인천교육일보"
-     ]
-    },
     {
      "title": "경기교육청, 급식·교복 지원 652억 추가 부담…도와 재정분담 조정 - 뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pdUlNTWVpN1ZIRlJWZExxdTN0VGFVSFJTS2d2U1E1bGhKWGlTWHlsY01VZ2hJYUdtZi1aZ1NUMW1RZUFHMUhOSUlCOGF5c1BWNjIwNDJ3?oc=5",
@@ -337,6 +293,16 @@
      "related": [
       "글로컬타임스",
       "전국매일신문"
+     ]
+    },
+    {
+     "title": "인천남부교육지원청, 지역사회와 갈등 조정 중심 학교폭력 예방 체계 구축 - 세정포커스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uX2lqWWlDdlpiMFU3Y2lZTzAzUFNRbU1EU1Z1UUE0c09nbjhaV2NkM2dNb3VEUjdFOWpqVWRsdFlPTHdUb2MwSWpyZWtFUm9IMUQ0NmpoekRhQ25NaDRSajh3T3lJZkVkb19RZk1n?oc=5",
+     "date": "2026-12-14",
+     "press": "세정포커스",
+     "related": [
+      "웹이코노미",
+      "인천교육일보"
      ]
     },
     {
@@ -421,6 +387,13 @@
      "related": []
     },
     {
+     "title": "강원특별자치도의회 교육위원회, 양양교육지원청 임시청사 구축 상황 현지확인 - 산경일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1odjhLT0F5VklPaDhrTWFRVjJ4cTlJT0IxZTFYMElSdk9DdlBqY0N0dE9aeWdlS0lJWjBBWUt6LUdudi0yR0JWblVWd1RsdVNmQ3BuU1owUVhNRHgzV2l6ZHhnSzlyZG5zcHZiWm9KWWQ?oc=5",
+     "date": "2026-12-13",
+     "press": "산경일보",
+     "related": []
+    },
+    {
      "title": "교육교부금 산식 바뀐다…기금 1497억원 꺼낸 경북교육청 - 영남경제",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DSXlNcEhqMTNkVVJHUmxKZnhJd1Ftak42VjE2eS1RX2lZY1pTT2FvVkdrZ3l3aDBsZ1Y0N1JCSi1ZR3FCRDFmeTZMaDlfa3ZJcTBBVnduclBMbVhPcEpjYTN3RjhaVEU?oc=5",
      "date": "2026-12-13",
@@ -453,6 +426,34 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMT083ck8wQkJvQW1mRXlIam9lbTR5RDlzamVCVVZ0UVlPSFluVE80Skw5Q19YYl9YTW1VSHVSUk5GRHowTGl2Tkxsc2VHRnFZTXJ0d0MwemNkcUVkeWozRzZzTGVQbFlmTFhxQlNCRGZyeUdk?oc=5",
      "date": "2026-12-13",
      "press": "글로벌뉴스통신GNA",
+     "related": []
+    },
+    {
+     "title": "강천초, 소통과 협력의 2026 교육공동체 만남의 날 개최 - 여주저널",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWVmVzU3dnRXZhVm5NWW5kMmdLX2VDdGNlUllORVBKV01oVHMwY0pEcHN3VERNdThLMjN2TDloWTZfakVUTktRc0JraGFhTmFKRWZyQk1wdXczSXdSYm1UTEhoVjhiLUFyOTRjOEdUbw?oc=5",
+     "date": "2026-12-14",
+     "press": "여주저널",
+     "related": []
+    },
+    {
+     "title": "인천남부교육지원청, 학교폭력 예방·대응체계 강화 - 메트로신문",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZYjR0QlRPUEdOVWRIdDRXSHN4eklRRHk4TFk1MEk0VV80SWx5b0hTNFRXVzNGOTRySkZIcWpDTXBBdWVZTVpLVUhDZ2RlSElpcmx2Ym11NkJfSXRWWVBnaw?oc=5",
+     "date": "2026-12-14",
+     "press": "메트로신문",
+     "related": []
+    },
+    {
+     "title": "원주교육지원청, 학교 안전 강화 위해 지역사회와 힘 모아 - 누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrS0xrSXdKMW1mVWhvdGFIWlB3T2JObk1iNjV5Z3p5U29NT0tUMHZ3NERpTkpfdExtV0ZwTzJDUXM5YVh6WXVFZE5vWlpGUk8xRDZpMkFGcFM1aW1hOWw0?oc=5",
+     "date": "2026-12-14",
+     "press": "누리일보",
+     "related": []
+    },
+    {
+     "title": "원주교육지원청, 버들초서 학교폭력 예방 및 통학로 안전 캠페인 펼쳐 - 한국사회복지저널",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KVUdWdVZaaEp0NGJEWUs1WFJYMDRRTlZFS2hZa1Z0NTcyUV8tY0RyOEE4c3N5Mlk0bVN0QVUxblRfeFFQdVE2SXYwRUZBc3JFNzFrV1JhVks5eldYeUV5dlVHcVdjcWxMbkQ0?oc=5",
+     "date": "2026-12-14",
+     "press": "한국사회복지저널",
      "related": []
     }
    ]
