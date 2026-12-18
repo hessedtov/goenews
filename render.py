@@ -18,55 +18,55 @@ ROOT = Path(__file__).parent
 DATA = ROOT / 'docs' / 'data'
 OUT = ROOT / 'docs' / 'issue'
 KST = timezone(timedelta(hours=9))
+SECTION_COLOR = {'주요언론 헤드라인': '#c8372d', '경기도교육청': '#0e4da4', '경기교육 인사': '#6d3fc9',
+                 '교육행정': '#0f766e', '경기교육 AX·AI': '#d9480f', '교육지원청 및 학교': '#3f8a2e',
+                 '경기교육 이런일이': '#b7791f', '교육계': '#475569', '사설 및 칼럼': '#8a3b5c'}
 WEEK = '월화수목금토일'
 
 CSS = """
-/* 글꼴: 제호·섹션 조선굵은명조(조선일보), 기사 제목 KoPub바탕(한국출판인회의).
-   두 글꼴 모두 상업용 무료·임베딩 허용. 파일은 저장소에 넣지 않고 눈누 웹폰트 주소에서 받는다. */
-@font-face { font-family:'ChosunKm';
-             src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunKm.woff') format('woff'); }
-@font-face { font-family:'KoPub Batang';
-             src:url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611021659@webfont-32/webfont-32/KoPubBatang-Regular.woff2') format('woff2'); }
-@page { size: A4; margin: 15mm 15mm 16mm;
+/* 글꼴: 제목류 Noto Serif CJK KR(우분투 fonts-noto-cjk, 여러 굵기), 나머지 나눔고딕. 아카이브 화면과 같은 계열. */
+@page { size: A4; margin: 14mm 14mm 16mm;
         @bottom-center { content: counter(page) ' / ' counter(pages);
-                         font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #888; } }
+                         font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #8a93a3; } }
 @page :not(:first) {
         @top-right { content: string(issue-date) '  경기교육 주요 뉴스';
-                     font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #999; } }
+                     font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #8a93a3; } }
 * { box-sizing: border-box; }
-body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;
-       font-size:10.5pt; line-height:1.5; color:#111; }
-.masthead { border-bottom:2.5pt solid #0e4da4; padding-bottom:5px; margin-bottom:4px; white-space:nowrap; }
-.masthead .day { display:inline-block; vertical-align:baseline; margin-right:10px;
-                 font-size:10pt; font-weight:700; string-set: issue-date content(); }
+body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Malgun Gothic',sans-serif;
+       font-size:10.5pt; line-height:1.5; color:#141a22; }
+.serif { font-family:'Noto Serif CJK KR','Noto Serif KR','Nanum Myeongjo',serif; }
+.masthead { padding:11pt 14pt 10pt; border-radius:9pt; color:#fff; white-space:nowrap;
+            background:linear-gradient(120deg,#0b2a5b 0%,#1f4fbf 58%,#6d3fc9 100%); }
+.masthead .day { display:inline-block; vertical-align:baseline; margin-right:10px; padding:1pt 7pt;
+                 border-radius:8pt; background:#f4b72b; color:#0b2a5b;
+                 font-size:9pt; font-weight:700; string-set: issue-date content(); }
 .masthead h1 { display:inline-block; vertical-align:baseline; white-space:nowrap; margin:0;
-               font-family:'ChosunKm',serif; font-size:21pt; font-weight:normal; letter-spacing:-.5pt; color:#0e4da4; }
-.masthead .hint { float:right; margin-top:9pt; font-size:8pt; color:#777; }
-.banner { margin:8px 0 14px; padding:9px 12px; background:#0e4da4; color:#fff;
-          border-radius:2px; font-size:13.5pt; font-weight:normal; letter-spacing:-.4pt; font-family:'ChosunKm',serif; }
-.banner span { font-weight:400; font-size:9.5pt; opacity:.85; margin-left:8px; }
+               font-family:'Noto Serif CJK KR','Noto Serif KR',serif; font-size:22pt; font-weight:900; letter-spacing:-.4pt; }
+.masthead h1 em { font-style:normal; color:#f4b72b; }
+.masthead .hint { float:right; margin-top:10pt; font-size:8pt; color:#dfe6ff; }
+.banner { margin:6pt 0 4pt; font-size:9pt; color:#566170; }
+.banner b { color:#1f4fbf; }
 
-h2.sec { margin:15px 0 3px; font-size:12.5pt; font-weight:normal; text-align:center; font-family:'ChosunKm',serif;
-          break-after:avoid; page-break-after:avoid; }
-.note, .rule { break-after:avoid; page-break-after:avoid; }
-h2.sec::before, h2.sec::after { content:'■'; color:#0e4da4; font-size:8pt; vertical-align:2pt; margin:0 5px; }
-.note { text-align:center; font-size:8.5pt; color:#777; margin:0 0 3px; }
-.rule { border-top:1pt dotted #b9cfe9; margin:3px 0 1px; }
+.sec { margin-top:12pt; }
+h2.sec-h { margin:0 0 3pt; break-after:avoid; page-break-after:avoid; font-weight:normal; }
+h2.sec-h span.n { display:inline-block; padding:1.5pt 9pt 2pt; border-radius:9pt; color:#fff;
+                  font-family:'Noto Serif CJK KR','Noto Serif KR',serif; font-size:11.5pt; font-weight:700; }
+h2.sec-h span.c { display:inline-block; margin-left:5pt; padding:0 5pt; border-radius:6pt;
+                  font-size:8pt; font-weight:700; vertical-align:1pt; }
+.note { font-size:8.5pt; color:#566170; margin:0 0 2pt 2pt; break-after:avoid; page-break-after:avoid; }
 
-.row { display:flex; gap:9px; align-items:baseline; padding:2.6px 0;
-       border-bottom:.4pt solid #e8e6e0; page-break-inside:avoid; }
-.row .t { flex:1; font-size:10pt; font-family:'KoPub Batang',serif; }
-.row .t a { color:#111; text-decoration:none; border-bottom:.4pt solid #c9d6e8; }
-.row .src { flex:none; font-size:8.5pt; color:#666; white-space:nowrap; }
-.rel { font-size:8pt; color:#888; padding:0 0 3px 10px; page-break-inside:avoid; }
-.hl { display:flex; gap:9px; padding:2.6px 0; border-bottom:.4pt solid #e8e6e0; page-break-inside:avoid; }
-.hl .t a { color:#333; text-decoration:none; }
-.hl .p { flex:none; width:52pt; white-space:nowrap; font-size:9.5pt; font-weight:700; color:#0e4da4; }
-.hl .t { flex:1; font-size:9.8pt; color:#222; font-family:'KoPub Batang',serif; }
-footer { margin-top:16px; padding-top:6px; border-top:1pt solid #ccc;
-         font-size:7.5pt; color:#888; display:flex; }
+.row { display:flex; gap:9px; align-items:baseline; padding:3pt 0 3pt 7pt;
+       border-bottom:.4pt dashed #dfe3ea; page-break-inside:avoid; border-left:2pt solid transparent; }
+.row .t { flex:1; font-size:10pt; font-family:'Noto Serif CJK KR','Noto Serif KR',serif; font-weight:500; }
+.row .t a { color:#141a22; text-decoration:none; }
+.row .src { flex:none; font-size:8.3pt; color:#7a8493; white-space:nowrap; }
+.row .src b { color:#566170; font-weight:700; margin-right:4pt; }
+.rel { font-size:7.8pt; color:#8a93a3; padding:1pt 0 0; }
+.rel b { font-weight:700; margin-right:3pt; }
+footer { margin-top:16px; padding:7pt 10pt; border-radius:7pt; background:#eef1f7;
+         font-size:7.5pt; color:#566170; display:flex; }
 footer span:last-child { margin-left:auto; }
-footer a { color:#888; text-decoration:none; }
+footer a { color:#1f4fbf; text-decoration:none; }
 """
 
 
@@ -93,30 +93,28 @@ def build(issue: dict) -> str:
              f'<title>경기교육 주요 뉴스 {issue["issue"]}</title><style>{CSS}</style>',
              '<div class="masthead">'
              f'<span class="day">{d:%Y-%m-%d}({WEEK[d.weekday()]})</span>'
-             '<h1>경기교육 주요 뉴스</h1>'
-             '<span class="hint">☞ 제목을 누르면 해당기사로 연결됩니다.</span></div>',
-             '<div class="banner">경기교육 대전환<span>크게 제대로!</span></div>']
+             '<h1>경기교육 <em>주요 뉴스</em></h1>'
+             '<span class="hint">☞ 제목을 누르면 기사로 연결됩니다</span></div>']
+    n_all = sum(len(s['items']) for s in issue['sections'])
+    parts.append(f'<div class="banner">오늘 <b>{n_all}건</b> · '
+                 + ' · '.join(f'{esc(s["name"])} {len(s["items"])}' for s in issue['sections']) + '</div>')
 
     for s in issue['sections']:
-        parts.append(f'<h2 class="sec">{esc(s["name"])}</h2>')
+        c = SECTION_COLOR.get(s['name'], '#0891b2')
+        parts.append(f'<div class="sec"><h2 class="sec-h"><span class="n" style="background:{c}">{esc(s["name"])}</span>'
+                     f'<span class="c" style="color:{c};background:{c}22">{len(s["items"])}</span></h2>')
         if s.get('note'):
-            parts.append(f'<p class="note">({esc(s["note"])})</p>')
-        parts.append('<div class="rule"></div>')
-
+            parts.append(f'<p class="note">{esc(s["note"])}</p>')
         for it in s['items']:
             name = esc(tidy(it['title'], it.get('press', '')))
             title = f'<a href="{esc(it["url"])}">{name}</a>' if it.get('url') else name
-            if s['name'] == '주요언론 헤드라인':
-                press = esc(it['press'].replace('(서울)', ''))
-                parts.append(f'<div class="hl"><span class="p">{press}</span>'
-                             f'<span class="t">{title}</span></div>')
-            else:
-                src = f'{esc(it.get("date","").replace("-","."))}. {esc(it.get("press",""))}'
-                parts.append(f'<div class="row"><span class="t">{title}</span>'
-                             f'<span class="src">{src}</span></div>')
-                if it.get('related'):
-                    parts.append('<div class="rel">＊ 관련기사를 다룬 언론사 : '
-                                 f'{esc(", ".join(it["related"]))}</div>')
+            press = esc(it.get('press', '').replace('(서울)', ''))
+            date = esc(it.get('date', '')[5:].replace('-', '.'))
+            rel = (f'<div class="rel"><b style="color:{c}">함께 보도</b>{esc(", ".join(it["related"]))}</div>'
+                   if it.get('related') else '')
+            parts.append(f'<div class="row"><span class="t">{title}{rel}</span>'
+                         f'<span class="src"><b>{press}</b>{date}</span></div>')
+        parts.append('</div>')
 
     total = sum(len(s['items']) for s in issue['sections'])
     parts.append(f'<footer><span>기사 {total}건 · 자동 수집 · 만든 사람 <a href="https://gaihub.net/members/easygoe">묻는 사람</a> · '
