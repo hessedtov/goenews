@@ -63,6 +63,17 @@ h2.sec-h span.c { display:inline-block; margin-left:5pt; padding:0 5pt; border-r
 .row .src b { color:#566170; font-weight:700; margin-right:4pt; }
 .rel { font-size:7.8pt; color:#8a93a3; padding:1pt 0 0; }
 .rel b { font-weight:700; margin-right:3pt; }
+.brief { margin:8pt 0 2pt; padding:7pt 10pt 6pt 12pt; border-radius:8pt; background:#fffaf0;
+         border:.6pt solid #f1dca6; border-left:3.5pt solid #e9a215; page-break-inside:avoid; }
+.brief .bh { font-family:'NanumMyeongjo','Nanum Myeongjo',serif; font-weight:700; font-size:11pt; color:#0b2a5b; }
+.brief .bh span { font-family:'NanumGothic',sans-serif; font-size:7.5pt; color:#9a6a00; margin-left:5pt; font-weight:700; }
+.brief .sum { font-family:'NanumMyeongjo','Nanum Myeongjo',serif; font-weight:700; font-size:10pt; margin:2pt 0 1pt; }
+.brief ol { margin:2pt 0 0; padding-left:14pt; }
+.brief li { font-size:9.3pt; margin:1.5pt 0; }
+.brief li .why { color:#9a3412; font-size:8pt; font-weight:700; margin-left:4pt; }
+.brief li .rf { color:#7a8493; font-size:7.8pt; margin-left:4pt; }
+.brief li .rf a { color:#1f4fbf; text-decoration:none; }
+.brief .nt { font-size:7.3pt; color:#8a93a3; margin-top:2pt; }
 footer { margin-top:16px; padding:7pt 10pt; border-radius:7pt; background:#eef1f7;
          font-size:7.5pt; color:#566170; display:flex; }
 footer span:last-child { margin-left:auto; }
@@ -98,6 +109,23 @@ def build(issue: dict) -> str:
     n_all = sum(len(s['items']) for s in issue['sections'])
     parts.append(f'<div class="banner">오늘 <b>{n_all}건</b> · '
                  + ' · '.join(f'{esc(s["name"])} {len(s["items"])}' for s in issue['sections']) + '</div>')
+
+    b = issue.get('briefing') or {}
+    if b.get('points'):
+        ai = b.get('by') == 'ai'
+        lis = ''.join(
+            f'<li>{esc(p["text"])}'
+            + (f'<span class="why">· {esc(p["why"])}</span>' if ai and p.get('why') else '')
+            + '<span class="rf">' + ' · '.join(
+                (f'<a href="{esc(r["url"])}">{esc(r.get("press","").replace("(서울)",""))}</a>' if r.get('url')
+                 else esc(r.get('press', ''))) for r in p['refs']) + '</span></li>'
+            for p in b['points'])
+        parts.append('<div class="brief"><div class="bh">오늘의 행정 브리핑'
+                     f'<span>{"AI 요약" if ai else "자동 선별"}</span></div>'
+                     + (f'<div class="sum">{esc(b["summary"])}</div>' if b.get('summary') else '')
+                     + f'<ol>{lis}</ol>'
+                     + ('<div class="nt">AI가 기사 제목만 보고 정리한 내용입니다. 원문을 꼭 확인하세요.</div>' if ai else '')
+                     + '</div>')
 
     for s in issue['sections']:
         c = SECTION_COLOR.get(s['name'], '#0891b2')

@@ -118,3 +118,12 @@ docs/                GitHub Pages 공개 폴더
   data/                날짜별 JSON
   issue/               날짜별 PDF
 ```
+
+## 오늘의 행정 브리핑 (Gemini 무료 사용분)
+
+날짜 배너 아래와 PDF 첫 장에, 학교 행정실·교육지원청 근무자가 챙길 그날의 주요 사항을 2~4줄로 보여 줍니다.
+
+- `briefing.py`가 행정 관련 후보 기사(최대 14건)를 규칙으로 고르고, Gemini가 그 안에서만 골라 씁니다. 기사 제목만 보고 쓰므로 화면에 "원문을 꼭 확인" 안내가 붙습니다.
+- 키는 저장소 Settings → Secrets and variables → Actions → `GEMINI_API_KEY` 에 넣습니다. 키가 없거나 호출이 실패하면 AI 없이 상위 기사 3건을 "자동 선별"로 보여 주고, 발행은 그대로 이어집니다.
+- 모델 이름·후보 키워드는 `sources.yml`의 `브리핑:`에서 바꿉니다.
+- 지난 지면에 채우기: Actions → 경기교육 뉴스 수집 → Run workflow → `briefing_from`에 시작 날짜.

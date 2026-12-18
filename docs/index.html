@@ -94,6 +94,25 @@
   .chip:hover i{background:#fff}
   .chip b{font-family:var(--mono);font-weight:500;font-size:11px;opacity:.75}
 
+  /* 오늘의 행정 브리핑 */
+  .brief{margin-top:16px;background:#fff;border-radius:18px;padding:18px 22px 14px;border:1px solid #e3e7f0;
+         box-shadow:0 12px 30px -22px rgba(20,26,34,.45);position:relative;overflow:hidden}
+  .brief::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(#f4b72b,#d9480f)}
+  .brief-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+  .brief-h h3{margin:0;font-family:var(--title);font-weight:700;font-size:18px;color:var(--navy)}
+  .brief-h .by{font:600 11px var(--sans);color:#9a6a00;background:#fff4d6;border-radius:999px;padding:2px 9px}
+  .brief-h .by.rule{color:var(--sub);background:#eef1f7}
+  .brief .sum{margin:2px 0 8px;font-family:var(--serif);font-weight:700;font-size:16px;color:var(--ink)}
+  .brief ul{list-style:none;margin:0;padding:0}
+  .brief li{padding:8px 0;border-top:1px dashed #e6e8ee;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+  .brief li:first-child{border-top:0}
+  .brief .no{grid-row:span 2;width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font:700 12px/22px var(--sans);text-align:center;margin-top:1px}
+  .brief .tx{font-size:15px;line-height:1.5;font-weight:500}
+  .brief .why{display:inline-block;margin-left:6px;padding:0 8px;border-radius:6px;font:700 11.5px/1.7 var(--sans);color:#9a3412;background:#fff1e6;vertical-align:1px}
+  .brief .refs{font-size:12px;color:var(--faint)}
+  .brief .refs a{color:var(--blue);border-bottom:1px solid #c6dbf5}
+  .brief .refs a:hover{border-color:var(--blue)}
+  .brief .note{margin:8px 0 0;font-size:11.5px;color:var(--faint)}
   /* 섹션 */
   .sec{margin-top:30px;scroll-margin-top:12px}
   .sec-h{display:flex;align-items:center;gap:10px;padding:0 0 8px;border-bottom:2px solid var(--c)}
@@ -266,6 +285,7 @@ async function show(day){
   $('#main').innerHTML = `<div class="head"><h2>${fmt(day)}<small>${y}</small></h2>
       <span class="meta">기사 ${n}건</span>
       <a class="pdf" href="issue/${day}.pdf" target="_blank">${PDF_ICON}PDF 지면</a></div>
+    ${brief(iss.briefing)}
     <nav class="toc">${iss.sections.map((s,i)=>`<a class="chip" style="--c:${col(s.name)}" href="#s${i}"><i></i>${esc(s.name.replace('[기획기사] ','기획 · '))}<b>${s.items.length}</b></a>`).join('')}</nav>` +
     iss.sections.map((s,i)=>{
       const items = s.items.map(it=>{
@@ -280,6 +300,18 @@ async function show(day){
         ${items}</section>`;
     }).join('');
   window.scrollTo({top:0});
+}
+
+function brief(b){
+  if(!b||!b.points||!b.points.length) return '';
+  const ai=b.by==='ai';
+  return `<section class="brief"><div class="brief-h"><h3>오늘의 행정 브리핑</h3>
+      <span class="by ${ai?'':'rule'}">${ai?'AI 요약':'자동 선별'}</span></div>
+    ${b.summary?`<p class="sum">${esc(b.summary)}</p>`:''}
+    <ul>${b.points.map((p,i)=>`<li><span class="no">${i+1}</span>
+      <span class="tx">${esc(p.text)}${p.why&&ai?`<span class="why">${esc(p.why)}</span>`:''}</span>
+      <span class="refs">${p.refs.map(r=>r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc((r.press||'원문').replace('(서울)',''))}</a>`:esc(r.press||'')).join(' · ')}</span></li>`).join('')}</ul>
+    <p class="note">${ai?'AI가 기사 제목만 보고 고르고 정리한 내용입니다. 정확한 내용은 원문을 꼭 확인하세요.':'행정 관련 기사를 규칙에 따라 골랐습니다.'}</p></section>`;
 }
 
 function search(){

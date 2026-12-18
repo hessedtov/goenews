@@ -416,7 +416,15 @@ def main():
 
     day = (datetime.strptime(a.date, '%Y-%m-%d').replace(tzinfo=KST)
            if a.date else datetime.now(KST))
-    issue = collect(day, cfg())
+    conf = cfg()
+    issue = collect(day, conf)
+    try:                                   # 브리핑이 실패해도 발행은 계속
+        import briefing
+        b = briefing.make(issue, conf)
+        if b:
+            issue['briefing'] = b
+    except Exception as e:
+        print(f'! 브리핑 생략: {e}', file=sys.stderr)
 
     total = sum(len(s['items']) for s in issue['sections'])
     for s in issue['sections']:
