@@ -66,6 +66,7 @@ h2.sec::before, h2.sec::after { content:'■'; color:#0e4da4; font-size:8pt; ver
 footer { margin-top:16px; padding-top:6px; border-top:1pt solid #ccc;
          font-size:7.5pt; color:#888; display:flex; }
 footer span:last-child { margin-left:auto; }
+footer a { color:#888; text-decoration:none; }
 """
 
 
@@ -118,7 +119,8 @@ def build(issue: dict) -> str:
                                  f'{esc(", ".join(it["related"]))}</div>')
 
     total = sum(len(s['items']) for s in issue['sections'])
-    parts.append(f'<footer><span>기사 {total}건 · 자동 수집</span>'
+    parts.append(f'<footer><span>기사 {total}건 · 자동 수집 · 만든 사람 묻는 사람 · '
+                 f'건의 <a href="mailto:bigeye88@naver.com">bigeye88@naver.com</a></span>'
                  f'<span>생성 {esc(issue.get("built_at", ""))[:16].replace("T", " ")}</span></footer>')
     return '\n'.join(parts)
 
