@@ -22,11 +22,12 @@ UA = {'User-Agent': 'Mozilla/5.0 (compatible; GyeonggiEduNews/1.0)'}
 
 HEADLINE = '주요언론 헤드라인'
 S_DOE = '경기도교육청'
+S_AX = '경기교육 AX·AI'
 S_LOCAL = '교육지원청 및 학교'
 S_ODD = '경기교육 이런일이'
 S_FIELD = '교육계'
 S_OPINION = '사설 및 칼럼'
-ORDER = [HEADLINE, S_DOE, S_LOCAL, S_ODD, S_FIELD, S_OPINION]
+ORDER = [HEADLINE, S_DOE, S_AX, S_LOCAL, S_ODD, S_FIELD, S_OPINION]
 
 
 # ── 유틸 ────────────────────────────────────────────────────
@@ -72,6 +73,7 @@ def press_of(entry, url: str, fallback: str | None, domains: dict) -> str:
 
 # ── 제목 유사도로 같은 사안 묶기 ─────────────────────────────
 def shingles(title: str) -> set[str]:
+    title = re.sub(r'\s+-\s+[^-]+$', '', title)          # 구글뉴스 제목 끝 ' - 언론사'는 비교에서 뺀다
     s = re.sub(r'[^가-힣A-Za-z0-9]', '', title)
     return {s[i:i + 2] for i in range(len(s) - 1)} or {s}
 
@@ -114,6 +116,13 @@ class Classifier:
         self.local = local_presses
         self.planned = planned                       # 기획지면 이름 → 언론사
         self.tag_re = re.compile(r'^\[([^\]]{1,16})\]')
+        # AX·AI 판정어. 영문 약어(AI·AX…)는 앞뒤가 영문자가 아닐 때만 인정
+        words = rules.get('AX어') or []
+        latin = [w for w in words if re.fullmatch(r'[A-Za-z]+', w)]
+        hangul = [w for w in words if w not in latin]
+        pats = [rf'(?<![A-Za-z]){re.escape(w)}(?![A-Za-z])' for w in latin]
+        pats += [re.escape(w) for w in hangul]
+        self.ax_re = re.compile('|'.join(pats)) if pats else None
 
     SCHOOL = re.compile(r'[가-힣]{2,6}(초등학교|중학교|고등학교|유치원|초교|여고|여중|[초중고](?![등가-힣]))')
 
@@ -146,7 +155,11 @@ class Classifier:
                    '경기도교육감', '안민석', '경기교육 대전환', '경기교육'))
         gy = self.is_gyeonggi(t) or doe
 
-        # 3) 비판·문제제기 (경기 사안일 때만)
+        # 3) 경기교육 AX·AI — 경기 교육 사안 중 AI·디지털 전환 기사
+        if gy and self.ax_re and self.ax_re.search(t):
+            return S_AX
+
+        # 4) 비판·문제제기 (경기 사안일 때만)
         if gy and any(w in t for w in self.r['문제제기']):
             return S_ODD
 
@@ -309,7 +322,8 @@ def collect(day: datetime, conf: dict) -> dict:
         items = buckets.get(name)
         if not items:
             continue
-        items = cluster(items, rules['묶음_유사도'], rules['대표우선순위'])
+        th = (rules.get('섹션별_묶음_유사도') or {}).get(name, rules['묶음_유사도'])
+        items = cluster(items, th, rules['대표우선순위'])
         items.sort(key=lambda x: (-len(x['related']), x['date']), reverse=False)
         cap = caps.get(name)
         if cap:
