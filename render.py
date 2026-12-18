@@ -21,6 +21,12 @@ KST = timezone(timedelta(hours=9))
 WEEK = '월화수목금토일'
 
 CSS = """
+/* 글꼴: 제호·섹션 조선굵은명조(조선일보), 기사 제목 KoPub바탕(한국출판인회의).
+   두 글꼴 모두 상업용 무료·임베딩 허용. 파일은 저장소에 넣지 않고 눈누 웹폰트 주소에서 받는다. */
+@font-face { font-family:'ChosunKm';
+             src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunKm.woff') format('woff'); }
+@font-face { font-family:'KoPub Batang';
+             src:url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611021659@webfont-32/webfont-32/KoPubBatang-Regular.woff2') format('woff2'); }
 @page { size: A4; margin: 15mm 15mm 16mm;
         @bottom-center { content: counter(page) ' / ' counter(pages);
                          font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #888; } }
@@ -34,15 +40,15 @@ body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Ma
             padding-bottom:5px; margin-bottom:4px; }
 .masthead .day { font-size:10pt; font-weight:700; string-set: issue-date content(); }
 .masthead .day { flex:none; }
-.masthead h1 { flex:none; white-space:nowrap;
-               margin:0 auto 0 0; font-size:19pt; font-weight:800; letter-spacing:-.5pt;
+.masthead h1 { flex:none; white-space:nowrap; font-family:'ChosunKm',serif;
+               margin:0 auto 0 0; font-size:21pt; font-weight:normal; letter-spacing:-.5pt;
                color:#0e4da4; }
 .masthead .hint { font-size:8pt; color:#777; text-align:right; }
 .banner { margin:8px 0 14px; padding:9px 12px; background:#0e4da4; color:#fff;
-          border-radius:2px; font-size:13pt; font-weight:800; letter-spacing:-.4pt; }
+          border-radius:2px; font-size:13.5pt; font-weight:normal; letter-spacing:-.4pt; font-family:'ChosunKm',serif; }
 .banner span { font-weight:400; font-size:9.5pt; opacity:.85; margin-left:8px; }
 
-h2.sec { margin:15px 0 3px; font-size:11.5pt; font-weight:800; text-align:center;
+h2.sec { margin:15px 0 3px; font-size:12.5pt; font-weight:normal; text-align:center; font-family:'ChosunKm',serif;
           break-after:avoid; page-break-after:avoid; }
 .note, .rule { break-after:avoid; page-break-after:avoid; }
 h2.sec::before, h2.sec::after { content:'■'; color:#0e4da4; font-size:8pt; vertical-align:2pt; margin:0 5px; }
@@ -51,14 +57,14 @@ h2.sec::before, h2.sec::after { content:'■'; color:#0e4da4; font-size:8pt; ver
 
 .row { display:flex; gap:9px; align-items:baseline; padding:2.6px 0;
        border-bottom:.4pt solid #e8e6e0; page-break-inside:avoid; }
-.row .t { flex:1; font-size:10pt; }
+.row .t { flex:1; font-size:10pt; font-family:'KoPub Batang',serif; }
 .row .t a { color:#111; text-decoration:none; border-bottom:.4pt solid #c9d6e8; }
 .row .src { flex:none; font-size:8.5pt; color:#666; white-space:nowrap; }
 .rel { font-size:8pt; color:#888; padding:0 0 3px 10px; page-break-inside:avoid; }
 .hl { display:flex; gap:9px; padding:2.6px 0; border-bottom:.4pt solid #e8e6e0; page-break-inside:avoid; }
 .hl .t a { color:#333; text-decoration:none; }
 .hl .p { flex:none; width:62pt; font-size:9.5pt; font-weight:700; color:#0e4da4; }
-.hl .t { flex:1; font-size:9.8pt; color:#333; }
+.hl .t { flex:1; font-size:9.8pt; color:#222; font-family:'KoPub Batang',serif; }
 footer { margin-top:16px; padding-top:6px; border-top:1pt solid #ccc;
          font-size:7.5pt; color:#888; display:flex; }
 footer span:last-child { margin-left:auto; }

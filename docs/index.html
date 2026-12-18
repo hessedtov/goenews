@@ -3,9 +3,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>경기교육 주요 뉴스</title>
 <style>
+  /* 제호·섹션 조선굵은명조, 기사 제목 KoPub바탕 (PDF와 같은 글꼴, 눈누 웹폰트) */
+  @font-face{font-family:'ChosunKm';font-display:swap;
+    src:url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunKm.woff') format('woff')}
+  @font-face{font-family:'KoPub Batang';font-display:swap;
+    src:url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2611021659@webfont-32/webfont-32/KoPubBatang-Regular.woff2') format('woff2')}
   :root{--ink:#12161c;--sub:#5b646f;--faint:#98a1ac;--paper:#fbfaf8;--card:#fff;
         --rule:#e3e0d8;--blue:#0e4da4;--soft:#eaf1fb;--line:#c6dbf5;--mark:#ffe27a;--warn:#a8321f;
         --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+        --title:'ChosunKm',serif;--serif:'KoPub Batang',serif;
         --sans:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif}
   *{box-sizing:border-box}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}
@@ -32,25 +38,25 @@
   .issue .d{font-family:var(--mono);font-size:12.5px}
   .issue .n{margin-left:auto;font-family:var(--mono);font-size:11px;opacity:.6}
   .head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
-  .head h1{font-size:26px;font-weight:800;letter-spacing:-.03em;margin:0}
+  .head h1{font-family:var(--title);font-size:28px;font-weight:normal;letter-spacing:-.02em;margin:0}
   .head .meta{font-family:var(--mono);font-size:12px;color:var(--faint)}
   .head .dl{margin-left:auto;display:flex;gap:6px}
   .sec-h{display:flex;align-items:center;gap:9px;margin:26px 0 2px}
   .sec-h .sq{color:var(--blue);font-size:11px}
-  .sec-h h2{font-size:15px;font-weight:800;margin:0}
+  .sec-h h2{font-family:var(--title);font-size:17px;font-weight:normal;margin:0}
   .sec-h .cnt{font-family:var(--mono);font-size:11px;color:var(--faint)}
   .note{font-size:12px;color:var(--faint);margin:0 0 4px 20px}
   .rule{border-top:1.5px dotted var(--line);margin:6px 0 2px}
   .row{display:flex;gap:14px;align-items:baseline;padding:7px 6px 7px 20px;border-bottom:1px solid var(--rule)}
   .row:hover{background:var(--card)}
-  .row .t{flex:1;min-width:0;font-size:14.5px}
+  .row .t{flex:1;min-width:0;font-size:15px;font-family:var(--serif)}
   .row a.t:hover,.row .t a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
   .row .src{flex:none;font-family:var(--mono);font-size:11.5px;color:var(--faint);white-space:nowrap}
   .row .src b{color:var(--sub);font-family:var(--sans);font-size:12px;font-weight:600}
   .rel{margin:-2px 0 6px 20px;font-size:11.5px;color:var(--faint)}
   .hl{display:flex;gap:12px;padding:6px 6px 6px 20px;border-bottom:1px solid var(--rule)}
   .hl .p{flex:none;width:78px;font-size:12.5px;font-weight:700;color:var(--blue)}
-  .hl .t{flex:1;font-size:14px;color:var(--sub)}
+  .hl .t{flex:1;font-size:14.5px;color:#2b3138;font-family:var(--serif)}
   .tag{display:inline-block;margin-right:7px;padding:1px 6px;border-radius:2px;background:var(--soft);color:var(--blue);font-size:11px}
   .res-day{font-family:var(--mono);font-size:11.5px;color:var(--faint);margin:18px 0 3px;padding-bottom:3px;border-bottom:1px solid var(--rule)}
   mark{background:var(--mark);padding:0 1px}
@@ -78,6 +84,16 @@
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// 구글뉴스 제목 끝 ' - 언론사' 꼬리 떼기 (render.py tidy와 같은 규칙)
+function tidy(title, press){
+  let t = title||'';
+  for(let k=0;k<2;k++){
+    const m = t.match(/\s+-\s+([^-]{1,25})$/); if(!m) break;
+    const tail=m[1];
+    if((press && (press.includes(tail)||tail.includes(press))) || tail.includes('|') || tail.length<=12) t=t.slice(0,m.index);
+  }
+  return t.trim();
+}
 const WEEK='일월화수목금토', HEADLINE='주요언론 헤드라인';
 let INDEX=[], FLAT=[], cache={}, cur=null, q='';
 
@@ -117,8 +133,9 @@ async function show(day){
       <div class="sec-h"><span class="sq">■</span><h2>${esc(s.name)}</h2><span class="cnt">${s.items.length}</span></div>
       ${s.note?`<p class="note">(${esc(s.note)})</p>`:''}<div class="rule"></div>
       ${s.items.map(it=>{
-        const t = it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>`:esc(it.title);
-        if(s.name===HEADLINE) return `<div class="hl"><span class="p">${esc(it.press)}</span>
+        const tt = tidy(it.title, it.press);
+        const t = it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(tt)}</a>`:esc(tt);
+        if(s.name===HEADLINE) return `<div class="hl"><span class="p">${esc((it.press||'').replace('(서울)',''))}</span>
           <span class="t">${t}</span></div>`;
         return `<div class="row"><span class="t">${t}</span>
           <span class="src"><b>${esc(it.press||'')}</b> ${esc((it.date||'').replace(/-/g,'.'))}</span></div>` +
