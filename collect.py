@@ -169,31 +169,51 @@ class Classifier:
         # 6) 전국 단위 교육 이슈
         return S_FIELD
 
-# ── 1면 헤드라인 (9개 종합지) ────────────────────────────────
+# ── 주요언론 교육 헤드라인 (9개 종합지) ──────────────────────
 def headlines(day, conf) -> list[dict]:
-    """조간 1면 머릿기사를 추정한다.
+    """중앙 9개지가 전날~오늘 아침 사이 낸 교육 기사 중 대표 1건씩 고른다.
 
-    1면 지면 정보를 공개 API로 주는 신문사가 없어서, 각 사 종합 피드에서
-    발행일 새벽(기본 00~08시)에 올라온 첫 기사를 후보로 세운다.
+    각 사 종합 피드는 정치·사회 기사가 섞여 교육과 무관한 머릿기사가 뽑혔다.
+    그래서 구글뉴스에 'site:도메인 + 교육 검색어'로 물어 그 신문의 교육 기사만
+    받고, 제목의 교육 핵심어 점수가 가장 높은 기사(같으면 최신)를 대표로 세운다.
     overrides/<날짜>.json 에 손으로 적어두면 그쪽이 우선한다.
     """
-    lo, hi = conf.get('헤드라인_시간대', [0, 8])
-    start = day.replace(hour=lo, minute=0, second=0, microsecond=0)
-    end = day.replace(hour=hi, minute=0, second=0, microsecond=0)
-    skip = re.compile(r'^\[?(사설|칼럼|사진|포토|영상|부고|인사|오늘의)')
+    hc = conf['헤드라인']
+    hi = day.replace(hour=hc['마감시각'], minute=0, second=0, microsecond=0)
+    lo = hi - timedelta(hours=hc['범위_시간'])
+    strong, weak = hc['핵심어'], hc['보조어']
+    drop = re.compile('|'.join(re.escape(w) for w in hc['제외어']))
+    skip = re.compile(r'^\[?(사설|칼럼|사진|포토|영상|부고|인사|오늘의|속보)')
+    tmpl = conf['구글뉴스']['틀']
+
+    def score(t: str) -> int:
+        t = t.replace('대학교', '대학').replace('대학원', '대학')   # '학교'·'학원' 오인 방지
+        return 2 * sum(w in t for w in strong) + sum(w in t for w in weak)
 
     def pick(name_v):
         name, v = name_v
-        if not v.get('주요'):
-            return None
+        url = tmpl.format(q=quote(hc['질의'].format(domain=v['도메인'])))
         best = None
-        for e in fetch(v['주요']):
-            t, link, when = clean(getattr(e, 'title', '')), getattr(e, 'link', ''), parse_when(e)
-            if not (t and link and when) or skip.match(t):
+        for e in fetch(url):
+            link, when = getattr(e, 'link', ''), parse_when(e)
+            raw = clean(getattr(e, 'title', ''))
+            src = getattr(e, 'source', None)
+            src = clean(getattr(src, 'title', '')) if src is not None else ''
+            if src and src != name:                      # 주간경향·Chosunbiz 등 계열지 제외
                 continue
-            if start <= when <= end and (best is None or when < best[0]):
-                best = (when, {'press': f'{name}(서울)', 'title': t,
-                               'url': link, 'approx': True})
+            t = re.sub(r'\s+-\s+[^-]+$', '', raw)        # 끝의 " - 언론사" 떼기
+            t = re.sub(r'\s*[｜|]\s*[^｜|]{1,8}$', '', t)   # 끝의 "｜퍼가기" 같은 꼬리 떼기
+            if not (t and link and when) or not (lo <= when <= hi):
+                continue
+            if skip.match(t) or drop.search(t):
+                continue
+            sc = score(t)
+            if sc < 2:
+                continue
+            key = (sc, when)
+            if best is None or key > best[0]:
+                best = (key, {'press': f'{name}(서울)', 'title': t,
+                              'url': link, 'approx': False})
         return best[1] if best else None
 
     with ThreadPoolExecutor(max_workers=9) as pool:
