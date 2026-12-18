@@ -99,12 +99,27 @@ def ask_gemini(cands: list[dict], model: str, key: str) -> dict:
     items = '\n'.join(lines)
     body = {'contents': [{'parts': [{'text': PROMPT.format(items=items)}]}],
             'generationConfig': {'temperature': 0.2, 'responseMimeType': 'application/json'}}
-    r = requests.post(API.format(model=model), json=body, timeout=60,
+    r = requests.post(API.format(model=model), json=body, timeout=180,
                       headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
     if r.status_code != 200:
         raise RuntimeError(f'{model} {r.status_code} {r.text[:200]}')
     text = r.json()['candidates'][0]['content']['parts'][0]['text']
     return json.loads(text)
+
+
+def flash_models(key: str) -> list[str]:
+    """지금 이 키로 쓸 수 있는 flash 계열 모델 이름 (모델 이름이 바뀌어도 따라가도록)."""
+    try:
+        r = requests.get('https://generativelanguage.googleapis.com/v1beta/models', timeout=30,
+                         headers={'x-goog-api-key': key}, params={'pageSize': 200})
+        names = [m['name'].split('/', 1)[1] for m in r.json().get('models', [])
+                 if 'generateContent' in m.get('supportedGenerationMethods', [])]
+    except Exception:
+        return []
+    flash = [n for n in names if 'flash' in n and not any(x in n for x in ('image', 'tts', 'audio', 'live', 'exp'))]
+    # 미리보기가 아닌 것, 이름에 latest 가 든 것을 앞으로
+    flash.sort(key=lambda n: ('preview' in n, 'latest' not in n, 'lite' in n, n))
+    return flash
 
 
 def clean_ai(raw: dict, cands: list[dict]) -> dict | None:
@@ -136,9 +151,21 @@ def make(issue: dict, c: dict | None = None, verbose=True) -> dict | None:
     if not cands:
         return None
     key = os.environ.get('GEMINI_API_KEY', '').strip()
-    models = bc.get('모델', ['gemini-flash-latest', 'gemini-2.5-flash'])
+    models = bc.get('모델', ['gemini-flash-latest', 'gemini-flash-lite-latest'])
     if key:
-        for model in models:
+        tried, discovered = [], False
+        queue = list(models)
+        while queue or not discovered:
+            if not queue:                                  # 정해 둔 모델이 다 안 되면 쓸 수 있는 모델을 찾아 이어서
+                discovered = True
+                found = [m for m in flash_models(key) if m not in tried][:3]
+                print(f'  쓸 수 있는 flash 모델: {found}', file=sys.stderr)
+                queue += found
+                continue
+            model = queue.pop(0)
+            if model in tried:
+                continue
+            tried.append(model)
             try:
                 out = clean_ai(ask_gemini(cands, model, key), cands)
                 if out is not None:
@@ -147,7 +174,7 @@ def make(issue: dict, c: dict | None = None, verbose=True) -> dict | None:
                         print(f'· 브리핑: AI({model}) {len(out["points"])}줄')
                     return out
             except Exception as e:                       # 다음 모델 → 그래도 안 되면 규칙
-                print(f'! 브리핑 AI 실패: {e}', file=sys.stderr)
+                print(f'! 브리핑 AI 실패: {str(e)[:160]}', file=sys.stderr)
     out = by_rule(cands)
     out.update({'by': 'rule'})
     if verbose:
