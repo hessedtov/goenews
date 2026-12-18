@@ -226,7 +226,7 @@ def main():
     a = ap.parse_args()
     c = conf()
     if a.frm:
-        days = sorted(p for p in DATA.glob('20*.json') if p.stem >= a.frm)
+        days = sorted((p for p in DATA.glob('20*.json') if p.stem >= a.frm), reverse=True)   # 최신 날짜부터
         for i, p in enumerate(days):
             print(p.stem, end=' ')
             called = attach(p, c, a.dry, keep_ai=not a.force)
