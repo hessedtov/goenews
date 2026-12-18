@@ -119,7 +119,8 @@ def build(issue: dict) -> str:
                                  f'{esc(", ".join(it["related"]))}</div>')
 
     total = sum(len(s['items']) for s in issue['sections'])
-    parts.append(f'<footer><span>기사 {total}건 · 자동 수집 · 만든 사람 묻는 사람 · '
+    parts.append(f'<footer><span>기사 {total}건 · 자동 수집 · 만든 사람 <a href="https://gaihub.net/members/easygoe">묻는 사람</a> · '
+                 f'<a href="https://gaihub.net/">GAI허브</a> · '
                  f'건의 <a href="mailto:bigeye88@naver.com">bigeye88@naver.com</a></span>'
                  f'<span>생성 {esc(issue.get("built_at", ""))[:16].replace("T", " ")}</span></footer>')
     return '\n'.join(parts)
