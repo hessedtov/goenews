@@ -24,7 +24,7 @@ SECTION_COLOR = {'주요언론 헤드라인': '#c8372d', '경기도교육청': '
 WEEK = '월화수목금토일'
 
 CSS = """
-/* 글꼴: 제목류 Noto Serif CJK KR(우분투 fonts-noto-cjk, 여러 굵기), 나머지 나눔고딕. 아카이브 화면과 같은 계열. */
+/* 글꼴: 제목류 나눔명조, 나머지 나눔고딕 (fonts-nanum). 한글 전용이라 작아서 PDF가 빨리 만들어진다. */
 @page { size: A4; margin: 14mm 14mm 16mm;
         @bottom-center { content: counter(page) ' / ' counter(pages);
                          font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #8a93a3; } }
@@ -34,14 +34,14 @@ CSS = """
 * { box-sizing: border-box; }
 body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Malgun Gothic',sans-serif;
        font-size:10.5pt; line-height:1.5; color:#141a22; }
-.serif { font-family:'Noto Serif CJK KR','Noto Serif KR','Nanum Myeongjo',serif; }
+.serif { font-family:'NanumMyeongjo','Nanum Myeongjo',serif; }
 .masthead { padding:11pt 14pt 10pt; border-radius:9pt; color:#fff; white-space:nowrap;
             background:linear-gradient(120deg,#0b2a5b 0%,#1f4fbf 58%,#6d3fc9 100%); }
 .masthead .day { display:inline-block; vertical-align:baseline; margin-right:10px; padding:1pt 7pt;
                  border-radius:8pt; background:#f4b72b; color:#0b2a5b;
                  font-size:9pt; font-weight:700; string-set: issue-date content(); }
 .masthead h1 { display:inline-block; vertical-align:baseline; white-space:nowrap; margin:0;
-               font-family:'Noto Serif CJK KR','Noto Serif KR',serif; font-size:22pt; font-weight:900; letter-spacing:-.4pt; }
+               font-family:'NanumMyeongjo','Nanum Myeongjo',serif; font-size:22pt; font-weight:800; letter-spacing:-.4pt; }
 .masthead h1 em { font-style:normal; color:#f4b72b; }
 .masthead .hint { float:right; margin-top:10pt; font-size:8pt; color:#dfe6ff; }
 .banner { margin:6pt 0 4pt; font-size:9pt; color:#566170; }
@@ -50,14 +50,14 @@ body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Ma
 .sec { margin-top:12pt; }
 h2.sec-h { margin:0 0 3pt; break-after:avoid; page-break-after:avoid; font-weight:normal; }
 h2.sec-h span.n { display:inline-block; padding:1.5pt 9pt 2pt; border-radius:9pt; color:#fff;
-                  font-family:'Noto Serif CJK KR','Noto Serif KR',serif; font-size:11.5pt; font-weight:700; }
+                  font-family:'NanumMyeongjo','Nanum Myeongjo',serif; font-size:11.5pt; font-weight:700; }
 h2.sec-h span.c { display:inline-block; margin-left:5pt; padding:0 5pt; border-radius:6pt;
                   font-size:8pt; font-weight:700; vertical-align:1pt; }
 .note { font-size:8.5pt; color:#566170; margin:0 0 2pt 2pt; break-after:avoid; page-break-after:avoid; }
 
 .row { display:flex; gap:9px; align-items:baseline; padding:3pt 0 3pt 7pt;
        border-bottom:.4pt dashed #dfe3ea; page-break-inside:avoid; border-left:2pt solid transparent; }
-.row .t { flex:1; font-size:10pt; font-family:'Noto Serif CJK KR','Noto Serif KR',serif; font-weight:500; }
+.row .t { flex:1; font-size:10pt; font-family:'NanumMyeongjo','Nanum Myeongjo',serif; font-weight:500; }
 .row .t a { color:#141a22; text-decoration:none; }
 .row .src { flex:none; font-size:8.3pt; color:#7a8493; white-space:nowrap; }
 .row .src b { color:#566170; font-weight:700; margin-right:4pt; }
