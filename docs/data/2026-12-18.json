@@ -489,11 +489,11 @@
   }
  ],
  "briefing": {
-  "summary": "",
+  "summary": "내년 3월 조직 개편과 지자체 협력관 제도 도입 등 행정 동향.",
   "points": [
    {
-    "text": "경기도교육청 '교권보호국' 신설…내년 3월 조직 개편",
-    "why": "교육행정",
+    "text": "경기도교육청이 내년 3월 조직 개편을 통해 교권보호국을 신설함.",
+    "why": "조직 개편 일정 확인",
     "refs": [
      {
       "title": "경기도교육청 '교권보호국' 신설…내년 3월 조직 개편",
@@ -503,8 +503,24 @@
     ]
    },
    {
-    "text": "경기도교육청, 청렴 우수사례 10건 선정…갈매초·화성오산교육지원청 최우수",
-    "why": "교육행정",
+    "text": "지자체 협력 강화를 위해 전국 최초로 벽깨기협력관을 임명하고 본격 운영함.",
+    "why": "정책 동향 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 전국 최초 ‘벽깨기협력관’ 제도 본격 운영",
+      "press": "내외뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pYW41dGwySExWNFJzTy11dmlCMHVrX0VPOElvQzBZWU9Cdk96Zk9pQjRnX0VQR3NHalVLLWFpdTBHZDEybzAzS3IxSzIzWjVucUVGYnRyMkNjVTJlQjlscEpJVkYzVDdfdTJwS9IBcEFVX3lxTFBNUTdpaDY1ZEZBWTdBS0Q2b3NpTFhPRWRXeXBIR3ZFc3UtclJMeDRhVjc4d1FaT1FPUUhjLUhCQzd0SWI5WmxvRk8tbEh6OWREcTRtb2lEQkJfcXh3MWdrLU9ERVlCME1LMDFiSTltRkY?oc=5"
+     },
+     {
+      "title": "경기도교육청, 전국 최초 ‘벽깨기협력관’ 임명…지자체 협력 강화",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50ckpTN2dqM1hOc0R1cTRXd2ZiS2lBYXJmTElqem1zd2dBMHNCWk9jTldCTE1LQTJNNF9kSmJ0U3hCU3pUcUJiT3lQWVVVYWp6dE4xMENsd2xpVUk?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "도교육청이 갈매초와 화성오산교육지원청 최우수 등 청렴 우수사례 10건을 선정함.",
+    "why": "청렴 업무 참고",
     "refs": [
      {
       "title": "경기도교육청, 청렴 우수사례 10건 선정…갈매초·화성오산교육지원청 최우수",
@@ -512,19 +528,9 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBURFFaNV9WYXFTNXFMTXBwOE4zazNwUHBKandkV0lFOXVDTVhPVWlrS05SRzhqdGpNbUJHeHk4VzJLZE1rSC10aGdCVUxZUVpNYzdwMnMyaWJkamRBQzZvSXdjYWtTWGEtZWdJ?oc=5"
      }
     ]
-   },
-   {
-    "text": "구리남양주교육지원청, 청렴조직문화 우수사례 경진대회 3년 연속 입상",
-    "why": "교육행정",
-    "refs": [
-     {
-      "title": "구리남양주교육지원청, 청렴조직문화 우수사례 경진대회 3년 연속 입상",
-      "press": "일간투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSFUzNjlXSGxLMTNLbWN1RUFXZ0dDRW1GWVgydG1DSS1TMGU5bWFQdnJfM2h1Yi1mLXV3NE5hbmVubndaQnQ4amVlU3hoNVYxRDZMSUNfN3lqbjYyZEtzUzc0N2xEbXFsRWFN?oc=5"
-     }
-    ]
    }
   ],
-  "by": "rule"
+  "by": "ai",
+  "model": "gemini-flash-latest"
  }
 }
