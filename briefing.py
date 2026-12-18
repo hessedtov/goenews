@@ -21,7 +21,8 @@ import requests, yaml
 
 ROOT = Path(__file__).parent
 DATA = ROOT / 'docs' / 'data'
-DAILY_LIMIT = False   # 하루 무료 한도를 다 쓰면 True (지난 지면 채우기를 멈춤)
+DAILY_LIMIT = False   # 쓸 수 있는 모델이 모두 하루 무료 한도에 걸리면 True (지난 지면 채우기를 멈춤)
+EXHAUSTED: set[str] = set()   # 오늘 한도를 다 쓴 모델 (한도는 모델마다 따로)
 API = 'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent'
 
 # 후보를 찾는 섹션과 순서 (앞쪽일수록 우선)
@@ -100,13 +101,12 @@ def ask_gemini(cands: list[dict], model: str, key: str) -> dict:
     items = '\n'.join(lines)
     body = {'contents': [{'parts': [{'text': PROMPT.format(items=items)}]}],
             'generationConfig': {'temperature': 0.2, 'responseMimeType': 'application/json'}}
-    global DAILY_LIMIT
     for attempt in range(4):
         r = requests.post(API.format(model=model), json=body, timeout=180,
                           headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
         if r.status_code in (429, 500, 503) and attempt < 3:
-            if r.status_code == 429 and 'PerDay' in r.text:          # 하루 한도를 다 씀 → 오늘은 그만
-                DAILY_LIMIT = True
+            if r.status_code == 429 and 'PerDay' in r.text:          # 하루 한도를 다 씀 → 다음 모델로
+                EXHAUSTED.add(model)
                 break
             wait = 65 if r.status_code == 429 else 20               # 분당 한도 → 1분 쉬고 다시
             print(f'  {model} {r.status_code}, {wait}초 쉬고 다시 시도', file=sys.stderr)
@@ -168,16 +168,14 @@ def make(issue: dict, c: dict | None = None, verbose=True) -> dict | None:
         tried, discovered = [], False
         queue = list(models)
         while queue or not discovered:
-            if DAILY_LIMIT:
-                break
             if not queue:                                  # 정해 둔 모델이 다 안 되면 쓸 수 있는 모델을 찾아 이어서
                 discovered = True
-                found = [m for m in flash_models(key) if m not in tried][:3]
+                found = [m for m in flash_models(key) if m not in tried and m not in EXHAUSTED][:3]
                 print(f'  쓸 수 있는 flash 모델: {found}', file=sys.stderr)
                 queue += found
                 continue
             model = queue.pop(0)
-            if model in tried:
+            if model in tried or model in EXHAUSTED:
                 continue
             tried.append(model)
             try:
@@ -189,6 +187,8 @@ def make(issue: dict, c: dict | None = None, verbose=True) -> dict | None:
                     return out
             except Exception as e:                       # 다음 모델 → 그래도 안 되면 규칙
                 print(f'! 브리핑 AI 실패: {str(e)[:160]}', file=sys.stderr)
+        global DAILY_LIMIT
+        DAILY_LIMIT = bool(EXHAUSTED)      # 남은 모델도 다 안 됐고, 그중 한도에 걸린 것이 있음
     out = by_rule(cands)
     out.update({'by': 'rule'})
     if verbose:

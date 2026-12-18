@@ -3,7 +3,9 @@
 
     python render.py                    오늘자
     python render.py --date 2026-07-28
-    python render.py --all              저장된 모든 날짜 (빠진 것·옛 것 일괄 재생성)
+    python render.py --all              저장된 모든 날짜 중 내용·양식이 바뀐 날만 다시 만듦
+    python render.py --all --force      바뀌지 않은 날도 전부 다시 만듦
+    python render.py --all --seed       지금 있는 PDF를 최신으로 보고 지문만 기록 (다시 만들지 않음)
     python render.py --html 미리보기.html  PDF 대신 원본 HTML만 저장 (점검용)
 
 PDF 엔진(WeasyPrint)은 Pango가 있어야 돌아서 보통 깃헙 Actions(우분투)에서 만든다.
@@ -152,6 +154,22 @@ def build(issue: dict) -> str:
     return '\n'.join(parts)
 
 
+FINGER = OUT / 'fingerprints.json'     # 날짜별 '그 PDF를 만든 원본 HTML'의 지문
+
+
+def fingerprint(issue: dict) -> str:
+    """PDF를 만드는 원본 HTML의 지문. 기사·브리핑·양식(CSS) 중 하나라도 바뀌면 달라진다."""
+    import hashlib
+    return hashlib.sha256(build(issue).encode('utf-8')).hexdigest()[:16]
+
+
+def load_fingers() -> dict:
+    try:
+        return json.loads(FINGER.read_text(encoding='utf-8'))
+    except Exception:                                         # noqa: BLE001
+        return {}
+
+
 def pdf(day: str) -> Path:
     from weasyprint import HTML
     issue = json.loads((DATA / f'{day}.json').read_text(encoding='utf-8'))
@@ -166,6 +184,8 @@ def main():
     ap.add_argument('--date')
     ap.add_argument('--all', action='store_true')
     ap.add_argument('--html', metavar='파일')
+    ap.add_argument('--force', action='store_true')
+    ap.add_argument('--seed', action='store_true')
     a = ap.parse_args()
 
     if a.all:
@@ -182,14 +202,42 @@ def main():
         print(f'· HTML  {a.html}')
         return
 
-    failed = []
+    fingers = load_fingers()
+    issues = {d: json.loads((DATA / f'{d}.json').read_text(encoding='utf-8')) for d in days}
+
+    if a.seed:
+        for d in days:
+            if (OUT / f'{d}.pdf').exists():
+                fingers[d] = fingerprint(issues[d])
+        FINGER.write_text(json.dumps(fingers, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
+        print(f'· 지문 기록 {len(days)}일')
+        return
+
+    # 원본(JSON)이 없어진 날의 PDF·지문은 지운다
+    if a.all:
+        keep = set(days)
+        for f in OUT.glob('20*.pdf'):
+            if f.stem not in keep:
+                f.unlink()
+                fingers.pop(f.stem, None)
+                print(f'· 지움  docs/issue/{f.name} (원본 없음)')
+
+    failed, skipped = [], 0
     for day in days:
+        fp = fingerprint(issues[day])
+        if not a.force and fingers.get(day) == fp and (OUT / f'{day}.pdf').exists():
+            skipped += 1
+            continue
         try:
             out = pdf(day)
+            fingers[day] = fp
             print(f'· PDF   docs/issue/{day}.pdf  ({out.stat().st_size // 1024} KB)')
         except Exception as e:                               # noqa: BLE001
             failed.append(day)
             print(f'! PDF 생성 실패 {day} — {type(e).__name__}: {e}', file=sys.stderr)
+    FINGER.write_text(json.dumps(fingers, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
+    if skipped:
+        print(f'· 바뀌지 않아 건너뜀 {skipped}일')
     if failed:
         # 예전에는 실패해도 조용히 넘어가서 PDF가 몇 달 동안 안 만들어진 걸 몰랐다
         raise SystemExit(f'PDF {len(failed)}건 실패: {", ".join(failed[:5])}')
