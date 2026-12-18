@@ -36,14 +36,12 @@ CSS = """
 * { box-sizing: border-box; }
 body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;
        font-size:10.5pt; line-height:1.5; color:#111; }
-.masthead { display:flex; align-items:baseline; gap:10px; border-bottom:2.5pt solid #0e4da4;
-            padding-bottom:5px; margin-bottom:4px; }
-.masthead .day { font-size:10pt; font-weight:700; string-set: issue-date content(); }
-.masthead .day { flex:none; }
-.masthead h1 { flex:none; white-space:nowrap; font-family:'ChosunKm',serif;
-               margin:0 auto 0 0; font-size:21pt; font-weight:normal; letter-spacing:-.5pt;
-               color:#0e4da4; }
-.masthead .hint { font-size:8pt; color:#777; text-align:right; }
+.masthead { border-bottom:2.5pt solid #0e4da4; padding-bottom:5px; margin-bottom:4px; white-space:nowrap; }
+.masthead .day { display:inline-block; vertical-align:baseline; margin-right:10px;
+                 font-size:10pt; font-weight:700; string-set: issue-date content(); }
+.masthead h1 { display:inline-block; vertical-align:baseline; white-space:nowrap; margin:0;
+               font-family:'ChosunKm',serif; font-size:21pt; font-weight:normal; letter-spacing:-.5pt; color:#0e4da4; }
+.masthead .hint { float:right; margin-top:9pt; font-size:8pt; color:#777; }
 .banner { margin:8px 0 14px; padding:9px 12px; background:#0e4da4; color:#fff;
           border-radius:2px; font-size:13.5pt; font-weight:normal; letter-spacing:-.4pt; font-family:'ChosunKm',serif; }
 .banner span { font-weight:400; font-size:9.5pt; opacity:.85; margin-left:8px; }
@@ -63,7 +61,7 @@ h2.sec::before, h2.sec::after { content:'■'; color:#0e4da4; font-size:8pt; ver
 .rel { font-size:8pt; color:#888; padding:0 0 3px 10px; page-break-inside:avoid; }
 .hl { display:flex; gap:9px; padding:2.6px 0; border-bottom:.4pt solid #e8e6e0; page-break-inside:avoid; }
 .hl .t a { color:#333; text-decoration:none; }
-.hl .p { flex:none; width:62pt; font-size:9.5pt; font-weight:700; color:#0e4da4; }
+.hl .p { flex:none; width:52pt; white-space:nowrap; font-size:9.5pt; font-weight:700; color:#0e4da4; }
 .hl .t { flex:1; font-size:9.8pt; color:#222; font-family:'KoPub Batang',serif; }
 footer { margin-top:16px; padding-top:6px; border-top:1pt solid #ccc;
          font-size:7.5pt; color:#888; display:flex; }
