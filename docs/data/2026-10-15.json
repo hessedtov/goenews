@@ -529,5 +529,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "하이러닝 관련 국감 지적 및 입찰 의혹 제기",
+  "points": [
+   {
+    "text": "하이러닝 편법 입찰 의혹이 국정감사에서 제기됨.",
+    "why": "감사 및 계약 동향 참고",
+    "refs": [
+     {
+      "title": "[경기도교육청 국감] “하이러닝 책임자 종합 감사해야”…국감서 제기된 하이러닝 편법 입찰 의혹",
+      "press": "중부일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zZWdNOHJoUEc3M2J5dTZWaTNXczVNWHliQjludXlNMnN5NmljQ3BzRlMwSlNzcU1PWkZ0THA2Q0JuUWRRbnp3UGgyNGlad1RYdFpLS3ZfNnF3WVB5QVJEN0NsQTNxTkkwcGNyRkRkRQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

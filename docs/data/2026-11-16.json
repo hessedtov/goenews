@@ -468,5 +468,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교 공사 현장 불법하도급 점검 및 장애학생 예산·인사 지적",
+  "points": [
+   {
+    "text": "경기도교육청, 학교 공사 현장 8곳 불법하도급 합동 점검 실시",
+    "why": "학교시설 공사 관리 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 학교 공사 현장 8곳 불법하도급 합동 점검",
+      "press": "더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XQ3RWR29kRWJXQWN4RHl2dTZmT0VhQ3VGTk9ueU1PbWd5WW55YTRWck5XaTFuRHhkSVB6OXVVT1lnQjlsbVEtMTZXOXF5QXJCLVlRQWVUWjJKcHFKNDlZ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 행감서 장애학생 예산 누수 방지 및 불공정 인사 지적됨",
+    "why": "예산 및 인사 동향 참고",
+    "refs": [
+     {
+      "title": "경기도의회 김선희 의원, 경기도교육청 행감서 일침...“장애학생 예산 누수 막고, 불공정 인사 바로잡아야”",
+      "press": "경기핫타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rc294ZEFPUVJHWldsbnY5VkpDRjRReFJKMHFKZk1TVjZBSTNweTQtbXZZTU5mMzdjOVZkcUdHTWktTmNnTW95aHNxR2dGM0Z0QmUwcmI4OHFnR056bUxlanZ6YXQtczQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -570,5 +570,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "의회 업무 가이드라인 보급 및 교육교부금 개편 관련 동향",
+  "points": [
+   {
+    "text": "경기도교육청, ‘의회 업무 가이드라인’ 제작·보급함",
+    "why": "업무 절차 변화 대응",
+    "refs": [
+     {
+      "title": "경기도교육청, ‘의회 업무 가이드라인’ 제작·보급",
+      "press": "인천일보",
+      "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1330274"
+     }
+    ]
+   },
+   {
+    "text": "교육교부금 개편 시도교육청 집단반발로 예산과장회의 보이콧함",
+    "why": "예산 및 재정 동향 파악",
+    "refs": [
+     {
+      "title": "교육교부금 개편 시도교육청 집단반발…교육부 주최 예산과장회의 보이콧",
+      "press": "에듀프레스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vc2ZGcHlpaE5FbExyZ1l2MVdSOWtwM1NHX0N2RGtiSGl4YV9hazQ2NEs5RlJJZUl1SVp3YlRWY0YzdkZ5dms1UW9MU1B3a1FLR2s3TUJnQ3FaTFZPU0hLOGNiX2RVbGU4?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

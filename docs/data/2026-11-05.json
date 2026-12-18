@@ -446,5 +446,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "2027년 예산 편성 및 교육혁신선도지역 선정 동향 파악",
+  "points": [
+   {
+    "text": "경기도교육청, 2027년 예산 24조 7772억 편성함",
+    "why": "예산 편성 규모 확인",
+    "refs": [
+     {
+      "title": "경기교육청, 2027년 예산 24조 7772억 편성",
+      "press": "교육연합신문",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWdDc3RnlJOHNVcXA0VkV1Mnp2RmtLQm54SF9pYmZ4R0hsUHJuV1BqVUpXUnoxVUxEb1VWcGdDdzl4OEFicEk4VWJrMzFESmpFTUFRSDdkRmlzaVRm?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "연천·양주 교육혁신선도지역 선정 및 지역특화 사업 추진됨",
+    "why": "지역 정책 동향 참고",
+    "refs": [
+     {
+      "title": "연천·양주 교육혁신선도지역 선정…경기도교육청, 지역특성 반영 추진",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwbGV5RDFjSV8zSHJzdU9qVmxBdFI1U2tMNEhLVHpzWVdTZjVvbWZqWnd4M1lSS0FzTEUzcjVheWgyWUozMzZQSkhNNHBPSlNKNlQxc0NR?oc=5"
+     },
+     {
+      "title": "경기도교육청, '교육혁신선도지역' 선정된 연천·양주에서 지역특화 교육사업 본격 추진",
+      "press": "매일타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OZkdTM2RJdWcyZ0FIQVF5d2FIZTB4aV90Njh2ZHlLZ1FuZVlxMEM5NEdncEgyMDU1elM2UFpYN1YwdTNucE5OaXlrTk4xc0J3U19kLTdtX1JNLVVBQkx2cmNvdUZyQmRS?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

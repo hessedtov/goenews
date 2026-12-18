@@ -473,5 +473,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "재정 건전화 조례 및 연휴 주차장 개방 등 행정 현안 발생",
+  "points": [
+   {
+    "text": "경기도교육청, 22조9259억에 재정 브레이크 및 전국 첫 건전화 조례 추진",
+    "why": "예산 편성 및 재정 영향",
+    "refs": [
+     {
+      "title": "경기교육 22조9259억에 ‘재정 브레이크’…전국 첫 건전화 조례 추진",
+      "press": "supple.kr",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4VmF1OFJLWllWNVpHLVZFcXQ0V3E2eHE1cVhtOWRLR09Cc19FS2Y4RVZPVW05UFVQWG51cDV0WnBna2s1MHhhS0tldVdMZ1NLbE1kQ0l1VkU5S2pQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 추석 연휴 4일간 도내 교육기관 및 학교 등 1500여 개 주차장 무료 개방",
+    "why": "학교 시설 개방 업무",
+    "refs": [
+     {
+      "title": "경기도교육청, 추석 연휴 4일간 주차장 무료 개방 도내 교육기관 및 학교 등 1,500여 개",
+      "press": "일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04OVViTjFMZ2w3d3Vqb0FmT19EcEE5SjBuMU9NRjNUeHVOZEtpcEVQd1dnOHYyem5CMlFRaW1OUEhpT0pwYnFTWUxJcVJtcVE2T0hBVV9yVEpmYUpTT3VXOGtXZ19BN2U0QUdF?oc=5"
+     },
+     {
+      "title": "[경기교육 24시] 경기교육청, 추석 연휴 학교·교육기관 주차장 1500여곳 무료 개방",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBScUo0UTZqY0ZyNjl4UjJwQkxjRURPMGQ5bDViLXJVclpGS1dkNFdFNmxhWkFVVnU4N3lzbDlBSTNxMWk5TjhJcV8zdEg5Vkk?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

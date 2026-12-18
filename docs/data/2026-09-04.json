@@ -555,5 +555,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "계약 청렴 교육 및 교육장 취임과 연계된 주요 업무 계획 시행",
+  "points": [
+   {
+    "text": "경기도교육청율곡연수원, 교육행정실장 급여관리 역량 강화 연수 실시함.",
+    "why": "급여관리 역량 강화 연수",
+    "refs": [
+     {
+      "title": "경기도교육청율곡연수원, 교육행정실장 급여관리 역량 강화 연수 실시",
+      "press": "웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MZDFhNFRoTlBnNVFVYmEySW93Z08za3hPSVR2c1VWQVNVbkRkbWl5cGVZYWdGMTZVX3JwVWM2MnBTLUJ5Mlk3WUJNcGFWR0FtU0Z0MElTME1FOXpoMU9STk5qR09vWUZ5cHlsWEJTdDVQZw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 사립학교 계약업무 현장 밀착 교육 실시함.",
+    "why": "계약업무 청렴도 제고",
+    "refs": [
+     {
+      "title": "‘경기도 사립학교 계약업무 더욱 청렴하고, 투명하게!’ 경기도교육청, 현장 밀착 교육 실시",
+      "press": "todaysn.com",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBMN3NHUXUtVVVITXhaMV9oNDRsaUNYTGFKRmJDcHVLRXNoYzhkM2VDeFVNbUViSzJXS0FZaDAwOGlkN00?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "수원교육지원청, 신임 교육장 취임 후 2027 중학교 신입생 배정업무 시행계획 수립함.",
+    "why": "신입생 배정업무 확인",
+    "refs": [
+     {
+      "title": "수원교육지원청, 신임 교육장 취임 후 첫 결재 2027 중학교 신입생 배정업무 시행계획(안) 수립",
+      "press": "경기헤드뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFMFhaUktIWWttR2NJbjBQMTU0WWhHZ0xYaWRJdFRkb3VFZGdGbTBDVzZNNUFyam4wS1V0RkVmcGYzR2JEWTRCWmtvd2thUjlPdlhpMDJ3RU1fdw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

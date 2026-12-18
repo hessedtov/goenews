@@ -501,5 +501,11 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "오늘 경기교육 주요 실무 영향 기사가 없습니다.",
+  "points": [],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

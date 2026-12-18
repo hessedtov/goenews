@@ -506,5 +506,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교회계 예산편성과 조리종사자 배치기준 개선 등 실무 관련 소식",
+  "points": [
+   {
+    "text": "군포의왕교육지원청, 2027학년도 학교회계 예산편성 기본지침 연수 실시함",
+    "why": "예산편성 지침 확인",
+    "refs": [
+     {
+      "title": "군포의왕교육지원청, 2027학년도 학교회계 예산편성 기본지침 연수 실시",
+      "press": "경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE40ZHVFQUR3ODZFOUxyRjU0anNWa2N4RWJyYjdpUm5feE1tdS1oZHFpMXMzYTZKMW56MmRQRHY3OFpFQUE?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 학교급식 조리종사자 460명 증원 및 배치기준 개선함",
+    "why": "인력 배치 기준 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 학교급식 조리종사자 460명 증원…배치기준 개선",
+      "press": "기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqSWNKQXdTNkljZTdubHRld3k2WkhOZlBMYWxPdHg3Y2JndWtjRzhjRVFHQ19IbHkydGM4QzBQQ0pQeXJPbE5vTFdzQlluVGtwd0lfMGVqek4zSi1FSkZQS1hLMUt2YzVpNDVFYUJ6VQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "동두천양주교육지원청, 학교회계 예산 운영 자율성 강화함",
+    "why": "예산 운영 참고",
+    "refs": [
+     {
+      "title": "동두천양주교육지원청, 학교회계 예산 운영 자율성 강화",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fMmRfU2hfWlp3a3RDWWJORDFfaVo4SGNNRXFIY0xJU1IwLUlCYW9SWWtHdmZKVGRmRTV0X0c5OHlvRGwyTlh2Rno1dlN1VTNWN2dmMXB1bHB0Y2M?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

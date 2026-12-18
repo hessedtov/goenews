@@ -536,5 +536,60 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정교부금 개편안을 둘러싼 교육계 반발과 공방 심화",
+  "points": [
+   {
+    "text": "경기 시민사회 및 교육단체들이 지방교육재정교부금 개편 반대안 상정을 촉구하며 천막농성 돌입함",
+    "why": "예산·재정 동향 참고",
+    "refs": [
+     {
+      "title": "경기 시민사회·교육단체, “지방교육재정교부금 개편 반대안 즉각 상정하라”",
+      "press": "인천일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LZXQ5ZENic3NpR0xjcDFnSUJKaUcwY0xvNHdRNDFzSDRxVTBJc0YyWTd6OG5Mcl80MFBlTXp1UEpzcnpLZ3N0dW1GcXBuVDlyN3hVQV9TYkVEZjNyTWFDV0ZYcGgwaG96cDkzbVZnUzk?oc=5"
+     },
+     {
+      "title": "교육단체들 \"교부금 개편안 부결하라\"… 국회앞 무기한 천막농성",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xUHB5a3YtN0VjZndkOXRBdTF0bEdUSG54QkRacGFtQWVpNUFybERmVWotYW41NXV6V01UREtVMzh4eGc2TTV1YjMwRHNpdk9ZeEpERC1sU1BwaHfSAWBBVV95cUxNU1hCZjhZOHowRlpPbTFxMmlXTHhxdGZuNWlkbGhwdDJ5bU4wVTdfd25MeldXWmhtZXdmQTVleHdCbllfT0NSX2dLQWpsOEJqSzdGc1BzT2RXVGVPUzdoTU4?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육부와 교육감협의회가 교부금 개편에 따른 필수경비 충당 여부를 두고 공방을 벌임",
+    "why": "학교회계 영향 파악",
+    "refs": [
+     {
+      "title": "교부금 개편에 '필수경비' 공방…교육부 \"충당 가능\" vs 교육감협 \"못해\"",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zZVh4WkhZYWlKVjVDeUNmSEFGR0NqeHc4eVdFQl9vQ2pveHBWcVF0ZFdrdzBveTRlRUNSRjZHeGFZQ1NXSWNXdFhTYW1rR0ZON2Iw?oc=5"
+     },
+     {
+      "title": "교부금 개편 갈등 2R…교육부 '재정 충분' 교육계 '여력 없어'(종합)",
+      "press": "news1.kr",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DMENkOTdwT1RqaXlnN1NMbWRuemRPVTg4RWhqZWZyMXAweEt2LVpGcGV2MERyZWVzLVhWQ0lfUEh3UlRnVlEwQTVRektWNWd3SVEzaURLSnl1UHdDUjZv0gFfQVVfeXFMTUMwQ2Q5N3BPVGppeWc3U0xtZG56ZE9VODhFaGplZnIxcDB4S3YtWkZwZXYwRHJlZXMtWFZDSV9QSHdSVGdWUTBBNVF6S1Y1Z3dJUTNpREtKeXVQd0NSNm8?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육교부금 개편 시 일부 정책 및 시설사업 축소가 불가피하다는 지적과 반발이 확산됨",
+    "why": "예산 및 시설사업 점검",
+    "refs": [
+     {
+      "title": "[인터뷰] 교육교부금 개편 땐 경북 2조 감소…“일부 정책·시설사업 축소 불가피”",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hZERDeV9TQUxSRy1NdkJUX0xqSG05Mk85X1g0clhKZXZqZXY5M1RyZTBReE5WY0tvTmlibXZhMllMTWF2a1otRjBNWFFjQ00?oc=5"
+     },
+     {
+      "title": "\"교부금 10% 증가? 여론 호도\"…교육감협, 교육부 꼼수 통계에 '반박'",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JX0RIVjRJNFVYNUhWRUh5Yk54a1cxSWZFNlVQZW5JeTRLWm81VHJMRGZ2Vm1iM2kwUWZEdGw5bmQwRWdUcmpaV1B1bGw0S25BaW5Z?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

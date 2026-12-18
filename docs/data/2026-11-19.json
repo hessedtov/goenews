@@ -515,5 +515,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육장 공모 및 신설 교육지원청 조직 개편 동향",
+  "points": [
+   {
+    "text": "경기도교육청, 11개 교육지원청 교육장 공모 및 지역 교육공동체 참여 확대 실시됨.",
+    "why": "인사 및 조직 동향 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 11개 교육지원청 교육장 공모… 2027년 3월 임용",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BLTE5bm5mS3g2d1M2OW55REVRR3ZiVVVCRy0zLThQcmpMRDlMOGxaZHY4YVVpVzBoSHBTUzlaSTBlMFlGbjd6V0piamVFcHBtb1U0QnhpZ1R3cm8?oc=5"
+     },
+     {
+      "title": "경기도교육청, 교육장 선발에 지역 교육공동체 참여 확대… 11개 교육지원청서 공모",
+      "press": "로이슈",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKbnI5WG5oZld5R0NEMWtFTEs1R3Y0WFdaa05CeEUwakdnamhRNTljTF9PeFdKWXREU1VGNVZ0Q0ZyX1hFOFVRcmU1XzJCNGlrdlM5SEpSaDg5eHRnb1BlQUdOd2xtWnJyTEk0bWZ2TExnakFPWDR3U0F3?oc=5"
+     },
+     {
+      "title": "경기도교육청, 11개 교육지원청 교육장 공모…23일까지 접수·학생·학부모·주민 심사 참여",
+      "press": "월드장애인사랑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zMVN1cEtuY1d4SElRajI2bFBQVUtNd184NW1FSk5LQzEtVzVZNmlVODJ4QjNBcUtmSDc1LTBfTGp2M1JSWnRtYVFRWmVqMkRWWUtud2d2WTh2TDVLWlU5WlljbkN1cDhZQUVDemdWWQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "하남교육지원청 신설에 따른 조직 및 인력 구체화 방안이 제기됨.",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "하남교육지원청 신설, 조직⸱인력 구체화 제기",
+      "press": "하남 Times",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hUTlmRi1QUlc0WXNBci1EekxaTDBPc0FlS0U1dmJXYl9VbmV5NlVHaXgyWi1uMVlHV2ZFVGI1QlhEUG9sMmwyWXlvQjRqOGxyYXF1RDc2VEEyaTRGUVVHaEhYdWdVZ29n?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

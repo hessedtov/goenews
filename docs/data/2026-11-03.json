@@ -489,5 +489,55 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "2027년도 경기도교육청 본예산안 편성 및 심사 일정 본격화",
+  "points": [
+   {
+    "text": "경기도교육청은 2027년도 본예산안 24조 7,772억 원을 편성해 도의회에 제출함.",
+    "why": "예산 편성 규모 확인",
+    "refs": [
+     {
+      "title": "[위클리오늘] 경기도교육청, 2027년도 경기교육 대전환을 위한 본예산안 24조 7,772억 원 편성",
+      "press": "위클리오늘",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SUmstMU9CbXg3S3BYRGt2Q2pWQVQ4YXg1T3FOS2lQcTNocDNQaFRyYXFRRVM5WXhNbkVIVGxYaDZ5bDU0RTRNQTlEZTVSSmFqQ1J4aXJCR3FtRklhR3YxYmdqd0paOFY0eTJWb2dB?oc=5"
+     },
+     {
+      "title": "경기도교육청, 2027년 본예산안 24조7772억원 편성해 도의회 제출",
+      "press": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mdlI2RkJ0UVJjOXZMcjNuT0pFMXpicWpuNDZLT0RvUndvWTIzaXlXdFNTUV9lSjZUZ29DejBvWjRGSlFNU3J0QTdQM3V5aW9JcXVWWERySUxNT3ppNHM0cDV0U3U?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 교육청 예결특위에서 내년도 예산안 심사를 앞두고 사전설명회를 실시함.",
+    "why": "예산 심사 동향 파악",
+    "refs": [
+     {
+      "title": "경기도의회 경기도교육청 예결특위, 2027년도 본예산안 사전설명회 실시",
+      "press": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5STUJXakJrNGlNNlowLWFTV1hfOWtBVFdIdTZRWEFKcGh2NUQ3bklDdDFVVEVqa25qd01vWF9ra2t2Ml83anJSSHN5aXlFQ1c1anE2clp1SFd3R0w2Qm1LVlYtOVg?oc=5"
+     },
+     {
+      "title": "경기도의회 예결특위, 교육청 내년 예산안 심사 앞두고 사전설명회",
+      "press": "대한경제",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkdFVEVTlSME9EQXJqNzIwZ0kwOVFCYjVFczIxOHEyY2s3dWtlZUg1dzNOT0doLWhRWGFUQjZXekwtOEJLNXFoY1pfZDgwcl92blF0Wmd6VFpOOFBzSE9GUUI1QklQUEJYSlp3MW1fcHBNdW11?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청은 평택 학생통학 순환버스 꿈타GO를 개통하여 통학 편의를 확대함.",
+    "why": "통학버스 운영 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 평택 학생통학 순환버스 꿈타GO 개통으로 통학 편의 확대",
+      "press": "경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14RXZ5YzUydzVTOWVOQmViWkVXVVo3bUswVXJvMDltTHRCeHZBZTZ0QVllcG1OaWxxZ1NFWWR5OTQ0U1MwQ0l5V2MwYTBBUDhQejN5cmdYQUJLY19wYktxU2xVMDlIb0ozcWc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

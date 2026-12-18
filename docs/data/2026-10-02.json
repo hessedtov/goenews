@@ -471,5 +471,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육부 지방교육재정교부금 개편 대응 및 교육계 주요 소식",
+  "points": [
+   {
+    "text": "교육부 인사 발령 시행됨",
+    "why": "인사 일정 참고",
+    "refs": [
+     {
+      "title": "[인사] 교육부",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBneGhRdmhadXJGYTNNOG56UDJXVTVQb1otYmxiUWVpcWE0VVRzRkoyZzNJSy1ORzFqRmNPdW9RX3QySS11ODc0Si03SlI4cGR5UGdqU0dvMkhud9IBX0FVX3lxTE93YUszV0h3M1BwWHhXWXNrdE11ZjlORTRFMi1PdjgwS0hqVm5HS1VoeWpRMGZnN3Bzdm5ZdlZvY21YYzlTWDQ0WjNCY1N1cndSNDBNMlNvUUZ3SGpvLS1v?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "대한민국교육감협의회, 지방교육재정교부금 개편 대응 대국민 홍보 실시함",
+    "why": "예산 동향 파악",
+    "refs": [
+     {
+      "title": "교육감협의회, 지방교육재정교부금 개편 대응 본격화…16개 교육청 ‘릴레이 홍보’",
+      "press": "연합투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaaEtxRUpacUs0ZWRoMHlpUklzNHpMWmRza3JnRzhmTGRSUU1yd0lPbFdkWkduT2lEV0hwTDM2bGkyOVVJalZjRGg5d2djWVFIcUxJRWdyVkUtRThJTkY2NWdMM211Y1M1MmZB0gFvQVVfeXFMTUNrYW5VQWN2NGQtMU01VFBxVHA1ajNCRzlEbmJJVUhlRm1yaU5qZTVUZFV2SGEyNVhmRFhJTTlTbVpzX0dIa1FKVWZ3T1huSWF6RWkyNHJvUmJsSE9SajNNekhRc2VkZG9mdFd6aXhF?oc=5"
+     },
+     {
+      "title": "대한민국교육감협의회, 지방교육재정교부금 개편 대응 대국민 홍보",
+      "press": "SK브로드밴드 회사소개",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTcDRNYmI2Mi1NVU9jcmJnMW0tQXVUU1B6S0o5QUtndW5yX2dZeUx3Q094OXpud3hySm4zX1U3MFVaSE5uaWtZSGxVN2FTc1Vyb2F2TnpyQkxJZlR4LUEwc1dyQWprSWVQRGFYeXdYekc?oc=5"
+     },
+     {
+      "title": "대한민국교육감협의회, \"교부금은 우리 아이 교실의 문제\" 대국민 홍보 나선다",
+      "press": "아산포커스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBONF9yRURLSV9PWDNQeEpaSEk1RXBSam03WGxDRzhsV29yMDdpczhVdzl2Ni1IaFF3eEhrX2M4NlhsRkk0dHZ3dDR5aHFYRnN1WTJpbjFiR0JjVmw5bW1DMkcyUW5RYmVSSVBpZzVB?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

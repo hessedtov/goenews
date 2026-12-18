@@ -509,5 +509,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "도교육청 조직개편과 진로직업교육 확대 관련 동향",
+  "points": [
+   {
+    "text": "경기도교육청 조직개편 후 진로직업교육 확대 및 교육지원청 인력 배치됨",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "경기도교육청 조직개편 후 ‘진로직업교육’ 확대…교육지원청 120명 한자리",
+      "press": "youcandonews.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56Q3ZBcFFWTjVCWVNfYTBXNWVZWHNzRW1wUXhyaFB6LUo3WThTQm9OZ2hSSW1MNUprRHZuMlZNcTVpaFg1dUJmdkZkWHF3ckw1UlJzTk9SV0FvV0RHTFBzMlhFWi16dzFVZWxDN0U5Yw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 진로직업교육 정책 연계 강화로 현장 지원 나섬",
+    "why": "동향 참고",
+    "refs": [
+     {
+      "title": "[위클리오늘] 경기도교육청, 진로직업교육 정책 연계 강화로 현장 지원 나선다",
+      "press": "위클리오늘",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HOU5aT2plZnk1SzJnbnBYY3ZlcUczZnlQbVN1SWUydnJ2cEVpM3hlX2VJY3lZM3FnY01OcEF0NFBXeklPRW9mQ3BWb2pqTHFtbVdoSHlueUM1NzdvZm54eVFtTm0zdmlydEVIc3NB?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

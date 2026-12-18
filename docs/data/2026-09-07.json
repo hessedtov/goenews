@@ -466,5 +466,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육교부금 개편 동향 등 재정 관련 교육계 소식을 점검합니다.",
+  "points": [
+   {
+    "text": "학생 수 감소와 세수 변화에 따른 교육교부금 개편 논의 진행됨.",
+    "why": "예산 편성 동향 참고",
+    "refs": [
+     {
+      "title": "학생 줄고 세수 따라 ‘출렁’…교육교부금 개편엔 공감, 정부안엔 물음표",
+      "press": "kukinews.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuZWlWWFIxVi1sMUgtWC1oSUJUQktVZmloX3g0VDBzMjd4S1phczlzUDBfRXRUMVZwMlNzWGd4Wlh3X3lDUjVnTHRFdTBLMnMyLTdUalNCU0VkTG1BWjFFSGVxUQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

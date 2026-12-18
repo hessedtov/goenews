@@ -454,5 +454,11 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "",
+  "points": [],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

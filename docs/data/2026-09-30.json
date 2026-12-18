@@ -508,5 +508,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "경기도교육청 행정조직 개편 예고",
+  "points": [
+   {
+    "text": "경기도교육청, 남·북부에 별도 행정·교육국 신설로 행정조직 대격변 예고함",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 남·북부에 별도 행정·교육국 신설...행정조직 대격변 예고",
+      "press": "중부일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kWjVrd19VRFU0VTFNZVJLcWQ0NUpmOVpHdFNBSDVmYW9hVHprVHcwX3RIY1FSV255RDMzeDZJZWlTbnlYbmpScE15TTZfZFRaMzNhbXprajRCVGRUNm5IVlowUi1nZkItMUUtYWN3?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -480,5 +480,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "평택교육지원청 신청사 이전 및 학교 냉난방 설비 지원체계 구축 추진",
+  "points": [
+   {
+    "text": "경기도평택교육지원청이 10월 신청사로 이전해 38년 만에 분산 부서가 한곳으로 모임.",
+    "why": "청사 이전 일정 확인",
+    "refs": [
+     {
+      "title": "평택교육지원청 10월 신청사 이전…38년 만에 분산 부서 한곳으로",
+      "press": "인천일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QZGRpM01FeEdpdkxYLXIzZFZLN0JQNmdSZG0xRDRxYmFLQ01VdTUyeHlkRTZNRklVS3dFMWJ4XzNIbTYzNFFBb2JtWE0zYmFLczdWRGc3SnBldXlYczlSZmxaWkZXdTMzc2ROM19GNlc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청이 민간 전문기업과 학교 냉난방 설비 긴급출동 지원체계를 구축함.",
+    "why": "시설 관리 지침 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 민간 전문기업과 '학교 냉난방 설비 긴급출동 지원체계' 구축",
+      "press": "컨슈머타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5neWJYRXYtbksyekI4LVRyMlpjeWo0NmVaU2x5amZYQ2VIZHBQRzBfS0toWXcwdmlMYnh6LTdnWFRHTWlnRWVNeDI4V19kRHBXdUFBcnNMbFc2cGtTRGFiUTRrRzZhdU9iUnc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

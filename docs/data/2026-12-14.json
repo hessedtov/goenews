@@ -492,5 +492,28 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "경기도·도의회 상생협력 및 행정칸막이 해소 추진",
+  "points": [
+   {
+    "text": "경기도교육청, 경기도 및 경기도의회와 행정칸막이를 허무는 상생협력 방안 및 업무협약 구축됨",
+    "why": "조직 및 행정 협력 동향 참고",
+    "refs": [
+     {
+      "title": "경기도-경기도교육청-경기도의회, 행정칸막이 허문 상생협력 방안 구축",
+      "press": "www.kgdm.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xX2p5ZnZVMmE1U2RCXzJ4VkF3WDVFM2hfT29zWWxsRndqenktNnpNSjZ6MFVidzR3OWl0SUFCbzUyWWlpTEszb1VJY045VThkR0tqazBCY0JLMnZhZzl0dWZ1emw2QQ?oc=5"
+     },
+     {
+      "title": "경기도교육청-경기도-경기도의회, 일반행정·교육행정 ‘상생협력 벽깨기’ 업무협약",
+      "press": "뉴스피크",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YbllUT09qMm9oX0xsSG1MNVl0OFpDdXQ5cTV2MWpQVVpVdWNpdVBodFpXMmp4WGpMcW5JSUpLNmRGSGRZRzkzUWotaXlOakk2ZUswQ1ZnY3lMX0cxc2RMODVTUzZ4TUh6?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -447,5 +447,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "오산시 운암중 체육관 증축 특별교부금 35억 8천만 원 확보",
+  "points": [
+   {
+    "text": "오산시, 운암중 체육관 증축 사업 교육부 특별교부금 35억 8천만 원 확보함",
+    "why": "예산 편성 및 집행 확인",
+    "refs": [
+     {
+      "title": "오산시, 운암중 체육관 증축 사업에 교육부 특별교부금 35억 8천만 원 확보",
+      "press": "동방일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rU2taTHlzTlkxVWlSNDVuQ1NlelN4bXVMbGgxMmM4blJiY1g5Q2haNGpPcmdjTnM1cGpFbjJ1aWRnc0pLaTV0cnh6bS1uN3R3TGdZbUxES2p3TmNpS0x2LXlfa25UVm1oRlo5MVdnaE81azA?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

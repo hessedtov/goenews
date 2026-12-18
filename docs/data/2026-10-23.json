@@ -508,5 +508,59 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "폐암 산재 급식종사자 위로금 지급과 교육교부금 개편 논란이 주목됨.",
+  "points": [
+   {
+    "text": "경기도교육청, 폐암 산재 급식종사자에 1000만원 지급 추진함.",
+    "why": "급식실 노무 관리 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 폐암 산재 급식종사자에 1000만원 지급 추진",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jM0lHLWhrTkpkaXJ1S2RmNnYxd1F5YTc3bUJ1bGg0Mm93UDQyME14bzkzTUdGckxnTW95Rzl4a2xxeGt0M19BR0tGWEdoUGNVRi1NRi13?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육감협의회, 교육교부금 개편안의 현실 직시를 촉구함.",
+    "why": "학교회계 및 예산 동향 참고",
+    "refs": [
+     {
+      "title": "“교원 인건비만 감당하면 충분한가”… 교육감협의회, 교육재정 현실 직시 촉구",
+      "press": "시사뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JV0I1YmZ0UXdsVGZ0V3pBMlZLMFBCeno2WnF2WnhpZzJkN3FDQmxkNnk5aFV1WWJuWk9WXzNaODV6SGt2N2dSU3l5WUhoU1JwbThBaHI4NVRZVS11UkRvU180SQ?oc=5"
+     },
+     {
+      "title": "교육감협, “교육교부금 개편안, 인건비·실제 교육재정 여건 등 모두 고려해야”",
+      "press": "한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRjZkMU5nYk45YVFJQ2h3UzJLWGZnSmhPWUVXc2tucFA2NDNNNVpRY1hycUhIOGpCZFBrSlU5Yk1WRDBwOEg5dzg2QWE5ZUp1WDA3YmtaWTBhUnN6aHE1ZDVtV19rZw?oc=5"
+     },
+     {
+      "title": "교육교부금 증가율 논란… 정부 10.1% vs 교육감협의회 3.2%",
+      "press": "애드뉴스인천",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85MVotemRjUFB6QW9kd0hkZkozWXFzRXhIcEdCeXNQTkJGYzN3VFU5LXJ5aE9TTmcyMG9pTXdIWFoyUHJfaGQzT0IxXzNCTEZUVkFPdkl6MTh5WnNHUkFQMjN4SnhzNy1Kcnpv?oc=5"
+     },
+     {
+      "title": "교육감協 “교부금 개편 정부 브리핑 오해 소지”",
+      "press": "한국교육신문",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yWDFHMjlzUTJkVHZ6OS1MeE5KVUJYX3FFd0RVWG0wblJ4U3otYkJvbTlJeEhINHQ2UnVEVzQwblhhU2FDcjJqYVp1R21pUWRiazczem1QYmR1bnVVQjQw?oc=5"
+     },
+     {
+      "title": "교육감협의회 “교부금 증가 7.2조원, 추경 반영 안 된 수치”",
+      "press": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RakgyekpWZmJ2ZFNMckVPZTJKb1hMa0JxeFEwenhyNUhLaHFSRy1MZm14ejI1U2RHOUxXdXBDYUwzOTdwZkp2WFZMaGZNeElQVE10VElJdl9YTlU3SFNONGFGdHBvRTV3d0E?oc=5"
+     },
+     {
+      "title": "\"교사 월급만 주면 충분한가\"…교육감협, 교부금 '여유' 설명 반박",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNVphUnRMTndJdjRaSUdlR1VQWU5hNWlPaGtxeGpXeEFTSUJaVEM1b0U5NllGaXBYR1dLb1h3MU1ZVFNYb1Jzb2VsZ2ZNY2tJcG5rck05MXJPaU56?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

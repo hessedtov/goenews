@@ -508,5 +508,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교회계 예산편성 지침과 지방교육재정교부금 개편 동향 주목",
+  "points": [
+   {
+    "text": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시함.",
+    "why": "예산편성 지침 확인",
+    "refs": [
+     {
+      "title": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시",
+      "press": "누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTllEcm1ERW9zeHk1bFFLMG1xNjZxcHI2VHJZbU96SGhTOGZ3bTJPcXZWNmVuMy1KLXp4SW5IWnk1N2FZWjhtbWV4aTRvWDhqM1NFOVpNMU1ORWlhUTQ0?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육교부금 내국세 연동 방식이 55년 만에 폐지됨.",
+    "why": "교육재정 영향 파악",
+    "refs": [
+     {
+      "title": "교육교부금 ‘내국세 연동’ 55년 만에 폐지",
+      "press": "국제신문",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzdsYlFKNXhfWHBoX0ZWT2Q2V2VqeTQtVC1uWWhhM2RsUTg1cHlnTkx3T0oxS2JSNjJYT2RWdC1tMXBDcDlBejJ1Z2ItdnNxeXY2M3Q0REs4WmtBVW5aX056WVA1Y1MwVVdRU1NfZldEWHlTWnVrWXFGYTAyNE92emVzdVBGMEhBeDVUUFF3?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

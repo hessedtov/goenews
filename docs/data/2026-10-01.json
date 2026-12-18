@@ -537,5 +537,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "안성교육지원청 행정실장 협의회 개최 및 안심에듀버스 확대 추진",
+  "points": [
+   {
+    "text": "안성교육지원청, 2026 하반기 안성 교육행정실장 통합협의회 실시함",
+    "why": "행정실 업무 협의",
+    "refs": [
+     {
+      "title": "경기도안성교육지원청, 2026 하반기 안성 교육행정실장 통합협의회 실시",
+      "press": "안성투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hWkd3ZzVfM09MOTFJTXBvbWR0dEdrWmtXV2hRaS1PN3dCbkE2cUhabTBBZkYxbE9SdjlJc2VjNjhFQ1lmdngzcmY4aURucVc4ck1Ea1VtYnJEalhUYm8zYUJkNm9EWmx4X2liM0NVQmE?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 한정면허 안심에듀버스 경기 전역 확대 추진함",
+    "why": "학교 통학차량 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 한정면허 안심에듀버스 경기 전역 확대 추진",
+      "press": "웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81Y0VIRktRWW81emwzZWMwajlIaGEzNk1CcDM3QTdGU1FRX2pIU3ZxRUd1cTNESWF6V1NoOWpnQjE0bUlTRTlMcVJPOFFrQ0d3RW5JUUwzRUg3NUtkanBXTW5CSnNqT3RCWlNGMnFhVGx3UQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

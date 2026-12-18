@@ -448,5 +448,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "안산교육청 계약 전담 및 도의회 재정건전화·온실가스 예산 추진",
+  "points": [
+   {
+    "text": "안산교육지원청, 예산·계약 지원 틀 개편 추진함.",
+    "why": "계약 업무 절차 변화 확인",
+    "refs": [
+     {
+      "title": "“신청서는 없애고, 입찰은 전담하고” 안산교육지원청, 예산·계약부터 학교지원의 틀을 바꾼다.",
+      "press": "gginews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPU2NuS1hFWUlRZXdXV1lKczBJcU9XV0V6UlpJcmdYODhtX0J2UGczUWxrLVJsQ0VpUV9yS2gyS1ZoVEdSZ1RZMQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회, 전국 최초 교육청 재정건전화 조례 제정 추진함.",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "경기도의회 김선희 의원, 전국 최초 ‘교육청 재정건전화 조례’ 제정 추진",
+      "press": "웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1obGhBTGxWcjFmelpUcmowX0tTblNZZE1oZF9SUTFSM0FybFVWRHFfc0Y5TnlyMGEwZFlQeWotN0RldklwVWVfbURaUmdkTU8yMmpsaHQ2WmstZFNFUDBnbHhvZFpXZDgxeXNVSldZMFZWZw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회, 온실가스감축인지 예산제도 선제적 도입 추진함.",
+    "why": "예산 편성 지침 참고",
+    "refs": [
+     {
+      "title": "경기도의회 최지원 의원, ‘경기도교육청 온실가스감축인지 예산제도’ 선제적 도입 추진",
+      "press": "gginews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9neWNxRkw1LXEyV0VmMUdpN1BFNmUxTmp2NjM0aVFRQ2wya1BIWGZMWjZVWTFBcnBDNURLblVvZVA2T3ZTVmpLZQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

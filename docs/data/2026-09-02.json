@@ -499,5 +499,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교사 행정업무 제로 시범교육지원청 선정 및 학부모지원센터 확대 운영",
+  "points": [
+   {
+    "text": "도교육청, 교사 행정업무 제로 시범교육지원청 선정함",
+    "why": "업무 경감 정책 참고",
+    "refs": [
+     {
+      "title": "도교육청, ‘교사 행정업무 제로(ZERO) 시범교육지원청’ 선정",
+      "press": "경기인저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53YkJpanB0QkI2QzNZb0RRSGNQdU10cGpTYk9UNHdSc3M1eGdPdU01YnMyNkxIU1VlbXFYMU9xbGczcjlabzV2c1Y0TTllQU1DS1k4YWpGQmJxWUZndTFoaGtndWc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 학부모지원센터 27개 센터로 확대 및 재구조화함",
+    "why": "조직 개편 및 업무 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 학부모지원센터 1곳→27곳 확대…지역 밀착 지원 강화",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nTkRiOUdHM241dnhwd2lpbER5S1VBc2ljQ3JNY1U5VE9QcW95ZllQeVJWWTFEMUo3YkY2cDRiT24wN3Y2RzJsZmhONmVJNW9vLW5SYk1vQy1nalk?oc=5"
+     },
+     {
+      "title": "경기도교육청, 학부모지원센터 27개 센터로 확대·재구조화",
+      "press": "인천일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TbmZmbHNQZURnbHZVajY4bllSc19uRGRhOWNvQVlJbUZIemxwaVpOUjBYYlZlNGxPSlAwQUFTdVNPOVd2ZTNtOUprdVlzWVZ0VHpqREtuRDdFLTBFZDZDYk41bGx2VEo4RmtEMVY4V1c?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -506,5 +506,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "신규공무원 연수 및 기간제교사 부당해고 판정 관련 동향",
+  "points": [
+   {
+    "text": "경기도교육청, 신규공무원 멘토단 역량강화 연수 실시함",
+    "why": "인사 및 멘토링 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 신규공무원 멘토단 역량강화 연수",
+      "press": "메트로신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qcnRGZlBOVnNsd01BdUJZN1BzeDdSX3BoRm5vd1NKSVdjS2piTXhhaXhxY3JmM1R5cWRMOGpCOV94Mlc1ajAzSXgyLXZmZHB5OWI5OXU0UVF3b3pENjY5aA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "정규교사 복직에 따른 기간제교사 계약해지 부당해고 판정됨",
+    "why": "계약 관리 유의",
+    "refs": [
+     {
+      "title": "정규교사 조기 복직에 따른 기간제교사 계약해지, 부당해고로 판정",
+      "press": "노동자 연대",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA0VmVBZnFkLTNFT3dOSlljXzhuX2pVdy0wWnVPREZmR0lzSlJHUk43S3RtRk0tQldNaDk2OWdRWEdxWEln?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -433,5 +433,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육장 공모 및 의회 행정사무감사 등 행정 실무 관련 주요 동향",
+  "points": [
+   {
+    "text": "경기도교육청, 11개 교육지원청 교육장 공모 실시함.",
+    "why": "인사 일정 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 11개 교육지원청 교육장 공모 실시",
+      "press": "교육언론[창]",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42MFFHd005TTJZRjV4Wjk2dVlsbXpVWFRtdkdaWGxOdnJMMjJrZGg5Q005enZRcGx0THM5Nk5IRE9kVVBpTEx0aUdSbzR2cHFNdTJOcnhvUmhSTEl4MFE5UXYyUldYaklWYTlCMNIBcEFVX3lxTE5HVFpJZDBnUkNqTW5yLWxQNG5SN2JrdVRiWjN3X2ZlT1huTWNiaTU1eGYteGlSaGV4N09oLUVYN08zTlhSRDhyNi1aejZnMnN1d05VZ3BSUXV4aTVNMFRBQ096THcxQWdtZGIwbzA3M2g?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 의회운영위원회, 경기도교육청 행정사무감사 실시함.",
+    "why": "의정 활동 참고",
+    "refs": [
+     {
+      "title": "경기도의회 의회운영委, 경기도의회·경기도교육청 행정사무감사 실시",
+      "press": "경기뉴스광장",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yMmJ6LUxwVWozZUpUWnpuSlozS28tM1RjSU85M0tMYkYwZWQtcnpDUzIxazA4ZEhRbHB0Q0NWN0JLb0pSbURyeDV0VTc1V0U0RDdxSTQ5dmFONnhjSXoyeWtB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 교육행정위원회, 2026년 행정사무감사 마무리함.",
+    "why": "감사 동향 참고",
+    "refs": [
+     {
+      "title": "경기도의회 교육행정위원회, 2026년 행정사무감사 마무리",
+      "press": "수원인터넷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1jMm5wMnpiaWNOaF81MUhETWd3RWltYVo4Xy15ZjMxMEt0c0FaWE5zNVVscUFHNVdFY3ZVRnJCNDJSdkE?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -280,5 +280,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육교부금 변동 및 학원법 개정 등 행정실 숙지 사항 안내",
+  "points": [
+   {
+    "text": "대한민국교육감협의회, 2027년 교육교부금 증가 관련 재정 부담 우려 표명함",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "대한민국교육감협의회, “2027년 교육교부금 10.1% 증가? 추경 기준으론 3.2%”…재정 부담 우려",
+      "press": "연합투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NV2xDLUhSdFp2ZGVjUkhvOElHang4NnI3RGdmbUEtRUlKQlA0UnRfRjRPcmlHMUYzX3hGemdzTFM2YW1pSU90RWl5ZHFpTFdPWjhWOU1rbHJJNXpHOEZSVWZwTTVQQW1Ec2Zz0gFvQVVfeXFMUEhjOHg4d2Y0ZjFHTkJVeml6OEVMdkhqMUNkcjFncVhMR1VRUThGNDNXdkNpbHE4MGZ1bFd5M1oxMm8xRzQyMHoybkhOMFpicjBzX3FmemJ4WWp2X29JMUhWTGg4RmpYMU9DbUI0MTNr?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육청 현금성 복지 2,500억 원 관련 내년부터 교부금 감액됨",
+    "why": "학교회계 예산 편성 참고",
+    "refs": [
+     {
+      "title": "교육청 현금성 복지 2,500억 원…내년부터 교부금 감액",
+      "press": "EBS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3paNkVUek44bFR5ZFNiN1RLU1F1NTNIaFRvc1p6LW82ckxWUGtwM2gzbHBQXzdiSEpKbUdSTXlzcjYtUmtXWmVTbERKWjNCQ0FhN093di03aHJKV0stbUk0ZUZWUl85RFR2NjdwU1F0V0NZVXRVU3FhUVNfLUJGekxocjFPX1EyZ2RJa1VDWm05SDFJM2hpcVBrQQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육부 학원법 시행령 개정안 국무회의 의결로 유아 대상 분반 시험 금지됨",
+    "why": "관련 업무 절차 확인",
+    "refs": [
+     {
+      "title": "교육부 '학원법 시행령' 개정안 국무회의 의결… 유아 대상 모집·분반 시험 전면 금지",
+      "press": "내외뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NcXdTbnNER0dBLUkzVUYzNDZxUExYNGZZVGdIV2x3QmJkNzlWQ3dQUTJCUk8xZDdta1ZuMDlMTTNtYlFjLTlETmRLZ1VfUGdkOTNhTnNIYTJwY2ItOXlHbXBnc2lBLTNhMkZFYk1n0gFwQVVfeXFMT3BvZV9GMkR2dmNRWTJuTngzQUNLaEhEV244ZW82NnZCMWNwWkR3a0hLVDhPVXVKZXZxeFlhdGJ4TnYzSFdtNzFVLVhwQ1E5M1pMeFdKTlhkZGJVZlFqcV95NUszU0FYQXdEYzJfZ19xRw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

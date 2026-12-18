@@ -467,5 +467,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "행정사무감사 착수 및 교육예산·재정 관련 동향",
+  "points": [
+   {
+    "text": "경기도의회 교육기획위원회, 2026년도 경기도교육청 행정사무감사 착수함",
+    "why": "행정사무감사 대비",
+    "refs": [
+     {
+      "title": "경기도의회 교육기획위원회, 2026년도 경기도교육청 행정사무감사 착수",
+      "press": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtekpidzVyMWFYY2hGQVo0MnYzel9UUC1qSDhtS2hSbmtkRVVlUmk0TEdQQ1I4VFJwY0loS2pxXzBHY1N4TDVEWDRXMUNna3JUU1BYM0xWT3VidGg1Q2JKWjh4azA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "안광률 대표의원, 조직개편 및 교육예산 효율화 논의함",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "[소셜톡] 안광률 대표의원 “조직개편 및 교육예산 효율화 논의”",
+      "press": "파이낸스뉴스 I 파이낸스뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44SXY3UUJ6NzhTNXlpLVZYT2daQl9QMEdYZG1GeU0tWXlZT21PNVdKX1F1WTRNQXlIMy1SbWdicjdnWUZhYzhNNm81dGR0NG5oSzIyWE5iT2lnQW1nVlNlMmJYeWNGa2o0MUHSAW5BVV95cUxOTmxYZVc5VVFvWmxpSFgwTzlNQWhIQmNOcWdlQ01xbHFUMHVEUHNfZzhFcXpGZnFOMjQxTUkwQVgzYTViaDZ0c2JuaVJFTk81N294VDE2YUx1S1VXZ29rSXhGejBlU0hnQlctSEZKZw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "지방교육재정교부금 개편 대응 긴급행동, 교육재정 개편 중단 촉구함",
+    "why": "동향 참고",
+    "refs": [
+     {
+      "title": "지방교육재정교부금 개편 대응 긴급행동 \"교육재정 개편 중단, 상생안 재검증해야\"",
+      "press": "베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FdnRJdkJ3dHV2SXhPTHNULV9iemh1WlRBN3E3ZlI4WWI5QWxRV0V1Z3JxYUFTOVFaRlo5M1d5eGQ4WENFVFgtd2ZYbDFCalRxTktSZGhWZmNUeWEyS2FodGFDNlkzQXNKSjFNdw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

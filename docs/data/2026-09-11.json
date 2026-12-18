@@ -527,5 +527,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정교부금 개편 논란과 법정전출금 검토 동향",
+  "points": [
+   {
+    "text": "경기도의회 이채명 의원, 교육청 법정전출금 전출 검토 논의함.",
+    "why": "예산 편성 영향 확인",
+    "refs": [
+     {
+      "title": "경기도의회 이채명 의원, 교육청 법정전출금 전출 관련 검토 논의",
+      "press": "ghtimes.kr",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pd1NoVzhjSS1sX08xNmZKWFRUM1NKbllwSThpSEw1YUg0a0tUUTBLYlBEaDJUd0VOaGNGN25YZExTRC1rcGdiT05rUWlLMmR4ZU1kQnh6LUJBR29HZHI0?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "전국시도교육감, 지방교육재정교부금 개편 반대 목소리 전달함.",
+    "why": "재정 여건 동향 참고",
+    "refs": [
+     {
+      "title": "전국시도교육감, 지방교육재정교부금 개편 반대… 국회에 현장 목소리 전달",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41VW5ITmdqanZJRk1sU3hHcFNvTEo2X0ZUS1lCRHZ4bjJHNk4zME5KUkg0Z3pjaFRvZ1JkWmZZdWtYZkZIc3Z5QXlTM3lwNXM?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

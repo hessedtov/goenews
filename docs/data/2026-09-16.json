@@ -503,5 +503,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방공무원 합격자 발표 및 행정·교육 역할 분담 관련 소식이 있음.",
+  "points": [
+   {
+    "text": "경기도교육청, 지방공무원 최종 합격자 383명 발표됨.",
+    "why": "신규 임용 인사 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 지방공무원 최종 합격자 383명 발표",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wSDR5TDBCSnZCRlZvamdqZ1Fkc2d4SGhGMVUtc0NWYWJveWFWN2ZlLUYtM3FxWDZxOGh6bjZDTmYzRWJYV1hVd2xZRV8wellwYW5QZkhB0gFbQVVfeXFMTXgyTE5PVUdOdlhDVlFWcmRWRWVIcVh4TFF0ZTVtbkgzaktXQ2RCd25md1pvMnRFbjlBY2ptbWlCcTlfNlRFeHROejltSVJpTnMyTUt6Q3hwRDdlUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "안민석 교육감, 행정과 교육의 역할 분담 구조 강조함.",
+    "why": "조직 및 업무 방향 참고",
+    "refs": [
+     {
+      "title": "안민석 경기도교육감 “행정은 행정 전문가가, 교육은 교육 전문가인 교사가 맡는 구조로 만들어야”",
+      "press": "수원인터넷뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE12V3g5RndOb0tQQzIwS3IyZ0VTS1RGVDZYSy1SMVRvM1JqNEV3WWJhQW5KUm93ZVFLZUtBZG91Q3JjVms?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

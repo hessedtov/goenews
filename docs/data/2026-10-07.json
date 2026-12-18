@@ -501,5 +501,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교 급식환경 개선 관련 협의회 개최 소식 확인",
+  "points": [
+   {
+    "text": "동두천양주교육지원청, 급식실 개선협의회 개최함",
+    "why": "학교시설 개선 참고",
+    "refs": [
+     {
+      "title": "동두천양주교육지원청, 안전하고 쾌적한 급식환경 조성을 위한 ‘급식실 개선협의회’ 개최",
+      "press": "경기북부탑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15eW8wM1plYUk3LVAwM2d3UUU4cExyWEZET21JZjNkcE1iY29xanhXaFZoSlBmQTBKWlE2REhCUVdBUk0tRnc4c0pmV0hkSURaeWhOWlJBWmZ0a016Vzc5N1hvc0FueDBadHliVg?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

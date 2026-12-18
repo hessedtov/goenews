@@ -494,5 +494,49 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육재정교부금 개편 반대 및 교부금 삭감 관련 동향",
+  "points": [
+   {
+    "text": "지방교육재정교부금법 개편안 철회를 요구하는 목소리가 이어짐.",
+    "why": "예산 동향 참고",
+    "refs": [
+     {
+      "title": "울산 시민사회단체들 \"교육재정교부금 개편 중단하라!\"",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BOTdNclg1UXA3eVNHNUlaWldmcHd3RVBfQ2w5RjZ6WXRRVnNiang2Y2cxMFZhYXFZdFNpT1VRMjNvUXBaelEzRjhmZGdjbnZhUGNlejc5UFJwanVjTE5ueGthN3RnemppbFQyeThRQndtelVIakxNedIBeEFVX3lxTE5BOTdNclg1UXA3eVNHNUlaWldmcHd3RVBfQ2w5RjZ6WXRRVnNiang2Y2cxMFZhYXFZdFNpT1VRMjNvUXBaelEzRjhmZGdjbnZhUGNlejc5UFJwanVjTE5ueGthN3RnemppbFQyeThRQndtelVIakxNeQ?oc=5"
+     },
+     {
+      "title": "\"교육재정 축소는 헌법 훼손\"...경남교육감, 정부 비판 '가통'",
+      "press": "OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjVVJkMGVoSlBLYV9tQU5SeFl1cnJ2MVAzYXE4cHUzTnM4enFYLS1vdE9ISnV5V1FycThiNk9VWXhDVmRqRVVPb1pRYUIxR3NIc0dNaE42Q3NJczR3X2tjX2tLekk0WF9HdGFvSHl2NUV5d01uLW5F?oc=5"
+     },
+     {
+      "title": "지방교부세·교육교부금 개편에 경북도의회 \"즉각 중단하라\"",
+      "press": "hcnnews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IRHZOcDBOUEZaNHhRS2pXbXRfU0pnSnJSVmRvMXQ2MXdWNU14cy10SzVfRG5mWVZvNU1yVko1UDN3cG5WbV8wN2xJMTBOdVhkTk04c2d4UE56QlFtbERsUkl2UnM5bTNEU2hr?oc=5"
+     },
+     {
+      "title": "울산 교육·시민단체 “지방교육재정교부금법 개편안 철회하라”",
+      "press": "iusm.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54aWNIZEdVcUZZeXlxMWZ4MUl0cHJzV3ZpdUlBS29RTVJnUHFOWEtCV3F2Y25Fb2VsaGpRaVg0MEJfM19ma05uODJheEhpRGlqUmQzdHl5X3dIRXlrcmZaY01xMVo5ZHlBYnfSAW5BVV95cUxQdGZQX3NLZHFiV1NWVzE4NlZSYThmVHFGVDFSNUF2cC13TlEzeklsc2V6cDZRUzZIREVmZ1lDMVFlc2ZzQlNZSC03QzRrbW5MUzhSRFExcW9QX0RwRUU4am5HZDA0cHdRQ0xhQU56Zw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "선심성 현금지원 교육청 8곳에 최대 100억 원의 교부금이 삭감됨.",
+    "why": "예산 영향 파악",
+    "refs": [
+     {
+      "title": "[단독] 선심성 현금지원 교육청 8곳 페널티…최대 100억 교부금 삭감",
+      "press": "에듀프레스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03Zk5OQzh6cDdxRVo3N252RTJjZUd0dTE4TkRrbk54VGVETzUzcGJtNXlzOHlMZHA4SFNrNnVqblpjN0VVbUJkeTM0Vm5tamRjT0xwSXlhakFWdURuek5qb25maXdIUGt3?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

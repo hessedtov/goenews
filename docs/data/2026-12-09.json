@@ -497,5 +497,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교 맞춤형 예산 편성 연수 및 교육장 공모 등 실무 소식",
+  "points": [
+   {
+    "text": "동두천양주교육지원청, 학교 맞춤형 재정 연수 실시함.",
+    "why": "예산 편성 참고",
+    "refs": [
+     {
+      "title": "획일적 예산 편성 벗어난다…동두천양주교육지원청, ‘학교 맞춤형 재정’ 연수",
+      "press": "경기도정신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53c2ZhOHR5RVFxcndiS3YtOFluWTlaOHMtc2NySmEyd29FdmtEM01TbEhWWTRpeTNCQkROdG9VVFpiQ2ViX1ozWndQVWY2NXV6TW45Zy1adHpuRFp5R19PTGNYaXhJN1E?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "용인·안양과천교육지원청, 교육장공모제 면접심사 실시함.",
+    "why": "인사 동향 참고",
+    "refs": [
+     {
+      "title": "지역사회가 교육장 뽑는다…용인교육지원청, 교육장 공모 후보 면접",
+      "press": "경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pRS1ISGRWTkpEVmllN3dfZ2hUeVQ3WE93NjN2Rmt6Q2FPWXZCcWhsX2EwbHpFc1Fmek5jbHUxOThFTlc1OEFwVDJ2aXNEMGRyX1pnbWtack5BeVptam5ENEJldmtRQ1dm?oc=5"
+     },
+     {
+      "title": "안양과천교육지원청, 교육장공모제 면접심사 실시",
+      "press": "경기헤럴드",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PVGJvQXJCanFGSFBRUVhMRG5VQXliUDNYdjNmUTJKUUJmcnhfNTZqVHROTlBnQjNSejhxWXZxbjZ2RDVYT1BXbEZiUGkzV3Jnclp4N0tHREtENUNrNFdTMnBrcWt6MmFRcXlUdXNuU1pVZFVDc01FcTljU0Y?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

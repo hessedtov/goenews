@@ -503,5 +503,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교원 개인정보 유출 및 유휴공간 조례 상임위 통과",
+  "points": [
+   {
+    "text": "경기도교육청, 교원 158명 개인정보 유출 확인 즉시 폐기 조치함",
+    "why": "보안 및 개인정보 관리 점검",
+    "refs": [
+     {
+      "title": "경기도교육청, 교원 158명 개인정보 유출…\"확인 즉시 폐기\"",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DX2Z2dFhyQmZVajlaRjl2MHZXM1FxOXFmNHZpaVNiM0I0NkgtamQ2RHBjeHEyZHh5dzA1V1RDQ2dsc2Y1dWZOTk9POW4zYTV1OWVhYndMSTc3c2vSAWBBVV95cUxNcUZ5dWJIQ2dxWW94NFNEZ0tpSExSQUg3RHR4QURTaWFoOHV6WGQ0SnVZMUQ0VWhUNEhyeW1PUWc5V2xrZ2pOMEgtLUhnMFFLMjlCbWQwLTJBNkM5b1VJdW4?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 학교 유휴공간 맞춤형 활용 조례안 상임위 통과됨",
+    "why": "공유재산 활용 정책 확인",
+    "refs": [
+     {
+      "title": "경기도의회, ‘학교 유휴공간 맞춤형 활용 조례안’ 상임위 통과",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTmN4eG9qNGhBT2hyRTlFX3dkMFh4VDd4ekJkUVRlMUp6eUpEb2RwRXNGS3Y4ck5fT3BCUWdXU3FYd3lrUXJGVXBCR1NsdlJWZGZPWUF5Q09ITVE?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

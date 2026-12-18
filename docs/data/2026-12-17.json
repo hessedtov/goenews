@@ -424,5 +424,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교권보호국 신설 등 조직개편과 청렴조직문화 경진대회 개최",
+  "points": [
+   {
+    "text": "경기도교육청, 교권보호국 신설을 포함한 내년 3월 조직개편 시행됨.",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "경기교육청 '교권보호국' 신설…내년 3월 조직개편 시행",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wQ3R3WHM2RkNyeHEybUlnX3paclhuQTlZakVtVDZJUjFQSi1rTlFTdEtBdDB6WmxKX1U3SHd2T3lvaGdQdXVFZi1oZnJaZEU4TG1MdTF0WklDZ1nSAWBBVV95cUxPaTRVYjdobl9yS0hnbHZlbXdScnFnVUwzZXRGdnloX3Fqc3VwemlJbG52aUNaSy1uYy0wSl80NWZxZkdYN0JMVUx0Rk0wRno3Q1Q0dVZXVTJSSnl4V0lUQ3U?oc=5"
+     },
+     {
+      "title": "드라마 ‘참교육’, 현실에서 나올까…임시조직서 교권보호국으로 승격",
+      "press": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8teW11TlQ0M1VvbU45dXR5NndVb3FOTVlXRmhnUmtuYmhZNldzTWhsLTRWM2M4UFpIT2pDUEFXakRDY3ZJQ3c?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 2026년 청렴조직문화 우수사레 경진대회 개최함.",
+    "why": "동향 참고",
+    "refs": [
+     {
+      "title": "‘경기교육 청렴을 잇다, 조직문화를 바꾸다’ 경기도교육청, 2026년 청렴조직문화 우수사례 경진대회 개최",
+      "press": "더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wVHVwN2VGSmFLbElkSUZCWHc4bV9PZmpSS1ZjeWszcTREUHdNX0hQMVl6Q1p6M1dGTUdIUjhfdmRxdWoxbW9qRUs4UQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

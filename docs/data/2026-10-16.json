@@ -492,5 +492,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "특별교부금 확보 및 교육재정 관련 소식이 집중됨",
+  "points": [
+   {
+    "text": "오산시, 운암중 체육관 증축 교육부 특별교부금 35억 8천만 원 확보됨",
+    "why": "예산 집행 확인",
+    "refs": [
+     {
+      "title": "오산시, 운암중 체육관 증축 교육부 특별교부금 35억 8천만 원 확보",
+      "press": "경인매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vQ0w5blQ4TW0xUGNlOHQ3ai1ZZnVrYWJuZEM2MFBZQ2FQVDJuZEdGMFdzQkczZ1NmTnhqMERpRDEwSnRDdDFCTnE4Ry12YUswbHE4QlFlQ20wdmRMV1RsSWx0bnlFMV9l?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "양주시 관내 4개 학교, 특별교부금 17억 4,700만원 확보됨",
+    "why": "예산 편성 참고",
+    "refs": [
+     {
+      "title": "양주시 관내 4개 학교, 특별교부금 17억 4,700만원 확보",
+      "press": "누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80aXNHQlN6eUd0bmxaOU5laXNuSlR6bWxHUmxaNUJsa29oaEhKODRFSF9sdmdjSkJMYTBvMXFiY1BsSFpvS3VmVTBoSkxOeUU0ODlPVDEyekVUSTNUcExJ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "연천교육지원청, 교육부 특별교부금 27억 3,900만 원 확보함",
+    "why": "교육환경 개선 예산 확인",
+    "refs": [
+     {
+      "title": "연천교육지원청, 교육부 특별교부금 27억 3,900만 원 확보로 교육환경 개선",
+      "press": "더시그널뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjcHRFTkhUZ3NBTElTdnptUGFNVXFMSXExOUZkN1FuQi1INmN0ZUJ6VWJpRHRPNHdWSGNHUGdHRFh1NXAyMHZLQ2NFUkM?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

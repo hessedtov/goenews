@@ -466,5 +466,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교사 행정업무 경감 및 시설 개선 등 실무 관련 소식",
+  "points": [
+   {
+    "text": "경기도교육청, 4개 교육지원청서 교사 행정업무 제로 시범 운영",
+    "why": "행정 절차 변화 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 4개 교육지원청서 '교사 행정업무 제로' 시범 운영",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtbnhEWFdQcy1WUnpLdEE3aU5uMms5Q3BsTFJkejVscnVjeG9udmdlZERfc0ViVFU4X1NZeDJraTMzV1dtZVBGa2RlTnJ1a285Zmp1ODlfR29GOVlLZ1FIMURn?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "최명진 경기도의원, 호수고 현장 점검으로 학교 시설 개선 추진",
+    "why": "학교시설 점검 참고",
+    "refs": [
+     {
+      "title": "최명진 경기도의원 개교 2년 차 호수고 현장 점검 학교 안전 확보 및 시설 개선 추진 > 뉴스",
+      "press": "더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1fYl9Zd1FPUW9xY3ZHR3FYSEkwOVpsd1FzMXFRNm1jS25hZDV4UGM3QXpSaDZqV2dkUmNFbmFsYlQ3OWc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

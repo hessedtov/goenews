@@ -466,5 +466,60 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육투자 공개 및 학교비정규직 파업 예고 등 실무 관련 소식",
+  "points": [
+   {
+    "text": "경기도교육청이 31개 시·군 교육투자 현황 분석 결과를 매년 공개함",
+    "why": "예산 및 재정 동향 파악",
+    "refs": [
+     {
+      "title": "경기교육청, 31개 시·군 교육투자 현황 분석 결과",
+      "press": "환경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Sb3ZkRnZiSUNGLUxvU0tpdjU5alRwM1ZaM3lJbmJ0MVNjZ3BwNG1PV1dyYi1ESXpwTm5iRm5mbVFjY084X0N3QUdPNnFMOGxYZ0pHdmQ2WXJXYlRRTlVwb1Z4eVUxaHZ1?oc=5"
+     },
+     {
+      "title": "교육예산도 성적표 받는다…경기교육청, 31개 시군 매년 공개",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zclZ6SG5XakdJNHlEYmFPbjRFcGlQRHpIOGdoeG1YMjZXRE12Z3JhVW05bnZCaVMyWm9CQWU3M1dseHRWZFZlYmdyWTJJeE1qYWQ3alBicERZMTZSWGNBT3l3NTFsV2k3WlNYNFVGQ1lxUjlNeV9GYtIBeEFVX3lxTE4zclZ6SG5XakdJNHlEYmFPbjRFcGlQRHpIOGdoeG1YMjZXRE12Z3JhVW05bnZCaVMyWm9CQWU3M1dseHRWZFZlYmdyWTJJeE1qYWQ3alBicERZMTZSWGNBT3l3NTFsV2k3WlNYNFVGQ1lxUjlNeV9GYg?oc=5"
+     },
+     {
+      "title": "경기도 31개 시·군 교육투자 격차… 부천 2.52% 최고, 과천 자체 예산 1위",
+      "press": "천지일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mSy14NDhtTkhTLVhLV3FXMHNQME93QWVmVFAwU0xmc0dJQ1Rlb0ZISldCVFNBVG1GdDhvNUpEQXhzaXFDdmc3QlFONkdub1ZWbnJIaUY0aFMtV1FySkxpMC1DM0thVDhxMmc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "학교비정규직 총파업 예고로 조합원 92.48%가 파업에 찬성함",
+    "why": "교육공무직 노무 대응",
+    "refs": [
+     {
+      "title": "학교비정규직 총파업 예고 .. 조합원 92.48% 파업 찬성",
+      "press": "에듀프레스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MRXR1d05VUEhTU2xCOWZmemdqZl9vZTJmOWdRTFdteXV1eVlLcFRxOWVIRVNYcFpFTk9acXludWpURjdXZGkzbEdHQi1tSFp0S2QyTXNfY2JKaEdfYmVyTHNvM0hwMDY0?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "평택교육지원청이 옛 송탄고 부지로 신청사를 개청함",
+    "why": "청사 이전 및 조직 동향",
+    "refs": [
+     {
+      "title": "안민석 “옛 송탄고 부지 평택교육지원청 신청사 개청… 새청사에서 평택교육 더 크게 도약하길”",
+      "press": "새수원신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ieTJma0wyV3JPNjg3Q3htY3FWc3JLM2haYnF4c2c4cHNNWVFEVFBXcFphc1VKZTJFdjREY2dKLTByeW4zNXlLdjhSa3AtcklYVUV3Y1c1ZjVRWnAyMk5RMUhqRThSdDkyUmc?oc=5"
+     },
+     {
+      "title": "평택교육지원청, 38년 만에 ‘새 둥지’… 미래 교육 행정 거점으로 도약",
+      "press": "뉴스팍",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5X2JGcU51a1htYk44dWFHN0NMUUlGbG1BeDZiVjZCOVNDdGxkNTdpaDhoNXBIR1hiWW4xemk4TWZNU05reWRVcERyVHRrMm5FRm1sZmRVS3FfMzU3RC1wbHBzRQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

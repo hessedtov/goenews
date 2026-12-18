@@ -537,5 +537,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "행정 자동화 서식 공개 및 시설 개선 특조금 확보",
+  "points": [
+   {
+    "text": "경기도교육청, 현장 제안 행정 자동화 서식 공개함",
+    "why": "업무 절차 변화 참고",
+    "refs": [
+     {
+      "title": "학교 행정의 똑똑한 진화 경기도교육청, 현장 제안 ‘행정 자동화 서식’ 공개",
+      "press": "뉴스 따옴",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DTTdBODh4SjNsVFpLWGlPUU1fSlpmZkhZMkZOUnB1NWt3RFFBWkg5OGctMjdENHRtSFpCT25COWlVZTczWTgxVEJsR2RDN181UVlaMHdDblh2aTNkd2FwQlhFeXNGWDkweFc4NmtJb9IBckFVX3lxTE5Wek1FOVJ0Ym84ZE9QWTk3VWY5YTROQWplV1hsT2tnVW9qSm5VcWFDYzJZRFF1V0RxeXc3ZXEwX1BxemtFd0dZNkVtUWROT2ZjVTJ1WW1HMzJCczBCVG9fYmotZHpjVVlrLVAyTFVWUzlvZw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "동두천양주교육지원청, 교육부 특별교부금 확보함",
+    "why": "학교시설 개선 예산 확인",
+    "refs": [
+     {
+      "title": "동두천양주교육지원청 교육부 특조금 17억원 확보…학교시설 개선",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UWGhDYlVtWkc2RDcxaXpNVGdOckJfUE9vNVN1Vkt0Xzh4R0JNMW40dGk3cWVHTXZabmxtdEVRRzhDcHh3QVZZU0hhdm1IM200ZHBvbkNldEowWnM?oc=5"
+     },
+     {
+      "title": "동두천양주교육지원청, 교육부 특별교부금 17억 4600만 원 확보",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WSWM3dXRZM1ZwS3FjU21Rb1V4cUx2Zk5OMGNNSklCcmNWU0QzTnlxZUJPUHJjWnR6aWQ2OV95cnlVVkFZWUo4VkVkUFZCak1td0FtR0t3N3h3MzIwR1lKa2NoR3o?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

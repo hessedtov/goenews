@@ -504,5 +504,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교회계 예산편성 지침 안내 및 재정운용 자율성 확대 연수 실시",
+  "points": [
+   {
+    "text": "경기도교육청, 2027학년도 학교회계 예산편성 지침 안내",
+    "why": "예산편성 지침 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 2027학년도 학교회계 예산편성 지침 안내…25개 교육지원청 참여",
+      "press": "신문고뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPb0NrWWUwQkM0bG1aTjdCd2VoZmw1azNsaHZGWld5dG5WM3BfZ1I2eklXTnkxai1PVzAyejRoaEc1c3dBOGM4?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 학교 재정운용 자율성 확대 지원 회계 실무 연수",
+    "why": "회계 실무 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 학교 재정운용 자율성 확대 지원… 25개 교육지원청 회계 실무 연수",
+      "press": "로이슈",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GSWVGV0JoOEs2bmJaV1lMWk5zMnVFT1hWSTB2TElWdWFsVHJmVmpGYlJUd3JEUnpkWWRsd0NsZWoxaHpxb0VoUHZ2MmxMNXZwZEZrM3RPNzMwcm5nRWRJTEh3bC1rcW5ma1UtejlWeWVnSjhodmtsajBn?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

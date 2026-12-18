@@ -514,5 +514,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "의정부교육지원청의 행정실장 통합회의 개최 등 교육행정 동향",
+  "points": [
+   {
+    "text": "의정부교육지원청, 2026년 하반기 의정부교육행정실장 통합회의 개최됨",
+    "why": "행정실장 회의 내용 확인",
+    "refs": [
+     {
+      "title": "의정부교육지원청, 경기교육대전환 확산을 위한 2026년 하반기 의정부교육행정실장 통합회의 개최",
+      "press": "메트로타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nd0JkcHBFMGxUbkRGLVBucHlreHpzcURLck9mSlo2MXJvNUs2SkpqenhPeElJTGJiSXpFRE5wajAzaEl4TzVhNXF2RWduU2hsT1hLN3hfdm4?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -512,5 +512,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "기간제근로자 소송비 지원과 인공지능 행정 연수 실시",
+  "points": [
+   {
+    "text": "경기도교육청, 기간제·단시간근로자도 소송비 지원함.",
+    "why": "노무 업무 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 기간제·단시간근로자도 소송비 지원",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIa0FfN1VqUld1RVhNd1ZfTUpsMkZ1V0ZPVGZLOHo4X3g0TmZ4MmtleXh4c3VPc01ua0RQTTYyS3BmMnZDckMwTjlXNXBjS2ZUWVNlQU9R?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "예산 분석부터 행정업무 자동화까지 경기교육 인공지능 연수 실시됨.",
+    "why": "행정 역량 강화",
+    "refs": [
+     {
+      "title": "예산 분석부터 행정업무 자동화까지…경기교육 인공지능 연수, 현장을 바꾸다",
+      "press": "경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94alhiWGpFN1NmZ2RUeHFQRlN0YmxLbHM4OWZaQXhMV0pGSnNnN1pRTUNKdWJYc2dMMFV5VU5ZeUFnd0NmNnZYRkpxemM0UzR5WmtIbTZaTXg4a0tBbDNiTHYyMURXa2Zra1E?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -455,5 +455,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "행정사무감사 재정 점검 및 공사현장 불법하도급 합동점검 실시",
+  "points": [
+   {
+    "text": "도의회 행정사무감사서 감사관 및 행정국 재정 관리 허점 점검됨.",
+    "why": "재정 관리 동향 참고",
+    "refs": [
+     {
+      "title": "손성익 경기도의원, 감사관·행정국 행정사무감사서 교육청 감사·재정 관리 허점 집중 점검",
+      "press": "파주에서신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlWW01ZkFBMDVpSWpDYnFzZHZkc183eERxN21vYlBtbTFpSTBsMGFJRXQ3WWdiQU5WV2gydFc1VUtzbEZiaE9WemlXeWlxZ2FockVHYl90SHVBMnBfVkp1UlIwbEtLcDA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "도교육청, 교육지원청과 학교 공사현장 불법하도급 합동점검 실시함.",
+    "why": "시설 공사 관리 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 교육지원청과 학교 공사현장 불법하도급 합동점검 실시",
+      "press": "글로벌뉴스통신GNA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tbEZhNmdYcGlIME5hZVp4TTRPQlE1TVJ5VkRHbWFaaE8xN244cDNSdXRjMnlSRE5UVlFMOTZVWjhxTE9ydWtxcXFTdXdVeW8yMkRMOHh5ZF82a0MzUENiN2pFaWhKb2wzc3NfNTBtemtteWpf?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

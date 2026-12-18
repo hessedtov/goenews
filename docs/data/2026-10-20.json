@@ -463,5 +463,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방공무원 인사 상담 확대와 적정규모학교 육성 지원기금 조례 추진 등 행정 현안 관련 소식",
+  "points": [
+   {
+    "text": "경기도교육청, 지방공무원 인사 상담 거점 6곳 운영 확대",
+    "why": "인사 일정 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 지방공무원 인사 상담 확대…거점 6곳 운영",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vbXRxZ1lZNHBKVTF2WmpJRExLb1dKdnFjNzRxMW40OGsxb2YzSFRnZi15ZUhlZzFfWHdJbWFUSkRES2I2bEU4UWlZQW91WDJjTzBEYm13?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회, 적정규모학교 육성 지원기금 조례 제정 추진",
+    "why": "조례 제정 동향 참고",
+    "refs": [
+     {
+      "title": "경기도의회 이주현 의원, '경기도교육청 적정규모학교 육성 지원기금 조례' 제정 추진",
+      "press": "HKBC환경방송",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TckFPcmVaakZfYUZTbTM3MDBPRGFOcDJOS2Z2VFNPczFJMHc3MEUxSGJfd0pZVkI4aGQwX2dScURURWZzWkJsblhaZE9wNkhJSWt2aHBVSTVQdFNxLXMyMy13Z1o0UmfSAWdBVV95cUxPU3JBT3JlWmpGX2FGU20zNzAwT0RhTnAyTktmdlRTT3MxSTB3NzBFMUhiX3dKWVZCOGhkMF9nUnFEVEVmc1pCbG5YWmRPcDZISUlrdmhwVUk1UHRTcS1zMjMtd2daNFJn?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

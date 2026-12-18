@@ -497,5 +497,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육공무직 인사 컨설팅과 학교 계약 실무 지원 강화",
+  "points": [
+   {
+    "text": "경기도교육청, 교육공무직 인사·복무 담당자 컨설팅 운영",
+    "why": "인사 및 복무 업무 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, ‘교육공무직 인사·복무 담당자 컨설팅’ 운영",
+      "press": "주간한국",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BMEdfTUxhTm5PMENqb2FRb1lIWTFTVXRoTlA5LVBDZDNURWQ4akhZM1RjZVFMNG1CclJReldXQmhtSE1ZanBTTWJ2MXdKLWtsNEZYdTdoQmdDQU1EV3JxNHlqa214cFByX1lWVExlT0V1QmRX0gF0QVVfeXFMTkEwR19NTGFObk8wQ2pvYVFvWUhZMVNVdGhOUDktUENkM1RFZDhqSFkzVGNlUUw0bUJyUlF6V1dCaG1ITVlqcFNNYnYxd0ota2w0Rlh1N2hCZ0NBTURXcnE0eWprbXhwUHJfWVZUTGVPRXVCZFc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "성남교육지원청, 학교 계약현장에 맞춤형 실무 백신 처방",
+    "why": "계약 실무 참고",
+    "refs": [
+     {
+      "title": "성남교육지원청, 학교 계약현장에 ‘맞춤형 실무 백신’ 처방",
+      "press": "경기매일",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZDlIT24yRFNxTXJUaTVGM2ZzNjlSNUVCT0ZIMURHdzBqRGJ1OWJVbXptWm53bGhHenEwZFlIWkg4RTA3VHRPd1JfMWlXU092SDUyWmdKUHJRZVEtVGk4Zm9Zd3lfTUU?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -486,11 +486,22 @@
   }
  ],
  "briefing": {
-  "summary": "",
+  "summary": "수능 원서 현금수납 폐지와 교부금 개편 논란 등 행정 동향.",
   "points": [
    {
-    "text": "평택교육지원청, 38년 만에 청사 이전…신청사 10월 문 연다",
-    "why": "교육행정",
+    "text": "경기교육청이 2027학년도 수능 원서접수 시 현금 수납을 폐지함.",
+    "why": "원서접수 수납업무 확인",
+    "refs": [
+     {
+      "title": "경기교육청, 2027학년도 수능 원서접수…현금 수납 폐지",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEV3I3U2ZlWURvYWtsTW5wVTAycDJWTTE3QXg3YWNEbDRzZDhvc3Z4SDkyOG9WeDlWSmQ5Vk10VVpOdkRoem9zVVdPcWJ6aktjOEtHUC1lVnMxTF9IcDBhYzlSQTlCRmNwOThWeUF6b3RaT1lBUEczONIBeEFVX3lxTFBEV3I3U2ZlWURvYWtsTW5wVTAycDJWTTE3QXg3YWNEbDRzZDhvc3Z4SDkyOG9WeDlWSmQ5Vk10VVpOdkRoem9zVVdPcWJ6aktjOEtHUC1lVnMxTF9IcDBhYzlSQTlCRmNwOThWeUF6b3RaT1lBUEczOA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "평택교육지원청이 38년 만에 10월 신청사로 이전해 개청함.",
+    "why": "청사 이전 일정 확인",
     "refs": [
      {
       "title": "평택교육지원청, 38년 만에 청사 이전…신청사 10월 문 연다",
@@ -500,28 +511,23 @@
     ]
    },
    {
-    "text": "경기도교육청평생학습관, '온동네 찾아가는 경기학부모교육 시리즈' 운영",
-    "why": "경기도교육청",
+    "text": "교육교부금 내국세 연동제 개편 추진을 두고 교육단체가 반발함.",
+    "why": "교육예산 동향 참고",
     "refs": [
      {
-      "title": "경기도교육청평생학습관, '온동네 찾아가는 경기학부모교육 시리즈' 운영",
-      "press": "newszoom.kr",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9OczZrcFhNcVo1WHZ3dlFqeElVZ0d1aURjS24wdTZMV3kxb3ZEVXZFQVZ1SjR0eThQMzdfa3F4RmF3cXJEeVE?oc=5"
-     }
-    ]
-   },
-   {
-    "text": "경기도교육청, 일산병원 ‧ 한서중앙병원과 병원학교 운영 업무협약 체결",
-    "why": "경기도교육청",
-    "refs": [
+      "title": "교육단체 '교부금 연동제 폐지' 반발…\"교육재정 근간 흔들어\"",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1bTNFcWFOSDRYanFYYUhhZXBMMUg3a3Z4RkZLWEswQXdUNHdwWTJoOXpkb2NiczhiLVhtaU9hU0pwNFh6Q3c?oc=5"
+     },
      {
-      "title": "경기도교육청, 일산병원 ‧ 한서중앙병원과 병원학교 운영 업무협약 체결",
-      "press": "ggjapp.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BM2sybkprYW1JQlFPc3hHSGtlNzdvZ2FEbVZUTmpfY0V4TGRNaEsyTi1yU0kzdGFwLWJpd1BOYkdaRWtrZWtKNVZKdzI1U1NndU9mWTU0Q0FrVi1wX3hxNkc1THB1OVFC?oc=5"
+      "title": "54년 교육교부금 '운명의 한 주'…내국세 연동제 개편 분수령",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYWjM4TmFUSDRObkZJSnBNeTNqaTY0VnpKQnRrTzNuR2ZzZEgxNU1nNEUwbG9SaS02UkVweUNZREgtZUoweUJVR3gzMklMVElPVVNyXzZVYmE2UUNCSDEyVg?oc=5"
      }
     ]
    }
   ],
-  "by": "rule"
+  "by": "ai",
+  "model": "gemini-flash-latest"
  }
 }

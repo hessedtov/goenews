@@ -453,5 +453,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교권보호전담관 조례 통과 및 노조 청렴 협력 등 행정 현안 발생",
+  "points": [
+   {
+    "text": "도교육청과 노동조합이 공정하고 청렴한 경기교육 실현을 위해 맞손을 잡음.",
+    "why": "노무 동향 참고",
+    "refs": [
+     {
+      "title": "경기도교육청-노동조합 공정하고 청렴한 경기교육 실현 위해 ‘맞손’",
+      "press": "수도권지역뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DSHVmS0RWWDgyT0pvY3hJaHJySnNaRlh6SDlmVFdqMnJocDN5NWNQSzhLbUhyUkpfcUhJWEpuTVB4dGNMVlo3SVlSWDlxaC1IMVlLaEo5TXRLR3J4aHlQSFZtOE9RV3Fw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교권보호전담관 운영 조례안이 본회의를 통과함.",
+    "why": "조례 제정 확인",
+    "refs": [
+     {
+      "title": "'경기도교육청 교권보호전담관 운영 조례' 본회의 통과",
+      "press": "컨슈머타임스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aOXdRV0xWYldianU4Vm52Z1NVbnNxRC11LUZxMHNWZGlKcXdvUnVLSkZxcGh5UmNpT2wyQ3pyeHk1OC1DckV3eWloTUYzMWdIdkNubTQ0UEw3YWtNN3pjblJkS005OWtVYmc?oc=5"
+     },
+     {
+      "title": "교권보호전담관 운영 조례 ‘경기도의회 통과’ 순풍 탄다",
+      "press": "경인일보",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CNnh2cC1GTTgxcG52QVdxZndyYXNmaGpXTmhyNklucDRPOVlEMmpERjJNbkVxdUN5eWJZOXBGbFF6aHRLeDN1Rk9va1l4TXJkVXc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

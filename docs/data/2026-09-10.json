@@ -525,5 +525,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교복합시설 확충 및 교사 선발 계획 발표됨.",
+  "points": [
+   {
+    "text": "2027학년도 공립 유치원·초·특수교사 1336명 선발됨",
+    "why": "인사 및 정원 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 2027학년도 공립 유치원·초등학교·특수학교 교사 1336명 선발",
+      "press": "인천일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92VXJGcEtsdE1zT1kyTkpadkdWa2hKRUlKT2dwbUMxdVprRHNOMFZyMEZLLTRaRTRjcGNobHJGTGxyMENvUFhLaGoxZUZ4VEF1NTlaOUE0RDVjZTVWOGg5TGxUUzdoWFhSTjBOeGZDT3U?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "10년간 학교복합시설 100개 조성 추진됨",
+    "why": "시설 사업 검토",
+    "refs": [
+     {
+      "title": "10년간 학교복합시설 100개 짓는다…경기교육청-지자체 맞손",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGOFZINENTOHJzbzFIR0NINENOb0duTTVhajJ6RDI0bnZnRUdhYWFxUnZXVlZUQ0tLU2NTbkRmNGt1Q0ttVEYybXVid1h4Q19OOE9DRU9IUjFqRU1jaGlPcNIBYEFVX3lxTFBGOFZINENTOHJzbzFIR0NINENOb0duTTVhajJ6RDI0bnZnRUdhYWFxUnZXVlZUQ0tLU2NTbkRmNGt1Q0ttVEYybXVid1h4Q19OOE9DRU9IUjFqRU1jaGlPcA?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

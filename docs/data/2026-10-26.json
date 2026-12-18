@@ -482,5 +482,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정교부금 개편 및 예산 지원 동향",
+  "points": [
+   {
+    "text": "동두천양주교육지원청, RAS 동행길 자율예산 100% 지원함.",
+    "why": "예산 집행 동향 참고",
+    "refs": [
+     {
+      "title": "동두천양주교육지원청, RAS 동행길 자율예산 100% 지원",
+      "press": "기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DYkhpdjV4OHNVX3pGeU15d0g5Y1dMWEM3V1l3TVVOYXlOMmx0YkQ3bHB2NnNyWFo1UkplZHJxTV9MXzR6bVgxQUJRQ29hZ01NWmJwbDVYdE0tZVhqU2NTbUIzMUxXUDRoNUxfejVnNA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "지방교육재정교부금 증감 관련 추경 반영 보도가 나옴.",
+    "why": "교육재정 동향 참고",
+    "refs": [
+     {
+      "title": "“지방교육재정교부금 7.2조 증가? 추경 반영하면 2.43조”",
+      "press": "미디어생활",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15eU1zYkhFQ3FDcE1ucjEyRVNiNTZnaVMtbVJ6bHQzeW02Zm5ManJSYzZkb29EZ1JUVTVZTUdPbGF0U2JMNzI4X0lycG9lTU15TS0yZXJKOWJKWXFYWm1OM2pKN3dmVmNJRFA0eGdlQQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

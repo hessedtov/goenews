@@ -462,5 +462,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교비정규직 총파업 예고 및 교육지원청 분리 관련 동향",
+  "points": [
+   {
+    "text": "경기도의회 행정사무감사서 교육지원청 분리 준비 및 교육장 공모 점검됨",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "경기도의회 정석원 의원, 행정사무감사서 교육지원청 분리 준비·교육장 공모 절차 공정성 점검",
+      "press": "경기탑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYkxrZ3h6dHVfLUg4dDVlSDl2WEJEWmhBTm5pUVJZREVSd3hEdG93MFZHMEpTN3M0bkpGdlFqM3ByUHFISVRTcjNYbW56Wmp2cWlRWXRTVVllWEJiY2tKRXZkYklQdw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "학교비정규직 연대회의가 교육교부금 개편 철회를 요구하며 27일 총파업 예고함",
+    "why": "노무 및 급식 일정 대비",
+    "refs": [
+     {
+      "title": "학교비정규직 27일 총파업…\"교부금 개편 철회하라\"(종합)",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1X19DSTU5Yy1LbFRzMXVkbkVjbkxKUkJvcmdNS0VkXzd1MWNFb21PTER6bGltZzNBQXhPVkdUQ0h0X3ZkT01IaEVlclBLcERjdFZKMnJWSm1hQUJ3aGFwTtIBYEFVX3lxTFB1X19DSTU5Yy1LbFRzMXVkbkVjbkxKUkJvcmdNS0VkXzd1MWNFb21PTER6bGltZzNBQXhPVkdUQ0h0X3ZkT01IaEVlclBLcERjdFZKMnJWSm1hQUJ3aGFwTg?oc=5"
+     },
+     {
+      "title": "학교비정규직, ‘교육 예산 지키기’ 27일 총파업 예고",
+      "press": "참여와혁신",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwaUtxYWdFLXJfVGFtbDZlOEFoZjhlWXZFZklWa0U3eVgzMjlFeWZYVThFZFA5REJCRlRrMGpjejZjSE5FR1lBTlFJMHIzS1M5b0xCQXpDY3V1LWc4bHdMXzdmQzNpdE82QW50Ulln?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

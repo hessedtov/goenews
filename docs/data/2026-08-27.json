@@ -568,5 +568,53 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육교부금 개편안 논란 및 교육계 반발 지속",
+  "points": [
+   {
+    "text": "지방교육교부금 개편안에 따른 재정 부족 우려와 교육계 반발 확산됨",
+    "why": "예산 영향 검토",
+    "refs": [
+     {
+      "title": "'교육예산 확대→축소' 달라진 최교진? 지방교육교부금 개편 파장",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zTkhCUVJzTGx2Wk1mdDFlMmlhNmNYUTVYWlpGdmVrMlppMmIxTkEwMzNLSE9WSmQ5U0RyOVJXUXNSaW5LM0E?oc=5"
+     },
+     {
+      "title": "내년 교육교부금 20조 줄어드나… 고의숙 제주교육감 \"미래교육 기반 흔들려선 안 돼\"",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QUEowS1VVNFdQQWY0VXhZNkRubUpTTzZQSm1nYkFhQXV4SkkxWElldFV3SGFjRmdzdkJKNmRSMktmWEdENHZzNUJiSQ?oc=5"
+     },
+     {
+      "title": "교육교부금 개편 반발 확산…부산교육청 “현장 상황 반영해야”",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oRUVWeEpjUDMwRUFDQm1NRkpDaGdwaXdnaG1mM1lYRHJKdkp3azNsR2lUZER3dDZpcEpybVl2MWhZMm9peGYya0FMb1YxQUU?oc=5"
+     },
+     {
+      "title": "\"노후 학교 어떡하나\" 부산교육청, 교육교부금 개편안 반대",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fVDlVUFl0cVdUSW1iUTU5RFZOZkxjeWpkbGZMaVNqOEZicVRqUHQyQThZdFhzZ3RaS2NFeWhVaW9hLXN5a0E3X2NSSVY5Vl95ZTVqNQ?oc=5"
+     },
+     {
+      "title": "교총, \"현실 모르는 탁상 산식\"… 교육교부금 내국세 연동 폐지 전면 철회 요구",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hU0FoY2xXMWxWNm9vbGRKM1dMY2VDQWs5TVE5Tl9oMWdNNGVub2ZOdkRUbkhKVGQ3Y3d4U25DUnZKTElpZWEyck9STQ?oc=5"
+     },
+     {
+      "title": "교육계 “결사 반대” vs 재정계 “반쪽 개혁”… 샌드위치 된 교육교부금 개편 가시밭길 예고",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjNllCNE9ycFlFTkxMUlU2UHVtSTVZMk1NZ25WSk1Kd1lZVlZyX3ROUXVjQmR0bU40eFJVdTNVZld4OFp5aXc?oc=5"
+     },
+     {
+      "title": "지방교육교부금 개편안에 '1014억 재정 부족' 우려…경남도교육청 보완 촉구",
+      "press": "newfilenews.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaGhkeDRXcjFCektsM1NHSkJkNG5YQWFVWExOX09kRW5Fa1BmSndRTFVXckFRelRyME10V3JPcXF4QUFMdTdtVTFXRUF6SzZUUGF3OHkyanVKTnRicU5qa2tnSElsNkN5ZE96VE53?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

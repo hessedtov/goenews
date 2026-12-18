@@ -521,5 +521,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "대설·한파 대비 학교 안전관리 체계 강화 등 행정실 실무 관련 동향 안내",
+  "points": [
+   {
+    "text": "경기도교육청이 대설 및 한파에 대비한 학교 안전관리 체계를 강화함.",
+    "why": "학교 시설 및 안전 점검",
+    "refs": [
+     {
+      "title": "경기교육청, 대설·한파 대비 학교 안전관리 체계 강화",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qWnZYNlNpRTBKWjdnNWhaNTFXR1NyUEltSHZUd0JMdV9qVEtvdGM1U0ZTd0p1U0hmdFYzeU12SktseEFCUkdCcGZHb09Dd1ZlQ2hQRU80dU9fRE3SAWBBVV95cUxNaDYyYld0WV9oeVllcDdBTG1fbDVJVUJEUVhWZ3B1M28tQTVZS1RYZkhVbVlIZ1RpaHMwVjFvaU50X05QakRqY1o0V1dkcnBpcEJVMWtVeHRfTVFLN0tuUFo?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

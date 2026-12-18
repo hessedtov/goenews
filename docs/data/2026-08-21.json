@@ -541,5 +541,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육교부금 연동제 폐지 추진 및 소규모 교육환경개선 예산 지원 소식",
+  "points": [
+   {
+    "text": "정부가 55년 만에 교육교부금 내국세 연동제 폐지를 추진함.",
+    "why": "예산 편성 영향 확인",
+    "refs": [
+     {
+      "title": "교육계 반발에도…55년 만에 교육교부금 폐지 가닥",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52UXdPbDFuN2kwalZ0eFVzVGIzSUhQRFpYQjhCdnFuUzJ2OHBvenZCbnR1eWJWcl9iLW82Y1gyWXo1RmpFQkNHdnBCUDRWVDMxMTlDVQ?oc=5"
+     },
+     {
+      "title": "교육교부금 ‘내국세 20.79% 연동’ 54년만에 폐지",
+      "press": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XZHpLWnZ4aXF2ajd1SW8zLVB2ckRtRmo3SUc4dWxjSnQxYnlqTk40Y3BDSHB1UkRGaVdNMnBIaWs4bWVsWnJqMzc0X2lkbDRZS2huRFRhcWxqVDc5QS1SU3ZRYnJhNm1KTXUxNm9xZGxsMVJOdWfSAWZBVV95cUxOeTg4WGhOaGtIMzhmcmk1Y3NQTUd1RnhUUDdCaFdCcWFxT19wNnVGdnFXa1V2aUZvWVRsY2hCNWtpNHZpNm1JVzBHbHZQLU1rZ2tybEtiNVRIckIxaWw5cVkwMWdneGc?oc=5"
+     },
+     {
+      "title": "55년 만에 교육교부금 연동제 폐지…'100조＋α' 미래대응기금 곧 공개",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HVDZkbk9oa0x3RUVuV09xZklBT0JFVnVaTGJmLVpBMnJ1MUVlMEpQZnpQLXA5NHhtLWFzMVFVczhNaXZ1Vlk1Q29TT05xQmtVeVRRb9IBWkFVX3lxTFBKczh4WS1qamtRU0JUb0lOZVh3RDY5ZDhPN3dyNnMzU1hGTjBuLUNjX2lZQ2lOelotS3p6TElaOHlZSHZlY3B2WFgtR2ItN3UzMVZYRnktV0dQZw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청 소규모 교육환경개선 8개교 선정으로 예산이 지원됨.",
+    "why": "학교회계 예산 반영",
+    "refs": [
+     {
+      "title": "최만식 의원 경기도교육청 소규모 교육환경개선 8개교 선정 이끌어 억대 예산 지원 > 뉴스",
+      "press": "더코리아",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBkbmpNY1FmQ1F5N0N3SWNqemUwNjd5WFhrb0ttVjJmSXNaZHZyaWpidnMxLTVmWnZOa24zTFpvcnNsYnc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

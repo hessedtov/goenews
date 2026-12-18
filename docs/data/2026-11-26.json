@@ -534,5 +534,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학원 행정처분 및 학교비정규직 총파업 대응 등 현안 관리 필요",
+  "points": [
+   {
+    "text": "경기도교육청, 심야 교습 학원·교습소 75곳 행정처분 실시됨",
+    "why": "행정처분 동향 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 심야 교습 학원·교습소 75곳 '행정처분'",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GZUsxUTlJb3dEQTNxcFVxOHpTODZqQ1o0UUVyVEl4NUdUWEU2MmpLU3ZWM3BkNnM5QmN5YzV1cFFKSWpndEpTRl9DTGN4S0tyVkd6S3RCTFhCbXZ1Um5yV3VB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "학교비정규직 4만 명 총파업으로 급식 및 돌봄 비상대응 추진됨",
+    "why": "노무 및 급식 비상대응",
+    "refs": [
+     {
+      "title": "학교비정규직 4만명 내일 총파업…교육당국, 급식·돌봄 비상대응",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pUmg3YVB2N043NU1JVEFBaFFjdVVIMUUtZDhJRnRFNV9mQXNpZVcwbUtHcXZ5R1BCSVh3d3pzeG0xWUxwMDZnZDNZOERjeGs3M1h5QTZnR1gzVEXSAWBBVV95cUxOVUR4U0lzXy1BWWpqbFhQVnBWd0tvWHBfSHpDZHVwZi1ZV1VMdzRreHVtN2FuVmNURFAtUUxLYXM1QURQUzU3UmZ0TlBRUHVrN29EOVJmcFlzQlBiUzV1clE?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -517,5 +517,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "계약심사 사례집 발간과 업무경감 조례 통과 등 행정실무 관련 소식",
+  "points": [
+   {
+    "text": "경기도교육청, 계약심사 사례집 발간으로 교육재정 운용 효율성 제고함",
+    "why": "계약 및 예산 집행 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 계약심사 사례집 발간...교육재정 운용 효율 높인다",
+      "press": "세계로컬타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTk5YejdfNmxrYlVfMlNrRGZCdE5fSmJJeWx3alVqWU01SWJlSU0za2xTOHBoU3NHMTk1azdlT0psYUJQQ0FYWDdYX21LQ3JCNHdxSi1SU1o1SllkWXfSAV5BVV95cUxNSk5OWHo3XzZsa2JVXzJTa0RmQnROX0piSXlsd2pVallNNUliZUlNM2tsUzhwaFNzRzE5NWs3ZU9KbGFCUENBWFg3WF9tS0NyQjR3cUotUlNaNUpZZFl3?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청 학교 업무경감 지원 조례안 본회의 통과됨",
+    "why": "행정 절차 변화 확인",
+    "refs": [
+     {
+      "title": "경기도의회 김선희 의원 대표발의, '경기도교육청 학교 업무경감 지원 조례안' 본회의 통과",
+      "press": "경인신문",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85Tmltd2hRZGFMdG5EQmsxOXBaMnVJZWpwUWNaQWdobW0wNlB6aWhfY2VvNUlzaUhiaFFUOFVLYWpCTzBDQ2VWdGtKelNBekFya1hZdFZnYzJlVE15UUV0YVJZMnN3N2M?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -558,5 +558,59 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정교부금 개편 관련 동향 및 검정고시 결과 발표",
+  "points": [
+   {
+    "text": "경기도교육청, 2026년 제2회 검정고시 합격자 발표 및 합격률 89.53% 공개함",
+    "why": "검정고시 업무 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 2026년 제2회 검정고시 합격자 발표…합격률 89.53%",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVMlIxZFpCUGZIOHYwTDZwREthckgxOGc1SWFRMmp2X2VDdnZ4d19oMGNsZWJveUlwNE1CYk11V0xkaER6UjVXMFVka1luSG9SekhnXzJ5U2RVUjQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "정부의 지방교육재정교부금 개편 추진에 따른 교육계 반발 및 입장 확산됨",
+    "why": "예산 및 재정 동향 파악",
+    "refs": [
+     {
+      "title": "정부 지방교육재정교부금 개편에 충북교육계 집단 반발",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kdzFha1JNLXNrb3hWSmtQdUVfS1I1MWhTWXpZU3ZIQ1VLMHRqdldXV21CX1FpMjRvX3FEQWVTdzBiellRa2c?oc=5"
+     },
+     {
+      "title": "국가중심 국·공립대총장협의회, 지방교육재정교부금 개편 촉구",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Waks5SmFlYU1BaFlyWGVNdGhZMDdzSjgyTzlGc3cwTDlJcFRFV2xBT2ktX2lBTENNRXBOU04tRXZnWjI4VTlSaGRvT01VbnZfZzdFRGFhSmFZQXfSAWBBVV95cUxPT01nTFpmR25pbENiZHEyWm9adXNpb1J4SF9kcDI5NkVOZlQxM2g5Z3hUbkFVQnV1MzBFcnpwdndna2p2THYxbUU2RzYtYV8wQlVwcVlCb01yeXhVaVZrVFc?oc=5"
+     },
+     {
+      "title": "충북 교원단체, 교육 교부금 개편 반대 한목소리…\"현행 유지해야\"",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OS2lpLTNQWTVVSGFFTUx3RUN1N201azhBMmtfbUlxTG5aVlBHSzV3a3F6cUlFTWw5bGZsQ3pJSFlnd2pIc180ZVZTRlhvS3lTRUk2bWlZRzdPbWNVcDVPZNIBeEFVX3lxTE5aRl9LTWVZUkozMmlweTRzdnBQVWxicTFXcW1veVE4U0RWdlM4ZzlCQmNnSmk5dVdNQlpXMW1NZmV3V3FpSlhPcHdYYVhteW1za2FhNmJOd0puTS14TXRhdUtpOVpWc0JZaTFtVk10RjhHWlNYMGV1Rg?oc=5"
+     },
+     {
+      "title": "\"지방교육재정교부금 개편 중단하라\"…충북 교육단체 반발 확산",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ELUlTSUJpRUVRZzNUczJpZnR0NGhaeW9xVTNnczhpV2xTeURPXzljbmhhdmVnVkVkN1pJbmxzX2s1U1NYOTVhY3pFTG1IWHpBZnh6a1FHRmVEVXJpUGt30gFkQVVfeXFMTjlGaWpXcmpYbEdZM2owVlc3UWQzQ1owWUlzT29FaU9OWFVpTmpVelRZWG5xRUw5NDB5RDNCUmdEMEFMVmRTdFREQVBXd0ttOFR0UUxHNk9icjdjYXB6ajJYd0FJWQ?oc=5"
+     },
+     {
+      "title": "세종교육연구원 \"지방교육재정교부금 개편, 충분한 숙의 보장 해야\"",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uLXBKdVRHMnU1b0RSV1JmOHV2NFd0dGk1ZDkwbDJBTExveklhYzJtNHk1SUh4ZWV6ZHpLVVZPSGJla0RfN0ZOUUg4VQ?oc=5"
+     },
+     {
+      "title": "임경호 공주대 총장 \"지방교육교부금 개편으로 고등·평생교육 투자 확대해야\"",
+      "press": "hdnews.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ac2pfZ3RvY0RpMnRtcDFON2hhZHJNYk1mQzExWVg3LVFMQlQyWU5hOWpYZVVFcmIwS2FGeEsxMWxELUt4dTVuZXZRS0pRNlZVSVVhOTVjMVFKRjhLcHNveGJwc3dmQmhmeG9z?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

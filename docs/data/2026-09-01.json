@@ -539,5 +539,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "유치원·어린이집 업무 편람 발간 및 시범교육지원청 행정업무 제로화 추진",
+  "points": [
+   {
+    "text": "시범교육지원청 선정으로 교사 행정업무 제로화 돌입",
+    "why": "행정업무 변화 확인",
+    "refs": [
+     {
+      "title": "안민석 경기도교육감, 시범교육지원청 선정으로 교사 행정업무 제로(ZERO)화 돌입!",
+      "press": "대한민국교육신문",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UVmxMZ3I5LTFuWkRYVkdTWHpHbFRTR0VXTk1hbkZ0UmtjdTBWZjRpQlJWUWJSZ1NERXY1dTd1bW5NVlFCRFhKQVpJRDR4VWMyb1F0WDFhWjFOcVY2UzlOelA5TQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 유치원·어린이집 업무 비교 편람 발간",
+    "why": "업무 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, ‘유치원·어린이집 업무 비교 편람’ 발간",
+      "press": "인천일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54OTIxM2NxNGNqa1FybTBvc3lVbk90UWd2djJ3R21SMFRWU3BlWV81T2VGemg5MjNSMmk4QWVuNFFTX1dJQVBaLVF5bW9SV1RXcWxjVE43dWpHU044VVdnb3VGeHYyY290ekl1bG5pWG0?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

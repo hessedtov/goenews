@@ -477,5 +477,49 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교복 입찰 담합 근절 및 교육교부금 개편 대응 관련 동향",
+  "points": [
+   {
+    "text": "경기도교육청, 교복 입찰 담합·비리 근절 위해 25개 교육지원청 신고센터 운영함",
+    "why": "계약 및 신고센터 운영 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 교복 입찰 담합·비리 근절 나선다…25개 교육지원청 신고센터 운영",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vSElwVUNlWjEzTkJxYXJyUXdsSU85ZzdDX2ZsLWJCY1hVU2FrSnVqRGdITUlORkZNY1dGdzlGWUQwRXRiVzlkRkRXb1p6WmJweEdWMWRuT0xNdDA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "대한민국교육감협의회, 불합리한 교육교부금 감액 기준 개선 요구함",
+    "why": "예산 및 교부금 동향 참고",
+    "refs": [
+     {
+      "title": "교육감협, “교육 지원 ‘현금 살포’ 아냐… 교부금 감액 기준 재검토 필요”",
+      "press": "한국대학신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zVHJGMGJ0WEtCcFFHbmxkUzVTN3JYYXd6bVV5NHUxZ3pxQXVwblItNUowejBPOVJpYmpxU2Uwa0xwSEpVQ1hyc3dFdGRNdVIzRHBNUWFPX2lZS2dsQmw5S0FVcXRSUQ?oc=5"
+     },
+     {
+      "title": "대한민국교육감협의회, “교육지원은 ‘현금 살포’ 아니다… 불합리한 교부금 감액 기준 개선해야”",
+      "press": "시사뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRelFEaTAwTVd0a3U2cXdJMmtjLU9wWWRkRGp1aFA3dkJUa0I1RHpqR1dmcjQtdmQxX0ExTmNheWwzOUtXRUtpSGlRTV9SY0pqRWwtWDl0U2VMYUZXRE8zSjh6bw?oc=5"
+     },
+     {
+      "title": "교육감협의회 “현금성 복지 이유로 교부금 대폭 감액은 재검토해야”",
+      "press": "경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13RWJ1U1M5Mm1pOW90bG1XODVLNVZSbHRieEVkemZNV21rM2J1RzlmZmNNQW9jVWhMTTlpbnlMNzBPTnRaMVZLdTJ2aGJldnJYcTVFTHhmQ1FYQQ?oc=5"
+     },
+     {
+      "title": "\"불합리한 교부금 감액 기준 개선해야\"",
+      "press": "충북일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DM0ZNS3dNVE5wTDN1aUpDTWxoVk40bFktc3RubGZhX0xxN3pRa1hmcmhLdzdnWDhLUjliaTl6SU1QRzBNcDhCenVoVnhYNFJ4N1NyMktJZ1ZPOWxGUlVkM3hB?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

@@ -488,5 +488,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "신규공무원 실무 교육자료 배포와 평택교육지원청 신청사 개청",
+  "points": [
+   {
+    "text": "경기도교육청, 신규 지방공무원 성장입문서 6종 배포 및 보급",
+    "why": "신규 임용자 업무 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 신규 지방공무원 ‘성장입문서’ 6종 배포…전산직 분야 신규 추가",
+      "press": "월드장애인사랑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRVVZIdmJrQlV3d0VIZDJFdTYxLVJLOC1FNTlxNTFmSkU1UllrVVAzWWdoV01TZlprVWxHeWZ1Uzk4ZFA0OFdWU2Rfb2thLUh1V25XWnduZTh4RllFVU9ESTFrWjN4REpmMkkyd3JmVQ?oc=5"
+     },
+     {
+      "title": "경기도교육청, 신규공무원 맞춤형 교육자료 '성장입문서' 6종 보급",
+      "press": "누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rcWRhOXVuLTJjTzg0ajNxbHVNTEZ6S3FielQzaE01WEd2R1o3ekVjQ2RzOWRPbGhHOW1XMzNWb2NUZzRxbW9IUVh2Z1gzLThvY3NkOUZSNG56RERl?oc=5"
+     },
+     {
+      "title": "경기도교육청, 신규공무원 실무교육자료 6종 보급",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1TGhOM0NKYUwtRERTYTRYeEd5QlRoOG45ZlhfSmpzSlloaUdrb0ZvYkhZWUs3dTdiZUtYN05kTXowdGlmQTZ6TzVDaVljc0cyMmdGRDZwcnJXcjdBWEo0NkNn?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도평택교육지원청 신청사 개청으로 새 출발",
+    "why": "기관 이전 동향 참고",
+    "refs": [
+     {
+      "title": "경기도평택교육지원청 신청사 개청…\"함께 여는 평택교육\" 새 출발",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0WGprSmp6d0pSdG5aQWJqQnZEd0RYOHkyeWw0bFdGakdJMHgxMWtGX2NZZzNfMjFmbXA0cTNlZWsybF92ZS04LW8xaUZTT20zVzJNV1NwZ0JTbW1Z?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

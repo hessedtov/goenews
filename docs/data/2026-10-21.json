@@ -518,5 +518,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정 및 법령 개정 등 실무 영향 사안 점검",
+  "points": [
+   {
+    "text": "교육감협의회 등에서 지방교육재정 안정성 확보 협력 요청함",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "교육감협의회, 국민의힘에 지방교육재정 안정성 확보 협력 요청",
+      "press": "핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Zblhya3ZPWjY0RVFjMkMtakxNYXZxLWdrcGIwZmtLaWhad1FkTkhRTVo1UkZSYlNNUUJYT1JJTnotYlBJdmhrTVRjalZZN1E4QV9HT24zRU1MbDN2d2hiS1lETGQ5LWNRZ21qVlZnYUlCTjNYbkg40gF3QVVfeXFMTlluWHJrdk9aNjRFUWMyQy1qTE1hdnEtZ2twYjBma0tpaFp3UWROSFFNWjVSRlJiU01RQlhPUklOei1iUEl2aGtNVGNqVlk3UThBX0dPbjNFTUxsM3Z3aGJLWURMZDktY1FnbWpWVmdhSUJOM1huSDg?oc=5"
+     },
+     {
+      "title": "충청·호남 교육감들, 국감서 교육교부금 안정적 확보 호소",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GNFdGckF6TTVYVjhBd3NYckNTVnRWaGRrdlRWSHFUeWRfSGx6cjE2VVFJczhmSnBaWjBZWHJtN2MtM21oSWVPa18yZGpiQndudFFraEhPQVBBS03SAWBBVV95cUxNNnA3cFdjUHZnd3llRUV3RkZkVDltdk5xZ2hkMWRMR0NrbnhDbmhqbTJ1cFktYURELWJMNFNXb19aZzluSE5NOTdoTnFWYjdwUzhwdDF3VE1uTTlWdnNiZkc?oc=5"
+     },
+     {
+      "title": "충청권 교육감들 국감서 교육교부금 개편 우려 한목소리…\"신중한 검토 부탁\"",
+      "press": "대전일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZWnI0QXdFUkppbXpDWTNyZmRRR0FJZnFkajlqWTdxQ1h1aGVHSDNmcnF0NTM2SkcycFRHS3hCSy15ZnFrdjMyczdZZDNNNFdsa1dITGVLQUZ4YVFIODNVa3M1dVBpcGVDdk5VcTJsYw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육부 초·중등교육법 시행령 일부개정령안 국무회의 통과함",
+    "why": "법령 개정 사항 확인",
+    "refs": [
+     {
+      "title": "교육부'초·중등교육법 시행령' 일부개정령안 국무회의 통과",
+      "press": "저널25방송",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81UnA4VVZWd2lJZUF4X0RKMVF5clJweFVwQnJpNGxtcGp2UzVnZHU4TjRaeGdPTGtmVzRpTnNhSWFNdXVyQ1RDRnB0ei1kbEczNlkyTXFpUVFSRy1MTDhZblJIdS1ucDRCbmQ2Rg?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

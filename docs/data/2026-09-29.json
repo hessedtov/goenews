@@ -506,5 +506,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "에듀파인 국제표준 인증 및 고교 평준화 설명회 개최",
+  "points": [
+   {
+    "text": "경기도교육청, 2027학년도 고교 평준화 배정 방안 온라인 설명회 개최함",
+    "why": "새 정책 일정 확인",
+    "refs": [
+     {
+      "title": "경기도교육청 '2027학년도 고교 평준화 배정 방안' 온라인 설명회 개최",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2bnlxbExBNVJkWVVhdlVJVExTZXdhSDVTdnJxU2xUWEtZMWFJZ3VkSlZtRnMxcDNYdlgzWHVYdE0xMXN1VGc3eGN0R2ZGOElyNE1UX2FXaElpbTU2?oc=5"
+     },
+     {
+      "title": "경기도교육청, 2027학년도 평준화 지역 고교 배정 설명회",
+      "press": "enewstoday.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aMFMwSllFWjFSZkxmcm42LUU1eDNBUUpSY0hrVWdaVWdWRS1ZZ0M3Q3k0QlhLREQ4RUxyaVNqYzd0VUN0RW8wSUNwbDlybmlqaWVsRUxhQUhiSEI1ZnBObTFPUTNWN0pUOENSMGdidThESkRK0gF0QVVfeXFMTlowUzBKWUVaMVJmTGZybjYtRTV4M0FRSlJjSGtVZ1pVZ1ZFLVlnQzdDeTRCWEtERDhFTHJpU2pjN3RVQ3RFbzBJQ3BsOXJuaWppZWxFTGFBSGJIQjVmcE5tMU9RM1Y3SlQ4Q1IwZ2J1OERKREo?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "지방교육행·재정통합시스템 K-에듀파인 국제표준 인증 획득함",
+    "why": "행정 시스템 동향 참고",
+    "refs": [
+     {
+      "title": "교육부, 지방교육행·재정통합시스템 '케이(K)-에듀파인'의 국제표준 인증 획득",
+      "press": "서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PY19iS3B5bTFNVkFWVHFvQW8zNGVkYmpmVEU5d3JsRXg2X3c2OTZ5MzFhbXp0cHRlNm1wVHUwcXFsRGJCcUh0dFdrckxBV1VpZnhmMzUyOVBrUDdmcFRUWTFn?oc=5"
+     },
+     {
+      "title": "교육부 'K-에듀파인' 국제표준 인증…교육·재정 분야 국내 최초",
+      "press": "전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sanNLc3JnWmdjUnRpMkhYeWZ2cGRXczZaa3FxVmhpVnpTbzVBelVxU1dVVlF4bmFlcjFiRFotN0swYkh1OWVXNTFuU2w4dw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

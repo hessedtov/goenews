@@ -491,5 +491,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정교부금 개편 논란 및 교육 현안 동향 파악 필요",
+  "points": [
+   {
+    "text": "경북교육청은 교부금 개편 시 2조 감소하여 작은 학교에 큰 부담이 된다고 밝힘.",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "경북교육청 \"교부금 개편 땐 2조 감소…작은 학교 큰 부담\"",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DVWt6V0VEM09teWZUR2VnUFd3WWM2c2Z1elE1bkpPbWhhT3BERmNZOW1ITmxMU1hJOUhxcjBFNHl0Ylpnd2dQQzBud2tiNDRod2NYWQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "도성훈 교육감은 학생 감소에 따른 교육재정 축소 반대 및 교부금 개편 재논의를 촉구함.",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "도성훈 “학생 줄었다고 교육재정 줄여선 안 돼”…교부금 개편 재논의 촉구",
+      "press": "쓰담미디어",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sX3dNX0pJaElrVlBPbU9uaE5RT01CbzlJNF9iMGttNnZMZmFmN0V1LUFteEJTUmlBbXFWWlpRMjdLSDEta0RPdV9vdXFta1BTRlk0Z00tWmlyZ09wMFNfVTVhQ1VuUWs?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "도성훈 인천시교육감은 교육감협의회에서 지방교육재정교부금 등 현안을 논의함.",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "도성훈 인천시교육감, 교육감협의회서 지방교육재정교부금 등 현안 논의",
+      "press": "중부일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iUENncFUyWUZHRkNFaEdsaklUejNhMVY1WUE1WEhjNDhiVERkcERqczJYQ1l3V0k3bWVPbTlBSXUyeDA0ZzlhbFJrTkdibVdUdHVtaC1ITGV3bl9fNTBYaEoyVV9OSFFNbnBLSXNR?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

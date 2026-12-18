@@ -501,5 +501,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "늘봄전담실장 협의회와 통학버스 안전점검 등 현장 행정 현안 추진",
+  "points": [
+   {
+    "text": "경기도교육청이 2026 하반기 늘봄전담실장 장학행정협의회를 개최함.",
+    "why": "새 정책 일정 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 2026 하반기 늘봄전담실장 장학행정협의회 개최",
+      "press": "뉴스잡",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4VFA3b0pkSzhaUE42MHFyeXRYZWRTRWlVNmhBUzE5ekVrZGhpMXVrYmx4bGtCMGt0WkNwY0tvYkpwaEpERW1Ub1dKc0dneGNJQkppY1RFV3RKQ1k0cVBWb0dPNlZxNFHSAWtBVV95cUxOTWV4VmhBTU44WmxCUEZ0b2lKR2l2QWtOUk8tM09UNnBjSWtVdVVVazRjRkdXcTZjbEdHRW90c19aZDIyekNyc21RR2w4aUM5cFZHLXk4dnlhYXZobWxLc0dPMWtKcEIxVGtqSQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "구리남양주교육지원청 교육현안 점검에서 교육예산 확보와 급식 정상화가 논의됨.",
+    "why": "예산 및 급식 점검",
+    "refs": [
+     {
+      "title": "경기도의회 정현미 의원, 구리남양주교육지원청 교육현안 점검... “교육예산 확보와 학교 급식 정상화에 힘쓸 것”",
+      "press": "성남포커스",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBucUNEUDQ5NExLUGJFZ2dPR2R4WVUyYVdPZU1TOHRGSndjdjZqMDNuVl9qMG5YVUp5eTUzT1cxMEx0OUE?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "성남교육지원청이 하반기 합동 어린이 통학버스 안전점검을 실시함.",
+    "why": "통학버스 안전 관리",
+    "refs": [
+     {
+      "title": "성남교육지원청, 하반기 합동 어린이 통학버스 안전점검 실시",
+      "press": "경기헤드뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByck11TmxvdGI3amItdVU5cWkwRVdqaTNIbERZM1BYUDVuX2VNT1FlVy15NWwtSi1SU3NiRjZXM2pPaHVma3JIVVIzSEhPd0s1a1N1TWNjR0dWUQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

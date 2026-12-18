@@ -481,5 +481,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "의정부교육지원청 시설 협력과 경기도의회 행감 등 실무 동향",
+  "points": [
+   {
+    "text": "의정부교육지원청, 경기 최초 영유아 교육기관 학교시설 사용 협력 체계 추진함.",
+    "why": "학교시설 공유재산 관리 참고",
+    "refs": [
+     {
+      "title": "의정부교육지원청, 경기 최초 영유아 교육기관 학교시설 사용 협력 체계 추진",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zNEtlbFdnTFVMQnhycEFhZlJURmJUbWF4cHJmNmJNbDZhek8zM0FtSVpfcGw3YkxFOERnSWwyT1ktdnNva3lQX3BXYzFGbEJmSmtOYUNHcFp4UnVkSkhXcWNB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 교육기획위, 12개 교육지원청 행정감사서 교육행정 전반 점검함.",
+    "why": "행정감사 동향 파악",
+    "refs": [
+     {
+      "title": "[의회 브리핑]경기도의회 교육기획위, 12개 교육지원청 행감 ‘교육행정 전반’ 점검",
+      "press": "NSP통신",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qQUxIcHEwa1I3eEMzdkswWHBzYmNBMmdFamxSOFpHM181ZnVIektLM3JJRkI1aEdEbjBYemtMYlJJMmIyWE5ka0JmemdMUWUxazJBSkFHUW1iWWUwdTBOWA?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

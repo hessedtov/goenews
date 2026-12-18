@@ -470,5 +470,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육재정 부족 현실화 및 교부금 개편 관련 동향",
+  "points": [
+   {
+    "text": "교부금 개편 탓으로 교육재정 부족 현실화됨",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "교부금 개편 탓? … 교육재정 부족 현실화",
+      "press": "충청타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56QkpKUmtVVWVOYWlrbkd1OXgxb1J6MjEyWmZWMEtNQzJndzl1dFBpcGlsMWg3SjdVV0U3cTlzbGdaMDNidEM2M21pMlo1YnFWUjMxek5Rek51RVo0VzliV0N1RnVYMnFD?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "미래기금 입법 찬성 의견 0명이며 교육교부금 개편 반대 다수임",
+    "why": "예산 정책 동향 파악",
+    "refs": [
+     {
+      "title": "미래기금 입법 찬성 의견 ‘0’…‘교육교부금 개편’ 반대 다수",
+      "press": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpanJzUkl5dDkwU09JT1FyamxmbmhLWWxnVkpqbXB4eVU1d2hWUnJBVW9UWi1zTnJyeFhHWk82cld5QW1aNk1abHZ2SFplQ3lTejU1TlpzMi1nUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "서울시교육청에서 교육교부금 확보 필요성 알림",
+    "why": "교육재정 흐름 참고",
+    "refs": [
+     {
+      "title": "\"교육재정 안정\"…서울시교육청, 교육교부금 확보 필요성 알린다",
+      "press": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44ME5zNHgzLXhKNjFpb01ubGU4QTB0T1JpTzBUaEtGYUFIRXZSNFJwVHRlVDhqWkhFYV9RODNTNDVsRnRoLTRVRG5TdXpQaVR4OW5nVmpIZE40LTdlOU8tcUZCSndfc0laTzdBUnRVTdIBb0FVX3lxTE44ME5zNHgzLXhKNjFpb01ubGU4QTB0T1JpTzBUaEtGYUFIRXZSNFJwVHRlVDhqWkhFYV9RODNTNDVsRnRoLTRVRG5TdXpQaVR4OW5nVmpIZE40LTdlOU8tcUZCSndfc0laTzdBUnRVTQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

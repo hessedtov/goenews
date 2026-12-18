@@ -495,5 +495,28 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교 공사장 불법하도급 합동점검 및 시설 관리 철저",
+  "points": [
+   {
+    "text": "경기도교육청이 학교 공사장 8곳을 대상으로 불법하도급 합동점검을 실시함",
+    "why": "학교시설 공사 점검",
+    "refs": [
+     {
+      "title": "경기교육청, 학교 공사장 8곳 불법하도급 합동점검",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUUp0THBvS3MxVnJZam8yUjFDSkxreHd0X0xXcmFfdEtFeEJpMkxUc0taZmN1WkoycHhTaEtGcDRia3RoUXozcjdRT2FhMnQ0SWxNMzhxdE0wRlRvX3R6b3F2N2ozR09lY3NmbE1QZkVMV3dwYTF5StIBeEFVX3lxTE9uUUp0THBvS3MxVnJZam8yUjFDSkxreHd0X0xXcmFfdEtFeEJpMkxUc0taZmN1WkoycHhTaEtGcDRia3RoUXozcjdRT2FhMnQ0SWxNMzhxdE0wRlRvX3R6b3F2N2ozR09lY3NmbE1QZkVMV3dwYTF5Sg?oc=5"
+     },
+     {
+      "title": "경기도교육청, 교육지원청과 학교 공사현장 불법하도급 합동점검 실시",
+      "press": "글로벌뉴스통신GNA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tbEZhNmdYcGlIME5hZVp4TTRPQlE1TVJ5VkRHbWFaaE8xN244cDNSdXRjMnlSRE5UVlFMOTZVWjhxTE9ydWtxcXFTdXdVeW8yMkRMOHh5ZF82a0MzUENiN2pFaWhKb2wzc3NfNTBtemtteWpf?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

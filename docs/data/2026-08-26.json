@@ -572,5 +572,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방공무원 정기인사와 교육재정 개편 동향 파악 필요",
+  "points": [
+   {
+    "text": "경기도교육청이 9월 1일자 지방공무원을 인사 단행함.",
+    "why": "인사 일정 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 9월 1일자 지방공무원 인사 단행",
+      "press": "중부일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DSmFOMTZXT0ZkT2JBY3pIM2FSUTBjNnZIbGhfZlI4LWV6SnhEMmtzZDFiMzYtV1dXaGRkZkN5bUZPbUlINHRTaVQ5Z1lpVWpaQ3Z2S2NHSUtNY1A2Q09mSW5pWGpDRFdENlZnb2NB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "전국 교육감이 협의 없는 지방교육재정 개편을 반대함.",
+    "why": "예산 동향 파악",
+    "refs": [
+     {
+      "title": "전국 교육감 “협의 없는 지방교육재정 개편 반대”",
+      "press": "기호일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aLXpyR2hQaXJHMTZKVGIteXFZR05SZjJtbVFMYVlQelQyYTFZc2puSEpiS2pFMlJ0eFYxNGhlc1Z3TzVyTTBqOU5ORDY4Y0VMbTlpLWMtVEV6eEc1a1B0UC1pVkdUYmN1WVZnT2tFWQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청이 체계적인 대응 지원을 위해 의회 업무 가이드라인을 제작해 보급함.",
+    "why": "행정 절차 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 체계적인 대응 지원 ‘의회 업무 가이드라인 제작·보급’",
+      "press": "ibs뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HVXVfUTZkcXpkRE9CaW0zTW43bTR4ck1KZ0Z3dk9KWW9xTWluc1E2S1Qzb2czR08xRnpqcGlYWkVtbnpFWEVjQw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

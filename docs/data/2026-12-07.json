@@ -510,5 +510,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정교부금 산정 개편 등 교육재정 변화 동향",
+  "points": [
+   {
+    "text": "교육교부금 55년 만에 산정 개편됨.",
+    "why": "예산 및 재정 영향 확인",
+    "refs": [
+     {
+      "title": "교육교부금 55년 만에 산정 개편…김대중 교육감 “교실 먼저 지키겠다”",
+      "press": "광주드림",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ucnZxc09YMVNkZEpiRnZkVXVRSlJpWDYwRG1teXdHQmFrazZXU0tXY1lQWkNMSkZUTU9NeUZfMnJqZDlQdWZaY3JjYV9QV25PRmNycVRWRmpfMnRVcGN2VUtYdmh0enFDZkE?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

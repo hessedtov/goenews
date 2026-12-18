@@ -520,5 +520,54 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육교부금 개편 반발 및 안산교육지원청 생성형 AI 예산 지원 도입",
+  "points": [
+   {
+    "text": "경기도안산교육지원청, 생성형 AI로 학교 예산 지원사업 안내 도입됨.",
+    "why": "예산 업무 참고",
+    "refs": [
+     {
+      "title": "경기도안산교육지원청, 생성형 AI로 복잡한 학교 예산 지원사업 '2분 만에 쏙'",
+      "press": "경기헤드뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01bzhqOWNYclZIVkk5Y3dSVUFCWElDX3l0d2tqR3ptNzVGUDFHRXZNWmFRY0RpdFR2OUQtcDhDWTg2QUVxdjJ0aUtTTllQcllULVBra3BBTWxnZw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "전국 교육감들, 정부의 교육교부금 개편안 강행에 반발함.",
+    "why": "예산 변동 동향 참고",
+    "refs": [
+     {
+      "title": "전국 교육감, 교부금 개편 의견 반발…\"교육감들과 직접 논의해야\"",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UYU13MFdnRThnaGNHT2o4d1d3bnpqWjdDNnRleHhmajF5cnEtQ05RZEFJU3pYZ2Rsbld3aG4yYWVQX0NYRE9kYXF0ekJoT2ZtQlFjeGFROFAyYzFBRGNmNQ?oc=5"
+     },
+     {
+      "title": "교육감들 \"'교부금 개편' 정부 예산안 강행 유감…미래 훼손\"",
+      "press": "newsis.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGd1E4ajdYMWRYSkJTZ3E0SVFVZlZoU3lGOTRxYlBTRWk5VFJJeXdsdTNJZExNZFlQaVY1M1BJVHp5SVh5Y2lQaF9FYXJXMUdlVjdxdGFuSnhIWUJUMGg0RXFpTmVrbkM4VjdMZ2lteUl1SjBiT3VvcNIBeEFVX3lxTFBGd1E4ajdYMWRYSkJTZ3E0SVFVZlZoU3lGOTRxYlBTRWk5VFJJeXdsdTNJZExNZFlQaVY1M1BJVHp5SVh5Y2lQaF9FYXJXMUdlVjdxdGFuSnhIWUJUMGg0RXFpTmVrbkM4VjdMZ2lteUl1SjBiT3VvcA?oc=5"
+     },
+     {
+      "title": "시도교육감들 \"교부금 개편, 협의없이 강행…폐지 근거 공개하라\"",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LWWszNHR6RGFMdzY1QU81UmoxYjduM05EN05IZEVHOHdReXlBOVhUQXhsWU0zb19rYXRLZ05Yc2lWWDF1OGFhWDFsRVdqcy1jMFpZ?oc=5"
+     },
+     {
+      "title": "교육감협의회 \"교부금 10.1% 증가는 착시…정부, 교육감들과 협의 나서라\"",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12VTJMQkU1bk9ub0dhUENfb0otN2l0XzdJbnpyTmZPY1hDb1pWTzlaeHNySnVfWHQtMkZnNmFvWUZDcm55eEcyREp4a2pNVENhdkZXel9vMlpPRzYtZ19N0gFfQVVfeXFMTXZVMkxCRTVuT25vR2FQQ19vSi03aXRfN0luenJOZk9jWENvWlZPOVp4c3JKdV9YdC0yRmc2YW9ZRkNybnl4RzJESnhrak1UQ2F2Rld6X28yWk9HNi1nX00?oc=5"
+     },
+     {
+      "title": "교육교부금 10% 증액… 대학·인재양성에 5조 투입",
+      "press": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hVURCV0JuMGZPQW5TQVVwRXJmMmhUMzBwUTIwSW5vZ0syTEFYX0hUN3RRc3JoZDZfc2FuNXJOS25LSHp3QnJyQlM1OWJ2emwxenJGTF90blZ1dFVia0hvSU1sbWZGY29mNWUxQjRPZ9IBb0FVX3lxTE1hVURCV0JuMGZPQW5TQVVwRXJmMmhUMzBwUTIwSW5vZ0syTEFYX0hUN3RRc3JoZDZfc2FuNXJOS25LSHp3QnJyQlM1OWJ2emwxenJGTF90blZ1dFVia0hvSU1sbWZGY29mNWUxQjRPZw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

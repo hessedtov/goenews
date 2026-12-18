@@ -530,5 +530,49 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지방교육재정교부금 개편안 반발 및 학교안전법 시행령 개정",
+  "points": [
+   {
+    "text": "교육교부금 개편안 반발로 국회 앞 천막 농성 및 항의 방문 돌입함.",
+    "why": "예산 및 재정 동향 참고",
+    "refs": [
+     {
+      "title": "\"교육교부금 개편안 부결하라\"…국회 앞 천막 농성 돌입",
+      "press": "Nate News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHa0FFVW4xVmc1d3dkNTZreGZaSHk0aEs0Y3pRWHB1cFBhWGJmVlNXZ0dxSGR6ZWpjcEFHSDdEYWJSRjFIcXR5bGFTWGRxRXJYWTNzbUN1Sy05cGt4MzRJV3NnSUw5XzMycWtYb0VjcG9aTDNIMnF6Yw?oc=5"
+     },
+     {
+      "title": "무기한 천막농성·국회 항의 방문…교부금 개편 반발 확산",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Mdmx2emFUbWtMTXVrZ3RseVktY0h2NHRQVWtEcWNrMkNEc0NRczRNR1NzVFJPdWZ0a0pzZDJBM1IzaXl6clE?oc=5"
+     },
+     {
+      "title": "교부금 개편 공방 지속…교육감協 \"10% 증가? 3.2%에 그쳐\"",
+      "press": "asiae.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtYzJyM1M2aDh3RmlQcWRxREJYUXptaUJRRkFOVTB4WHlrQXZaeUZXa0p4b3l2b3RycXdHQXdPc08tc2hwSEZWeldDS0J2UmJjQS13ODVjWGctWGZkTUV6bnBlVHhDckF0ci1oS3N3?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "학교안전법 시행령 일부개정령안 국무회의 통과로 2·3인실 입원료 전액 보상됨.",
+    "why": "행정 절차 및 보상 기준 확인",
+    "refs": [
+     {
+      "title": "교육부 ｢학교안전법 시행령｣ 일부개정령안 국무회의 통과",
+      "press": "경남열린신문",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UZWN2cVJoSk1PeURXSldTWGNoQXQwZFJ0V2d4T25TczIta2Z1bVp2MFREdkVVc3RfbXdWU1Y5WG5QOVdnN2dFOEN2UjE5ZjlkX25GWHV1Yk05LTZ4aGRvNHVfcEcwdnlKSHB2dDVCVlRwUThZ0gF0QVVfeXFMT1RlY3ZxUmhKTU95RFdKV1NYY2hBdDBkUnRXZ3hPblNzMi1rZnVtWnYwVER2RVVzdF9td1ZTVjlYblA5V2c3Z0U4Q3ZSMTlmOWRfbkZYdXViTTktNnhoZG80dV9wRzB2eUpIcHZ0NUJWVHBROFk?oc=5"
+     },
+     {
+      "title": "교육부, 학교안전사고 2·3인실 입원료 전액 보상… '황당규제' 폐지",
+      "press": "커넥트이천",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0Tk5yb0RnUHlTS3VaZHQ4ZnBBcHh4QmpZaTZEb01xTU1mVU1scnhuX1ZtRF9iY2swd214czVnRVl6UjdRUHIxcWFvSzZrWk9SVHhibFB5MTdUZ1l3M3c?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

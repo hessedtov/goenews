@@ -498,5 +498,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "내년 조직개편 본격화 및 지방교육재정교부금 시행령 개정",
+  "points": [
+   {
+    "text": "경기도교육청이 내년 3월 조직개편을 본격화함",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+      "press": "누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vWE42SkpRaE85dHd3X1dXeHZ6Vmc1ZEtFa2Y1STNFbm54N3RBaDdqT0NUQV9nMlc5Nl9zMnoyYnlXbk9ZZkhrNXQ3MzZhV3ktZHQxUklIVzVFSm1l?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육부가 지방교육재정교부금법 시행령 및 시행규칙 일부개정령을 공포함",
+    "why": "예산 및 법령 개정 확인",
+    "refs": [
+     {
+      "title": "교육부'지방교육재정교부금법 시행령 및 시행규칙' 일부개정령 공포",
+      "press": "매일타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4LS10dlFJVkt3US1xYmhZQ1l6cGNobEdudGdrbkhqbVo3Z3BSX3o4WGN0MmdiRnkzdWdhVkl2V3V1NjRNOTdwbWtIS2RRbkE4WFh0YVZ0eDFqRWZCeGM5UEc4Zk5oUHRq?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }
