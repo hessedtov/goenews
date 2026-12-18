@@ -487,5 +487,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "",
+  "points": [
+   {
+    "text": "경기도교육청 '교권보호국' 신설…내년 3월 조직 개편",
+    "why": "교육행정",
+    "refs": [
+     {
+      "title": "경기도교육청 '교권보호국' 신설…내년 3월 조직 개편",
+      "press": "OBS경인TV",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1weWxxVzRiQkFkZ1pWbDlzVTZOMlNYc2ZoSUpreTdsV0t4WFVQWXZ0V2NGTFVTa1B0TVoxYWlsZk05N1QtSTZ3THhEbVpOUUhfaWEtLVI1dk1lamdfaFhqY3Yxam9pc2hxU2hac0FB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 청렴 우수사례 10건 선정…갈매초·화성오산교육지원청 최우수",
+    "why": "교육행정",
+    "refs": [
+     {
+      "title": "경기도교육청, 청렴 우수사례 10건 선정…갈매초·화성오산교육지원청 최우수",
+      "press": "팔당유역신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBURFFaNV9WYXFTNXFMTXBwOE4zazNwUHBKandkV0lFOXVDTVhPVWlrS05SRzhqdGpNbUJHeHk4VzJLZE1rSC10aGdCVUxZUVpNYzdwMnMyaWJkamRBQzZvSXdjYWtTWGEtZWdJ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "구리남양주교육지원청, 청렴조직문화 우수사례 경진대회 3년 연속 입상",
+    "why": "교육행정",
+    "refs": [
+     {
+      "title": "구리남양주교육지원청, 청렴조직문화 우수사례 경진대회 3년 연속 입상",
+      "press": "일간투데이",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OSFUzNjlXSGxLMTNLbWN1RUFXZ0dDRW1GWVgydG1DSS1TMGU5bWFQdnJfM2h1Yi1mLXV3NE5hbmVubndaQnQ4amVlU3hoNVYxRDZMSUNfN3lqbjYyZEtzUzc0N2xEbXFsRWFN?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "rule"
+ }
 }
