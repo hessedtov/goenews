@@ -430,5 +430,34 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "정보공개 청구와 사서직 인력 관련 의회 지적 사항 확인",
+  "points": [
+   {
+    "text": "김승기 의원, 정보공개 청구로 학교 현장이 몸살을 앓고 있다며 교육청에 대책을 촉구함",
+    "why": "행정 업무 부담 확인",
+    "refs": [
+     {
+      "title": "정보공개 청구 쏟아져 학교 현장 ‘몸살’...경기도의회 김승기 의원, 교육청에 대책 촉구",
+      "press": "경기탑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2SFh6MXpHbjF0TzVBcF9NaUI1dzM1RkR4MlRuLWVTUlExWXI1UnZQV1dVbWpqdjZTaVdGM2ZvdjdCS0hmTkRMOG53QzRiYVZ4VThYbzBkT1BpcU4wcW5JN2Z3aUNTdw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "심상록 의원, 경기도교육청에 사서직 공무원 전문인력 확보에 만전을 기할 것을 촉구함",
+    "why": "인사 및 정원 참고",
+    "refs": [
+     {
+      "title": "심상록 의원, 경기도교육청 사서직 공무원 4명…전문인력 확보에 만전을 기해야",
+      "press": "경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92STFLUjMycFBHeVB0bW1kR2liSXo3NlY3ZXVIS1dfRzdjV3gtbXIwbGNqUEZpWkpkekZ5V3I0WHVrMlZ1N2FmTzhoRFJmTHRaYjN2b0I3N0g5RXh0RFF6RmZRLUF5QWYy?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }
