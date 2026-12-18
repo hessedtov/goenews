@@ -51,7 +51,6 @@
   .hl{display:flex;gap:12px;padding:6px 6px 6px 20px;border-bottom:1px solid var(--rule)}
   .hl .p{flex:none;width:78px;font-size:12.5px;font-weight:700;color:var(--blue)}
   .hl .t{flex:1;font-size:14px;color:var(--sub)}
-  .approx{font-size:10.5px;color:var(--warn);margin-left:5px}
   .tag{display:inline-block;margin-right:7px;padding:1px 6px;border-radius:2px;background:var(--soft);color:var(--blue);font-size:11px}
   .res-day{font-family:var(--mono);font-size:11.5px;color:var(--faint);margin:18px 0 3px;padding-bottom:3px;border-bottom:1px solid var(--rule)}
   mark{background:var(--mark);padding:0 1px}
@@ -113,15 +112,14 @@ async function show(day){
   const n = iss.sections.reduce((a,s)=>a+s.items.length,0);
   $('#main').innerHTML = `<div class="head"><h1>${fmt(day)}</h1>
       <span class="meta">${day} · 기사 ${n}건</span>
-      <span class="dl"><a class="btn" href="issue/${day}.html" target="_blank">지면</a>
-      <a class="btn" href="issue/${day}.pdf" target="_blank">PDF</a></span></div>` +
+      <span class="dl"><a class="btn" href="issue/${day}.pdf" target="_blank">PDF</a></span></div>` +
     iss.sections.map(s=>`
       <div class="sec-h"><span class="sq">■</span><h2>${esc(s.name)}</h2><span class="cnt">${s.items.length}</span></div>
       ${s.note?`<p class="note">(${esc(s.note)})</p>`:''}<div class="rule"></div>
       ${s.items.map(it=>{
         const t = it.url?`<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>`:esc(it.title);
         if(s.name===HEADLINE) return `<div class="hl"><span class="p">${esc(it.press)}</span>
-          <span class="t">${t}${it.approx?'<span class="approx">추정</span>':''}</span></div>`;
+          <span class="t">${t}</span></div>`;
         return `<div class="row"><span class="t">${t}</span>
           <span class="src"><b>${esc(it.press||'')}</b> ${esc((it.date||'').replace(/-/g,'.'))}</span></div>` +
           (it.related?.length?`<div class="rel">관련 ${esc(it.related.join(', '))}</div>`:'');

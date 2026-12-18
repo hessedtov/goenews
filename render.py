@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""저장된 하루치 JSON을 인쇄용 HTML과 PDF로 만든다.
+"""저장된 하루치 JSON을 인쇄용 PDF로 만든다 (docs/issue/<날짜>.pdf).
 
-    python render.py                오늘자
+    python render.py                    오늘자
     python render.py --date 2026-07-28
-    python render.py --no-pdf       HTML만
+    python render.py --all              저장된 모든 날짜 (빠진 것·옛 것 일괄 재생성)
+    python render.py --html 미리보기.html  PDF 대신 원본 HTML만 저장 (점검용)
+
+PDF 엔진(WeasyPrint)은 Pango가 있어야 돌아서 보통 깃헙 Actions(우분투)에서 만든다.
 """
 from __future__ import annotations
 
-import argparse, html, json
+import argparse, html, json, re, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -18,13 +21,18 @@ KST = timezone(timedelta(hours=9))
 WEEK = '월화수목금토일'
 
 CSS = """
-@page { size: A4; margin: 16mm 15mm 14mm; }
+@page { size: A4; margin: 15mm 15mm 16mm;
+        @bottom-center { content: counter(page) ' / ' counter(pages);
+                         font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #888; } }
+@page :not(:first) {
+        @top-right { content: string(issue-date) '  경기교육 주요 뉴스';
+                     font-family: 'NanumGothic','Nanum Gothic',sans-serif; font-size: 7.5pt; color: #999; } }
 * { box-sizing: border-box; }
-body { margin:0; font-family:'Nanum Gothic','Malgun Gothic','Apple SD Gothic Neo',sans-serif;
+body { margin:0; font-family:'NanumGothic','Nanum Gothic','Noto Sans CJK KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;
        font-size:10.5pt; line-height:1.5; color:#111; }
 .masthead { display:flex; align-items:baseline; gap:10px; border-bottom:2.5pt solid #0e4da4;
             padding-bottom:5px; margin-bottom:4px; }
-.masthead .day { font-size:10pt; font-weight:700; }
+.masthead .day { font-size:10pt; font-weight:700; string-set: issue-date content(); }
 .masthead h1 { margin:0 auto 0 0; font-size:19pt; font-weight:800; letter-spacing:-.5pt;
                color:#0e4da4; }
 .masthead .hint { font-size:8pt; color:#777; }
@@ -32,7 +40,9 @@ body { margin:0; font-family:'Nanum Gothic','Malgun Gothic','Apple SD Gothic Neo
           border-radius:2px; font-size:13pt; font-weight:800; letter-spacing:-.4pt; }
 .banner span { font-weight:400; font-size:9.5pt; opacity:.85; margin-left:8px; }
 
-h2.sec { margin:15px 0 3px; font-size:11.5pt; font-weight:800; text-align:center; }
+h2.sec { margin:15px 0 3px; font-size:11.5pt; font-weight:800; text-align:center;
+          break-after:avoid; page-break-after:avoid; }
+.note, .rule { break-after:avoid; page-break-after:avoid; }
 h2.sec::before, h2.sec::after { content:'■'; color:#0e4da4; font-size:8pt; vertical-align:2pt; margin:0 5px; }
 .note { text-align:center; font-size:8.5pt; color:#777; margin:0 0 3px; }
 .rule { border-top:1pt dotted #b9cfe9; margin:3px 0 1px; }
@@ -43,10 +53,10 @@ h2.sec::before, h2.sec::after { content:'■'; color:#0e4da4; font-size:8pt; ver
 .row .t a { color:#111; text-decoration:none; border-bottom:.4pt solid #c9d6e8; }
 .row .src { flex:none; font-size:8.5pt; color:#666; white-space:nowrap; }
 .rel { font-size:8pt; color:#888; padding:0 0 3px 10px; page-break-inside:avoid; }
-.hl { display:flex; gap:9px; padding:2.6px 0; border-bottom:.4pt solid #e8e6e0; }
+.hl { display:flex; gap:9px; padding:2.6px 0; border-bottom:.4pt solid #e8e6e0; page-break-inside:avoid; }
+.hl .t a { color:#333; text-decoration:none; }
 .hl .p { flex:none; width:62pt; font-size:9.5pt; font-weight:700; color:#0e4da4; }
 .hl .t { flex:1; font-size:9.8pt; color:#333; }
-.approx { font-size:7.5pt; color:#a8321f; margin-left:4px; }
 footer { margin-top:16px; padding-top:6px; border-top:1pt solid #ccc;
          font-size:7.5pt; color:#888; display:flex; }
 footer span:last-child { margin-left:auto; }
@@ -55,6 +65,19 @@ footer span:last-child { margin-left:auto; }
 
 def esc(s):
     return html.escape(s or '')
+
+
+def tidy(title: str, press: str) -> str:
+    """구글뉴스 제목 끝의 ' - 언론사', ' - 보도자료 | 기사 - 더팩트' 같은 꼬리를 뗀다."""
+    t = title or ''
+    for _ in range(2):
+        m = re.search(r'\s+-\s+([^-]{1,25})$', t)
+        if not m:
+            break
+        tail = m.group(1)
+        if press and (press in tail or tail in press) or '|' in tail or len(tail) <= 12:
+            t = t[:m.start()]
+    return t.strip()
 
 
 def build(issue: dict) -> str:
@@ -74,12 +97,12 @@ def build(issue: dict) -> str:
         parts.append('<div class="rule"></div>')
 
         for it in s['items']:
-            title = (f'<a href="{esc(it["url"])}">{esc(it["title"])}</a>'
-                     if it.get('url') else esc(it['title']))
+            name = esc(tidy(it['title'], it.get('press', '')))
+            title = f'<a href="{esc(it["url"])}">{name}</a>' if it.get('url') else name
             if s['name'] == '주요언론 헤드라인':
-                mark = '<span class="approx">추정</span>' if it.get('approx') else ''
-                parts.append(f'<div class="hl"><span class="p">{esc(it["press"])}</span>'
-                             f'<span class="t">{title}{mark}</span></div>')
+                press = esc(it['press'].replace('(서울)', ''))
+                parts.append(f'<div class="hl"><span class="p">{press}</span>'
+                             f'<span class="t">{title}</span></div>')
             else:
                 src = f'{esc(it.get("date","").replace("-","."))}. {esc(it.get("press",""))}'
                 parts.append(f'<div class="row"><span class="t">{title}</span>'
@@ -94,31 +117,47 @@ def build(issue: dict) -> str:
     return '\n'.join(parts)
 
 
+def pdf(day: str) -> Path:
+    from weasyprint import HTML
+    issue = json.loads((DATA / f'{day}.json').read_text(encoding='utf-8'))
+    OUT.mkdir(parents=True, exist_ok=True)
+    out = OUT / f'{day}.pdf'
+    HTML(string=build(issue)).write_pdf(out)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date')
-    ap.add_argument('--no-pdf', action='store_true')
+    ap.add_argument('--all', action='store_true')
+    ap.add_argument('--html', metavar='파일')
     a = ap.parse_args()
 
-    day = a.date or datetime.now(KST).strftime('%Y-%m-%d')
-    src = DATA / f'{day}.json'
-    if not src.exists():
-        raise SystemExit(f'{src} 가 없습니다. 먼저 python collect.py 를 돌리세요.')
+    if a.all:
+        days = sorted(f.stem for f in DATA.glob('20*.json'))
+    else:
+        days = [a.date or datetime.now(KST).strftime('%Y-%m-%d')]
+    for day in days:
+        if not (DATA / f'{day}.json').exists():
+            raise SystemExit(f'docs/data/{day}.json 가 없습니다. 먼저 python collect.py 를 돌리세요.')
 
-    issue = json.loads(src.read_text(encoding='utf-8'))
-    OUT.mkdir(parents=True, exist_ok=True)
-    page = OUT / f'{day}.html'
-    page.write_text(build(issue), encoding='utf-8')
-    print(f'· HTML  docs/issue/{day}.html')
-
-    if a.no_pdf:
+    if a.html:
+        issue = json.loads((DATA / f'{days[-1]}.json').read_text(encoding='utf-8'))
+        Path(a.html).write_text(build(issue), encoding='utf-8')
+        print(f'· HTML  {a.html}')
         return
-    try:
-        from weasyprint import HTML
-        HTML(string=page.read_text(encoding='utf-8')).write_pdf(OUT / f'{day}.pdf')
-        print(f'· PDF   docs/issue/{day}.pdf')
-    except Exception as e:                                   # noqa: BLE001
-        print(f'! PDF 생성 실패 ({e}). HTML은 정상입니다.')
+
+    failed = []
+    for day in days:
+        try:
+            out = pdf(day)
+            print(f'· PDF   docs/issue/{day}.pdf  ({out.stat().st_size // 1024} KB)')
+        except Exception as e:                               # noqa: BLE001
+            failed.append(day)
+            print(f'! PDF 생성 실패 {day} — {type(e).__name__}: {e}', file=sys.stderr)
+    if failed:
+        # 예전에는 실패해도 조용히 넘어가서 PDF가 몇 달 동안 안 만들어진 걸 몰랐다
+        raise SystemExit(f'PDF {len(failed)}건 실패: {", ".join(failed[:5])}')
 
 
 if __name__ == '__main__':

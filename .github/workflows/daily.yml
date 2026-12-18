@@ -13,6 +13,10 @@ on:
         description: '수집하지 않고 피드 점검만'
         type: boolean
         default: false
+      all_pdf:
+        description: '수집 없이 저장된 모든 날짜의 PDF만 다시 만들기'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -44,12 +48,12 @@ jobs:
         run: python discover.py
 
       - name: 뉴스 수집
-        if: ${{ github.event.inputs.check_only != 'true' }}
+        if: ${{ github.event.inputs.check_only != 'true' && github.event.inputs.all_pdf != 'true' }}
         run: python collect.py ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }}
 
-      - name: 지면 만들기 (HTML + PDF)
+      - name: PDF 만들기
         if: ${{ github.event.inputs.check_only != 'true' }}
-        run: python render.py ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }}
+        run: python render.py ${{ github.event.inputs.all_pdf == 'true' && '--all' || (github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '') }}
 
       - name: 결과 저장
         if: ${{ github.event.inputs.check_only != 'true' }}

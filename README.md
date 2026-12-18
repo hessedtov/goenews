@@ -1,7 +1,7 @@
 # 경기교육 주요 뉴스 — 자동 수집
 
 매일 아침 7시 10분에 스스로 돌아가서, 전날치 경기교육 관련 기사를 모아
-기존 발행물과 같은 형식의 지면(HTML·PDF)과 검색 가능한 아카이브를 만듭니다.
+기존 발행물과 같은 형식의 PDF와 검색 가능한 아카이브를 만듭니다.
 PC를 켜 둘 필요는 없습니다.
 
 ---
@@ -49,6 +49,11 @@ Actions 탭 → «경기교육 뉴스 수집» → **Run workflow**.
 검색어·핵심어·제외어는 `sources.yml`의 **헤드라인** 항목에서 고칩니다.
 (예전에는 종합 피드의 새벽 첫 기사를 썼더니 교육과 무관한 정치·사회 기사가 뽑혔습니다.)
 
+규칙을 바꾼 뒤 지난 지면까지 새 기준으로 맞추려면 `python rebuild.py`를 돌립니다
+(헤드라인은 구글 뉴스 날짜 검색으로 다시 고르고, 나머지 기사는 지금 분류 규칙으로
+다시 나눕니다. 지난 기사를 새로 수집하지는 않습니다). PDF는 Actions에서
+'경기교육 뉴스 수집'을 `all_pdf` 켜고 실행하면 모든 날짜가 다시 만들어집니다.
+
 특정 날짜만 바로잡고 싶으면 `overrides/2026-07-28.json` 형식으로 적어 두면
 그날은 그 내용이 우선합니다 (자세한 형식은 `overrides/README.md`).
 
@@ -93,7 +98,7 @@ Actions 탭에서 «Run workflow → check_only ✔» 로 실행해도 같은 �
 pip install -r requirements.txt
 python collect.py --dry              # 저장하지 않고 결과만 확인
 python collect.py --date 2026-07-28  # 특정 날짜
-python render.py                     # 지면 HTML + PDF 생성
+python render.py                     # PDF 생성 (--all 이면 모든 날짜)
 ```
 
 ## 파일 구조
@@ -101,7 +106,7 @@ python render.py                     # 지면 HTML + PDF 생성
 ```
 sources.yml          출처·키워드·분류 규칙   ← 고칠 일이 있으면 대부분 여기
 collect.py           수집 → 분류 → 같은 사안 묶기 → JSON 저장
-render.py            JSON → 인쇄용 HTML + PDF
+render.py            JSON → 인쇄용 PDF
 discover.py          피드 생사 점검
 score.py             분류 규칙 채점
 overrides/           주요언론 헤드라인 수동 교정
@@ -109,5 +114,5 @@ tuning/archive.json  채점용 정답지 (2026-07-07 ~ 07-27, 595건)
 docs/                GitHub Pages 공개 폴더
   index.html           아카이브 열람·검색
   data/                날짜별 JSON
-  issue/               날짜별 지면 HTML·PDF
+  issue/               날짜별 PDF
 ```
