@@ -7,6 +7,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#0b2a5b">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -36,14 +37,25 @@
   .brand h1{margin:0;font-family:var(--title);font-weight:900;font-size:40px;line-height:1.1;letter-spacing:-.02em}
   .brand h1 em{font-style:normal;color:var(--gold)}
   .tally{font-family:var(--mono);font-size:12px;color:#b9c7dc;margin-top:6px}
-  .htools{margin-left:auto;position:relative}
+  .htools{margin-left:auto;position:relative;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+  .sbox{position:relative}
+  .bm{position:relative;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;cursor:pointer;
+      border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:600 12.5px var(--sans);transition:.15s}
+  .bm:hover{background:#fff;color:var(--navy)}
+  .bm svg{width:14px;height:14px}
+  .bm-tip{position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:260px;padding:12px 14px;border-radius:12px;background:#fff;color:var(--ink);
+      font:500 13px/1.55 var(--sans);box-shadow:0 14px 34px -12px rgba(0,0,0,.5);text-align:left;display:none}
+  .bm-tip.on{display:block}
+  .bm-tip b{color:var(--navy)}
+  .bm-tip kbd{font:600 12px var(--mono);padding:1px 6px;border-radius:5px;background:#eef1f7;border:1px solid #d5dbe4}
+  .bm-tip small{display:block;margin-top:6px;color:var(--sub);font-size:11.5px}
   input[type=search]{width:300px;max-width:80vw;padding:11px 14px 11px 36px;border:1px solid rgba(255,255,255,.25);
     border-radius:999px;background:rgba(255,255,255,.1);color:#fff;font:inherit;font-size:14px;outline:none;transition:.15s}
   input[type=search]::placeholder{color:#b9c7dc}
   input[type=search]:focus{background:#fff;color:var(--ink);border-color:var(--gold);box-shadow:0 0 0 3px rgba(244,183,43,.35)}
-  .htools::before{content:'';position:absolute;left:14px;top:50%;width:11px;height:11px;margin-top:-7px;
+  .sbox::before{content:'';position:absolute;left:14px;top:50%;width:11px;height:11px;margin-top:-7px;
     border:2px solid #b9c7dc;border-radius:50%;pointer-events:none}
-  .htools::after{content:'';position:absolute;left:25px;top:50%;width:6px;height:2px;margin-top:4px;background:#b9c7dc;
+  .sbox::after{content:'';position:absolute;left:25px;top:50%;width:6px;height:2px;margin-top:4px;background:#b9c7dc;
     transform:rotate(45deg);pointer-events:none}
   .kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:11px var(--mono);color:#b9c7dc;
     border:1px solid rgba(255,255,255,.3);border-radius:4px;padding:0 5px;pointer-events:none}
@@ -135,7 +147,7 @@
 
   /* ── 매거진형 ── */
   body{background:#eef1f7}
-  .mast{background:linear-gradient(120deg,#0b2a5b 0%,#1f4fbf 55%,#6d3fc9 100%)}
+  .mast{background:linear-gradient(120deg,#0b2a5b 0%,#1f4fbf 55%,#6d3fc9 100%);overflow:visible;z-index:25}
   .mast::after{display:none}
   .brand h1{font-size:42px}
   .wrap{gap:24px}
@@ -170,8 +182,12 @@
       <div class="tally" id="tally">불러오는 중…</div>
     </div>
     <div class="htools">
-      <input type="search" id="q" placeholder="전체 기간 기사 검색" autocomplete="off">
-      <span class="kbd">/</span>
+      <button class="bm" id="bm" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>북마크 추가</button>
+      <div class="bm-tip" id="bmTip" role="dialog"></div>
+      <div class="sbox">
+        <input type="search" id="q" placeholder="전체 기간 기사 검색" autocomplete="off">
+        <span class="kbd">/</span>
+      </div>
     </div>
   </div>
 </header>
@@ -289,5 +305,16 @@ document.addEventListener('keydown',e=>{
 });
 window.addEventListener('scroll',()=>$('#top').classList.toggle('on',scrollY>600),{passive:true});
 $('#top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+// 북마크: 브라우저가 막아 놓아 코드로 직접 추가할 수는 없다. 기기에 맞는 방법을 안내한다.
+(function(){
+  const btn=$('#bm'), tip=$('#bmTip'), ua=navigator.userAgent;
+  const mac=/Mac|iPhone|iPad/.test(navigator.platform||ua), touch=/Android|iPhone|iPad/.test(ua);
+  tip.innerHTML = touch
+    ? '<b>홈 화면에 추가하면 아이콘과 함께 바로 열 수 있어요.</b><br>'+(/iPhone|iPad/.test(ua)?'공유 버튼 → <b>홈 화면에 추가</b>':'브라우저 메뉴(⋮) → <b>홈 화면에 추가</b>')+'<small>북마크는 메뉴의 별(☆) 표시로 추가해요.</small>'
+    : '<b>'+(mac?'<kbd>⌘</kbd> + <kbd>D</kbd>':'<kbd>Ctrl</kbd> + <kbd>D</kbd>')+'</b> 를 누르면 북마크에 추가돼요.<small>주소창 오른쪽 별(☆)을 눌러도 됩니다. 북마크에는 이 사이트의 아이콘이 함께 표시됩니다.</small>';
+  btn.addEventListener('click',e=>{e.stopPropagation();const on=tip.classList.toggle('on');btn.setAttribute('aria-expanded',on);});
+  document.addEventListener('click',e=>{if(!tip.contains(e.target)){tip.classList.remove('on');btn.setAttribute('aria-expanded',false);}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')tip.classList.remove('on');});
+})();
 boot();
 </script>
