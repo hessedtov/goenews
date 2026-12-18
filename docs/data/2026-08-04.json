@@ -554,5 +554,50 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "현업업무 안전보건교육 실시와 도의회 정책 협력 동향.",
+  "points": [
+   {
+    "text": "수원 및 여주교육지원청에서 현업업무종사자 정기 안전보건교육을 실시함.",
+    "why": "안전보건 관리 참고",
+    "refs": [
+     {
+      "title": "안전을 더하다, 건강을 지키다! 수원교육지원청, '현업업무종사자 정기 안전보건교육' 실시",
+      "press": "경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5lOVd5Tl9uc1VsTjYzN2NaRVg4Z2w4djFVaGxWYmZnQVRYWlducTlCSWU3bGVoUl9LdGZnQnJmdTFSMk0?oc=5"
+     },
+     {
+      "title": "여주교육지원청, 2026년 3분기 현업업무종사자 정기안전보건교육 실시",
+      "press": "경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OOGt0cko4X3FydFNwTkQ0Zko1Q0NrS1dERV93TlpPVENKSTVjdFE2NDl2RTNjYm1iMXkxNDRuMTA3QlE?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "안민석 경기도교육감이 경기도의회 교섭단체 대표단과 정책간담회를 개최함.",
+    "why": "의회 협력 동향 참고",
+    "refs": [
+     {
+      "title": "안민석 경기도교육감, 경기도의회 교섭단체 대표단과 정책간담회 개최",
+      "press": "CNB뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQXVaMFFUdVJvSEgtc0FhSDhROC05THVhb3dSU2JfeEhEcUxUcWQ5QWptdFZya0RiWXZUMURwQzhYM0VocmY3M1Y0d1FYUDRLYnBBSE5lWXUwVjdwS3N2XzJvYXhQVHlWemNF?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 장승희 의원이 구리 교문초 노후 학교 안전과 급식실 근무여건을 챙기겠다고 밝힘.",
+    "why": "학교시설 여건 참고",
+    "refs": [
+     {
+      "title": "경기도의회 장승희 의원, 개교37년차 구리 교문초 찾아...노후 학교 안전·급식실 근무여건 현장에서 챙기겠다!",
+      "press": "경기탑뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hQncxRFdjaHpYbFk0ZFFSUVVTenJ4eVRBd0VwUWgwcEtnb0tMY1ZTZ21MaGpOQ2xrN29VcWs0YTZBX2VLZXZsREdTZDUtQXNsQUVKLTVvcGpuaEV4MEVXQjh3?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

@@ -464,5 +464,50 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "지역추천 교육장 발표와 지방교육재정 논의 등 주요 동향 점검.",
+  "points": [
+   {
+    "text": "경기도교육청, 첫 지역추천 교육장 11명 공모 결과 발표함.",
+    "why": "인사 동향 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 전국 최초 지역추천 교육장 공모 첫 결실",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BRVpoSEdsRzN5ZzJFd2NGYko2eGJNbHJzSVNIUWJMMUM1NUdiNENFT0hzUmM1SFBIX2NCRnJ2WjdSV1VsWjBpYnNSTG9pNXBGcHo5NzFsOTYwUTZHWWJLelBn?oc=5"
+     },
+     {
+      "title": "안민석, 첫 지역추천 교육장 11명 발표…\"교육감 기득권 내려놨다\"",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFbjJkMW81blNxcmk5QTZjQzFUWndRM0JJbG9wWHpKSld1SEhTbXB6b3lzeXFrMnpGeHlZc0hSYVU0b1pjUXl0alRLeUlKQkdNMjhHTHBZSFBTODA1RXlFZNIBeEFVX3lxTE5TNk5RWVg2S0xTY1o4a3NqaHNTUVJ5bUR4YjdiMkxacGJ4NVNYZTd5SU1fbVJtcjVZOVFwZk1ZeEZrcWxzMjFTMGx6TXFXYUZMalRXbjRiYmw5bG85OThnTGtzSmZ6dkNkZk1BZkFzcXMxRnRvNVN3LQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "대한민국교육감협의회, 지방교육재정 안정화 위한 공개토론회 개최함.",
+    "why": "교육재정 동향 참고",
+    "refs": [
+     {
+      "title": "대한민국교육감협의회, 지방교육재정 안정화를 위한 공개토론회 개최",
+      "press": "인천신문",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QbnNmYW5BVlRiRk1UNzhORnlSWGhyTDhQeWtHcENGU2JCMVN4UU1xUEt6WW5oajlRaFlxdUlmak16S1dmclRIOUIwYzB6VXlsODRvcWFENjFkdEowNEtVT2gtSjBGSFY4UWFiTEpTRUFFZ3FIdUHSAXhBVV95cUxPNWRUMDhJb2hhX29SWi05dm5xaVZ3enBMMkw3ZEloWktRVXptUm5RMmtaMjJZOWxDMXNkUVFhWmllODd3bS0yM1NCMnhhT0EtOHd3OUVSWVFJTE1IcU9QdFVKRkU2SkMxV1N5a2RURlFEcGVTS091V00?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청율곡연수원, 교육과 행정 상호 존중 학교관리자 연수 운영함.",
+    "why": "연수 동향 참고",
+    "refs": [
+     {
+      "title": "경기도교육청율곡연수원, 교육과 행정의 상호 존중 ‘학교관리자 역량강화 연수’ 운영",
+      "press": "경기인터넷신문",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zQzJ0QXJxMnFHSGxBZ09YLV9ZVFYtNWhOODBUN01HRmI1OVByYkl2NG9tRGtwbFNaQS0yTnVfNFVBNlo3elE5OQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

@@ -481,5 +481,61 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "재무행정 경감 및 시설 개방, 교육재정 개편 논의가 진행됨.",
+  "points": [
+   {
+    "text": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작해 학교 업무부담 경감함.",
+    "why": "재무행정 업무 참고",
+    "refs": [
+     {
+      "title": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작…학교 업무부담 경감",
+      "press": "중부일보",
+      "url": "https://www.joongboo.com/news/articleView.html?idxno=363732420"
+     }
+    ]
+   },
+   {
+    "text": "군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방함.",
+    "why": "시설 개방 동향 참고",
+    "refs": [
+     {
+      "title": "\"주말엔 안되나요?\" 군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방한다",
+      "press": "경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ucXVMMjB6NWJiLWNZSlBtajhiY0VxVV9KQXRyMmhqbVZ2Q2c2bS1hbFhab0ZnNkY1cEpfdlJOa2FoTHc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육교부금 20.79% 연동을 깨는 전면 개편 법안 등이 추진됨.",
+    "why": "교육재정 개편 참고",
+    "refs": [
+     {
+      "title": "박홍근 \"교육교부금 20.79% 연동 깨는 案 마련 중…조만간 법안\"",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DZzNCbk9kWm9mSnE5dVNmUC1CY3Y3ZHlESUdJS0VRMGd6T1VBMmxIOGtPSE5ldTNKYnl4cmFMUUcwZzdzSDFvYlFPTGtFaUtPVEI4WVljS3JDWEHSAWBBVV95cUxPbUs5U2VWbWNkYjdEU0JnYlFVT05xLV90SUNtSXNDeUxORnVRYzI4Z09fQ3RleE5URW5hUWI4U014Wkg1Ykx5bUh5bjdLV0RDa19IOE1KYmdwMlh4bVQ2cUI?oc=5"
+     },
+     {
+      "title": "박홍근 장관, 내국세 자동 할당 교육교부금 전면 개편 재확인",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3RGVZckkxRXhEZzYwbFVQWWt0dzV0Y1hISFBLZXRxeVVxa1R4cXNKcEtrZjV3U0U5cHFBa08tVmJ5Y0NueHc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도의회 이채명 의원, 도교육청 예산결산특별위원회 위원장 선출됨.",
+    "why": "예산 심의 동향 참고",
+    "refs": [
+     {
+      "title": "경기도의회 이채명 의원, 제12대 경기도교육청 예산결산특별위원회 위원장 선출",
+      "press": "산경일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EdUVLOGFrZW1TamxlQ2ktRXlENkFKWWpaLXRBQVNPaktNTUJ5YVN1c0tuRll1cXd6ckxvXzlpb2Rwa0w0azN1ZEVOUXBWLVY2Zk9NS3F5YzJmN1EzdnhiUGFnbTROODV2akZr?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

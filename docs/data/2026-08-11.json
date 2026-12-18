@@ -553,5 +553,50 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육재정 축소 대응과 지방공무원 역량 강화 교육이 진행됩니다.",
+  "points": [
+   {
+    "text": "교육계에서 교육재정 축소를 막기 위해 교부금 개편 저지 총력전에 나섬.",
+    "why": "교육재정 동향 참고",
+    "refs": [
+     {
+      "title": "교육계, 교부금 개편 저지 총력전…\"교육재정 축소 안 된다\"",
+      "press": "news1.kr",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNlE4R1B2cDJjYXJpOFcyRlBfR05NVzBJVWRJMWdCektsTGxPYWZpN2FaWFNkUk5QcU1RUEtpZ2R1bFF4S3U4cGpXQ09QV3p1WGo0VklOZzVIZw?oc=5"
+     },
+     {
+      "title": "[오마이포토] 교육재정 사수를 위한 1박 2일 긴급행동",
+      "press": "OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnpaN0ZkWHJ5cWY5VE00aXgxZW9FbF9wZ1gya1dpVVhtN04tZFg1MWVzRDVyT2Q5Slc0S3dCVnZ6a3pONktaZXVMRnF5R3BiUTA4bVBLQlRHM0U0YTFqQXk4THppLWZVOGEwdUdJRmxwRVpZNjFuOEJnT2RnZDM4NnNZTXo2SG9nWGRXS3pB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청율곡연수원이 8·9급 공무원 직무역량 향상과정을 운영함.",
+    "why": "직무 연수 확인",
+    "refs": [
+     {
+      "title": "경기도교육청율곡연수원, 8·9급 공무원 직무역량 향상과정 운영",
+      "press": "k1ilbo.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fbDFfNEtYTmRicTYybC1HNUx2MXo1MVo2TXd0R0FKRlduVzBnRU50YjNhRGhLS0FuaHJ4MjA1emFxQzNRWmNlUWZOUGs4ejA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "연천교육지원청이 지방공무원 AI 실무역량 강화를 본격 추진함.",
+    "why": "역량 강화 동향 참고",
+    "refs": [
+     {
+      "title": "연천교육지원청, 경기교육대전환 실행으로 지방공무원 AI 실무역량 강화 본격 추진",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xbDRfbkhCaGJxa2JHVzhuemtNYnd2a2p2c0kzM2JkN2xVNzBQWXBfcF9aR1VmMlZQT1ZYb1RELU1NUUh6MVVfdklKdU9jS1h0MUU3ZEpkaG52VG0tdFAwZURB?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

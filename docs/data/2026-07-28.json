@@ -530,5 +530,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교시설 개방 및 재무행정 업무 경감과 교육재정 법안 발의",
+  "points": [
+   {
+    "text": "군포의왕교육지원청이 AI CCTV를 활용해 주말 학교시설 개방을 추진함.",
+    "why": "학교시설 개방 참고",
+    "refs": [
+     {
+      "title": "\"주말엔 안되나요?\" 군포의왕교육지원청, AI CCTV로 주말에도 학교시설 개방한다",
+      "press": "경기in",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ucXVMMjB6NWJiLWNZSlBtajhiY0VxVV9KQXRyMmhqbVZ2Q2c2bS1hbFhab0ZnNkY1cEpfdlJOa2FoTHc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "안산교육지원청이 학교 업무 경감을 위한 AI 재무행정 콘텐츠를 제작함.",
+    "why": "재무행정 업무 참고",
+    "refs": [
+     {
+      "title": "안산교육지원청, AI 활용 재무행정 콘텐츠 제작…학교 업무부담 경감",
+      "press": "중부일보",
+      "url": "https://www.joongboo.com/news/articleView.html?idxno=363732420"
+     }
+    ]
+   },
+   {
+    "text": "교육교부금 지출성과 공개를 의무화하는 법안이 대표발의됨.",
+    "why": "교육재정 동향 참고",
+    "refs": [
+     {
+      "title": "이종배 의원, 교육교부금 지출성과 공개 의무화 법안 대표발의",
+      "press": "중도일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xMGhEX1AtMlRIVm5oLTBYZ1RjVW16bkJyU205VGxrRVpCckVyM1lwTkRERUlHa2MtYTdQNVhaeEFSeDFhc09EV2djT0tBbU1na0tVN2JZeGt2ajZIWEs1TFA4MWhIRUVVM19Qcg?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

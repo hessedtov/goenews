@@ -484,5 +484,44 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "",
+  "points": [
+   {
+    "text": "평택교육지원청, 38년 만에 청사 이전…신청사 10월 문 연다",
+    "why": "교육행정",
+    "refs": [
+     {
+      "title": "평택교육지원청, 38년 만에 청사 이전…신청사 10월 문 연다",
+      "press": "신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TU84clVsN3BDTncwc1RTc09KQ3VvZVdUN0RicmQ1LWExUEwxYWhtTFY4cDE0XzludWxraHNGTFBtaWlvVUNoaEdRRW5FTDUyeXg5cUZMc09tTFUwUk4zc0FPNTdSY1B4WFQtdWtXTFg?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청평생학습관, '온동네 찾아가는 경기학부모교육 시리즈' 운영",
+    "why": "경기도교육청",
+    "refs": [
+     {
+      "title": "경기도교육청평생학습관, '온동네 찾아가는 경기학부모교육 시리즈' 운영",
+      "press": "newszoom.kr",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9OczZrcFhNcVo1WHZ3dlFqeElVZ0d1aURjS24wdTZMV3kxb3ZEVXZFQVZ1SjR0eThQMzdfa3F4RmF3cXJEeVE?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 일산병원 ‧ 한서중앙병원과 병원학교 운영 업무협약 체결",
+    "why": "경기도교육청",
+    "refs": [
+     {
+      "title": "경기도교육청, 일산병원 ‧ 한서중앙병원과 병원학교 운영 업무협약 체결",
+      "press": "ggjapp.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BM2sybkprYW1JQlFPc3hHSGtlNzdvZ2FEbVZUTmpfY0V4TGRNaEsyTi1yU0kzdGFwLWJpd1BOYkdaRWtrZWtKNVZKdzI1U1NndU9mWTU0Q0FrVi1wX3hxNkc1THB1OVFC?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "rule"
+ }
 }

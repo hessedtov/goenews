@@ -540,5 +540,70 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교복 개선 정책 추진과 교육재정 교부금 개편 논의가 이어짐",
+  "points": [
+   {
+    "text": "경기도교육청이 '편한 교복' 도입 등 교복 문화 전환을 추진함.",
+    "why": "교복 계약 실무 참고",
+    "refs": [
+     {
+      "title": "안민석 교육감 “경기도가 앞장서 교복 문화 개선”",
+      "press": "매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sS2l4amdpYXlFM1IwbHlXQlRHWEIwajR0RnZDUXczS1JIVC1nUDEzN0pZU2otM2VpUWFKZWVlR1ROVk1JMFJiRXNzb2VlYm53NTZsbHFSMnRVNnVWQkNzeEZsYw?oc=5"
+     },
+     {
+      "title": "[화보] 안민석 경기도교육감, 교복 문화 대전환 정책 발표…‘편한 교복’ 도입 추진",
+      "press": "중부일보",
+      "url": "https://www.joongboo.com/news/articleView.html?idxno=363733186"
+     },
+     {
+      "title": "경기도교육청, '편한 교복' 전환 추진",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96V0lUbnpmODhJUlFUQmhiX0FfSXdDUnpxVjlvdDNEdmRlSFcya1Z5N0NQcDhWdnIxSndkSnBOTEdYWVl5STlNQVBFdDhWZTcxYnF0RjJQYjFDTzQ2eGhCZA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육부 업무보고서 교부금 손질 논의 및 재정 축소 반발이 이어짐.",
+    "why": "예산·교부금 동향 확인",
+    "refs": [
+     {
+      "title": "'교육재정 축소' 시도에 4개 광역 시도의회까지 반발, 왜?",
+      "press": "OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnR2lCZ09QTUhYaS0wNzFheHJoaW5WdFNtNWtVYnFzMGRNQzVZUGtDbXlwaEg5X2NBS0h3OUd6SWNuLWtKc2U5NjE1ZmlxdUZXNk1zMmtVczZEM0hXNXcyMTJzT0FPZzRURmhkeWZKMHVjb0dj?oc=5"
+     },
+     {
+      "title": "동해 교육가족 \"지방교육재정교부금 개편 중단해야\"…\"삭감되는 것은 예산이 아닌 아이들의 배움\"",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01a1ZHZlZRVlhoVW8zQzdtZXlaMzExOHVnbG82b09LMFlGckZ0WWVjVjRRX1NRaDZ4dU14eGpFWE13ekJSc3BPckctUE9ISnVXd24zLTF3SnBUXzQ2WkhKRg?oc=5"
+     },
+     {
+      "title": "교육부·국교위, 대통령 업무보고…교부금 손질·수능 절대평가 전환 논의하나",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yREdaUVF2Z0tZTjNNZlJubWtGZU01NjM4NkprTzgwbEhlcWFWWXpveWpweUNoY09MQ1VKb1ZZb01naGU1NVJLenVQbVhPX193a1d1YjVmMkhwUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청이 2027학년도 공립교사 2799명 선발을 사전 예고함.",
+    "why": "교원 선발 동향 참고",
+    "refs": [
+     {
+      "title": "2027학년도 경기도 공립 교사 임용시험 선발 예정 분야 및 인원 사전 예고 등",
+      "press": "사회적경제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5CRTNfRFZOa016WmR2RFFsWUlQYW5WUTJKT19Zb3V3TklxY1hxZ28xMzVpc25TZGF6bEtnamlRZw?oc=5"
+     },
+     {
+      "title": "경기교육청, 2027학년도 공립교사 2799명 선발 예고",
+      "press": "뉴스티앤티",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBISW1mSWFFTkktdUhUdHc0ZUxiUHpBQVlZNDkzUWZicThFeFdtYjBNU3B5VnlWbnUxeFVGUE9lenFfdlJhbWVUNkhVYlZVYW4zWi1sazBqdjRmN3lPN08tTnJ0MzdzNDRpSXc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

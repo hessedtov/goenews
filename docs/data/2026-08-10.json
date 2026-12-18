@@ -456,5 +456,50 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "폭염 대비 학교 안전 점검과 채용 일정 및 통합모의훈련 진행.",
+  "points": [
+   {
+    "text": "경기도교육청이 2학기 개학 대비 폭염 안전관리 특별점검 및 대책 재점검을 함.",
+    "why": "학교 안전점검 대비",
+    "refs": [
+     {
+      "title": "경기도교육청, 폭염 대비 학교 안전관리 특별점검",
+      "press": "k1ilbo.com",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhSkRYZUczVEJnZjl1Mmx5VER4THhhRzhNTU1VbXFCTzJQSldRRE9sOWdyWHpFUFhzTWltTjhBTER1RTNzclh2YVI3MG1xcUk?oc=5"
+     },
+     {
+      "title": "경기도교육청, 2학기 개학 대비 폭염 대책 재점검...안전관리 강화",
+      "press": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTbDU3TXhFblNMTmZhblpKR3FRM01pa3I0VGNyRTVuSmxpTHBpRmVrVFJEU25scll2d3FNQTh3V3lwSjMtX2tYMzhlV3M3OWszVVg2ZEtxcXp0SjAw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청 교권보호전담관 면접이 진행되어 10일 합격자를 발표함.",
+    "why": "채용 일정 참고",
+    "refs": [
+     {
+      "title": "경기도교육청 교권보호전담관 면접 열기…10일 합격자 발표",
+      "press": "인천일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QaGFnM3Iwbm1PejNOOFRfbzdiRVZTWmdLUnJiSDBQUk5vbG55Q091SXQtTlNSMXZTcFg5ZFBkZG9qcnVveW1vb0h2eU90N2xXeUZHa3hRelo4bk83TjBPRDEyRkZpOEdfNnZrVFgyc2c?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육정보기록원이 폭염과 대규모 정전 등에 대비한 통합모의훈련을 실시함.",
+    "why": "시설 관리 참고",
+    "refs": [
+     {
+      "title": "경기도교육정보기록원, 폭염 대규모 정전 등 대비 통합모의훈련 실시",
+      "press": "경인종합일보",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DbV9lenBJYVJTaVFscWQ0QXZMeHhQb2pIVTZwNm5wdF9lOS1pWWgwR0thT1RadGVNdUtzTEJXNHJEbXZIU1VKYmlYeUZjdHp3alc0cWJPWWVJeWtqak83ZHQ4OWxXd2JxMHdUSnJsU05Gd9IBckFVX3lxTE5DbV9lenBJYVJTaVFscWQ0QXZMeHhQb2pIVTZwNm5wdF9lOS1pWWgwR0thT1RadGVNdUtzTEJXNHJEbXZIU1VKYmlYeUZjdHp3alc0cWJPWWVJeWtqak83ZHQ4OWxXd2JxMHdUSnJsU05Gdw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

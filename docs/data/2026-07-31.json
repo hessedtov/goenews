@@ -198,5 +198,11 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "",
+  "points": [],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

@@ -561,5 +561,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교복합시설 협력 및 급식 현대화, 교부금 개편 동향",
+  "points": [
+   {
+    "text": "김포시가 경기도교육청과 학교복합시설 운영 협력을 강화함.",
+    "why": "학교시설 협력 참고",
+    "refs": [
+     {
+      "title": "[위클리오늘] 이기형 김포시장, 경기도교육청과 학교복합시설 운영 협력 강화",
+      "press": "위클리오늘",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vWFhRWl95ZHd2dXZ6c0QyRUh3QjRUSDcwc1NRUmFPVmtaM1ExaTBQQjNMQVNJYkpOa1dfQVRzV3BIUEhlX1R0akp5TW1zZTNzQkp1VGRmYkRtQUlodVZSZXBZMjBYN2NiR0J2WkhR?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기 호원초 급식실 현대화가 속도를 내고 있음.",
+    "why": "시설 개선 업무 참고",
+    "refs": [
+     {
+      "title": "경기 호원초 급식실 현대화 속도낸다",
+      "press": "대한급식신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3UEtTZVY2X2duZkQtRExOMzZVLXZZanRLS3FTN0NHdWw3d0p2T254dUl2YWlJOVpHTGV0YlY1aWRpSlpIQ291Z05mYW1hZlVKY3BWOVdIS3hYbTN6M18tNjJnWFhFMDdG?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "방만운용 논란 속에 교육교부금 산정체계가 도마에 오름.",
+    "why": "예산 재정 동향 참고",
+    "refs": [
+     {
+      "title": "[500조 세수의 행방] 교부금 81조냐 100조냐…방만운용 논란 속 산정체계 도마에",
+      "press": "아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tOEY0cVpLZWVWbHVXR3hqOUVLVTluc3R5SGlUc25lT1hFZm1LOWZPSXRURndfN21SZjNZZ0NsR3cxNHJVd3EtMWF2VGJ2LTZSMXE5VU1oa3LSAVhBVV95cUxPbThGNHFaS2VlVmx1V0d4ajlFS1U5bnN0eUhpVHNuZU9YRWZtSzlmT0l0VEZ3XzdtUmYzWWdDbEd3MTRyVXdxLTFhdlRidi02UjFxOVVNaGty?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

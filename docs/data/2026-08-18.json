@@ -487,5 +487,50 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "수능 접수 현금 폐지와 교부금 개편 논의가 이어집니다.",
+  "points": [
+   {
+    "text": "경기도교육청 수능 원서접수에서 올해부터 현금 수납이 폐지됨.",
+    "why": "원서접수 수납업무 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 2027학년도 수능 원서접수…올해부터 현금 수납 폐지",
+      "press": "비욘드포스트",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZSXdrcmVKdGRnWW9hdnMzZVhMdFpxbncwc1I3TXhtb0FFdC1XRUN1eXJ2WS1GY0p0MWNOMmM0ZFFtVGZsSS1jLV9EM1E4VzBXTEVtVjYtRElwN2ZYTTN2TDNtRlpmcmlUQ1paU3hVZ01Gb0tacEpMMXNQcnM?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "54년 유지된 교육교부금 개편 추진으로 지방 교육재정 변수 생김.",
+    "why": "지방교육재정 동향 파악",
+    "refs": [
+     {
+      "title": "학령인구 줄어도 교육교부금 쑥...54년 유지한 '20.79%룰' 허문다",
+      "press": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBobmh4R1o5SWozUGpQMm4yUVd3SUNZLTJFcWNndFAtakhvVTR1T0pXOEsyLW9EVXJCTXkzUVBFbGtIODVJNjN5SDhkY3ZvcTNTMWpnaUhocm91OUsyTnphWFNkdXN2WXR2N1gtY1psMNIBb0FVX3lxTFBobmh4R1o5SWozUGpQMm4yUVd3SUNZLTJFcWNndFAtakhvVTR1T0pXOEsyLW9EVXJCTXkzUVBFbGtIODVJNjN5SDhkY3ZvcTNTMWpnaUhocm91OUsyTnphWFNkdXN2WXR2N1gtY1psMA?oc=5"
+     },
+     {
+      "title": "54년 만에 허무는 교육교부금 장벽…지방 교육재정 '변수'",
+      "press": "대전일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vRlpNRy15cWp5ZHFBOUw3d3dNZmxVZVBUSXJnbXlJWUpOcTV1bmR0LW9tQmlubGZrRC04d2NWRVdkM090QXFDTVpzQ0xlSGhMdnoxM09LVUFuaFUzR08tWjl4LVVOVzNGckotTlJxV2Z0SGPSAXNBVV95cUxPb0ZaTUcteXFqeWRxQTlMN3d3TWZsVWVQVElyZ215SVlKTnE1dW5kdC1vbUJpbmxma0QtOHdjVkVXZDNPdEFxQ01ac0NMZUhoTHZ6MTNPS1VBbmhVM0dPLVo5eC1VTlczRnJKLU5ScVdmdEhj?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "과밀 판교대장학교의 급식공간 부족 문제가 나타남.",
+    "why": "학교시설 현안 참고",
+    "refs": [
+     {
+      "title": "과밀 판교대장학교, 급식공간도 부족",
+      "press": "대한급식신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YeGJ6STJoaGs2Rkc0OXExUU9fRFByRFdGWkJMUzFKaWxPNDFMN3RKM0xkS2pkWGg1RUxfUnd5a0JrTTVseXcyVzVFWWY3cGEyRXVjc3R1dnd1UmFyMU5xQ0IxUnpqNk5LQWc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

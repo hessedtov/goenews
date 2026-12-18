@@ -537,5 +537,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "감액 추경 대비 재정 점검 및 2학기 새 정책 추진",
+  "points": [
+   {
+    "text": "경기도의회 국민의힘이 감액 추경을 앞두고 교육청 재정을 점검함.",
+    "why": "추경 예산 동향 확인",
+    "refs": [
+     {
+      "title": "경기도의회 국민의힘, 7,700억 감액 추경 앞두고 도·교육청 재정 점검",
+      "press": "유교신문",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtdTNRelNMa1F6aUNheWpNT3BnMUtXdHR3SEFUT1dFYmd3MGJqZFF1RnQzaGU0U2NDamk2bFk3cnZVVEhIQl84QkxDNjIyVFU1X05CVWU5N1RiQXYzZHc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기교육청이 2학기부터 RAS 문예체 교육을 본격 추진·운영함.",
+    "why": "새 정책 일정 확인",
+    "refs": [
+     {
+      "title": "경기교육청, 2학기부터 'RAS 문예체 교육' 본격 운영",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQb0wtbFNLQldUY1h2aVA1MTNMSC1JXzdFVHdheDZfTmlWa09xZUhNNmhKd2NsTEJodW9MYndaNXZnZF9pM1lpTGM4LWE3ZElXbkV4Y3c5OXU5eEFsQlVHZdIBeEFVX3lxTFBNaWpYNHpXVEZ2Q0hhNjR4MFJWTTQ5X1RiRmd1SXR2QlZMRnNDR25XdWktT0p3aGtyN0tXa2tZVVBybmRXaTRfRHh6TXByX19Sa3BhRDlMUjVKRjhtdDlncl9GNUtYUHM5T1BoT1FackhZQllnb2xsZw?oc=5"
+     },
+     {
+      "title": "'RAS 경기 문예체 교육' 안민석 교육감 제4호 결재로 본격 추진!",
+      "press": "경기인터넷신문",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54bktwMXhmbUtsYjZ3N2JiMTRVOWcwaURzZlhMYzJPVkF4eC1WZG4xcG5lZDREM3g5cmdrX1g4SUZhSVJ4NWFFQw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

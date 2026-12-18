@@ -515,5 +515,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "행정심판 단축 및 학교 시설·교부금 예산 논의가 진행됨.",
+  "points": [
+   {
+    "text": "경기도교육청이 행정심판 재결기간을 대폭 단축함.",
+    "why": "행정 절차 변화 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 행정심판 재결기간 대폭 단축",
+      "press": "경인뷰",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZcTcxRVFIVXJoWUtpdms3Zk5abl81VEpMTDlSMXNtWnRVaEhJaWpBQ0FGLVFUQTZ4ZjJIUEdHOFJZa3VmYlR2VWQxdHFjSG1KVEtxM0o4YnJkREs2UEpmWA?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "이천시 경기도의원들이 장호원고 노후 배수시설 예산 지원을 논의함.",
+    "why": "시설 예산 지원 참고",
+    "refs": [
+     {
+      "title": "이천시 경기도의원들, 장호원고 운동장 배수시설 노후…예산 지원 논의",
+      "press": "hanaronews.kr",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9udFZnaENrQTNHampOR2J6XzJ2UFlxTG42bFFOaFE4d0d6YkFzcWIxQmo4Zy1lYVdkMFlkWUJRWXBtZ2pkY2tXUjRKOW5VQkJyZjRqOWhDeWF2bnl5UFVvTjRqLU1PbHo3OEtn?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "지방교육재정교부금의 개편 및 유지 관련 논의가 방송됨.",
+    "why": "교육재정 동향 참고",
+    "refs": [
+     {
+      "title": "시시각각 개편 VS 유지, ‘지방교육재정교부금’ 어떻게? 방송",
+      "press": "v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0bUU0NnJ5WDZIcnhqNWNnX0V6cE5XdWxLNnIxdGEwdU1TYmpZdmU3OHctc1dSSUNBRDF3MlU1eFdwQ3BxaEowdmdzeFpfQ0k?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

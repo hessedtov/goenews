@@ -529,5 +529,50 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "9.1.자 교원 인사 단행 및 도서 배부 지원, 교부금 개편 동향",
+  "points": [
+   {
+    "text": "고양교육지원청이 초등 교과용 도서 배부용역비를 지원해 행정업무를 경감함.",
+    "why": "업무 경감 지원 확인",
+    "refs": [
+     {
+      "title": "경기도고양교육지원청, 초등 교과용 도서 배부용역비 지원으로 학교 행정업무 경감",
+      "press": "경기헤드라인",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SVHBxZXJiNE95X1JoUzJMVGtBQnI2ZlNhWjVaLXU5NUZ3cWJwNm5BSFN2bjByQWNfNlVJSWQyUFFqd2RFaXI3emxPQUl5TG5DZHRnZTBFVGF6bmR5X3B5cWxiLU54UQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "도교육청이 9월 1일 자 교원 및 교육전문직원 1,504명 인사를 단행함.",
+    "why": "9.1.자 인사 발령 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 9월 1일자 교원·교육전문직 1천500여 명 인사",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEc2pOa29WUENHRE9ENU96WkZuWjhDREhUYVB2UG9yVVhNNmx1dGNENzNCbnVTYUlwWDNXOU1ab2FFUHlUYmtjU3EwcXNhMzlFZmNNbFRSSElXcmM?oc=5"
+     },
+     {
+      "title": "경기도교육청, 9.1.자 공립 교원(교(원)장, 교(원)감, 교사) 및 교육전문직원 1,504명 인사 단행",
+      "press": "경기헤드뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrQzhFTzJ6b25aZkhIRldRNHdCRVBHdmZnWDM1ZWFZY0tObnZkalcycnhuSk1ZSnFYNV9pMG04dFJqYlNWbHFySVhOcDAzU09ZeG9qcnRKRXVaZw?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "내국세 연동 폐지를 담은 교육교부금 개편안이 이르면 내주 발표됨.",
+    "why": "교육재정 동향 파악",
+    "refs": [
+     {
+      "title": "'20.79% 내국세 연동 폐지' 교육교부금 개편안 이르면 내주 발표",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ta2I1Sm53MUZmSDZPdXQwaDdtQnhrQXlLYXdCdnVxNlFQUVNfVWJPVUZUdlFwY2dYcjVxbk1BS01OdlV2MUlxNkpZTFZsLTdNNGVWYncwZjEtcHfSAWBBVV95cUxQZ2wtSVVLSTZ5WU8xMnhUbEJ5ckhJQjBFcnpXeWZrakFWUVp2ckowNVlTeG9YRndkR2VnS3p4V2tFek5JZ2gxai11QUFtcE9NVHhTblR3enhiZW41UUJSa0E?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

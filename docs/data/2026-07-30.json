@@ -516,5 +516,55 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "학교 시설 안전기준 강화와 교권전담관 채용 및 교부금 개편 동향",
+  "points": [
+   {
+    "text": "화성오산교육지원청이 '학교안심유리365'를 도입해 학교 창호 안전기준을 강화함.",
+    "why": "시설 안전기준 참고",
+    "refs": [
+     {
+      "title": "화성오산교육지원청, '학교안심유리365' 도입…학교 창호 안전기준 강화",
+      "press": "신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ubTREZmN5LTdRY1BaOURoSjNseFIydHp2VEt5T21LOE90VEVkaGJoelFlR3JFUDN4eV9qX3N6czU0aUlsenNfSEhyWFZod2RlMDE0Ni1SeTl3SjBiaVdWdmR6NW05RTR0WVpqTlZfOEU?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청 교권보호전담관 모집에 1,823명이 지원해 경쟁률 36대 1을 기록함.",
+    "why": "전담관 채용 동향",
+    "refs": [
+     {
+      "title": "경기도 교권보호전담관에 1823명 지원…경쟁률 36대 1",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WZDhhMGwxVEFEV29jbHI2NVgxQ0xWaUpoZmI1RWlxUWRhLVZrV1JHR2dfSXNfMDlNZzFOdlJpOTB5RHhTcGhVajhETktEVG1NUWdBUlgyN1ROY3JjYlVQNNIBeEFVX3lxTE9Qc19oaGQtRGVud3E5VGlsbnpBWHFVLXgxTDF0ZHhiWkVNV0lFSlVWSlEwYm9BMUk2UHFwcnF6R1hIWVFpNGRpTEVnM0VNUlZqU29SWllpMmprRDBMVWlSbWhqUmtTZDZYcm9CbHhMemF1SW00S1BqdQ?oc=5"
+     },
+     {
+      "title": "[경기] 경기도교육청 '교권보호전담관' 모집에 1,823명 지원",
+      "press": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ybjF1UUE2ZnpOb2pUSzRua1dKbFNvV2NRU2RKT09CaDhISi1ldkFWcnNZSDVheG1LNjAwMmZWX19TY3pIaW0wVlZWMVcxRHRkVWJYZ2VYZVVPNXRqTmc?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육교부금 개편 논의에 대해 교육감들이 학생 수 감소에 따른 축소에 반대함.",
+    "why": "교육재정 정책 동향",
+    "refs": [
+     {
+      "title": "與, 교육교부금 개편 논의…'내국세 연동' 손질에 무게",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOa2NpN1E3eHgxcXBfOUhZRGRhcGctMXJnTE5UNWMwTTI2Wmt0a2Y5dzN6U2FkTldHWWZpUDZVQ0NHMmt5WXcyRFpzc3BRd0t4eldr?oc=5"
+     },
+     {
+      "title": "교육감들 \"학생 수 감소 이유로 교육교부금 축소 안 돼\"",
+      "press": "네이트",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uVC1jQkZUSkpoZEN6S0sycHZYdlREWGhhRXZ5YW80T0NGNDVtX1M2U3dVZVVONGNnSzVibUhCWkhObmZpVW5XSGM0MFlWVE5Bc2Uw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }
