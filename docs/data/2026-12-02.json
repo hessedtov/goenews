@@ -511,5 +511,50 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "근로자 소송비 지원 확대 및 교육교부금 개편 반발 확산",
+  "points": [
+   {
+    "text": "경기도교육청, 기간제 및 단시간근로자에게도 소송비 지원함.",
+    "why": "노무 지원 대상 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 기간제·단시간근로자도 소송비 지원",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIa0FfN1VqUld1RVhNd1ZfTUpsMkZ1V0ZPVGZLOHo4X3g0TmZ4MmtleXh4c3VPc01ua0RQTTYyS3BmMnZDckMwTjlXNXBjS2ZUWVNlQU9R?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "교육감협의회 등 교육계, 교육교부금 연동제 개편에 강력 반발함.",
+    "why": "교육재정 예산 동향 참고",
+    "refs": [
+     {
+      "title": "교육감협의회, 교육교부금 개편 강력 반발…\"교육현장 호소 외면\"",
+      "press": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uS3VkNmtVQmx0N214a05kZ2FjYVFEV3RfMXBSQlcwNkpuZjdUYlJiajFOTFYxWkxobDdzMkFSZ1N2S0lrMUFJWUpUMEtjQTB2U2UxdFhhTHJfMVVIUkozUdIBYEFVX3lxTE1uS3VkNmtVQmx0N214a05kZ2FjYVFEV3RfMXBSQlcwNkpuZjdUYlJiajFOTFYxWkxobDdzMkFSZ1N2S0lrMUFJWUpUMEtjQTB2U2UxdFhhTHJfMVVIUkozUQ?oc=5"
+     },
+     {
+      "title": "55년 이어온 교육교부금 연동제 폐지…교육계 반발 확산",
+      "press": "شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13T2FyYlZCWU9tX0hWVF9vanJKeTBWYlh5MXJudDZ6MXlncFl5VzB4dVRlYVo4VlFZNDc5NTBRZDM3aFd1MlZHa01HQXdLb2J3VkpJ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기교육, 예산 분석부터 행정업무 자동화 인공지능 연수 실시함.",
+    "why": "행정업무 자동화 참고",
+    "refs": [
+     {
+      "title": "예산 분석부터 행정업무 자동화까지…경기교육 인공지능 연수, 현장을 바꾸다",
+      "press": "경기시사투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94alhiWGpFN1NmZ2RUeHFQRlN0YmxLbHM4OWZaQXhMV0pGSnNnN1pRTUNKdWJYc2dMMFV5VU5ZeUFnd0NmNnZYRkpxemM0UzR5WmtIbTZaTXg4a0tBbDNiTHYyMURXa2Zra1E?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

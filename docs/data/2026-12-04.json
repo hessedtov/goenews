@@ -234,5 +234,39 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "교육교부금 개편 유감 표명 및 도교육청 협력 TF 출범",
+  "points": [
+   {
+    "text": "교육감들, 지방교육재정교부금 개편 법안 통과에 유감을 표함.",
+    "why": "교육재정 동향 참고",
+    "refs": [
+     {
+      "title": "제주교육청 “지방교육재정교부금 개편 법안 통과에 깊은 유감”",
+      "press": "제주의소리",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyM2tLWFY1Nm11dHM3V3Y3STJTdDlMM0tLbmhqeGdVTWE0a2o1M3VNOVRtWmgyLWhNZVlWdkRaVk5EanlPWUMxa0hqSFQ1X0lLNDVZcmV4VlNKR0NxV0xkQlI2dExMRmdkb05N?oc=5"
+     },
+     {
+      "title": "교육감들, 교육교부금 개편에 유감…“아이들 배움은 지키겠다”",
+      "press": "شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hRVpJaEYtMGg5N0FfUGRmS2ZpYmFwaGlYemZkejk1SUFBRzhzenZQYWZHRk1NU214cHdYbVNNQm12RkhleGZPTV83dTRBa2h5YTY0?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 21개 대학 참여 상생 협력 TF를 출범함.",
+    "why": "동향 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, RAS 기반 고교-대학 상생 협력 TF 출범…21개 대학 참여",
+      "press": "굿타임즈",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kd0x0SHpZeFAxU0dteWYtQmFJZjhaOUpOQlE5VTZ6N2Qwci05LTJNQWgzZlV1cHhlN1VCRVlGNV9RRWhic0EzblktYi1aN1hiZmxMbThsb3ZPUnF4b25TZGRJR3NJTHN5aVFGQ0NuNA?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

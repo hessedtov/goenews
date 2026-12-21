@@ -287,5 +287,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "내년 3월 조직개편 추진 및 교육재정 교부금 개정 동향",
+  "points": [
+   {
+    "text": "경기도교육청이 내년 3월 조직개편을 본격화함.",
+    "why": "조직 개편 일정 확인",
+    "refs": [
+     {
+      "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+      "press": "누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vWE42SkpRaE85dHd3X1dXeHZ6Vmc1ZEtFa2Y1STNFbm54N3RBaDdqT0NUQV9nMlc5Nl9zMnoyYnlXbk9ZZkhrNXQ3MzZhV3ktZHQxUklIVzVFSm1l?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청이 청렴조직문화 경진대회 우수사례 10건을 선정함.",
+    "why": "청렴 업무 참고",
+    "refs": [
+     {
+      "title": "경기교육청, 청렴조직문화 경진대회…우수사례 10건 선정",
+      "press": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ISTd2dFpTUllyOHd4NVpqS0ZZa1YzVkZNQzY0QjBnX2FTbGVOcGtpSGhYaW1UTkNSc1d3TjRLanpuYjI4eDJ6R05tZmJsZzB1S29sRWI2RWtwekJkd21sWTBZZ0lmOUhuZEE?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "대한민국교육감협의회, 지방교육재정교부금 개정에 교육청 참여 보장을 촉구함.",
+    "why": "재정 정책 동향 참고",
+    "refs": [
+     {
+      "title": "대한민국교육감협의회, 지방교육재정교부금 개정에 교육청 참여 보장 촉구",
+      "press": "유스연합",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xYVFjYk5tMjZidHBmZ0w1R0Y4QmxWeUV5TkVGdmd0bjd0bFZpMGRiaTBjN1FKdllRNmNRWHI0N0FGczlQajRrc2RQVnZ4S2xXbHVj?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }

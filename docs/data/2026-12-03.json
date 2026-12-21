@@ -364,5 +364,23 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "연천교육지원청의 예산편성기본지침 연수 등 실무 관련 소식",
+  "points": [
+   {
+    "text": "연천교육지원청이 2027학년도 학교회계 예산편성기본지침 전달연수를 실시함",
+    "why": "학교회계 예산 편성 확인",
+    "refs": [
+     {
+      "title": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시",
+      "press": "누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTllEcm1ERW9zeHk1bFFLMG1xNjZxcHI2VHJZbU96SGhTOGZ3bTJPcXZWNmVuMy1KLXp4SW5IWnk1N2FZWjhtbWV4aTRvWDhqM1NFOVpNMU1ORWlhUTQ0?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-lite-latest"
+ }
 }

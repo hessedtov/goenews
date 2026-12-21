@@ -307,5 +307,45 @@
     }
    ]
   }
- ]
+ ],
+ "briefing": {
+  "summary": "재정교부금 법령 개정과 도교육청 청렴도 결과가 발표됨.",
+  "points": [
+   {
+    "text": "교육부, 지방교육재정교부금법 시행령 및 시행규칙 일부개정령 공포함.",
+    "why": "재정 법령 확인",
+    "refs": [
+     {
+      "title": "교육부'지방교육재정교부금법 시행령 및 시행규칙' 일부개정령 공포",
+      "press": "매일타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4LS10dlFJVkt3US1xYmhZQ1l6cGNobEdudGdrbkhqbVo3Z3BSX3o4WGN0MmdiRnkzdWdhVkl2V3V1NjRNOTdwbWtIS2RRbkE4WFh0YVZ0eDFqRWZCeGM5UEc4Zk5oUHRq?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 3년 연속 종합청렴도 2등급 달성함.",
+    "why": "청렴 평가 결과 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 3년 연속 종합청렴도 2등급 달성",
+      "press": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqa1ZFN2RLbnZrUE1ERHkyelpYeFU4WS14cmdxNzljUGxHTWhSOEE1ZmpXcTNFZkxXbG9hOHh5MVJ2M1VSNDl1YjdVMHNxTXZ0Und5bVNR?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 경기형 학교 공간 조성 역량 강화 연수 운영함.",
+    "why": "시설 업무 참고",
+    "refs": [
+     {
+      "title": "경기도교육청, 경기형 학교 공간 조성 역량 강화 연수 운영",
+      "press": "IBS뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9mTnA4Z29DTmlwOWJTbnNqZUs2X1lHVm1EYjZxeHNSSjRJR3NQN3FCZHlyMFRwaVJJSzVnVkNoUXYzZw?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ }
 }
