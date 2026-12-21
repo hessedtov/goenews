@@ -341,7 +341,8 @@ def collect(day: datetime, conf: dict) -> dict:
             # RSS를 없앤 신문은 '구글뉴스:검색어'로 구글뉴스에서 그 신문 기사만 받는다
             urls = ([tmpl.format(q=quote(q.strip())) for q in url.split(':', 1)[1].split('|')]
                     if url.startswith('구글뉴스:') else [url])
-            jobs += [(u, name, kind == '오피니언') for u in urls]
+            # 구글뉴스로 받은 '오피니언'은 일반 기사가 섞여 오므로 제목의 [사설]·[칼럼] 표시로만 가른다
+            jobs += [(u, name, kind == '오피니언' and not url.startswith('구글뉴스:')) for u in urls]
     for name, v in nat_cfg.items():
         if v.get('오피니언'):
             jobs.append((v['오피니언'], name, True))

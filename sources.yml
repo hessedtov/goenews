@@ -20,9 +20,9 @@
   경기일보:
     도메인: kyeonggi.com
     피드:
-      전체: https://www.kyeonggi.com/rss/allArticle.xml
-      교육: https://www.kyeonggi.com/rss/S1N5.xml
-      오피니언: https://www.kyeonggi.com/rss/S1N9.xml
+      # 2026년 12월 확인: RSS가 빈 문서만 돌려줘 구글뉴스에서 경기일보 기사만 받는다
+      교육: '구글뉴스:site:kyeonggi.com 학교 when:3d|site:kyeonggi.com 교육청 when:3d|site:kyeonggi.com 교육감 when:3d|site:kyeonggi.com 교사 when:3d|site:kyeonggi.com 학생 when:3d|site:kyeonggi.com 교육지원청 when:3d'
+      오피니언: '구글뉴스:site:kyeonggi.com 사설 when:3d|site:kyeonggi.com 칼럼 when:3d'
     기획지면: ['꿈꾸는 경기교육']
   중부일보:
     도메인: joongboo.com
@@ -32,7 +32,9 @@
   경기신문:
     도메인: kgnews.co.kr
     피드:
-      전체: https://www.kgnews.co.kr/rss/allArticle.xml
+      # 2026년 12월 확인: RSS 주소가 없어져(없는 페이지) 구글뉴스에서 경기신문 기사만 받는다
+      교육: '구글뉴스:site:kgnews.co.kr 학교 when:3d|site:kgnews.co.kr 교육청 when:3d|site:kgnews.co.kr 교육감 when:3d|site:kgnews.co.kr 교사 when:3d|site:kgnews.co.kr 학생 when:3d|site:kgnews.co.kr 교육지원청 when:3d'
+      오피니언: '구글뉴스:site:kgnews.co.kr 사설 when:3d|site:kgnews.co.kr 칼럼 when:3d'
     기획지면: ['경기 교육', '경기교육이 미래다']
   인천일보:
     도메인: incheonilbo.com
@@ -50,7 +52,7 @@
     도메인: kyeongin.com
     피드:
       # 2026년 개편 뒤 RSS가 없어져(404) 구글뉴스에서 경인일보 교육 기사만 받는다
-      교육: '구글뉴스:site:kyeongin.com 학교 when:2d|site:kyeongin.com 교육청 when:2d|site:kyeongin.com 교육감 when:2d|site:kyeongin.com 교사 when:2d|site:kyeongin.com 학생 when:2d'
+      교육: '구글뉴스:site:kyeongin.com 학교 when:3d|site:kyeongin.com 교육청 when:3d|site:kyeongin.com 교육감 when:3d|site:kyeongin.com 교사 when:3d|site:kyeongin.com 학생 when:3d'
     기획지면: ['에듀 경기']
 
 # ── 중앙 종합지 9종 (헤드라인 + 사설) ────────────────────────
