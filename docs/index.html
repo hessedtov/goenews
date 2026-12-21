@@ -43,7 +43,10 @@
       border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:600 12.5px var(--sans);transition:.15s}
   .bm:hover{background:#fff;color:var(--navy)}
   .bm svg{width:14px;height:14px}
-  .btns{display:flex;gap:6px}
+  .btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .bm.go{background:var(--gold);color:var(--navy);border-color:var(--gold)}.bm.go:hover{background:#fff}
+  .more{margin-left:auto;font:600 12.5px var(--sans);color:var(--c);padding:3px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 35%,#fff);white-space:nowrap}
+  .more:hover{background:var(--c);color:#fff}
   .bm.on{background:var(--gold);color:var(--navy);border-color:var(--gold)}
   .bm-tip .act{margin-top:10px;display:flex;gap:6px}
   .bm-tip .act button{font:600 12.5px var(--sans);padding:5px 12px;border-radius:999px;border:1px solid #d5dbe4;background:#fff;cursor:pointer}
@@ -208,6 +211,7 @@
     </div>
     <div class="htools">
       <div class="btns">
+      <a class="bm go" href="offices.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>교육지원청별 보기</a>
       <button class="bm" id="nt" type="button" aria-expanded="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"/></svg><span>알림 받기</span></button>
       <button class="bm" id="bm" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>북마크 추가</button>
       </div>
@@ -307,7 +311,7 @@ async function show(day){
           <span class="src"><b>${esc((it.press||'').replace('(서울)',''))}</b><span class="dt">${esc((it.date||'').slice(5).replace('-','.'))}</span></span></div>`;
       }).join('');
       return `<section class="sec" id="s${i}" style="--c:${col(s.name)}">
-        <div class="sec-h"><span class="bar"></span><h3>${esc(s.name)}</h3><span class="cnt">${s.items.length}</span></div>
+        <div class="sec-h"><span class="bar"></span><h3>${esc(s.name)}</h3><span class="cnt">${s.items.length}</span>${s.name==='교육지원청 및 학교'?'<a class="more" href="offices.html">우리 지원청 소식 더 보기 →</a>':''}</div>
         ${s.note?`<p class="note">${esc(s.note)}</p>`:''}
         ${items}</section>`;
     }).join('');

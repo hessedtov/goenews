@@ -477,6 +477,12 @@ def main():
     index, flat = save_index()
     print(f"· 저장 docs/data/{issue['issue']}.json  (누적 {len(index)}일 / {len(flat)}건)")
 
+    try:                                   # 지원청별 모음이 실패해도 발행은 계속
+        import offices
+        offices.update(day, conf, issue)
+    except Exception as e:
+        print(f'! 지원청별 모음 생략: {e}', file=sys.stderr)
+
 
 if __name__ == '__main__':
     main()
