@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import feedparser, requests, yaml
+from urllib.parse import quote
 
 ROOT = Path(__file__).parent
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; GyeonggiEduNews/1.0)'}
@@ -22,6 +23,10 @@ OK, BAD, WARN = '\033[32m정상\033[0m', '\033[31m실패\033[0m', '\033[33m비�
 
 def probe(url: str) -> tuple[str, int, str]:
     try:
+        if 'goe.go.kr' in url and 'selectNttList.do' in url:     # RSS 없는 교육청 게시판
+            from collect import goe_board
+            rows = goe_board(url, pages=1)
+            return OK, len(rows), f'최신 {rows[0].title[:28]}'
         r = requests.get(url, headers=UA, timeout=20)
         r.raise_for_status()
         entries = feedparser.parse(r.content).entries
@@ -51,14 +56,16 @@ def main():
     fix = '--fix' in sys.argv
 
     jobs = []
+    tmpl = conf['구글뉴스']['틀']
     for name, v in conf['지역지'].items():
         for kind, url in v.get('피드', {}).items():
+            if url.startswith('구글뉴스:'):                  # RSS 없는 신문: 첫 검색어로 점검
+                url = tmpl.format(q=quote(url.split(':', 1)[1].split('|')[0].strip()))
             jobs.append((f'{name}·{kind}', url, v['도메인']))
     for name, v in conf['종합지'].items():
         for kind in ('주요', '오피니언'):
             if v.get(kind):
                 jobs.append((f'{name}·{kind}', v[kind], v['도메인']))
-    tmpl = conf['구글뉴스']['틀']
     jobs.append(('구글뉴스·표본', tmpl.format(q='경기도교육청'), 'news.google.com'))
     for name, url in (conf.get('보도자료') or {}).items():
         jobs.append((f'{name}·보도자료', url, ''))

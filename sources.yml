@@ -49,7 +49,8 @@
   경인일보:
     도메인: kyeongin.com
     피드:
-      전체: https://www.kyeongin.com/rss/allArticle.xml
+      # 2026년 개편 뒤 RSS가 없어져(404) 구글뉴스에서 경인일보 교육 기사만 받는다
+      교육: '구글뉴스:site:kyeongin.com 학교 when:2d|site:kyeongin.com 교육청 when:2d|site:kyeongin.com 교육감 when:2d|site:kyeongin.com 교사 when:2d|site:kyeongin.com 학생 when:2d'
     기획지면: ['에듀 경기']
 
 # ── 중앙 종합지 9종 (헤드라인 + 사설) ────────────────────────
@@ -149,7 +150,8 @@
 
 # ── 경기도교육청 보도자료 (정책 원문 대조용) ──────────────────
 보도자료:
-  경기도교육청: https://www.goe.go.kr/home/bbs/bbsRss.do?bbsId=BBSMSTR_000000000001
+  # 누리집 개편으로 RSS가 없어져 보도자료 목록 화면을 읽는다 (collect.goe_board)
+  경기도교육청: https://www.goe.go.kr/goe/na/ntt/selectNttList.do?mi=10102&bbsId=1922
 
 # ── 분류 규칙 ────────────────────────────────────────────────
 분류:

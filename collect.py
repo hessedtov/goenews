@@ -42,9 +42,37 @@ def clean(t: str) -> str:
     return re.sub(r'\s+', ' ', t).strip()
 
 
+GOE_ROW = re.compile(r'data-id="(\d+)" title="([^"]+)".*?등록일: </strong>\s*([\d.]+)', re.S)
+
+
+def goe_board(url: str, timeout=20, pages=2):
+    """경기도교육청 누리집 게시판(보도자료 등)은 RSS가 없어 목록 화면을 읽는다.
+    한 쪽에 10건이라 두 쪽(주말을 넘겨도 넉넉히)을 본다. 등록일만 있어 낮 12시로 둔다."""
+    from types import SimpleNamespace
+    bbs = re.search(r'bbsId=(\d+)', url).group(1)
+    mi = re.search(r'mi=(\d+)', url).group(1)
+    out = []
+    for page in range(1, pages + 1):
+        r = requests.get(f'{url}&pageIndex={page}', headers=UA, timeout=timeout)
+        r.raise_for_status()
+        rows = GOE_ROW.findall(r.text)
+        if not rows:
+            raise ValueError('게시판 목록을 읽지 못함 (화면 구조가 바뀌었는지 확인)')
+        for sn, title, day in rows:
+            y, m, d = map(int, day.split('.'))
+            noon = datetime(y, m, d, 12, tzinfo=KST).astimezone(timezone.utc)
+            out.append(SimpleNamespace(
+                title=html.unescape(title),
+                link=f'https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi={mi}&bbsId={bbs}&nttSn={sn}',
+                published_parsed=noon.timetuple()))
+    return out
+
+
 def fetch(url: str, timeout=20):
     """RSS 한 개를 읽어 항목 목록으로. 실패해도 전체가 멈추지 않게 빈 목록 반환."""
     try:
+        if 'goe.go.kr' in url and 'selectNttList.do' in url:
+            return goe_board(url, timeout)
         r = requests.get(url, headers=UA, timeout=timeout)
         r.raise_for_status()
         return feedparser.parse(r.content).entries
@@ -307,13 +335,16 @@ def collect(day: datetime, conf: dict) -> dict:
     planned = {b: name for name, v in local_cfg.items() for b in v.get('기획지면', [])}
 
     jobs = []                                    # (url, 언론사, 오피니언여부)
+    tmpl = conf['구글뉴스']['틀']
     for name, v in local_cfg.items():
         for kind, url in v.get('피드', {}).items():
-            jobs.append((url, name, kind == '오피니언'))
+            # RSS를 없앤 신문은 '구글뉴스:검색어'로 구글뉴스에서 그 신문 기사만 받는다
+            urls = ([tmpl.format(q=quote(q.strip())) for q in url.split(':', 1)[1].split('|')]
+                    if url.startswith('구글뉴스:') else [url])
+            jobs += [(u, name, kind == '오피니언') for u in urls]
     for name, v in nat_cfg.items():
         if v.get('오피니언'):
             jobs.append((v['오피니언'], name, True))
-    tmpl = conf['구글뉴스']['틀']
     for queries in conf['구글뉴스']['질의'].values():
         for q in queries:
             jobs.append((tmpl.format(q=quote(q)), None, False))
