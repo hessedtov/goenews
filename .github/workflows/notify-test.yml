@@ -1,0 +1,19 @@
+name: 알림 시험 보내기
+
+# 구독한 기기로 [시험] 알림을 한 번 보낸다. 가장 최근 지면 내용으로 보낸다.
+on:
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests pyyaml
+      - name: 시험 알림
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: python notify.py --test --date "$(ls docs/data/20*.json | sort | tail -1 | xargs basename -s .json)"

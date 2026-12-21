@@ -38,6 +38,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date', default=datetime.now(KST).strftime('%Y-%m-%d'))
     ap.add_argument('--dry', action='store_true')
+    ap.add_argument('--test', action='store_true', help='[시험] 표시를 붙이고 중복 방지 없이 보낸다')
     a = ap.parse_args()
 
     conf = (yaml.safe_load((ROOT / 'sources.yml').read_text(encoding='utf-8')).get('알림') or {})
@@ -45,6 +46,8 @@ def main():
     if not (ROOT / 'docs' / 'data' / f'{a.date}.json').exists():
         print(f'· 알림: {a.date} 지면이 없어 보내지 않음'); return
     m = message(a.date)
+    if a.test:
+        m['title'] = '[시험] ' + m['title']
     print(f"· 알림: {m['title']} / {m['body']}")
     if a.dry or not conf.get('사용', True):
         return
@@ -57,10 +60,10 @@ def main():
               'headings': {'en': m['title'], 'ko': m['title']},
               'contents': {'en': m['body'], 'ko': m['body']},
               'url': m['url'], 'chrome_web_icon': SITE + 'icon-512.png',
-              'idempotency_key': str(uuid.uuid5(uuid.NAMESPACE_URL, f'goenews-{a.date}'))})
+              'idempotency_key': str(uuid.uuid4() if a.test else uuid.uuid5(uuid.NAMESPACE_URL, f'goenews-{a.date}'))})
     print(f'· 알림 응답 {r.status_code}: {r.text[:200]}')
-    if r.status_code >= 400:
-        sys.exit(0)        # 알림 실패로 발행 작업을 실패 처리하지 않는다
+    if r.status_code >= 400 or (r.ok and not r.json().get('id')):
+        sys.exit(1 if a.test else 0)   # 실제 발행에서는 알림 실패로 작업을 실패 처리하지 않는다        # 알림 실패로 발행 작업을 실패 처리하지 않는다
 
 
 if __name__ == '__main__':
