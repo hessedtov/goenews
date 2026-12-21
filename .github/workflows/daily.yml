@@ -2,14 +2,16 @@ name: 경기교육 뉴스 수집
 
 on:
   schedule:
-    # 평일(월~금) 오전 7시 30분 (KST) = 전날 22:30 UTC. 신문사 1면이 다 올라온 뒤에 돌도록 늦춤
-    # 깃헙 예약 실행은 몇 시간씩 늦거나 빠지는 일이 있어 예비 시각을 둔다.
-    # 이미 오늘 지면이 있으면 예비 실행은 아무것도 하지 않는다 (아래 check 작업).
-    - cron: '30 22 * * 0-4'
-    - cron: '7 23 * * 0-4'
-    - cron: '43 23 * * 0-4'
-    - cron: '17 0 * * 1-5'
-    - cron: '47 1 * * 1-5'
+    # 평일(월~금) 아침 7시 20분부터 20분 간격 (KST). 전날 22:20 UTC ...
+    # 신문사 1면이 다 올라온 뒤(7시 무렵)에 돌고, 알림은 7시~9시 사이에만 보낸다.
+    # 깃헙 예약 실행은 몇 시간씩 늦거나 빠지는 일이 있어 여러 번 걸어 두고,
+    # 이미 오늘 지면이 있으면 뒤 실행은 아무것도 하지 않는다 (아래 check 작업).
+    - cron: '20 22 * * 0-4'   # 07:20
+    - cron: '40 22 * * 0-4'   # 07:40
+    - cron: '0 23 * * 0-4'    # 08:00
+    - cron: '20 23 * * 0-4'   # 08:20
+    - cron: '40 23 * * 0-4'   # 08:40
+    - cron: '30 1 * * 1-5'    # 10:30 마지막 예비 (알림 없이 발행만)
   workflow_dispatch:
     inputs:
       date:
@@ -41,17 +43,32 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       run: ${{ steps.c.outputs.run }}
+      date: ${{ steps.c.outputs.date }}
+      notify: ${{ steps.c.outputs.notify }}
     steps:
       - id: c
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          d=$(TZ=Asia/Seoul date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && \
-             gh api "repos/${{ github.repository }}/contents/docs/data/$d.json" --silent 2>/dev/null; then
+          have() { gh api "repos/${{ github.repository }}/contents/docs/data/$1.json" --silent 2>/dev/null; }
+          d=$(TZ=Asia/Seoul date +%F); h=$(TZ=Asia/Seoul date +%-H)
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "date=${{ github.event.inputs.date }}" >> "$GITHUB_OUTPUT"
+            echo "notify=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          if [ "$h" -lt 7 ]; then
+            # 예약 실행이 늦어져 자정을 넘긴 경우: 새벽에 오늘 지면을 내지 않고, 빠진 전날 지면만 채운다 (알림 없음)
+            y=$(TZ=Asia/Seoul date -d yesterday +%F); yw=$(TZ=Asia/Seoul date -d yesterday +%u)
+            if [ "$yw" -le 5 ] && ! have "$y"; then
+              echo "새벽 실행: 빠진 전날($y) 지면을 그 날짜로 만듭니다 (알림 없음)."
+              echo "run=true" >> "$GITHUB_OUTPUT"; echo "date=$y" >> "$GITHUB_OUTPUT"; echo "notify=false" >> "$GITHUB_OUTPUT"
+            else
+              echo "새벽 실행이라 건너뜁니다 (오늘 지면은 아침 7시 이후에)."; echo "run=false" >> "$GITHUB_OUTPUT"
+            fi
+          elif have "$d"; then
             echo "오늘($d) 지면이 이미 있어 이번 예약 실행은 건너뜁니다."; echo "run=false" >> "$GITHUB_OUTPUT"
           else
-            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "date=" >> "$GITHUB_OUTPUT"; echo "notify=true" >> "$GITHUB_OUTPUT"
           fi
 
   build:
@@ -79,7 +96,7 @@ jobs:
         if: ${{ github.event.inputs.check_only != 'true' && github.event.inputs.all_pdf != 'true' && !github.event.inputs.briefing_from }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python collect.py ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }}
+        run: python collect.py ${{ needs.check.outputs.date && format('--date {0}', needs.check.outputs.date) || '' }}
 
       - name: 행정 브리핑 다시 만들기
         if: ${{ github.event.inputs.briefing_from }}
@@ -89,7 +106,7 @@ jobs:
 
       - name: PDF 만들기
         if: ${{ github.event.inputs.check_only != 'true' }}
-        run: python render.py ${{ (github.event.inputs.all_pdf == 'true' || github.event.inputs.briefing_from) && '--all' || (github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '') }}
+        run: python render.py ${{ (github.event.inputs.all_pdf == 'true' || github.event.inputs.briefing_from) && '--all' || (needs.check.outputs.date && format('--date {0}', needs.check.outputs.date) || '') }}
 
       - name: 결과 저장
         if: ${{ github.event.inputs.check_only != 'true' }}
@@ -97,7 +114,7 @@ jobs:
           git config user.name  'news-bot'
           git config user.email 'news-bot@users.noreply.github.com'
           git add docs
-          git diff --staged --quiet || git commit -m "뉴스 $(TZ=Asia/Seoul date +%Y-%m-%d)"
+          git diff --staged --quiet || git commit -m "뉴스 ${{ needs.check.outputs.date || '오늘' }} ($(TZ=Asia/Seoul date '+%m-%d %H:%M') 실행)"
           git push --force-with-lease
 
       - uses: actions/upload-pages-artifact@v3
@@ -116,10 +133,10 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
 
-  # 발행이 끝나면 구독자에게 알림 (오늘 지면을 새로 만든 실행에서만)
+  # 발행이 끝나면 구독자에게 알림 (오늘 지면을 새로 만든 실행에서만, 7시~9시 사이에만: notify.py)
   notify:
     needs: [check, deploy]
-    if: ${{ needs.check.outputs.run == 'true' && !github.event.inputs.date && github.event.inputs.check_only != 'true' && github.event.inputs.all_pdf != 'true' && !github.event.inputs.briefing_from }}
+    if: ${{ needs.check.outputs.run == 'true' && needs.check.outputs.notify == 'true' && !needs.check.outputs.date && github.event.inputs.check_only != 'true' && github.event.inputs.all_pdf != 'true' && !github.event.inputs.briefing_from }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

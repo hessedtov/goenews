@@ -45,6 +45,11 @@ def main():
     app_id, key = conf.get('앱_ID'), os.environ.get('ONESIGNAL_REST_API_KEY')
     if not (ROOT / 'docs' / 'data' / f'{a.date}.json').exists():
         print(f'· 알림: {a.date} 지면이 없어 보내지 않음'); return
+    now = datetime.now(KST)
+    lo, hi = conf.get('보내는_시각', [7, 9])            # 알림은 이 시각 사이에만 (기본 7시~9시)
+    if not a.test and not a.dry and not (lo <= now.hour < hi and now.strftime('%Y-%m-%d') == a.date):
+        print(f'· 알림: 지금({now:%m-%d %H:%M})은 보내는 시각({lo}시~{hi}시, 그날 아침)이 아니어서 보내지 않음')
+        return
     m = message(a.date)
     if a.test:
         m['title'] = '[시험] ' + m['title']

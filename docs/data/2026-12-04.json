@@ -1,10 +1,9 @@
 {
  "issue": "2026-12-04",
- "built_at": "2026-12-04T20:00:03+09:00",
+ "built_at": "2026-12-04T07:30:00+09:00",
  "sections": [
   {
    "name": "주요언론 헤드라인",
-   "note": null,
    "items": [
     {
      "press": "경향신문(서울)",
@@ -67,24 +66,6 @@
    "note": null,
    "items": [
     {
-     "title": "경기도교육청, 고교 19개 선택과목 성취평가 도구 개발·보급 - 기호일보",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IZ3ZOSXhmTUJ6S1FBa0hxNWZmNktTRHNOZ21CdjRkYzUwTTJ1LU1JT1hqM1VtZFVHSDBTOEEtOFVtNkdwZDR4aUJSTDQ5QUNERmVMWTU3aExmeldfUzdhV2lQWTZwZzBsdEdEcDNUbw?oc=5",
-     "date": "2026-12-03",
-     "press": "기호일보",
-     "related": [
-      "경인방송 뉴스",
-      "신문고뉴스",
-      "일간경기",
-      "뉴스티앤티",
-      "뉴스 따옴",
-      "엔디엔뉴스",
-      "CNB뉴스",
-      "경기헤럴드",
-      "경인종합일보",
-      "서울시정일보"
-     ]
-    },
-    {
      "title": "경기도교육청, RAS 기반 고교-대학 상생 협력 TF 출범…21개 대학 참여 - 굿타임즈",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kd0x0SHpZeFAxU0dteWYtQmFJZjhaOUpOQlE5VTZ6N2Qwci05LTJNQWgzZlV1cHhlN1VCRVlGNV9RRWhic0EzblktYi1aN1hiZmxMbThsb3ZPUnF4b25TZGRJR3NJTHN5aVFGQ0NuNA?oc=5",
      "date": "2026-12-04",
@@ -121,64 +102,6 @@
       "화성저널",
       "웹이코노미"
      ]
-    },
-    {
-     "title": "경기도교육청, 생명을 살리는 4분의 기적을 배우다, ‘응급처치와 심폐소생술’ 교육 실시 - 경기평화신문",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QVVJlWW1ta2ZqSXVKX01Gc29xNU9kSTVLZUR6Vndyd3BMckg3Q1o3eUZvQmdLQ3RqNUw1TUxPSDE2Y2lNRmdzbE13?oc=5",
-     "date": "2026-12-03",
-     "press": "경기평화신문",
-     "related": [
-      "성남포커스",
-      "더코리아"
-     ]
-    },
-    {
-     "title": "경기도교육청 교권보호 정책, 국회 입법 논의로 이어진다 - 포인트데일리",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIVlQtLVlKQ1k4ZHpDdTRWTXJoLTdQSHMtNFBhMlZ6aGtLWFNfVnVtekI3azZFNnBwSVZweThRSGxPNC1HLVRYQThDR09lTElSM19wYnlyZmREdlpQdS0teDJaVHNsbzhfaEdWQW1UTkrSAXRBVV95cUxNdk9RX0lkNnA3ZXlTUm1QT2JGcWE1cjR5ZVJxbi04OHJfVzYyQnpZR2UtOG1NVFRYbGFkY2N3ekRqVmxVYVROS0poWkxnakV1cUl3dnVmcURaWGNBVnFKQVZIYy1OdGxTQ3VNSmE4cGEybW84NQ?oc=5",
-     "date": "2026-12-03",
-     "press": "포인트데일리",
-     "related": [
-      "산경일보",
-      "경기도정신문"
-     ]
-    },
-    {
-     "title": "경기도교육청, 국회입법조사처와 교권보호 제도 개선 논의 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzTTJVOWVqWFMwVUJ4c3h6NS1ocU1IbFMzZHBrVVdnYmJKNmd2alZhV01qWHI5cGlrcVllVVZ2Z2ZIV0tYN0tCeHRXTGVnSUZSM19hNVdXX3gxekVMcU5hTTlR?oc=5",
-     "date": "2026-12-03",
-     "press": "경기신문",
-     "related": [
-      "팍스경제TV",
-      "매일일보"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "교육행정",
-   "note": null,
-   "items": [
-    {
-     "title": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTllEcm1ERW9zeHk1bFFLMG1xNjZxcHI2VHJZbU96SGhTOGZ3bTJPcXZWNmVuMy1KLXp4SW5IWnk1N2FZWjhtbWV4aTRvWDhqM1NFOVpNMU1ORWlhUTQ0?oc=5",
-     "date": "2026-12-03",
-     "press": "누리일보",
-     "related": [
-      "일간투데이"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "경기교육 AX·AI",
-   "note": null,
-   "items": [
-    {
-     "title": "화성오산교육지원청, 화성오산, 2026 AI·디지털 교육 페스타 개최 - 뉴스 따옴",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55SHNSZFhKQWRuSzJLMXlLOC1zWE5FVVFDZ25sVDN0WWVIR1BoUVQtR0JXNzBPWkktVlJydkdueWUxc01nbnVoVEZDVFdQeVlDb0NneGFFWVllUDF1Y3l1Q1FybzZmZml3cUZ0dlVn0gFyQVVfeXFMTjhYQnZrNDUxZFVGcGhhengwTndLd3FNQUJIQ1JadkhkWThqUUlnN1E1MjhRNGhlank0Q1N1cjE4a2dHZGcybVR6bk1qTGtqcVdhRU9Vb3RwcTA1TVdTU2VXLVNTcUlEcVpDVklnWWM1ODF3?oc=5",
-     "date": "2026-12-03",
-     "press": "뉴스 따옴",
-     "related": []
     }
    ]
   },
@@ -187,65 +110,6 @@
    "note": null,
    "items": [
     {
-     "title": "여주교육지원청, 학교장과 함께 2027 경기교육의 방향을 나누다 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZVNDb3VjVkJEMHNRZ05YcXVJWWhzLUpNVFBVMkwwZWRIUFhudDU0cnVfT3FPbVJfZTF1NkdjS1gwOXBIQ2dONHI3LU81cF9nRmRpaHJadF94TFk3VVIw?oc=5",
-     "date": "2026-12-03",
-     "press": "누리일보",
-     "related": [
-      "더뉴스코리아",
-      "세계로컬타임즈",
-      "파이낸셜경제"
-     ]
-    },
-    {
-     "title": "수원교육지원청, 지역 대학과 손잡고 고교학점제의 벽을 깨다 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTVZRcU9XSDBjQ2p3UWRFTTZ1MVhYUTRHeEw1ZVZjazhYc29QaFFyNlRXbnJvTGZUOV83V0FzdE5aelhuWGRncDdLOUlfWmt3Wk9NZGJPWVpJcGlxMHIw?oc=5",
-     "date": "2026-12-03",
-     "press": "누리일보",
-     "related": [
-      "대한민국교육신문",
-      "성남포커스"
-     ]
-    },
-    {
-     "title": "광명교육지원청, ‘2027 기본계획 수립’ 교행 리더 워크숍 개최 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWGdXeTlvSjRacWhVNk03YjcwZE1WUmVadjdvZC1UMjd0TjhKYS0xUVJfeThjQzhveEhfR21Nd1JSVTM1U1RWa0UtTlR6TXVDNktwLUtGZ1JuaVFMSUNHbVpB?oc=5",
-     "date": "2026-12-03",
-     "press": "경기신문",
-     "related": [
-      "인천일보",
-      "누리일보"
-     ]
-    },
-    {
-     "title": "광주시, 광주광남중 앞 학교폭력 예방 캠페인 전개 - 인천일보",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92TURnSlk1T2NlSV9ORHNRR04yX2FRY1RqZ0ZjT3E5cTUxbDhDNHllcVNPcDZtdHZZR3BFbUc3Yy0wOFFXRi0tVFRtbThGaWY2YlFCSEJOMmNUQWktaW1hd2hDd0xzN1UtX2F4TlE3dzQ?oc=5",
-     "date": "2026-12-03",
-     "press": "인천일보",
-     "related": [
-      "웹이코노미",
-      "CNB뉴스"
-     ]
-    },
-    {
-     "title": "시흥교육지원청, 학교와 함께 미래 산업을 이끌 전문 기술인재 양성 - 누리일보",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fTTBpOVFMSWk2MkJZdHZVQ2d4QkwtRUQzQjc1aWdTVUwzVUhodVIxdUtjM2xYWHdzdjJENE9VNk1HRnlkVUlHNXRqT0FxcmQ0T0VCbE9FS0ZzTVJhdUx3?oc=5",
-     "date": "2026-12-03",
-     "press": "누리일보",
-     "related": [
-      "세계로컬타임즈"
-     ]
-    },
-    {
-     "title": "안양과천교육지원청, 특수교육 학부모 질문에 교육장이 직접 답하다! - 경기뉴스원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01THRmSWJhcHlpWGlTM1J4akllUnRHejY4OFNCNzdLMGowN2NSbXBYYWVaS25TSGpFcU9SZ0ZQaVlLMW1Hb0U4NWtsRndqR19WZlJuNkxVMGVHbkgtRUlVRktRaw?oc=5",
-     "date": "2026-12-03",
-     "press": "경기뉴스원",
-     "related": [
-      "누리일보"
-     ]
-    },
-    {
      "title": "광주하남교육지원청, '폰프리 스쿨' 실천나눔 한마당 개최 - 이런뉴스",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5meE1xLUpGSmktd3F5WEtkYkRFRnZ4c1FtVy1SVHlWRXlRc1ZDUVhuUFBUWURZSzNzT3NRU2Z2OVRzRDhQNEJabTR6WXBjTy1abVVRQmNMeEdPUkxNQkE?oc=5",
      "date": "2026-12-04",
@@ -253,41 +117,6 @@
      "related": [
       "경기in"
      ]
-    },
-    {
-     "title": "경기도부천교육지원청, ‘2026 RAS 우수 실천학교’ 현판 전달식 개최 - ibs뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91Q3kwcGd2MWQzNFc1ZnpoNnRVbFMySUZSRVJmNFJHMFliUzhXbE0zZzZHeXFLQ2hjQXlPWkE1TENybjVFM096cw?oc=5",
-     "date": "2026-12-03",
-     "press": "ibs뉴스",
-     "related": []
-    },
-    {
-     "title": "[단독] 양주 ‘부정행위 적발’ 교사 성추행 피소…교권보호단, 9월부터 지원 중 - 경기일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UUxsUDVtZW1JMndUU2JZT0RPQXBVQlA2ZGh3aXBZRFVtWlZ5OWdDbnpSMkZCY2Y0ZHlxa21WOUE3b1l5VXJMeEFxSzlBV3ZDMGtXeFJXUnFvd1E?oc=5",
-     "date": "2026-12-03",
-     "press": "경기일보",
-     "related": []
-    },
-    {
-     "title": "가슴에 휴대폰 숨기고 시험 보던 여고생, 부정행위 걸리자... 양주서 벌어진 일 - 위키트리",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94SU5pdXBWNjJGWndzcG0yWUpudVdWb1ZZZzFGMWVOMWh2QWxLVUtVZ0Z3WE5KWWJIRlZmM0dzUXNST3FoakhaMm5IMklRTVB0MTd6VHRR?oc=5",
-     "date": "2026-12-03",
-     "press": "위키트리",
-     "related": []
-    },
-    {
-     "title": "경기광주경찰서, 등굣길 학교폭력 예방 유관기관 합동캠페인 - 경인일보",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WYW9ER2M2bE9ZWFpGNkF5SVRnWTMzc3BhVkNmWXQ3UE9TVUEyOWtiaHNIRHNtOV9jOEotQ2xIa1lkQmpPYTJLOHNIU2JKTzRsdFE?oc=5",
-     "date": "2026-12-03",
-     "press": "경인일보",
-     "related": []
-    },
-    {
-     "title": "광주하남교육지원청, 교육공동체와 함께하는 등굣길 학교폭력예방 캠페인 실시 - 미디어투데이",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xbG41WEs0YWVybThlSEV1X3ViV2lweTYtMWtRLTU5em8wZC01RWFsQzA5N0VrbjdBR1dvTHRLNW9Eb21fRXR2Vm1n?oc=5",
-     "date": "2026-12-03",
-     "press": "미디어투데이",
-     "related": []
     }
    ]
   },
@@ -295,34 +124,6 @@
    "name": "경기교육 이런일이",
    "note": null,
    "items": [
-    {
-     "title": "경기도의회 국민의힘 “북한 기념일 통일교육 논란…경기도교육청 책임 있는 대책 마련해야” - 한국글로벌뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUVJ1Tkh3b0lzMGJMaXBFTG1rVnlkLTY2aXR2V0FNWW45blN4ejhGTk1ZZzkyVC1YZ0RzY3BoZVBjWmVsakd1Nk5tcFF4UmQzN2xEbzQtMGtLVmc?oc=5",
-     "date": "2026-12-03",
-     "press": "한국글로벌뉴스",
-     "related": []
-    },
-    {
-     "title": "“경기도 재정위기 이유로 초등학생 치과주치의사업 중단 안 돼” - https://www.dentalkoo.com/",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wZElleC1RaTJBWTNGb1FQYjJPaGtfVTNFYXFYUXZWUmZnOUYyRGZVM3FLUVFsYXlaV2FELVBUd1hNcWNBZXpQZ0xuRjU1c3JEVC1SUFJTMWJzaUx0RlVVa1JZTmNWeE1CUWhN?oc=5",
-     "date": "2026-12-03",
-     "press": "https://www.dentalkoo.com/",
-     "related": []
-    },
-    {
-     "title": "학부모의 목소리를 모아, 경기교육의 내일을 함께 열다 - 뉴스폼",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sclJvNzBGVTk4aldvNF9uSXVZZWtxZzZzQW8wQzZodTdmNC1hbTdBOTg0cUFEVFhvbFZUT25XRGFONjk5bXRva2tlcDI4Y1NEUDloMERncXhtVjUxMDk4eDZn?oc=5",
-     "date": "2026-12-03",
-     "press": "뉴스폼",
-     "related": []
-    },
-    {
-     "title": "우현욱 경기도의원, 학교폭력 예방 예산 삭감 우려 - 전국매일신문",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSOHhjRzRHbldmRTZONmp2T2dCNTdDTUlUbUlpZi1VbXgxaFVtZGM1dE5pR05KTldaeHJqWV8yd1A1bUtjVk9KYmpYdTdqYkJSS3NJOEZ0UnMxT3lpdnV0ZXBCeXNWVEh5ZFhkZjN3?oc=5",
-     "date": "2026-12-03",
-     "press": "전국매일신문",
-     "related": []
-    },
     {
      "title": "경기도교육청, '태양절 학습지' 논란에 \"교사 수업권 보호\" - 파이낸셜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCcnh1TkRtdldNMGt0SXJmdHhtV2hZbEkwdDBkdk9VOWQ5UEZ1TmRTRVdhdFZ6dm1EMkJlWjV4Y0RRSkljX0t2M2V5OUNOX2xPMFJsUmhwazZydw?oc=5",
@@ -355,33 +156,6 @@
      "related": [
       "웹이코노미",
       "타임뉴스"
-     ]
-    },
-    {
-     "title": "AI 대전환 시대 다음세대, 예장 합동 교육부가 낸 교회교육 지침서 - 뉴스N연합",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40cFItbllNNUg5UjMtbEZlRk40aDFiNm5XVVYzbXYwVlBJNHBrc0xtX1lpM2JkdmdvYjJoY2l1aTdWSE96aTVMdTc1cFdCbDA?oc=5",
-     "date": "2026-12-03",
-     "press": "뉴스N연합",
-     "related": [
-      "한국IT산업뉴스"
-     ]
-    },
-    {
-     "title": "청주시, ‘2026 학교폭력대책지역협의회’개최 - 충청리뷰",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XUTR1X0VTTzRxLURCR2hMZmUteGJlaXBrYXZHaDd2YzdpWmFkTVluajFOVmZVd3VwVkRYX2dqUTZkaXhTYzBBeFBVNndETXZidmQ5NVRRWk1ZOTVuSG5zdmtib3dsOW9PTC0xcHZ30gFyQVVfeXFMTUV4VTdGQmdYZU9rbWRMNFFwYTVSOFkyQUhuLWsxWnVNeEpobEIwVnRSR0NKbVh1X1BWdzFFZ3pFUVNKSktrSnJuYl9DU253OXl1dzhuTElMY2R0OFAyZ2J0ZXNTeXFEMlZidW9rbElJVUdR?oc=5",
-     "date": "2026-12-03",
-     "press": "충청리뷰",
-     "related": [
-      "내외뉴스통신"
-     ]
-    },
-    {
-     "title": "교육교부금 ‘내국세 연동’ 55년 만에 폐지 - 국제신문",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzdsYlFKNXhfWHBoX0ZWT2Q2V2VqeTQtVC1uWWhhM2RsUTg1cHlnTkx3T0oxS2JSNjJYT2RWdC1tMXBDcDlBejJ1Z2ItdnNxeXY2M3Q0REs4WmtBVW5aX056WVA1Y1MwVVdRU1NfZldEWHlTWnVrWXFGYTAyNE92emVzdVBGMEhBeDVUUFF3?oc=5",
-     "date": "2026-12-03",
-     "press": "국제신문",
-     "related": [
-      "경향신문"
      ]
     },
     {
@@ -437,34 +211,6 @@
      "related": [
       "재경일보"
      ]
-    },
-    {
-     "title": "급식기구 교체 느는데 예산은 '뒷걸음' - 대한급식신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nWU9iSTloWU1oalN1MU9ZUlRFY2hXTEJLNHM4T1hISldNWWR6aFYxajQ4Q0lpcHlPVmNlazFTTW5RM215TDM2QkgxV2VPZjhGQUNkZGtZcm9mYXNCUDlucnBNaWU3VndH?oc=5",
-     "date": "2026-12-03",
-     "press": "대한급식신문",
-     "related": []
-    },
-    {
-     "title": "[교권보호전담관 출범 그 후] 악성민원~폭행·폭언 대응…무너지는 교권, 다시 세운다 - 인천일보",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPYkUwTUZtQjlVMEt1U0pIbmxYOURJN2c5RVZZNWJkZGNPaVczZ0UxMGdiMDluVVpubW0wSjZxVDk3b2JYVUNkRldhb1VCTXZQNVFCT0ozS3pmeUJCWENnMHMwcC14SGREUEE?oc=5",
-     "date": "2026-12-03",
-     "press": "인천일보",
-     "related": []
-    },
-    {
-     "title": "교육계 벽깨기 감사 기법 주목 - 시사통신",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mLVRVWXBDQnEtRjdndkJxMzlTTWVkaVZ1SjRxbDZYbVc1c19CdWw0Um5uTnFDbzVfNlI3MUFPY0ZLeXdyRW9kQUl0a0JSUXV6T19QVElPWmQzVERkdG04a1UyREJkV2Rz0gFrQVVfeXFMT2tmdFdmMU1wNjJMSjJxUk91Z1lyak5jLXBIV2VIRjd5UjJ3UVdZaTJaeEEzeU5mUXZneVhsdTctWDRJMU5hNjlQVjBITWN1MmpnWnNoMWMtSkR2VGE3Zk9PTEl4UUZhMnRsUjg?oc=5",
-     "date": "2026-12-03",
-     "press": "시사통신",
-     "related": []
-    },
-    {
-     "title": "부산교육청, 청소년 스마트폰 과의존 예방 토크콘서트 개최 - 글로벌뉴스통신GNA",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41LVliUTZENTlIV1k5ODhPMmpzblFSNWxDTHNJcjA1UWdDd203MU4wa3lUV3plSUd3R3M3T2JyU0ZDd0VHMzl1YTg5UWFuVnFENW9fakE0MnJZbzZNeFFiUnpwakFzWTJVWkZhRndfdU80bmxK?oc=5",
-     "date": "2026-12-03",
-     "press": "글로벌뉴스통신GNA",
-     "related": []
     }
    ]
   },
@@ -472,13 +218,6 @@
    "name": "사설 및 칼럼",
    "note": null,
    "items": [
-    {
-     "title": "[사설]“뒤주에 숨어든 쥐XX” “재명아”… 딱하고 창피한 장동혁의 입",
-     "url": "https://www.donga.com/news/Opinion/article/all/20261203/135140762/2",
-     "date": "2026-12-03",
-     "press": "동아일보",
-     "related": []
-    },
     {
      "title": "[사설]고등교육 재정 늘어도 강사 처우는 제자리, 지원금 연계해 개선해야",
      "url": "https://www.khan.co.kr/article/202612041800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
@@ -494,48 +233,6 @@
      "related": []
     }
    ]
-  },
-  {
-   "name": "[기획기사] 경기 교육",
-   "note": "경기신문 금요판 교육전문 섹션",
-   "items": [
-    {
-     "title": "[경기 교육] 안양과천교육지원청, 배움의 경계를 넓히다…지역이 함께 키우는 미래 인재 - 경기신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqb0VMM3NMeElucmk5XzQxaFlwODRXem8xUFlSX21pdFhRNlZHQ3VoQWp0bDRlWHpnUUxwM3MzQkVEZFFXSTliX2p2T25rRFVjN0loTmFxUmlxQUV6Mk1lSkdn?oc=5",
-     "date": "2026-12-03",
-     "press": "경기신문",
-     "related": []
-    }
-   ]
   }
- ],
- "briefing": {
-  "summary": "학교회계 예산편성 지침과 지방교육재정교부금 개편 동향 주목",
-  "points": [
-   {
-    "text": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시함.",
-    "why": "예산편성 지침 확인",
-    "refs": [
-     {
-      "title": "연천교육지원청, 2027학년도 학교회계 예산편성기본지침 전달연수 실시",
-      "press": "누리일보",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTllEcm1ERW9zeHk1bFFLMG1xNjZxcHI2VHJZbU96SGhTOGZ3bTJPcXZWNmVuMy1KLXp4SW5IWnk1N2FZWjhtbWV4aTRvWDhqM1NFOVpNMU1ORWlhUTQ0?oc=5"
-     }
-    ]
-   },
-   {
-    "text": "교육교부금 내국세 연동 방식이 55년 만에 폐지됨.",
-    "why": "교육재정 영향 파악",
-    "refs": [
-     {
-      "title": "교육교부금 ‘내국세 연동’ 55년 만에 폐지",
-      "press": "국제신문",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzdsYlFKNXhfWHBoX0ZWT2Q2V2VqeTQtVC1uWWhhM2RsUTg1cHlnTkx3T0oxS2JSNjJYT2RWdC1tMXBDcDlBejJ1Z2ItdnNxeXY2M3Q0REs4WmtBVW5aX056WVA1Y1MwVVdRU1NfZldEWHlTWnVrWXFGYTAyNE92emVzdVBGMEhBeDVUUFF3?oc=5"
-     }
-    ]
-   }
-  ],
-  "by": "ai",
-  "model": "gemini-flash-lite-latest"
- }
+ ]
 }
