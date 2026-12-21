@@ -361,7 +361,7 @@ $('#top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}
   document.addEventListener('keydown',e=>{if(e.key==='Escape')tip.classList.remove('on');});
 })();
 // 알림: OneSignal 웹 푸시. 매일 발행이 끝나면 notify.py가 보낸다.
-const ONESIGNAL_APP_ID='';
+const ONESIGNAL_APP_ID='9a65200a-3d50-418c-a246-c638e7b64931';
 (function(){
   if(!ONESIGNAL_APP_ID || !('Notification' in window || /iPhone|iPad/.test(navigator.userAgent))) return;
   const btn=$('#nt'), tip=$('#ntTip'), ua=navigator.userAgent;

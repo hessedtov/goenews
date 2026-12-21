@@ -270,4 +270,4 @@
 #  REST API 키는 깃헙 비밀값 ONESIGNAL_REST_API_KEY 에 둔다. 앱 ID는 공개값이라 여기와 docs/index.html 에 둔다.
 알림:
   사용: true
-  앱_ID: ''
+  앱_ID: '9a65200a-3d50-418c-a246-c638e7b64931'
