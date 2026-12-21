@@ -544,7 +544,8 @@ const ONESIGNAL_APP_ID='9a65200a-3d50-418c-a246-c638e7b64931';
     const s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.defer=true;document.head.appendChild(s);
     window.OneSignalDeferred=window.OneSignalDeferred||[];
     OneSignalDeferred.push(async o=>{
-      await o.init({appId:ONESIGNAL_APP_ID,serviceWorkerPath:'goenews/OneSignalSDKWorker.js',serviceWorkerParam:{scope:'/goenews/'}});
+      const base=location.pathname.startsWith('/goenews/')?'/goenews/':'/';
+      await o.init({appId:ONESIGNAL_APP_ID,serviceWorkerPath:base.slice(1)+'OneSignalSDKWorker.js',serviceWorkerParam:{scope:base}});
       OS=o; paint(); o.User.PushSubscription.addEventListener('change',paint);
     });
   }

@@ -15,7 +15,7 @@ import requests, yaml
 
 ROOT = Path(__file__).parent
 KST = timezone(timedelta(hours=9))
-SITE = 'https://hessedtov.github.io/goenews/'
+SITE = 'https://news.askers.kr/'
 WEEK = '월화수목금토일'
 
 

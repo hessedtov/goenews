@@ -1,6 +1,7 @@
 # 경기교육 주요 뉴스 — 자동 수집
 
-**https://hessedtov.github.io/goenews/**
+**https://news.askers.kr/**  
+(옛 주소 https://hessedtov.github.io/goenews/ 로 들어와도 새 주소로 넘어갑니다.)
 
 평일 아침마다 스스로 돌아가서 경기교육 관련 기사를 모아 섹션별 지면, PDF, 검색 가능한 아카이브를 만들고, 구독자에게 알림을 보냅니다. PC를 켜 둘 필요는 없습니다.
 
