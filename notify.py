@@ -60,7 +60,7 @@ def main():
     r = requests.post('https://api.onesignal.com/notifications?c=push', timeout=30,
         headers={'Authorization': f'Key {key}', 'Content-Type': 'application/json'},
         json={'app_id': app_id, 'target_channel': 'push',
-              'included_segments': ['Total Subscriptions'],
+              'included_segments': ['Total Users'],
               'headings': {'en': m['title'], 'ko': m['title']},
               'contents': {'en': m['body'], 'ko': m['body']},
               'url': m['url'], 'chrome_web_icon': SITE + 'icon-512.png',
