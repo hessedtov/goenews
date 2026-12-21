@@ -44,9 +44,9 @@
   기호일보:
     도메인: kihoilbo.co.kr
     피드:
-      전체: https://www.kihoilbo.co.kr/rss/allArticle.xml
-      교육: https://www.kihoilbo.co.kr/rss/S1N6.xml
-      오피니언: https://www.kihoilbo.co.kr/rss/S1N11.xml
+      # 2026년 12월 확인: RSS가 2025년 10월에서 멈춰 구글뉴스에서 기호일보 기사만 받는다
+      교육: '구글뉴스:site:kihoilbo.co.kr 학교 when:3d|site:kihoilbo.co.kr 교육청 when:3d|site:kihoilbo.co.kr 교육감 when:3d|site:kihoilbo.co.kr 교사 when:3d|site:kihoilbo.co.kr 학생 when:3d|site:kihoilbo.co.kr 교육지원청 when:3d|site:kihoilbo.co.kr 경기교육 대전환 when:3d'
+      오피니언: '구글뉴스:site:kihoilbo.co.kr 사설 when:3d|site:kihoilbo.co.kr 칼럼 when:3d'
     기획지면: ['모두가 행복한 경기교육 대전환']
   경인일보:
     도메인: kyeongin.com
@@ -80,7 +80,7 @@
   세계일보:
     도메인: segye.com
     네이버: '022'
-    오피니언: https://www.segye.com/Articles/RSSList/segye_opinion.xml
+    오피니언: '구글뉴스:site:segye.com 사설 when:3d|site:segye.com 칼럼 when:3d'   # RSS가 2026년 10월에서 멈춤
   조선일보:
     도메인: chosun.com
     네이버: '023'
