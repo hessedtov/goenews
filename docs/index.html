@@ -37,13 +37,29 @@
   .brand h1{margin:0;font-family:var(--title);font-weight:900;font-size:40px;line-height:1.1;letter-spacing:-.02em}
   .brand h1 em{font-style:normal;color:var(--gold)}
   .tally{font-family:var(--mono);font-size:12px;color:#b9c7dc;margin-top:6px}
-  .htools{margin-left:auto;position:relative;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+  .htools{margin-left:auto;position:relative;display:grid;gap:8px;align-items:center;
+    grid-template-columns:auto auto;grid-template-areas:". btns" "sel srch"}
+  .htools .btns{grid-area:btns;justify-self:end}.htools .sbox{grid-area:srch}
+  .blind{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  /* 교육지원청 드롭다운: 데스크탑은 검색창과 같은 크기 */
+  #office{grid-area:sel;appearance:none;-webkit-appearance:none;width:300px;max-width:80vw;cursor:pointer;
+    padding:11px 38px 11px 36px;border:1px solid rgba(255,255,255,.25);border-radius:999px;outline:none;
+    color:#fff;font:inherit;font-size:14px;transition:.15s;
+    background:rgba(255,255,255,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b9c7dc' stroke-width='2.2'%3E%3Cpath d='M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E") no-repeat 13px center/15px}
+  #office:hover{background-color:rgba(255,255,255,.18)}
+  #office:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(244,183,43,.35)}
+  #office.on{background-color:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
+  #office.on{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b2a5b' stroke-width='2.2'%3E%3Cpath d='M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E")}
+  .htools:has(#office.on)::after{border-color:var(--navy)}
+  #office option,#office optgroup{color:var(--ink);background:#fff}
+  .htools::after{content:'';grid-area:sel;justify-self:end;margin-right:16px;position:relative;z-index:1;width:7px;height:7px;pointer-events:none;
+    border:solid #b9c7dc;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
   .sbox{position:relative}
   .bm{position:relative;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;cursor:pointer;
       border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:600 12.5px var(--sans);transition:.15s}
   .bm:hover{background:#fff;color:var(--navy)}
   .bm svg{width:14px;height:14px}
-  .btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .btns{display:flex;gap:6px}
   .bm.go{background:var(--gold);color:var(--navy);border-color:var(--gold)}.bm.go:hover{background:#fff}
   .more{margin-left:auto;font:600 12.5px var(--sans);color:var(--c);padding:3px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 35%,#fff);white-space:nowrap}
   .more:hover{background:var(--c);color:#fff}
@@ -142,6 +158,14 @@
   /* 검색 */
   .tag{display:inline-block;margin-right:7px;padding:1px 7px;border-radius:4px;font:600 11px var(--sans);vertical-align:2px;
        color:var(--c);background:color-mix(in srgb,var(--c) 10%,#fff)}
+  .quick{margin:30px 0 0}.quick p{margin:0 0 6px;font-size:12px;font-weight:700;color:var(--sub)}
+  .quick div{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .quick a{font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;background:#fff;box-shadow:0 4px 12px -8px rgba(0,0,0,.4)}
+  .quick a b{font:500 11px var(--mono);opacity:.6;margin-left:4px}
+  .quick a.on,.quick a:hover{background:var(--navy);color:#fff}
+  .moreb{display:block;margin:18px auto 0;padding:9px 22px;border-radius:999px;border:1px solid var(--rule);background:#fff;font:600 13.5px var(--sans);cursor:pointer}
+  .moreb:hover{background:var(--navy);color:#fff}
+  .onote{font-size:12.5px;color:var(--sub);margin:10px 2px 0}
   .res-day{font:700 12px var(--mono);color:var(--sub);margin:22px 0 4px;padding-bottom:4px;border-bottom:2px solid var(--ink)}
   mark{background:var(--mark);padding:0 1px;border-radius:2px}
   .empty{padding:60px 20px;text-align:center;color:var(--faint)}
@@ -160,7 +184,10 @@
   .foot-in .sug{margin-left:auto;background:rgba(255,255,255,.08);padding:8px 14px;border-radius:999px}
 
     @media(max-width:820px){
-    .mast-in{padding:16px 16px 18px}.brand h1{font-size:30px}.htools{margin-left:0;width:100%}input[type=search]{width:100%;max-width:none}
+    .mast-in{padding:16px 16px 18px}.brand h1{font-size:30px}.htools{margin-left:0;width:100%;grid-template-columns:auto 1fr;grid-template-areas:"btns sel" "srch srch"}
+    .htools .btns{justify-self:start}input[type=search]{width:100%;max-width:none}
+    #office{width:100%;max-width:none;min-width:0;padding:5px 20px 5px 25px;font:600 12.5px var(--sans);background-position:8px center;background-size:13px;text-overflow:ellipsis}
+    .htools::after{margin-right:9px;width:6px;height:6px}
     .wrap{grid-template-columns:1fr;gap:0;padding:0 14px}
     /* 모바일: 날짜 목록을 가로로 넘기는 한 줄로 (103일치가 본문을 밀어내지 않게) */
     aside{position:sticky;top:0;z-index:5;max-height:none;overflow-x:auto;overflow-y:hidden;padding:10px 0;
@@ -211,12 +238,13 @@
     </div>
     <div class="htools">
       <div class="btns">
-      <a class="bm go" href="offices.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>교육지원청별 보기</a>
       <button class="bm" id="nt" type="button" aria-expanded="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"/></svg><span>알림 받기</span></button>
       <button class="bm" id="bm" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>북마크 추가</button>
       </div>
       <div class="bm-tip" id="bmTip" role="dialog"></div>
       <div class="bm-tip" id="ntTip" role="dialog"></div>
+      <label class="blind" for="office">교육지원청별 보기</label>
+      <select id="office"><option value="">교육지원청별 보기</option></select>
       <div class="sbox">
         <input type="search" id="q" placeholder="전체 기간 기사 검색" autocomplete="off">
         <span class="kbd">/</span>
@@ -260,7 +288,7 @@ const COLOR={'주요언론 헤드라인':'#c8372d','경기도교육청':'#0e4da4
   '경기교육 AX·AI':'#d9480f','교육지원청 및 학교':'#3f8a2e','경기교육 이런일이':'#b7791f','교육계':'#475569','사설 및 칼럼':'#8a3b5c'};
 const col = n => COLOR[n] || '#0891b2';            // 기획지면 등
 const PDF_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>';
-let INDEX=[], FLAT=[], cache={}, cur=null, q='';
+let INDEX=[], FLAT=[], cache={}, cur=null, q='', OFF=null, office='', ocache={}, oshown=40;
 
 const fmt = d => { const [y,m,dd]=d.split('-').map(Number);
   return `${m}월 ${dd}일 (${WEEK[new Date(y,m-1,dd).getDay()]})`; };
@@ -276,8 +304,10 @@ async function boot(){
     $('#tally').textContent=''; return;
   }
   $('#tally').textContent = `${INDEX.length}일 · 기사 ${FLAT.length.toLocaleString()}건`;
-  const want=location.hash.slice(1);
-  rail(); show(INDEX.some(i=>i.issue===want)?want:INDEX[0]?.issue);
+  const want=decodeURIComponent(location.hash.slice(1));
+  await loadOffices();
+  if(OFF && allOffices().includes(want)){ cur=INDEX[0]?.issue; openOffice(want); }
+  else { rail(); show(INDEX.some(i=>i.issue===want)?want:INDEX[0]?.issue); }
 }
 
 function rail(){
@@ -285,7 +315,7 @@ function rail(){
   $('#issues').innerHTML = INDEX.map(i=>{
     const m=i.issue.slice(0,7), wd=new Date(i.issue).getDay();
     const label = m!==month ? `<p class="rail-m">${+m.slice(5)}월</p>` : ''; month=m;
-    return label+`<button class="issue ${!q&&cur===i.issue?'on':''} ${wd===1?'mon':''}" data-d="${i.issue}">
+    return label+`<button class="issue ${!q&&!office&&cur===i.issue?'on':''} ${wd===1?'mon':''}" data-d="${i.issue}">
       <span class="d">${i.issue.slice(5).replace('-','.')}</span><span class="w">${WEEK[wd]}</span><span class="n">${i.n}</span></button>`;
   }).join('');
   $('#issues .on')?.scrollIntoView({block:'nearest',inline:'nearest'});
@@ -293,7 +323,7 @@ function rail(){
 
 async function show(day){
   if(!day) return;
-  cur=day; q=''; $('#q').value=''; rail();
+  cur=day; q=''; $('#q').value=''; setOffice(''); rail();
   if(!cache[day]) cache[day] = await (await fetch(`data/${day}.json`,{cache:'no-cache'})).json();
   const iss = cache[day];
   const n = iss.sections.reduce((a,s)=>a+s.items.length,0);
@@ -311,7 +341,7 @@ async function show(day){
           <span class="src"><b>${esc((it.press||'').replace('(서울)',''))}</b><span class="dt">${esc((it.date||'').slice(5).replace('-','.'))}</span></span></div>`;
       }).join('');
       return `<section class="sec" id="s${i}" style="--c:${col(s.name)}">
-        <div class="sec-h"><span class="bar"></span><h3>${esc(s.name)}</h3><span class="cnt">${s.items.length}</span>${s.name==='교육지원청 및 학교'?'<a class="more" href="offices.html">우리 지원청 소식 더 보기 →</a>':''}</div>
+        <div class="sec-h"><span class="bar"></span><h3>${esc(s.name)}</h3><span class="cnt">${s.items.length}</span>${s.name==='교육지원청 및 학교'?'<a class="more" href="#" data-office-more>우리 지원청 소식 더 보기 →</a>':''}</div>
         ${s.note?`<p class="note">${esc(s.note)}</p>`:''}
         ${items}</section>`;
     }).join('');
@@ -330,6 +360,61 @@ function brief(b){
     <p class="note">${ai?'AI가 기사 제목만 보고 고르고 정리한 내용입니다. 정확한 내용은 원문을 꼭 확인하세요.':'행정 관련 기사를 규칙에 따라 골랐습니다.'}</p></section>`;
 }
 
+// ── 교육지원청별 보기: 지원청 이름으로 매일 따로 모은 기사 (offices.py, data/offices/)
+const allOffices=()=>OFF?Object.values(OFF['권역']).flat():[];
+async function loadOffices(){
+  try{ OFF=await (await fetch('data/offices/index.json',{cache:'no-cache'})).json(); }catch(e){ $('#office').hidden=true; return; }
+  fillOffices(); NARROW.addEventListener('change',fillOffices);
+}
+const NARROW=matchMedia('(max-width:820px)');   // 휴대폰: 드롭다운이 좁아 이름을 줄여 쓴다
+function fillOffices(){
+  const sh=NARROW.matches, v=$('#office').value;
+  $('#office').innerHTML=`<option value="">${sh?'지원청별 보기':'교육지원청별 보기'}</option>`+Object.entries(OFF['권역']).map(([g,L])=>
+    `<optgroup label="${g}">`+L.map(n=>`<option value="${n}">${n}${sh?'':'교육지원청'} (${OFF['건수'][n]?.n||0})</option>`).join('')+'</optgroup>').join('');
+  $('#office').value=v;
+}
+function setOffice(n){ office=n; $('#office').value=n; $('#office').classList.toggle('on',!!n);
+  const h=n?'#'+encodeURIComponent(n):''; if(location.hash!==h) history.replaceState(null,'',location.pathname+h); }
+function quick(curN){
+  return '<div class="quick">'+Object.entries(OFF['권역']).map(([g,L])=>`<p>${g}</p><div>`+
+    L.map(n=>`<a href="#${n}" data-office="${n}" class="${n===curN?'on':''}">${n}<b>${OFF['건수'][n]?.n||0}</b></a>`).join('')+'</div>').join('')+'</div>';
+}
+function pickOffice(){            // 지원청을 아직 고르지 않았을 때
+  q=''; $('#q').value=''; setOffice(''); office='*'; rail();   // '*': 날짜 강조 없음
+  $('#main').innerHTML=`<div class="head"><h2>교육지원청별 보기</h2><span class="meta">경기도 25개 교육지원청</span></div>
+    <p class="onote">지원청을 고르세요. 고른 지원청은 다음에 ‘우리 지원청 소식 더 보기’를 누르면 바로 열립니다.</p>`+quick();
+  scrollTo(0,0);
+}
+async function openOffice(n, keep){
+  if(!OFF || !allOffices().includes(n)) return pickOffice();
+  q=''; $('#q').value=''; setOffice(n); localStorage.setItem('office',n); rail();
+  if(!keep) oshown=40;
+  if(!ocache[n]) ocache[n]=await (await fetch(`data/offices/${encodeURIComponent(n)}.json`,{cache:'no-cache'})).json();
+  const L=ocache[n], part=L.slice(0,oshown), by={};
+  part.forEach(r=>(by[r.date]=by[r.date]||[]).push(r));
+  const since=L.length?L[L.length-1].date.replace(/-/g,'.'):'';
+  $('#main').innerHTML=`<div class="head"><h2>${esc(n)}교육지원청</h2><span class="meta">${L.length}건${since?' · '+since+' 부터':''}</span></div>
+    <p class="onote">제목에 ‘${esc(n)}교육지원청’이나 ‘${esc(n)}교육장’이 들어간 기사를 매일 모읍니다. 같은 내용을 여러 신문이 실으면 하나로 묶었습니다.</p>`+
+    (L.length?Object.keys(by).sort().reverse().map(d=>`<div class="res-day">${d.replace(/-/g,'.')} · ${by[d].length}건</div>
+      ${by[d].map(it=>`<div class="row" style="--c:${col('교육지원청 및 학교')}"><span class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(tidy(it.title,it.press))}</a>${it.related?.length?`<span class="rel">${esc(it.related.join(', '))}</span>`:''}</span>
+        <span class="src"><b>${esc(it.press)}</b><span class="dt">${it.date.slice(5).replace('-','.')}</span></span></div>`).join('')}`).join('')
+     :'<div class="empty">아직 모인 기사가 없습니다.</div>')+
+    (L.length>oshown?`<button class="moreb" id="moreb">지난 기사 더 보기 (${L.length-oshown}건 남음)</button>`:'')+quick(n);
+  $('#moreb')?.addEventListener('click',()=>{oshown+=40;openOffice(n,true);});
+  if(!keep) scrollTo(0,0);
+}
+// 주소 뒤 #지원청 / #날짜 로 바로 열기 (알림·공유 링크, 같은 화면에서 주소만 바뀔 때)
+addEventListener('hashchange',()=>{
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(allOffices().includes(h)){ if(h!==office) openOffice(h); }
+  else if(INDEX.some(i=>i.issue===h)) show(h);
+});
+$('#office').addEventListener('change',e=>{ e.target.value?openOffice(e.target.value):show(cur); });
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-office]'); if(a){e.preventDefault();openOffice(a.dataset.office);return;}
+  if(e.target.closest('[data-office-more]')){e.preventDefault();const n=localStorage.getItem('office');n?openOffice(n):pickOffice();}
+});
+
 function search(){
   const k=q.toLowerCase();
   const hits=FLAT.filter(r=>(r[2]+' '+r[3]).toLowerCase().includes(k));
@@ -346,7 +431,7 @@ function search(){
 }
 
 document.addEventListener('click',e=>{const b=e.target.closest('[data-d]'); if(b) show(b.dataset.d);});
-$('#q').addEventListener('input',e=>{q=e.target.value.trim(); rail(); q?search():show(cur);});
+$('#q').addEventListener('input',e=>{q=e.target.value.trim(); if(q) setOffice(''); rail(); q?search():show(cur);});
 document.addEventListener('keydown',e=>{
   if(e.key==='/'&&document.activeElement!==$('#q')){e.preventDefault();$('#q').focus();}
   if(e.key==='Escape'){$('#q').value='';q='';show(cur);}
