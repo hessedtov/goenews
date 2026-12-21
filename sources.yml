@@ -59,51 +59,44 @@
 #  주요: 1면 머릿기사 추정에 쓰는 종합 피드 (그날 새벽에 올라온 첫 기사)
 #  오피니언: 사설·칼럼 섹션용
 종합지:
+  # 오피니언: 사설을 받는 피드. RSS가 없어진 신문은 구글뉴스(제목의 [사설]·[칼럼] 표시로 가름)
+  #  (2026년 12월 확인: 국민·서울·중앙·한국일보 RSS 없어짐, 조선일보는 ?outputType=xml 필요)
   경향신문:
     도메인: khan.co.kr
     네이버: '032'
-    주요: https://www.khan.co.kr/rss/rssdata/total_news.xml
     오피니언: https://www.khan.co.kr/rss/rssdata/opinion_news.xml
   국민일보:
     도메인: kmib.co.kr
     네이버: '005'
-    주요: http://rss.kmib.co.kr/data/kmibHotNewsRss.xml
-    오피니언: http://rss.kmib.co.kr/data/kmibColumnRss.xml
+    오피니언: '구글뉴스:site:kmib.co.kr 사설 when:3d|site:kmib.co.kr 칼럼 when:3d'
   동아일보:
     도메인: donga.com
     네이버: '020'
-    주요: https://rss.donga.com/total.xml
     오피니언: https://rss.donga.com/editorials.xml
   서울신문:
     도메인: seoul.co.kr
     네이버: '081'
-    주요: https://www.seoul.co.kr/xml/rss/rss_society.xml
-    오피니언: https://www.seoul.co.kr/xml/rss/rss_opinion.xml
+    오피니언: '구글뉴스:site:seoul.co.kr 사설 when:3d|site:seoul.co.kr 칼럼 when:3d'
   세계일보:
     도메인: segye.com
     네이버: '022'
-    주요: https://www.segye.com/Articles/RSSList/segye_recent.xml
     오피니언: https://www.segye.com/Articles/RSSList/segye_opinion.xml
   조선일보:
     도메인: chosun.com
     네이버: '023'
-    주요: https://www.chosun.com/arc/outboundfeeds/rss/
-    오피니언: https://www.chosun.com/arc/outboundfeeds/rss/category/opinion/
+    오피니언: https://www.chosun.com/arc/outboundfeeds/rss/category/opinion/?outputType=xml
   중앙일보:
     도메인: joongang.co.kr
     네이버: '025'
-    주요: https://rss.joins.com/joins_news_list.xml
-    오피니언: https://rss.joins.com/joins_opinion_list.xml
+    오피니언: '구글뉴스:site:joongang.co.kr 사설 when:3d|site:joongang.co.kr 칼럼 when:3d'
   한겨레:
     도메인: hani.co.kr
     네이버: '028'
-    주요: https://www.hani.co.kr/rss/
     오피니언: https://www.hani.co.kr/rss/opinion/
   한국일보:
     도메인: hankookilbo.com
     네이버: '469'
-    주요: https://rss.hankooki.com/news/hk_main.xml
-    오피니언: https://rss.hankooki.com/news/hk_opinion.xml
+    오피니언: '구글뉴스:site:hankookilbo.com 사설 when:3d|site:hankookilbo.com 칼럼 when:3d'
 
 # ── 주요언론 헤드라인 = 9개 종합지 1면 머릿기사 ───────────────
 #  각 신문의 '네이버' 번호로 네이버 신문보기(media.naver.com/press/번호/newspaper)

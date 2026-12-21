@@ -63,9 +63,11 @@ def main():
                 url = tmpl.format(q=quote(url.split(':', 1)[1].split('|')[0].strip()))
             jobs.append((f'{name}·{kind}', url, v['도메인']))
     for name, v in conf['종합지'].items():
-        for kind in ('주요', '오피니언'):
-            if v.get(kind):
-                jobs.append((f'{name}·{kind}', v[kind], v['도메인']))
+        if v.get('오피니언'):
+            url = v['오피니언']
+            if url.startswith('구글뉴스:'):
+                url = tmpl.format(q=quote(url.split(':', 1)[1].split('|')[0].strip()))
+            jobs.append((f'{name}·오피니언', url, v['도메인']))
     jobs.append(('구글뉴스·표본', tmpl.format(q='경기도교육청'), 'news.google.com'))
     for name, url in (conf.get('보도자료') or {}).items():
         jobs.append((f'{name}·보도자료', url, ''))

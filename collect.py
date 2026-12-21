@@ -345,7 +345,12 @@ def collect(day: datetime, conf: dict) -> dict:
             jobs += [(u, name, kind == '오피니언' and not url.startswith('구글뉴스:')) for u in urls]
     for name, v in nat_cfg.items():
         if v.get('오피니언'):
-            jobs.append((v['오피니언'], name, True))
+            url = v['오피니언']
+            if url.startswith('구글뉴스:'):         # RSS 없는 신문: 제목 표시로만 사설 분류
+                jobs += [(tmpl.format(q=quote(q.strip())), name, False)
+                         for q in url.split(':', 1)[1].split('|')]
+            else:
+                jobs.append((url, name, True))
     for queries in conf['구글뉴스']['질의'].values():
         for q in queries:
             jobs.append((tmpl.format(q=quote(q)), None, False))
