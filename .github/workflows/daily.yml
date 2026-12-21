@@ -115,3 +115,21 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # 발행이 끝나면 구독자에게 알림 (오늘 지면을 새로 만든 실행에서만)
+  notify:
+    needs: [check, deploy]
+    if: ${{ needs.check.outputs.run == 'true' && !github.event.inputs.date && github.event.inputs.check_only != 'true' && github.event.inputs.all_pdf != 'true' && !github.event.inputs.briefing_from }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests pyyaml
+      - name: 알림 보내기
+        env:
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: python notify.py

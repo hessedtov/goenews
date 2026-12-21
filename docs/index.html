@@ -43,6 +43,11 @@
       border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:600 12.5px var(--sans);transition:.15s}
   .bm:hover{background:#fff;color:var(--navy)}
   .bm svg{width:14px;height:14px}
+  .btns{display:flex;gap:6px}
+  .bm.on{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+  .bm-tip .act{margin-top:10px;display:flex;gap:6px}
+  .bm-tip .act button{font:600 12.5px var(--sans);padding:5px 12px;border-radius:999px;border:1px solid #d5dbe4;background:#fff;cursor:pointer}
+  .bm-tip .act button.pri{background:var(--navy);color:#fff;border-color:var(--navy)}
   .bm-tip{position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:260px;padding:12px 14px;border-radius:12px;background:#fff;color:var(--ink);
       font:500 13px/1.55 var(--sans);box-shadow:0 14px 34px -12px rgba(0,0,0,.5);text-align:left;display:none}
   .bm-tip.on{display:block}
@@ -202,8 +207,12 @@
       <div class="tally" id="tally">불러오는 중…</div>
     </div>
     <div class="htools">
+      <div class="btns">
+      <button class="bm" id="nt" type="button" aria-expanded="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"/></svg><span>알림 받기</span></button>
       <button class="bm" id="bm" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg>북마크 추가</button>
+      </div>
       <div class="bm-tip" id="bmTip" role="dialog"></div>
+      <div class="bm-tip" id="ntTip" role="dialog"></div>
       <div class="sbox">
         <input type="search" id="q" placeholder="전체 기간 기사 검색" autocomplete="off">
         <span class="kbd">/</span>
@@ -263,7 +272,8 @@ async function boot(){
     $('#tally').textContent=''; return;
   }
   $('#tally').textContent = `${INDEX.length}일 · 기사 ${FLAT.length.toLocaleString()}건`;
-  rail(); show(INDEX[0]?.issue);
+  const want=location.hash.slice(1);
+  rail(); show(INDEX.some(i=>i.issue===want)?want:INDEX[0]?.issue);
 }
 
 function rail(){
@@ -346,9 +356,46 @@ $('#top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}
   tip.innerHTML = touch
     ? '<b>홈 화면에 추가하면 아이콘과 함께 바로 열 수 있어요.</b><br>'+(/iPhone|iPad/.test(ua)?'공유 버튼 → <b>홈 화면에 추가</b>':'브라우저 메뉴(⋮) → <b>홈 화면에 추가</b>')+'<small>북마크는 메뉴의 별(☆) 표시로 추가해요.</small>'
     : '<b>'+(mac?'<kbd>⌘</kbd> + <kbd>D</kbd>':'<kbd>Ctrl</kbd> + <kbd>D</kbd>')+'</b> 를 누르면 북마크에 추가돼요.<small>주소창 오른쪽 별(☆)을 눌러도 됩니다. 북마크에는 이 사이트의 아이콘이 함께 표시됩니다.</small>';
-  btn.addEventListener('click',e=>{e.stopPropagation();const on=tip.classList.toggle('on');btn.setAttribute('aria-expanded',on);});
+  btn.addEventListener('click',e=>{e.stopPropagation();$('#ntTip').classList.remove('on');const on=tip.classList.toggle('on');btn.setAttribute('aria-expanded',on);});
   document.addEventListener('click',e=>{if(!tip.contains(e.target)){tip.classList.remove('on');btn.setAttribute('aria-expanded',false);}});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')tip.classList.remove('on');});
+})();
+// 알림: OneSignal 웹 푸시. 매일 발행이 끝나면 notify.py가 보낸다.
+const ONESIGNAL_APP_ID='';
+(function(){
+  if(!ONESIGNAL_APP_ID || !('Notification' in window || /iPhone|iPad/.test(navigator.userAgent))) return;
+  const btn=$('#nt'), tip=$('#ntTip'), ua=navigator.userAgent;
+  const ios=/iPhone|iPad/.test(ua), standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  btn.hidden=false;
+  let OS=null;
+  const close=()=>{tip.classList.remove('on');btn.setAttribute('aria-expanded',false);};
+  const open=html=>{tip.innerHTML=html;tip.classList.add('on');btn.setAttribute('aria-expanded',true);};
+  const paint=()=>{const on=OS?.User.PushSubscription.optedIn;btn.classList.toggle('on',!!on);btn.querySelector('span').textContent=on?'알림 받는 중':'알림 받기';};
+  if(!(ios&&!standalone)){
+    const s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.defer=true;document.head.appendChild(s);
+    window.OneSignalDeferred=window.OneSignalDeferred||[];
+    OneSignalDeferred.push(async o=>{
+      await o.init({appId:ONESIGNAL_APP_ID,serviceWorkerPath:'goenews/OneSignalSDKWorker.js',serviceWorkerParam:{scope:'/goenews/'}});
+      OS=o; paint(); o.User.PushSubscription.addEventListener('change',paint);
+    });
+  }
+  btn.addEventListener('click',async e=>{
+    e.stopPropagation(); $('#bmTip').classList.remove('on');
+    if(tip.classList.contains('on')) return close();
+    if(ios&&!standalone) return open('<b>아이폰은 홈 화면 아이콘에서만 알림을 받을 수 있어요.</b><br>공유 버튼 → <b>홈 화면에 추가</b> 후, 그 아이콘으로 열어 다시 <b>알림 받기</b>를 눌러 주세요.<small>iOS 16.4 이상에서 됩니다.</small>');
+    if(!OS) return open('알림 기능을 불러오는 중이에요. 잠시 뒤 다시 눌러 주세요.');
+    if(Notification.permission==='denied') return open('<b>이 브라우저에서 알림이 차단되어 있어요.</b><br>주소창 왼쪽 자물쇠(사이트 설정) → <b>알림 허용</b>으로 바꾼 뒤 다시 눌러 주세요.');
+    if(OS.User.PushSubscription.optedIn){
+      open('<b>평일 아침 지면이 나오면 알림을 보내 드려요.</b><small>그날 행정 브리핑 요약이 함께 옵니다.</small><div class="act"><button type="button" id="ntOff">알림 끄기</button></div>');
+      $('#ntOff').onclick=async()=>{await OS.User.PushSubscription.optOut();close();};
+      return;
+    }
+    if(Notification.permission!=='granted') await OS.Notifications.requestPermission();
+    if(Notification.permission==='granted'){ await OS.User.PushSubscription.optIn();
+      open('<b>알림을 켰어요.</b><br>평일 아침 지면이 나오면 알려 드릴게요.'); }
+  });
+  document.addEventListener('click',e=>{if(!tip.contains(e.target))close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
 })();
 boot();
 </script>
