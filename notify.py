@@ -53,6 +53,10 @@ def main():
         return
     if not app_id or not key:
         print('· 알림: 앱_ID 또는 ONESIGNAL_REST_API_KEY 가 없어 건너뜀'); return
+    if a.test:   # 점검용: 이 앱의 세그먼트 이름 확인
+        g = requests.get(f'https://api.onesignal.com/apps/{app_id}/segments?limit=50', timeout=30,
+                         headers={'Authorization': f'Key {key}'})
+        print(f'· 세그먼트 {g.status_code}: {g.text[:600]}')
     r = requests.post('https://api.onesignal.com/notifications?c=push', timeout=30,
         headers={'Authorization': f'Key {key}', 'Content-Type': 'application/json'},
         json={'app_id': app_id, 'target_channel': 'push',
