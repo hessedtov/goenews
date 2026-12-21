@@ -3,7 +3,13 @@ name: 경기교육 뉴스 수집
 on:
   schedule:
     # 평일(월~금) 오전 7시 30분 (KST) = 전날 22:30 UTC. 신문사 1면이 다 올라온 뒤에 돌도록 늦춤
+    # 깃헙 예약 실행은 몇 시간씩 늦거나 빠지는 일이 있어 예비 시각을 둔다.
+    # 이미 오늘 지면이 있으면 예비 실행은 아무것도 하지 않는다 (아래 check 작업).
     - cron: '30 22 * * 0-4'
+    - cron: '7 23 * * 0-4'
+    - cron: '43 23 * * 0-4'
+    - cron: '17 0 * * 1-5'
+    - cron: '47 1 * * 1-5'
   workflow_dispatch:
     inputs:
       date:
@@ -31,7 +37,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.c.outputs.run }}
+    steps:
+      - id: c
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          d=$(TZ=Asia/Seoul date +%F)
+          if [ "${{ github.event_name }}" = "schedule" ] && \
+             gh api "repos/${{ github.repository }}/contents/docs/data/$d.json" --silent 2>/dev/null; then
+            echo "오늘($d) 지면이 이미 있어 이번 예약 실행은 건너뜁니다."; echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: check
+    if: ${{ needs.check.outputs.run == 'true' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
