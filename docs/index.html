@@ -141,6 +141,16 @@
   .brief .refs a{color:var(--blue);border-bottom:1px solid #c6dbf5}
   .brief .refs a:hover{border-color:var(--blue)}
   .brief .note{margin:8px 0 0;font-size:11.5px;color:var(--faint)}
+  /* v2.3 오디오 뉴스 */
+  .listen{margin:4px 0 10px;padding:10px 12px;border-radius:14px;background:#f3f6fc;border:1px solid #dfe6f3}
+  .listen-h{display:flex;align-items:center;gap:8px;margin-bottom:6px;font:700 13.5px var(--sans);color:var(--navy)}
+  .listen-h .len{font:500 12px var(--sans);color:var(--sub)}
+  .listen audio{width:100%;height:40px;display:block}
+  .listen details{margin-top:6px;font-size:12px;color:var(--sub)}
+  .listen summary{cursor:pointer;color:var(--blue);width:max-content}
+  .listen details p{margin:4px 0;line-height:1.55}
+  .listen details b{color:var(--navy);margin-right:4px}
+  .listen .ai{margin:6px 0 0;font-size:11.5px;color:var(--faint)}
   /* 섹션 */
   .sec{margin-top:30px;scroll-margin-top:12px}
   .sec-h{display:flex;align-items:center;gap:10px;padding:0 0 8px;border-bottom:2px solid var(--c)}
@@ -376,7 +386,7 @@ async function show(day){
   $('#main').innerHTML = `<div class="head"><h2>${fmt(day)}<small>${y}</small></h2>
       <span class="meta">기사 ${n}건</span>
       <a class="pdf" href="issue/${day}.pdf" target="_blank">${PDF_ICON}PDF 지면</a>${myChip(iss)}</div>
-    ${brief(iss.briefing, day)}
+    ${brief(iss.briefing, day, iss.audio)}
     <nav class="toc">${iss.sections.map((s,i)=>`<a class="chip" style="--c:${col(s.name)}" href="#s${i}"><i></i>${esc(s.name.replace('[기획기사] ','기획 · '))}<b>${s.items.length}</b></a>`).join('')}</nav>` +
     iss.sections.map((s,i)=>{
       const items = s.items.map(it=>{
@@ -399,13 +409,23 @@ function briefText(b, day){
     b.points.map((p,i)=>`${i+1}. ${p.text}`+p.refs.map(r=>`\n   - ${pressName(r.press)||'원문'}${r.url?' '+r.url:''}`).join('')).join('\n')+
     `\n\n전체 지면: ${SITE}#${day}`;
 }
-function brief(b, day){
-  if(!b||!b.points||!b.points.length) return '';
+// v2.3 오디오 뉴스 (audio.py가 30일 치만 남김)
+function listen(a){
+  if(!a||!a.file) return '';
+  const len=a.sec?` · 약 ${Math.floor(a.sec/60)}분${a.sec%60?` ${a.sec%60}초`:''}`:'';
+  return `<div class="listen"><div class="listen-h">🎧 오늘 뉴스 듣기<span class="len">두 진행자 대화${len}</span></div>
+    <audio controls preload="none" src="${esc(a.file)}"></audio>
+    ${a.script&&a.script.length?`<details><summary>대본 보기</summary>${a.script.map(l=>{const i=l.indexOf(':');return `<p><b>${esc(l.slice(0,i))}</b>${esc(l.slice(i+1).trim())}</p>`}).join('')}</details>`:''}
+    <p class="ai">AI가 기사 제목으로 만든 요약 음성이에요. 이름·숫자를 잘못 읽을 수 있으니 정확한 내용은 기사에서 확인하세요.</p></div>`;
+}
+function brief(b, day, audio){
+  if(!b||!b.points||!b.points.length) return listen(audio);
   const ai=b.by==='ai';
   return `<section class="brief"><div class="brief-h"><h3>오늘의 행정 브리핑</h3>
       <span class="by ${ai?'':'rule'}">${ai?'AI 요약':'자동 선별'}</span>
       <button class="copyb" type="button" data-cp="${esc(briefText(b,day))}" title="메신저에 붙여 넣을 수 있게 복사">브리핑 복사</button></div>
     ${b.summary?`<p class="sum">${esc(b.summary)}</p>`:''}
+    ${listen(audio)}
     <ul>${b.points.map((p,i)=>`<li><span class="no">${i+1}</span>
       <span class="tx">${esc(p.text)}${p.why&&ai?`<span class="why">${esc(p.why)}</span>`:''}</span>
       <span class="refs">${p.refs.map(r=>r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(pressName(r.press)||'원문')}</a>`:esc(pressName(r.press))).join(' · ')}</span></li>`).join('')}</ul>

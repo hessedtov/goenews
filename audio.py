@@ -1,17 +1,24 @@
-"""그날 지면으로 두 진행자가 주고받는 짧은 오디오 뉴스(mp3)를 만든다.
+"""그날 지면으로 두 진행자가 주고받는 짧은 오디오 뉴스(mp3)를 만든다 (v2.3).
 
-1) 제미나이 글 모델이 그날 기사 제목·AI 브리핑으로 3~4분짜리 대화 대본을 쓴다.
-2) 제미나이 음성 합성(TTS)이 두 목소리로 읽는다.
-3) ffmpeg로 mp3를 만든다.
+1) 제미나이 글 모델이 그날 AI 브리핑·기사 제목으로 2~3분짜리 대화 대본을 쓴다.
+2) 기사 제목에 없는 숫자·날짜가 든 대사는 뺀다 (지어낸 사실 막기).
+3) 제미나이 음성 합성(TTS)이 두 목소리로 읽고, ffmpeg로 mp3를 만든다.
 
-  python audio.py --date 2026-12-22 --out out/
-환경변수 GEMINI_API_KEY 가 있어야 합니다 (깃헙 비밀값).
+  python audio.py --date 2026-12-22 --publish   사이트에 붙이기: docs/audio/날짜.mp3, 지면 JSON에 audio 기록,
+                                                 30일 지난 오디오는 지움
+  python audio.py --date 2026-12-22 --out out   시험: out/ 에 mp3와 대본만 만듦
+  python audio.py --prune                         30일 지난 오디오 정리만
+
+환경변수 GEMINI_API_KEY 가 있어야 합니다 (깃헙 비밀값). 실패해도 지면 발행에는 영향이 없게
+워크플로에서 이 단계는 실패를 무시합니다.
 """
 import argparse
 import base64
+import datetime as dt
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -20,26 +27,32 @@ from pathlib import Path
 import requests
 
 BASE = 'https://generativelanguage.googleapis.com/v1beta'
+DATA = Path('docs/data')
+AUDIO = Path('docs/audio')
+KEEP_DAYS = 30                                   # 오디오 보관 기간 (지면 글은 계속 남음)
 TEXT_MODELS = ['gemini-flash-latest', 'gemini-flash-lite-latest']
 HOSTS = {'지은': ('Host1', 'Kore'), '민호': ('Host2', 'Puck')}   # 대본 이름 → (TTS 화자 표시, 목소리)
 SKIP = {'주요언론 헤드라인'}
 PER_SECTION = 8
+KST = dt.timezone(dt.timedelta(hours=9))
+WEEK = '월화수목금토일'
 
 PROMPT = """너는 경기도교육청 소속 학교 행정실·교육지원청 지방공무원(교육행정직)을 위한 아침 오디오 뉴스 대본 작가다.
 아래 오늘({day}) 지면의 AI 브리핑과 기사 제목 목록만 보고, 두 진행자 '지은'과 '민호'가 주고받는 대화 대본을 써라.
 
 [분량과 흐름]
-- 소리 내어 읽으면 3~4분 (전체 1,100~1,400자 안팎), 대사 20~28줄.
+- 소리 내어 읽으면 2분 30초~3분 (전체 1,000~1,300자 안팎), 대사 16~24줄.
 - 시작: 지은이 "{spoken} 경기교육 주요 뉴스입니다"로 짧게 연다.
 - 본문: AI 브리핑의 핵심 사항을 먼저 짚고, 이어서 분야별로 눈에 띄는 기사 3~5건을 더 소개한다.
 - 끝: 자세한 기사는 뉴스 페이지에서 확인하라는 말로 짧게 맺는다.
 
 [지켜야 할 것]
-- 목록에 있는 내용만 말한다. 제목에 없는 숫자·날짜·이름·평가를 지어내지 않는다. 모르는 내용은 추측하지 말고 "자세한 내용은 기사에서 확인해 보세요" 정도로 넘긴다.
+- 목록에 있는 내용만 말한다. 제목에 없는 숫자·날짜(몇 월 며칠, 몇 년)·이름·평가를 지어내거나 덧붙이지 않는다.
+  제목에 날짜가 없으면 날짜를 말하지 않는다. 모르는 내용은 "자세한 내용은 기사에서 확인해 보세요" 정도로 넘긴다.
+- 숫자는 제목에 적힌 그대로 아라비아 숫자로 쓴다 (예: 1,633명, 3월).
 - 언론사 이름은 꼭 필요할 때만 말한다.
 - 정치적 평가나 의견을 보태지 않는다. 사설·칼럼은 "~라는 사설이 실렸습니다"처럼 소개만 한다.
-- 귀로 듣기 좋게: 짧은 문장, 존댓말, 자연스러운 맞장구는 가끔만. 괄호·기호·영문 약어 남발 금지 (AI는 '에이아이'로 읽혀도 괜찮다).
-- 숫자는 읽기 쉽게 한글 단위로 쓴다 (예: 1,633명 → 천육백삼십삼 명).
+- 귀로 듣기 좋게: 짧은 문장, 존댓말, 맞장구는 가끔만. 괄호·기호·영문 약어 남발 금지 (AI는 '에이아이'로 쓴다).
 
 [출력 형식] 다른 말 없이 대사만, 한 줄에 한 대사:
 지은: ...
@@ -52,11 +65,8 @@ PROMPT = """너는 경기도교육청 소속 학교 행정실·교육지원청 �
 {items}
 """
 
-WEEK = '월화수목금토일'
-
 
 def spoken_day(day: str) -> str:
-    import datetime as dt
     d = dt.date.fromisoformat(day)
     return f'{d.month}월 {d.day}일 {WEEK[d.weekday()]}요일'
 
@@ -78,12 +88,30 @@ def gather(issue: dict) -> tuple[str, str]:
     return '\n'.join(blines) or '(없음)', '\n'.join(lines)
 
 
+def grounded(lines: list[str], source: str, day: str) -> list[str]:
+    """기사 제목·브리핑에 없는 숫자(두 자리 이상)나 'N월 N일'이 든 대사는 뺀다."""
+    src = source.replace(',', '')
+    d = dt.date.fromisoformat(day)
+    ok_dates = {f'{d.month}월 {d.day}일', f'{d.month}월{d.day}일'}
+    keep = []
+    for ln in lines:
+        said = ln.split(':', 1)[1].replace(',', '')
+        bad = [n for n in re.findall(r'\d{2,}', said) if n not in src and n not in (str(d.month), str(d.day))]
+        bad += [m for m in re.findall(r'\d{1,2}월\s?\d{1,2}일', said)
+                if m not in ok_dates and m.replace(' ', '') not in src.replace(' ', '')]
+        if bad:
+            print(f'  ! 근거 없는 숫자 {bad} → 대사 뺌: {ln}', file=sys.stderr)
+            continue
+        keep.append(ln)
+    return keep
+
+
 def post(url: str, body: dict, key: str, tries=4) -> dict:
     for attempt in range(tries):
         r = requests.post(url, json=body, timeout=300,
                           headers={'x-goog-api-key': key, 'Content-Type': 'application/json'})
         if r.status_code in (429, 500, 503) and attempt < tries - 1:
-            if r.status_code == 429 and 'PerDay' in r.text:
+            if r.status_code == 429 and 'PerDay' in r.text:          # 하루 한도를 다 씀
                 break
             wait = 65 if r.status_code == 429 else 20
             print(f'  {r.status_code}, {wait}초 쉬고 다시 시도', file=sys.stderr)
@@ -95,23 +123,23 @@ def post(url: str, body: dict, key: str, tries=4) -> dict:
     return r.json()
 
 
-def write_script(issue: dict, key: str) -> str:
+def write_script(issue: dict, key: str) -> tuple[list[str], str]:
     briefing, items = gather(issue)
     day = issue['issue']
     prompt = PROMPT.format(day=day, spoken=spoken_day(day), briefing=briefing, items=items)
-    body = {'contents': [{'parts': [{'text': prompt}]}],
-            'generationConfig': {'temperature': 0.5}}
+    body = {'contents': [{'parts': [{'text': prompt}]}], 'generationConfig': {'temperature': 0.4}}
     err = None
     for m in TEXT_MODELS:
         try:
             j = post(f'{BASE}/models/{m}:generateContent', body, key)
             text = j['candidates'][0]['content']['parts'][0]['text']
-            lines = [ln.strip() for ln in text.splitlines()
+            lines = [re.sub(r'^(지은|민호)\s*:\s*', r'\1: ', ln.strip()) for ln in text.splitlines()
                      if re.match(r'^(지은|민호)\s*:', ln.strip())]
+            lines = grounded(lines, briefing + '\n' + items, day)
             if len(lines) >= 8:
                 print(f'· 대본: {m} {len(lines)}줄 {sum(len(x) for x in lines)}자')
-                return '\n'.join(re.sub(r'^(지은|민호)\s*:\s*', r'\1: ', x) for x in lines)
-            err = f'{m} 대본 형식이 이상함'
+                return lines, m
+            err = f'{m} 대본이 너무 짧음 ({len(lines)}줄)'
         except Exception as e:                       # 다음 모델로
             err = f'{m} {e}'
         print('  ' + err, file=sys.stderr)
@@ -124,14 +152,15 @@ def tts_models(key: str) -> list[str]:
     r.raise_for_status()
     names = [m['name'].split('/', 1)[1] for m in r.json().get('models', [])
              if 'tts' in m['name'] and 'generateContent' in m.get('supportedGenerationMethods', [])]
+
     def rank(n):                                  # 새 버전 flash 먼저, lite·pro는 뒤로
         v = re.search(r'(\d+)\.(\d+)', n)
         ver = (int(v[1]), int(v[2])) if v else (0, 0)
-        return ('pro' in n, 'lite' in n, 'preview' in n, (-ver[0], -ver[1]))
+        return ('pro' in n, 'lite' in n, (-ver[0], -ver[1]))
     return sorted(names, key=rank)
 
 
-def speak(lines: list[str], model: str, key: str) -> bytes:
+def speak(lines: list[str], model: str, key: str) -> tuple[bytes, int]:
     convo = []
     for ln in lines:
         who, said = ln.split(':', 1)
@@ -146,8 +175,8 @@ def speak(lines: list[str], model: str, key: str) -> bytes:
                     for tag, voice in HOSTS.values()]}}}}
     j = post(f'{BASE}/models/{model}:generateContent', body, key)
     part = j['candidates'][0]['content']['parts'][0]['inlineData']
-    print(f'  음성 조각: {part.get("mimeType")}')
-    return base64.b64decode(part['data'])
+    rate = re.search(r'rate=(\d+)', part.get('mimeType', ''))
+    return base64.b64decode(part['data']), int(rate[1]) if rate else 24000
 
 
 def chunks(lines: list[str], limit=700) -> list[list[str]]:
@@ -163,52 +192,102 @@ def chunks(lines: list[str], limit=700) -> list[list[str]]:
     return out
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--date', required=True)
-    ap.add_argument('--out', default='out')
-    a = ap.parse_args()
-    key = os.environ.get('GEMINI_API_KEY', '').strip()
-    if not key:
-        sys.exit('GEMINI_API_KEY 없음')
-    issue = json.loads(Path(f'docs/data/{a.date}.json').read_text(encoding='utf-8'))
-    out = Path(a.out)
-    out.mkdir(parents=True, exist_ok=True)
-
-    script = write_script(issue, key)
-    (out / f'{a.date}.txt').write_text(script + '\n', encoding='utf-8')
-    print(script)
-
+def synth(lines: list[str], key: str) -> tuple[bytes, int, str]:
     models = tts_models(key)
     print('· 음성 모델 후보:', models)
-    pcm = b''
-    for part in chunks(script.splitlines()):
+    pcm, rate, used = b'', 24000, None
+    for part in chunks(lines):
+        order = ([used] if used else []) + [m for m in models if m != used]
         err = None
-        for m in models:
+        for m in order:
             try:
-                pcm += speak(part, m, key)
+                data, rate = speak(part, m, key)
+                pcm += data
+                used = m
                 print(f'· 음성: {m} {len(part)}줄')
                 err = None
                 break
             except Exception as e:
                 err = f'{m} {e}'
-                print('  ' + err, file=sys.stderr)
+                print('  ' + err[:300], file=sys.stderr)
         if err:
             raise RuntimeError(err)
-    raw = out / f'{a.date}.pcm'
-    raw.write_bytes(pcm)
-    mp3 = out / f'{a.date}.mp3'
-    import shutil, wave
-    if not shutil.which('ffmpeg'):                # 변환기가 없으면 wav로 남긴다
-        with wave.open(str(out / f'{a.date}.wav'), 'wb') as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-        raw.unlink()
-        print('· ffmpeg 없음: wav로 저장')
+    return pcm, rate, used
+
+
+def to_mp3(pcm: bytes, rate: int, mp3: Path):
+    if not shutil.which('ffmpeg'):
+        raise RuntimeError('ffmpeg 없음')
+    mp3.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(rate), '-ac', '1',
+                    '-i', 'pipe:0', '-b:a', '48k', str(mp3)], input=pcm, check=True)
+
+
+def prune(today: dt.date):
+    """KEEP_DAYS 지난 오디오 파일을 지우고, 그 날 지면 JSON의 audio 기록도 뺀다."""
+    cut = today - dt.timedelta(days=KEEP_DAYS)
+    gone = []
+    for f in sorted(AUDIO.glob('20*.mp3')):
+        try:
+            d = dt.date.fromisoformat(f.stem)
+        except ValueError:
+            continue
+        if d < cut:
+            f.unlink()
+            gone.append(f.stem)
+    for p in DATA.glob('20*.json'):
+        try:
+            d = dt.date.fromisoformat(p.stem)
+        except ValueError:
+            continue
+        issue = json.loads(p.read_text(encoding='utf-8'))
+        if 'audio' in issue and not (AUDIO / f'{p.stem}.mp3').exists():
+            del issue['audio']
+            p.write_text(json.dumps(issue, ensure_ascii=False, indent=1), encoding='utf-8')
+            if p.stem not in gone:
+                gone.append(p.stem)
+    print(f'· 오디오 정리: {KEEP_DAYS}일 지난 {len(gone)}개 지움' + (f' {gone}' if gone else ''))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--date', help='YYYY-MM-DD (비우면 오늘)')
+    ap.add_argument('--out', default='out', help='시험용 출력 폴더')
+    ap.add_argument('--publish', action='store_true', help='docs/audio에 붙이고 지면 JSON에 기록')
+    ap.add_argument('--prune', action='store_true', help='오래된 오디오 정리만')
+    a = ap.parse_args()
+    today = dt.datetime.now(KST).date()
+    if a.prune:
+        prune(today)
         return
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1',
-                    '-i', str(raw), '-b:a', '64k', str(mp3)], check=True)
-    raw.unlink()
-    print(f'· 완료: {mp3} {mp3.stat().st_size // 1024}KB, 약 {len(pcm) / 48000 / 60:.1f}분')
+    day = a.date or today.isoformat()
+    path = DATA / f'{day}.json'
+    issue = json.loads(path.read_text(encoding='utf-8'))
+    key = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not key:
+        sys.exit('GEMINI_API_KEY 없음: 오디오를 건너뜁니다')
+
+    lines, text_model = write_script(issue, key)
+    print('\n'.join(lines))
+    pcm, rate, tts_model = synth(lines, key)
+    sec = round(len(pcm) / 2 / rate)
+
+    if not a.publish:
+        out = Path(a.out)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / f'{day}.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+        to_mp3(pcm, rate, out / f'{day}.mp3')
+        print(f'· 시험 완료: {out / (day + ".mp3")} 약 {sec // 60}분 {sec % 60}초')
+        return
+
+    mp3 = AUDIO / f'{day}.mp3'
+    to_mp3(pcm, rate, mp3)
+    issue = json.loads(path.read_text(encoding='utf-8'))     # 그새 바뀌었을 수 있어 다시 읽음
+    issue['audio'] = {'file': f'audio/{day}.mp3', 'sec': sec, 'script': lines,
+                      'model': {'script': text_model, 'voice': tts_model}}
+    path.write_text(json.dumps(issue, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(f'· 오디오 붙임: {mp3} {mp3.stat().st_size // 1024}KB, 약 {sec // 60}분 {sec % 60}초')
+    prune(today)
 
 
 if __name__ == '__main__':
