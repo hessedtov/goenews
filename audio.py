@@ -124,8 +124,11 @@ def tts_models(key: str) -> list[str]:
     r.raise_for_status()
     names = [m['name'].split('/', 1)[1] for m in r.json().get('models', [])
              if 'tts' in m['name'] and 'generateContent' in m.get('supportedGenerationMethods', [])]
-    names.sort(key=lambda n: ('pro' in n, n), reverse=False)   # flash 먼저
-    return names
+    def rank(n):                                  # 새 버전 flash 먼저, lite·pro는 뒤로
+        v = re.search(r'(\d+)\.(\d+)', n)
+        ver = (int(v[1]), int(v[2])) if v else (0, 0)
+        return ('pro' in n, 'lite' in n, 'preview' in n, (-ver[0], -ver[1]))
+    return sorted(names, key=rank)
 
 
 def speak(lines: list[str], model: str, key: str) -> bytes:
@@ -195,6 +198,13 @@ def main():
     raw = out / f'{a.date}.pcm'
     raw.write_bytes(pcm)
     mp3 = out / f'{a.date}.mp3'
+    import shutil, wave
+    if not shutil.which('ffmpeg'):                # 변환기가 없으면 wav로 남긴다
+        with wave.open(str(out / f'{a.date}.wav'), 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+        raw.unlink()
+        print('· ffmpeg 없음: wav로 저장')
+        return
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1',
                     '-i', str(raw), '-b:a', '64k', str(mp3)], check=True)
     raw.unlink()
