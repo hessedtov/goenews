@@ -1,0 +1,30 @@
+name: 오디오 뉴스 시험 만들기
+
+# 그날 지면으로 오디오 뉴스(mp3)와 대본을 만들어 실행 결과 첨부파일로 올린다. 사이트에는 올리지 않는다.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '날짜 (비우면 가장 최근 지면)'
+        required: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests
+      - name: 오디오 만들기
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          d="${{ inputs.date }}"
+          [ -n "$d" ] || d="$(ls docs/data/20*.json | sort | tail -1 | xargs basename -s .json)"
+          python audio.py --date "$d" --out out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio
+          path: out/
