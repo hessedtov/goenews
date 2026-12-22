@@ -129,21 +129,41 @@ def write_script(issue: dict, key: str) -> tuple[list[str], str]:
     prompt = PROMPT.format(day=day, spoken=spoken_day(day), briefing=briefing, items=items)
     body = {'contents': [{'parts': [{'text': prompt}]}], 'generationConfig': {'temperature': 0.4}}
     err = None
-    for m in TEXT_MODELS:
+    for m in text_models(key):
         try:
             j = post(f'{BASE}/models/{m}:generateContent', body, key)
             text = j['candidates'][0]['content']['parts'][0]['text']
-            lines = [re.sub(r'^(지은|민호)\s*:\s*', r'\1: ', ln.strip()) for ln in text.splitlines()
-                     if re.match(r'^(지은|민호)\s*:', ln.strip())]
+            lines = []
+            for ln in text.splitlines():                       # **지은:** / - 지은 : 같은 꾸밈도 받아 줌
+                mm = re.match(r'^[\s*\-#>]*(지은|민호)[\s*]*:[\s*]*(.+)$', ln.strip())
+                if mm and mm[2].strip():
+                    lines.append(f'{mm[1]}: {mm[2].strip()}')
+            n0 = len(lines)
             lines = grounded(lines, briefing + '\n' + items, day)
             if len(lines) >= 8:
-                print(f'· 대본: {m} {len(lines)}줄 {sum(len(x) for x in lines)}자')
+                print(f'· 대본: {m} {len(lines)}줄 {sum(len(x) for x in lines)}자 (근거 없어 뺀 줄 {n0 - len(lines)})')
                 return lines, m
-            err = f'{m} 대본이 너무 짧음 ({len(lines)}줄)'
+            err = f'{m} 대본이 너무 짧음 ({len(lines)}줄, 받은 글 앞부분: {text[:120]!r})'
         except Exception as e:                       # 다음 모델로
             err = f'{m} {e}'
         print('  ' + err, file=sys.stderr)
     raise RuntimeError(err)
+
+
+def text_models(key: str) -> list[str]:
+    """정해 둔 모델 뒤에, 이 키로 쓸 수 있는 다른 flash 모델을 예비로 붙인다 (붐비거나 이름이 바뀔 때)."""
+    out = list(TEXT_MODELS)
+    try:
+        r = requests.get(f'{BASE}/models', timeout=30, headers={'x-goog-api-key': key}, params={'pageSize': 1000})
+        names = [m['name'].split('/', 1)[1] for m in r.json().get('models', [])
+                 if 'generateContent' in m.get('supportedGenerationMethods', [])]
+        extra = [n for n in names if 'flash' in n and 'lite' not in n
+                 and not re.search(r'tts|image|live|audio|embed|exp|thinking|computer|robotics', n)]
+        extra.sort(key=lambda n: [-int(x) for x in re.findall(r'\d+', n)[:2]])
+        out += [n for n in extra if n not in out][:3]
+    except Exception as e:
+        print(f'  모델 목록을 못 가져옴: {e}', file=sys.stderr)
+    return out
 
 
 def tts_models(key: str) -> list[str]:
