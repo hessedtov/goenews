@@ -1,0 +1,788 @@
+{
+ "issue": "2026-12-24",
+ "built_at": "2026-12-24T07:31:57+09:00",
+ "sections": [
+  {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "‘민주주의 길’ 묻는 청년들에 정치가 답하라",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003490967?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "“우리는 권력남용의 역사가 끝나기를 바란다”…8500명 모여 외쳤다",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001893123?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "“민주주의는 그런 것이 아닙니다”",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003772200?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "민주주의 향한 ‘지성의 횃불’ 들었다",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003711783?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "한강 다리 넘어… 국회 뒤흔든 “헌정질서 수호” [대학생 총궐기 대회]",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004185446?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "韓銀 세종, 농협 전북… 174개 기관 지방 보낸다",
+     "url": "https://n.news.naver.com/article/newspaper/023/0004017290?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "‘한은 본점 소재지 서울→세종’ 與, 정부 발표 직후 개정안 냈다",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003574881?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘윤 탄핵’ 촉구했던 국회 앞…대학생들 민주주의 다시 외치다",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002838319?date=20261224",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "'임을 위한 행진곡' 울린 서강대교… 캠퍼스 나온 대학생 8000명 '曺 탄핵소추 규탄' 외쳤다",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000973322?date=20261224",
+     "approx": false
+    }
+   ]
+  },
+  {
+   "name": "경기도교육청",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 지역 추천 교육장 18곳으로 확대…교육장 인사에 지역 참여 확대 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCaEJVdm1Ybl94NDJuZ0pzMUJYQ2NhSVV6Tk9lVVJESV91aWpkSXg3LS1KeU5FTVotTzJncHozc25fcEFPR3ZpS3F4emNBa0Z4dEtWWjZvZjVMZWVpaDZ4eXln?oc=5",
+     "date": "2026-12-23",
+     "press": "경기신문",
+     "related": [
+      "경기도교육청",
+      "www.newszoom.kr",
+      "경기in",
+      "경기평화신문",
+      "광교신문",
+      "뉴스팟",
+      "더코리아",
+      "웹이코노미"
+     ]
+    },
+    {
+     "title": "경기도교육청, 교사 100가지 요구 중 80건 해결 방안 마련 - 웹이코노미",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BbVhqOHlEeHBmU1FJVUVVckpFc0ZEVzMxOTgwdU9ZSXNVSVZUVEdtUTRfWVJqYXlOYWVrZFlULVN5WXlSaEhyakRzMUI3c3Nfam8wdGx2MWVBd0ZFV043QW41RjhxZjN5RkV4VFZTdUNIQQ?oc=5",
+     "date": "2026-12-23",
+     "press": "웹이코노미",
+     "related": [
+      "화성저널",
+      "더팩트",
+      "메트로신문",
+      "시사 앤 뉴스",
+      "월드장애인사랑뉴스",
+      "경기인저널",
+      "내외뉴스통신",
+      "글로벌경제신문"
+     ]
+    },
+    {
+     "title": "경기도교육청, ‘불합리한 학교 현장 대전환’ 100가지 요구 중 80건 해결",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2386581",
+     "date": "2026-12-23",
+     "press": "경기도교육청",
+     "related": [
+      "THE NEWS",
+      "경기평화신문",
+      "메이킹뉴스",
+      "부천포커스",
+      "더코리아"
+     ]
+    },
+    {
+     "title": "경기도교육청, 생명존중문화 확산으로 학생의 소중한 생명 지킨다",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2386575",
+     "date": "2026-12-23",
+     "press": "경기도교육청",
+     "related": [
+      "경기청소년신문",
+      "경기평화신문",
+      "메트로타임즈",
+      "더코리아"
+     ]
+    },
+    {
+     "title": "경기도교육청, ‘가족과 함께하는 폰프리 무비데이’ 개최 - 내외뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTFMY1J6RDVGVkh6OVdkR1ZfY2gwVTVncXMzQWg4YnpoVzJhMldFZDlrWEtlMzBxY0c4V1J0b1JtSThMcmF6Vmx1NFBQQ0RKM1pCWU5ZR0hJNnp0azdCVGNpc0ZYWlhfVEdKY9IBcEFVX3lxTE1QdWJiVTNnQnlyQl80WE1ZSWYxX3gwajFNTXd3NFdubHI3Ti1iZmh3cnRObWQwajJrMFVnR3lVek9FXzVLbURTUWF6aVRybmdDQ0JaUVZWcE9hSzlsU2VzeDFJS3I0VEc4ajVwSm5HVS0?oc=5",
+     "date": "2026-12-23",
+     "press": "내외뉴스통신",
+     "related": [
+      "뉴스미터",
+      "뉴스팟",
+      "더코리아"
+     ]
+    },
+    {
+     "title": "경기도교육청, ‘폰프리 100일의 기적’ 눈부신 완주 - 웹이코노미",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TSDhfcDF6V3l5NW9tdFZhcGpiLVZCWE05dUVPeUNoYmlzUXJGOG5rZUx1M0JQdmUtUU1nZFlITjh0MjV6Ym9USWhKSW5fR29LeWtSbm1zalFNa3YxY25hakVCTzRLUTZNYzVvbkI5eHJjZw?oc=5",
+     "date": "2026-12-23",
+     "press": "웹이코노미",
+     "related": [
+      "경기뉴스미디어",
+      "경기평화신문",
+      "이뉴스투데이"
+     ]
+    },
+    {
+     "title": "경기교육청, 지역 추천 교육장 7명 추가 임용…18명으로 확대 - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkR3FaQ3ZKX09HRFozZGsweTdNR3F3UUdMcjVPWGF2NTF2c0YxN1FJckNfZDN6QmdMYXBnd0NkeTk5RDg4dkZqa1Vkbjl1dDBNbUFhcjd5YVR0VVk?oc=5",
+     "date": "2026-12-23",
+     "press": "연합뉴스",
+     "related": [
+      "뉴시스",
+      "뉴스1"
+     ]
+    },
+    {
+     "title": "경기도교육청, 학교 현장 불합리한 관행 개선…현장 요구 80건 해결 추진 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsNjZVZDVOc0ZZNXA2dkNmWWh1dGZuRHZBdVlDQkQzaXdVTG5fWlpsUHA5N0s3ckNqdXBLZFpCMmFnbEhiOU5jTWdqYXU5RkJZazVWMjFGYWJ5VktDQWsydy1R?oc=5",
+     "date": "2026-12-23",
+     "press": "경기신문",
+     "related": [
+      "오늘뉴스"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 인사",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 고졸 인재 지방공무원 임용시험 최종합격자 14명 발표 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WcEVYUWdScUNyS3JOUHBnY3ZNOWxXdEZ1YTJsMmZYZnc1NUk3aDNSVmZIU3NuYVgtc0VIN0J0SkZ0cFJLRmRNa1RhcklabTNmOENhMThDVVIxNVE?oc=5",
+     "date": "2026-12-22",
+     "press": "경기일보",
+     "related": [
+      "더코리아",
+      "더팩트",
+      "메트로신문",
+      "이뉴스투데이"
+     ]
+    },
+    {
+     "title": "경기도교육청, 지역 추천 교육장 공모 7곳 임용 - 경기인저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51cWxGUUY2RHI5YXJVUE1oQ21BNC1IT3ZING5qQWk2RVVIczJ0RVQ4ZV9wZ2JhMUlDM1BjMzVuQnVJSjAyc3BhbjBJNjkzVlQzWnRNOHgzeDJ0N2FRVEpmNUVabXk?oc=5",
+     "date": "2026-12-23",
+     "press": "경기인저널",
+     "related": [
+      "퍼블릭뉴스통신",
+      "디스커버리뉴스"
+     ]
+    },
+    {
+     "title": "경기도교육청, 지방공무원 1천633명 규모 정기인사 단행 - 국제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTa1JmT0FCRlNQY3Y5SmJqSjJBdldGMEJGVTd2emVmV0xJLVNIZ210cE5OVFFLN3hmSGFOLU1xcS1CcENETVVxLXNGMlYteUlvQWFXOU9GQlQtSzA4Zmw4Z3JPdzM2M3JqOGV4LWtB?oc=5",
+     "date": "2026-12-21",
+     "press": "국제뉴스",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 지역추전 교육장 공모제 통해 7개 지역 신임 교육장 추가 선발 - 기호일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03OHYtLUVwSnUwLXhlZ0NJMjdOeVVabDktVTVPQnVqWUtlVjRkTElrUV9oTS0zSGhNaFNxM1dlX1F5Uk14OXdWQ3NOdHoxUk50NXByOFJWNlNjcGNoN3dqelJIS3Fpckh6YXZSMzk2VQ?oc=5",
+     "date": "2026-12-23",
+     "press": "기호일보",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 2027년 3월 1일자 교육장 임용예정자 7명 발표 - 퍼블릭뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mMm54MC1EeHlTZ2ZpM3pYWDlQd2NRelNYMzRLVlJ1Z3dxbm1DeTFlMlZEVWxLVk85cVdhTzl2SjZsLXYzVFJqTW16NDZDeGV5V2R1RGllaVRKbzBiZUpOOEkwdElXczJmV1pj?oc=5",
+     "date": "2026-12-23",
+     "press": "퍼블릭뉴스통신",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 교육장 공모제로 '교육자치' 새로운 이정표 만든다! - 데일리안",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPSDdySWc4d0d5b3l2UnZTRHRoSkd5N2lrZFNOOFFfX3VUcTBMWDJNTVhRSEdwaFpMR3VkNVhsTW5nRU11dlRzZkpwZkFXSS1tQ08tYWJXakNaWXIyLVRLY0xVNEZCN3dfMkFjT1VTQVA0Wi1DS2Y2QmlFajQ3REZXM2VZOElnOFVzQmE3bm5acEQ1SlBGRnZDUmZ6WGd1c050S0Job2xhRUJJeXlzUkk3M0pCYUFOSmk0cG5VY09Qa1RDVTNhNzdSNlFUeUZuLTU5THZYOTE3eUhjVVN1eDJtc2prWTZVRVpoSFhSUFNnUHg4X0NDWE1NRXhDdFZnazZFa2hSU2NfMWc3Y2VITnk3VlNjRGUyRTd0SGNCNHl2aUs5Z0NRd0hNRWlyYWN3UQ?oc=5",
+     "date": "2026-12-23",
+     "press": "데일리안",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "학교시설 유지관리에도 드론 투입…동두천양주교육지원청, 단계적 확대 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HbFlrM3JPWGRPOHJWdFpsOTBSSUgzT3RGWWpuWkRPNHZQSDB5NEVtdDlReGNydU9nZFU3eVpndklrbWdBdnFacHo3WkRfbmdQdDhVNGluLXg3bWc?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": [
+      "경기in"
+     ]
+    },
+    {
+     "title": "교사 잡무 덜어준다…경기도교육청 ‘행정업무 ZERO’ 내년 25개 지원청 전면 도입 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VURwcTBZaWQ1OFpjdXc5SlRlVHoxa3h0a3RxVjZFYnFBVEZ5QjcyRWcyMTFtYkVXckNGWEZKZkF1cjBldVZkdXVoMzY2OHNZYzFGaXdQZlA4dl96TTlVSGNB?oc=5",
+     "date": "2026-12-23",
+     "press": "경기신문",
+     "related": [
+      "재경일보"
+     ]
+    },
+    {
+     "title": "경기도교육청, 교사 행정 업무 등 100가지 불합리 개선 - OBS경인TV",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wR3BaRHN1YXZrQzNwLW9DSFZWMDlXb29HUUZEQlQ3a3hsZVdIdm1rRXBlMkF6OGFLTHd2OHVvRHhvUU00U19LUG9QM0JpeXM1Tjg1VWNYS3ZhbVFyakZ0SEV2aHFpSkdvRXNmWk9n?oc=5",
+     "date": "2026-12-23",
+     "press": "OBS경인TV",
+     "related": []
+    },
+    {
+     "title": "인천·경기교육청, 수업 혁신·업무 경감 공동 추진 - 한국교육신문",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NWE1rTHpPMHhSekVWRmQ0T0xQdnhiVnJCdU5OaGh2ektYanRmWXdmMk9WaEVidU5pWE4tUVhHSGE3MWlIYXFLTHE0emVQdEVvZmQ3TDYzYVllTUJPRXRj?oc=5",
+     "date": "2026-12-23",
+     "press": "한국교육신문",
+     "related": []
+    },
+    {
+     "title": "안민석 경기교육감 \"교사 행정업무 80건 6개월 내 개선 추진\" - 뉴스웍스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XNE9jeUZIbzhnMi1oS2ZPUzJXM09pN0RGMVVwRGpMc0Q1cTdzZUFzYmpsYUZBRTJHZDlaVTRlS1FET0FQUmRjblZJWC13V3NsS1owa3g2cE9HMW90MFFmQ2ItRTVMZXBJZ2w1Y0R1d9IBc0FVX3lxTE9xWnpXbE9ud3Z3ZU1TTlhxTGN6VW9md3ZLNHJBdTVaVVhrMU5CRDFpdzZDZTkzQ0xueHpXTzdUTEtvWk9QeWtRZUZjYjlvaW1MWmRyS0tfelgtQ0lHMkJPRE5DaUNaSHhScWhSd1VTUmZwblk?oc=5",
+     "date": "2026-12-23",
+     "press": "뉴스웍스",
+     "related": []
+    },
+    {
+     "title": "학교 행정업무 지원청으로…안민석 \"교사 요구 80건 6개월 내 해결\" - 교육플러스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QUHRsSkNVMld3Njc5SEN6T3lQNThBMVJ5alByQVFjYktLdkNRWmZRdk0tVlR5VTlMVXdiNHFKNEI0Mm1SSEEtaDIxbVV0N0JOdjJSWUg5T2xteUNMN0tzRkRqbEtOd2s?oc=5",
+     "date": "2026-12-23",
+     "press": "교육플러스",
+     "related": []
+    },
+    {
+     "title": "안민석표 경기교육 대전환...교원 요구 100가지에 답하고 '행정 업무 해방 원년' 선언 - 아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xbTd6Q3lhR2E3RGFQWUFTSmdJTGhoV2VfdXVMUzU4VkppdU51WnpqbnZyUVlVRFl3ZDNTMUktdjJfcWJtbGlVelMtN0pGb2J4dm9oc0dlMHVZUQ?oc=5",
+     "date": "2026-12-24",
+     "press": "아주경제",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 인천교육청과 AI 시대 인간 중심 교육 맞손 - 경기도정신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWX0ZiT3BkTzJ4TThJdzZULWhkRlVmNVZhRWFDU041MldSYzliS0VzVW4tbFFJS3k3Y3VDR1NHSnFIMlhWVVE4REdia0VLZlh0RmpVd2FzRFFPc0dhampCSW83Q2JNQkpX?oc=5",
+     "date": "2026-12-23",
+     "press": "경기도정신문",
+     "related": [
+      "뉴스로드",
+      "광교신문",
+      "경인투데이뉴스"
+     ]
+    },
+    {
+     "title": "[현장] 인천·경기교육청, AI 기반 미래교육 협약 체결 - 오늘경제",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FRmFiMlBpVDRISnkySUxtZWNwQTVQbE5jNURmVjlNRlZEYS1JeTMxRzFFdk5mR0RtRW1RY1dGSW1zRzBwem8tZzlOMGFmTVdPNlpDaTl4QTBxVUxENU1WQURvVjlnOUpHT3pVYzFqSnVRaHM?oc=5",
+     "date": "2026-12-23",
+     "press": "오늘경제",
+     "related": [
+      "신아일보"
+     ]
+    },
+    {
+     "title": "“AI가 답 주는 시대, ‘질문하는 힘’이 경쟁력”… 남양주다산고, IB 지식이론전시회 성료 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PalRLb3JUTkdCRE53Z0Y4ZkdOSnVCcTdiQzRqOGRZRzQ1VnNpbmFqNzRsTUFLendxb1ZBUHRWZzd3Q25TXzBJQzR6elFNd0VfYmdhRjBGby1CQTQ?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 인공지능 시대 학생 건강 중심의 학교급식 방향 모색 - 광교신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3T1h3b0lzaFhGRk9CaUlKUXRXUnpncmVVNnlCNWVxbGdLVTJVWENwcVllcVdhbVBxUDZEc28teGhTd1BMV2NVWlJDcG5oMmN0OWpYTUxYdjZpMjVNdWNfS0pjVlZNRTFR?oc=5",
+     "date": "2026-12-23",
+     "press": "광교신문",
+     "related": []
+    },
+    {
+     "title": "인천·경기교육청, 읽걷쓰AI·RAS 교육 연계…미래교육 교수학습 모델 공동 개발 - 자치의정브리핑",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ncWJ2aDBkOXA0Q05TWVVCckNseXgxTENaWWNLNk9FX0JpcVhTazJPa2V6d3ZwWUlTOHdlay1pc0Fzc2lrejJZV01xQWFpZl84b0l2TjFjS25TaTBpdFFr?oc=5",
+     "date": "2026-12-23",
+     "press": "자치의정브리핑",
+     "related": []
+    },
+    {
+     "title": "인천·경기교육청 손잡았다…‘읽걷쓰AI’로 미래교육 공동 설계 - 브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UNUFacFd2OTY0bGNsd3J0eHZlTjRBTndMRkI4TXRKSWVsUG9Ga3IxMzd5dEZOZVQ5OWF1TGFNbEFXMDg1UnVndUZhUFB3Y3IwYlk4X19OakpOZw?oc=5",
+     "date": "2026-12-23",
+     "press": "브릿지경제",
+     "related": []
+    },
+    {
+     "title": "인천광역시교육청, 경기도교육청과 ‘읽걷쓰AI’와 ‘RAS 교육’ 기반 미래교육 협력 - 세정포커스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtZjdOMVFmQ0pkdjl2RHE3czlsWjl3OUhiVG9CZWdta1h0WXdXMmcwVlNRRnE4OHJZR2hmRlN0cS1GcUhwZEdHYmhndGtISHh5c1pwR3IwRlcyOFYxWUhZdzg5Q3J3MENialZuaUx3?oc=5",
+     "date": "2026-12-23",
+     "press": "세정포커스",
+     "related": []
+    },
+    {
+     "title": "안민석 교육감, MBC라디오서 ‘AX교육’ 등 경기교육대전환 정책 전해 - 한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoOTJEcjczMlEwMnVDcHNsSXR4QjdaeXh0Q1BXRkNqeWpWeDF6ZXJrUUJmZTl5ZXpVUlFrbTNUcl82NDNIbVgwTXhYSmRSaTRPRlAwa0JJdW1zNnNQUi0tMlEwTkVCMlBGVDhZ0gFvQVVfeXFMUDdfSVJJR1Z5MlpmTmcyNGZUSzMyOFN6SGpGVk1SZnJXRlVGT1ZMV0dPZng4Sld3ZjZmZDNSNk9YTjVPMW1EWkUwbTNwWE5icXhXLVduMjA3ZnVhS3Y1SmZJOVAzSmpUM2UzOG1WZENV?oc=5",
+     "date": "2026-12-23",
+     "press": "한스경제",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육지원청 및 학교",
+   "note": null,
+   "items": [
+    {
+     "title": "동두천양주교육지원청 ‘폰 프리 100일의 기적’ 학생의 성장과 더 넓은 경험으로 잇다 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2LXgwZG5NYTlSMUhhYmtzWjdRVi1feWMzTTM4YktGWktfamlaX2dpa0VWSnR6UVBHVm9kZHJoR3R5XzZYcExrNXpEbVBicVk5YmVkRFNEZ1dFVUk?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": [
+      "경기북부탑뉴스",
+      "경기도교육청"
+     ]
+    },
+    {
+     "title": "'프로농구 경기장이 배움의 공간으로' 고양교육지원청, 학생 800명과 함께한 ‘RAS데이’ 개최 - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWp2bXlLbmJSWGJZSmtET2xwcWUwV0xid3pxRi1mNS1lWHhxRVBBRWtNOU9kZlktUkkweFFTVHRtRUJYcWlSOF9UaV9hckdTcHdMVUZ4aDBSYnhBZ0I1eWUwZjVLUXowVFhVZTVEN1BsNGtYRWZlM1o4VkJBYjQ0WkwtdkF0cUtraTBr0gGfAUFVX3lxTFB6UDVqdUVmSDdTbFNLS3l0NWI1Tm0tdmJWNWs4MXo1VXdhRkNRalc0YkhsVnUzU3pzc3BRX0lYUVFoQUdBNkh0b1hxY1VDUVY4TUtUQW1jQUl3OFZoSDFsckhZQU13X252YmZ1M3BsLXJWbVVrNDluZDdTelFZcURWMFBCbHU4RmVKQTF6emdKV09KYzBXQW9ucHFnV0dPVQ?oc=5",
+     "date": "2026-12-23",
+     "press": "Chosunbiz",
+     "related": [
+      "OSEN",
+      "머니투데이"
+     ]
+    },
+    {
+     "title": "“부천교육 발전에 한마음”…부천교육지원청, 의회·지자체·학교와 ‘맞손’ - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GM2J0YWlESkZWNHpoeVZiZ3UwTVpzdDhmWXM4NU1yUHpzazQzZUo3U29zcVJvUjh5S0xMRGxmZnVmeldmblZaaXBzUC10SDBFN1V5YnFGcVpCWFk?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "시흥 신천동 두문마을 신일초 복합화 주민 거버넌스 위원회 첫 회의 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41V3ZFQTc5RGUxcWw5ZWF6VjNsVUMwclY2V3JzektKVlkydmRSU1cxUTBXR3RNeUQ4T3ZGVnM1WnlhRzR2YWRFQXNRM2hFeFZnRC1qMFlHWnF1eTg?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "시흥시, 내년부터 청소년 교통비 K-패스·The 경기패스로 전환…‘시흥패스+’ 종료 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRS2xVdWxWak9qcURtMWZlZTZ5T3pGZE9EejQtendSRmM3NlZ1NkxBbVkyb1F6c294dTlpMHBrVW1IU1oxSm9zdDFHMTNpbS1VWVlYQTZSdUtXN0k?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "617억 늘어난 경기도 예산…보육·안전 챙기고 민생 마지노선 지켜 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kRTdNZmxIWVVhakNyaXNKdks5dUxGRjk2RHBiTG9jSTdaX3c0ZVRjWFJULVNJeFRyemlyRm9zbFdseFFpTXlBWFdHVWgzeXhCR2gxam9paE45Z1U?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "가평교육지원청, 전국 최초 노인일자리 연계 폐교 관리…지역 협력 모델 구축 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIb1kyR1lPRmtfd3JqS0ZyczNFMnFnYTc2UEREX2tXbk5mUjJNdnJxdE4tbGtYc0Rra1V2bE5SUEJpZ2VwZVktTkZmZFd6VU9mcWtjOGNlRDF4c1U?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "의왕지역 초등학생, 비만율 13.5%·정상 체형 비율 81.0% - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCUkluVkdFZXNSNEEtZ0FaYVZKTm9aVk1acDFlc3R5U1pMY1FJcW0xbVdHUkxVY3RGeVVZWWQtWlFZSGZGTDRQRlVSWnYweEdzUnktc3RTRlNEQjQ?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "일곱 살 아이들이 만든 책으로 전한 온정…과천 청초롬어린이집 212만원 기부 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhTHFMN1V4V2M3UUphazZHUmE5SUc3a2FqMThhdm1fV1hpTEZyX1EtNDNLTTFXRUhqbVJUdlQxcWE0Uld0dWhNVnJ0YW96enZsc2NvU1d5dlVkUDA?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "“어둠 끝엔 광명, 혼자가 아니에요”…광명시, 소주병에 생명존중 메시지 담는다 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZk5nU3RIUHYzWk1nNHZkUENfMlNzd0VWTUZtNWR6YnFzUGp3a3BsVzRXSi1peUk5TklOa3FmTWt2cjdUNkREVHhqWGlySlIxMHBLeFFqVmU1VEk?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "파주 문산수억고, 파주 영 아티스트 윈터 콘서트…겨울밤 ‘감동의 선율’ - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BZlVBR0V5Zm1BTGR0SWo5eTR0c2EyMzV1S1R6S0pndUpEWVdoWHp1LVE5VDhLbU5UVHVpQWFnVUtjekNfX2hDTFM2ejZoQUc5M3hsaE5Ld0hoblU?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "경기·인천 대학가로 번진 ‘曺 탄핵 규탄’…학생들 잇단 총회 소집 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xOEdNODFObUhnTmR3d3FpR3hmQmZidzlfNTZnd1puYmxZeFlXU1dXUG5oeFVxc1NydU1ObWJyQnNtZ3k3eThLVHdoa3lBdGN0WW15WHlQdFNkb0U?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "시흥시·한국공학대, ‘2026 경기시흥 솔루션 데이’ 개최…학생 아이디어·시민 의견 논의 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtWWowMi10S2xvdy1jcVduaDJ6TGZ6SWJISXF2VzAwa2JQQkJDNVU0VGhmNHY4OWNsMy1ncjg5Y1FPeWlUTVl0RjJCUmdOdWRaVElHWFRkTVVUMFU?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "연천소방서, 공동주택 관계인 소방안전교육…초기 대응 역량 강화 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DcUNWeFVHWlNpTHNPNGUyTnloYXVGMU1SOWhlcjRqa2g3UGJWOFg1LTFTcmJfN2JLZS1Zcm1YN2VfS1BsMmE2SWhpdFZtZ202aXhxQU5wdzQ0b0k?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "안성경찰서, 초·중학교 찾아 학교폭력 예방 캠페인…학생 참여 확대 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4eE5HT1lPQVBrZVBDT3FkZzU3RTFtTkc2cm81OVRyQnVqRUNPNVVBN01JRmc5WnFiOWlzOUNOVnJDaExQYll5aWZGREcxNEJLaVpCLTRuN1RvMHBSdEpEejNn?oc=5",
+     "date": "2026-12-23",
+     "press": "경기신문",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "경기교육 이런일이",
+   "note": null,
+   "items": [
+    {
+     "title": "경기 고교생 수학여행 50만원 지원 중단… 내년 예산 425억원 전액 삭감 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15WkgtekYtWVdPWVFLR2U5OXVSSXFrTndkNmxwZFlXTUl5M3IwaXF2OEZsZmsxRV80Qjh0N3BrbHdwSC1lVnNTb0I4RTJ3bE1vRDRIdS1MQkxkOVE?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 급식비와 교복비 652억원 더 부담 - 팩트공감",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pRnRXM2FiMEJ3bnhpYkhvZlc1dFBuUWlVUWY1aWhiZWZkNWNkOExGWl9KNFNrbkxZOHN1NlNPUV9aSmE5cDlGSU9wWmVuOHBPZFcxMUU4dHFBVTlTemdHNlI3SXRrblpm?oc=5",
+     "date": "2026-12-23",
+     "press": "팩트공감",
+     "related": []
+    },
+    {
+     "title": "[현장] 안민석 경기교육감, 교사 요구 80건 수용…학교 행정 부담 줄인다 - 오늘경제",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLNEVNNW96aEV3eE1ocGtSTmo5WXotVFNpTkRuM0JSLUZwN2twV1pKUjVLV0xXRzJWblM5YU1aTTV3UWJHRTYyTHJEeGVPZ1dwb3RxZ05kVmx1b1loVzU3c2tob0prTkwxcHZtSGwwc0hmVTg?oc=5",
+     "date": "2026-12-23",
+     "press": "오늘경제",
+     "related": []
+    },
+    {
+     "title": "[송은경 현장 시선] 안민석의 100일, 교사 800여 명의 목소리에 교육행정으로 답하다 - 뉴스타운",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NZlJYbzhKX29xbXdIZGEzUFJ0bEZ4c1lwN0tVMXJQVHNVNF92c2hEYTctcWpLNjdJYkxfVk10NVdxZ255MURkWk5sVEhKOFV0YjBoRUM2QTFFTkY3MzY3cjdfWmRJM2RjVzV3ZHVB?oc=5",
+     "date": "2026-12-23",
+     "press": "뉴스타운",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 학교현장 '100개 목소리' 수렴…고질적 관행 없앤다",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340103",
+     "date": "2026-12-24",
+     "press": "인천일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육계",
+   "note": null,
+   "items": [
+    {
+     "title": "“전국 유일 12회 연속 수상 대기록”… 경북교육청, 교육부 적극행정 경진대회 우수상·장려상 동시 석권 - 이뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MVhjVDc3dUozcy1uT2REVWFoN2hoSE9JOGw2M0JYQWlFdTRWUEtwd0c5LXZ1YjFnV1ZYWUZOck93bko0bjBNZXhiRkdOV1hUWk92RjlnRHhJZ1hOU0MyZlo0WlpJZm9fZ1dqOTh2cFrSAXRBVV95cUxPb2hYZ0wwbGNFbGpTb2gxNXJoM2gwUWxRaGNPS2FoNmFwVzMyUHY4Z1pFQUE4bE92M1RsUUZMY0prY1FGUzZ2YTVSRUNYVWZEeExVM3dhUWFHZm91VEpDRDFSVmRZXzJTWFh6VDdIR2NmYnR4YQ?oc=5",
+     "date": "2026-12-23",
+     "press": "이뉴스투데이",
+     "related": [
+      "대구경북일보",
+      "국제i저널",
+      "미디어투데이",
+      "경북일보"
+     ]
+    },
+    {
+     "title": "충남교육청, 교육부 정보보호 평가 5년 연속 매우 우수 - 뉴스충청인",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFUnZ3M0VPVF92NS04SS1WRkh6Wm9yMGFydFZLalpqc3Ateng0clZwUUZDekJrTHczUWQzcGQwNjlzUFhINkE?oc=5",
+     "date": "2026-12-23",
+     "press": "뉴스충청인",
+     "related": [
+      "놀뫼신문",
+      "신아일보"
+     ]
+    },
+    {
+     "title": "교육의내일포럼 출범… 디지털리터러시협회·강경숙 의원, ‘AI 시대 교육·평가 전환’ 첫 토론회 - 경기시사투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NTWp2bUdLdTdCWThiQ1c0Vk5QTUJyd1lTVXZ3ZmotQ0tmLURKUnRjblB4eU5GTlRmSjVRUTdDT1VGRTFfV0lMZnI5eGNPOWZ2V3d5YXZobVNWNEU5RUE?oc=5",
+     "date": "2026-12-23",
+     "press": "경기시사투데이",
+     "related": [
+      "스페셜타임스"
+     ]
+    },
+    {
+     "title": "교육부, 53개 특수외국어 교육 확대…AI 융합인재 양성 나선다 - 에듀플러스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oN1ZiUFVZMDlPMl9TNFNzRWxPN2UtZ01rb2g2ZXF6LWpvRnpxc2pnM2RyZU9Cb0FLY1JoMzVob0hOc2lKWGFzWG9pZmg4M1VqX3pOZ2N2Z01FemNHQnZiQTBBTXFLRzd3OGVtWjZB0gFyQVVfeXFMUE92R0RVWWVia1ZMN3JiRk5vN3RzOVBJREN5WFZxVGlxSGdMVWpEVTFlUG5icTZXUnpFUURHY1l2anZMY3RYbGd6a25OQlRBX3N4WjZDenZaTi12aUZuMGhlY1FrZW1wb2xxZUYyVUFUcTBn?oc=5",
+     "date": "2026-12-23",
+     "press": "에듀플러스",
+     "related": [
+      "전자신문"
+     ]
+    },
+    {
+     "title": "교육부, '모두의 한국어' 전면 개방... 해외 학습자도 가입 가능 - 교육언론[창]",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YZVpIeUN3UHBYMm9pNk5EM1c2NklRYnN4NlNnbUhvRnlwdmJlNVNtSng3NWowNlFxdWVuQWdKMFk4djFEWnZMWUF4cFJQdGVLY3FsY2pjbFJxTmRGTmM2Tm5CWkVteXBlaWM5cNIBcEFVX3lxTE83enZReXFGYksxLWUxVEVpdVliRnVyRDJPdDYtZ0Znci1rSnE2Q3hPUUZicXpnZzlPX0VxZVdISlJiWDNYc3BhRGg5bVduRzNMb19JOFlhYWJnaC1nYWdoeTFPREdxTEhTWWx1SHljMTQ?oc=5",
+     "date": "2026-12-23",
+     "press": "교육언론[창]",
+     "related": [
+      "한국강사신문"
+     ]
+    },
+    {
+     "title": "초·중등부터 평생교육까지…특수외국어 학습 기회 확대 - 이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQS1BcXJWY2tEX05PSEpRY3dCdm1HMWpjNWJxYWxGOEFELUJqZndrSmZVZXFfUkt0cktLV3ZzTTNSX2l6bFA4dlVoOExZX3J2UnRXSjlOUFU5aVdRcm16SkkxZnV3VnQtSHNVX3NjSFZubGZkMFVqS3l4aTNEODJlQQ?oc=5",
+     "date": "2026-12-23",
+     "press": "이데일리",
+     "related": [
+      "헤럴드경제"
+     ]
+    },
+    {
+     "title": "제주대, 방과후 돌봄·교육 우수기관 선정 - 뉴스제주",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vSV9jV2hSOVlDU1dwcVFyS1c1ZnQxNURTdGpoNkJneUFIMFZzbGpNeVpXZk5FN1ZRU2ptT0pUSkZieVpaclRuUXVtZVFCUUV4TWdKbkFUMjBsaUhSZHJXenFSa3pGb0llTU0w?oc=5",
+     "date": "2026-12-23",
+     "press": "뉴스제주",
+     "related": [
+      "제민일보"
+     ]
+    },
+    {
+     "title": "충남교육청, 정보보호 수준 진단 5년 연속 ‘매우 우수’ 달성 - 충청타임즈",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwalc2Q0hkUW50VGp0UHpENm1HYjc1bmE3UmlCXzI2clVqU2twTnFZMlk0VmVsSGZ3Z1hWMEMxR3pldEk1ZGxydlRQdDMxeXdzemF4NEJEWk8tenBlZjVrMG5LUzA0RUNs?oc=5",
+     "date": "2026-12-23",
+     "press": "충청타임즈",
+     "related": [
+      "아시아뉴스통신"
+     ]
+    },
+    {
+     "title": "대구시교육청, 논술형 평가 정책 포럼 개최 - 글로벌뉴스통신GNA",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50T3VqWXVhYk5fQnJYRTVvYVBVV0dNR1BxRmZXN0ZOTElYdWMwZGhnRm54eE92RDdEYnR4Y1RBWGV0Ul9QSWNyWlVNbkZJZW8tSXRLZ0F0LTA2MVVHdHVwbkRUYm0yeWM0TzAzbWNFQlVyQXQ0?oc=5",
+     "date": "2026-12-23",
+     "press": "글로벌뉴스통신GNA",
+     "related": [
+      "여성종합뉴스"
+     ]
+    },
+    {
+     "title": "인천 옹진군 고등학교 강당서 불…전기적 요인 추정 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnl1VGtxYkM0U2R0eUw5YWk5TVV1Zm42aTl5a2UtV05iUS1qdHk5OUp2NkQ2c3VUbGlUazBmODJWT3RobkY3SEFVclV3UVcxaGRUZGFnVkJqM2M?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "평가 감점에 수업 배제까지…학내 비리 고발한 교수 향한 감사 논란 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXbGg3VWxLSUU3bHliZmVZYTRMSWNSSTQzUldDYmZJa3V2SXNhUUZNT3VYdk1ickxHdWhiQlZScTV6cjNmaHBoZnVXZjhpV19wYW92dVRET1g1Y3c?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "인천 국제성모병원·서부교육지원청 맞손…학생 건강증진사업 확대 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWdVVXX3Nad0VZQXdQS1lpV2xCZWJCV2ZudVRTRm1YRHNGMU40YnlybFBNVDA1M3NjdWZmN1ozVGdHMHZRRnd4bnk1U3o2cUtOTXlaLVozaXNpTGs?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "인천시교육청, ‘2026 읽걷쓰AI 국제학술대회’…AI 시대 교육 방향 고민 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sQ0MtMWp1QzBXa212eGxjRXBGVTI0eEtFd0hiTkFfUlhQWnFYTTZ3eWdnV1hJLW1TSVh1LVgyY0Y2a2FVWVhfdUNoeW5STm9BeWZLSTg3andIQnM?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "인천대 28일·인하대 29일 학생총회…曺 대법원장 탄핵 규탄 여부 결정 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRc2h4S3VwaFNRRG5QNGVnUmpIbjlxNFREUHZibFJtZHBLcTNLaFBRR3UzUDZIUnJoVUJOZ1NCdlkyVzdpTHNqbmlreXdubEoxN09rZEhsNUE0Mm8?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "‘조희대 탄핵’ 대학가 반발에도…김어준 “학생들 논리에 핵심 빠져” - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01cFo5U25rZ3hoUzlDTFl4Ty1yakhieXF0RzR3T3VPbjZRaF92UTNyV0ZNdWNHWEczXzVURTIwcmlhWDY4SEpOMmliX0ExRW5Hd0pyRVZSUmI0ak0?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "홍준표 \"대학생 수준도 안되는 者들이 집권세력…대한민국 현재 참 암울\" - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZSjFqTHpEZkhzYjdQa0V3YUMyNWhOTEk5cWRKWHhTSHh3MkRUendfdGN4OVBQWlN3NEdpOTJYSUJXTy1lZG1tTmhnamlKYVVxcFA3QjA3SF9pSWc?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "사설 및 칼럼",
+   "note": null,
+   "items": [
+    {
+     "title": "[사설] 내년에도 ‘명퇴 대란’…교사·학생 피해 막아야 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PMzN3bHNfaXN3azZMc296c25OVUt1NVZoQkNkSXkyenJwbldtRGhrTHBmTjQxWFM4UGhXNWJWcTFFU2FfMWZhalYzVE4wTXh1V00zeWg3VEkwRXc?oc=5",
+     "date": "2026-12-23",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "[데스크칼럼] 경기교육감 '단일화' 실패, 정신 못 차리는 진보 후보들 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNV85SVg0U0RXTHBJb2VVTU15bHV2aWJwQTlNbkZ0SWpZMHNRekxmblVwZTNFZlRaLVlTNWEzMWd0WURlb1ktQzVrSGR4NVFJMG1UZjRJcnBQdHVhWEJybWt2RVREdXd5TnoyWG1JNVMyMlJSZXZkVFdzbTJXT2pkcHNDQlVUX3I0Q2RGZFpLdllZN2NkelpvSjhCUkJQTC1BZ19PZ2Z2LVRTTVE?oc=5",
+     "date": "2026-12-23",
+     "press": "경기신문",
+     "related": []
+    },
+    {
+     "title": "[역사와 현실]5·16 지지했던 대학생들과 오늘",
+     "url": "https://www.khan.co.kr/article/202612232007005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+     "date": "2026-12-23",
+     "press": "경향신문",
+     "related": []
+    },
+    {
+     "title": "[사설] 총궐기 대학생들 온다는데⋯ 한치도 변함없는 국회 풍경 - 국민일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhN09KaHNLdC0tUTZXaGFRQWN6MzRNcXc3SV9teVBkNExUMlVDYzhSZ3V3UXNnRmVmRUpNUmpXcVdqY0ZrbTFYTjNTdVpueGpPZGJwU2JReHo?oc=5",
+     "date": "2026-12-23",
+     "press": "국민일보",
+     "related": []
+    },
+    {
+     "title": "[만물상] 학생총회의 ‘놀라운 인내심’",
+     "url": "https://www.chosun.com/opinion/manmulsang/2026/12/23/CRL3CPBLWBHUHO2U376Z2Y3BQE/",
+     "date": "2026-12-23",
+     "press": "조선일보",
+     "related": []
+    },
+    {
+     "title": "[사설] 세상만사에 훈계 하더니 대학생 탄핵 규탄만 침묵하나",
+     "url": "https://www.chosun.com/opinion/editorial/2026/12/23/JWVY44STWBAI5NS6SDHYWH4GQQ/",
+     "date": "2026-12-23",
+     "press": "조선일보",
+     "related": []
+    },
+    {
+     "title": "[사설] 대학생들이 일깨운 민주주의와 삼권분립의 가치 - 중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBET0pCVElGYWF2RVpYa2ZmSGdvS2xCcnNZRThWRmZ2YUlUR0pwQXdBZDR5YkRiSENkSXhnbnB2Y1BjUWlOTXZ6Zk1QM3lqR2pPT0RUOHlR?oc=5",
+     "date": "2026-12-23",
+     "press": "중앙일보",
+     "related": []
+    },
+    {
+     "title": "[데스크 칼럼] 학교폭력, 졸업해도 책임은 끝나지 않는다 - 충청매일",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wV3ZjSG5vdWZkZkdmWW5Vc3JOc3lMNng4bTdsZjhfMzNzSTFUZVRvLXI1NmhIajlja1NjUzY4eGo1Umh5SHZfcF96ZWVjX2doV3V0anZ0c1h0cHoxSWVKVUJjQ2JFbmZYYkE?oc=5",
+     "date": "2026-12-23",
+     "press": "충청매일",
+     "related": []
+    },
+    {
+     "title": "[사설] 대학생들이 외친 민주주의, 기성세대는 부끄럽지 않나 - 국민일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wVzc3elNSSnZVaUxRLVhsMUUzZFhYdTctVTc0dWJjQUoxVDRpMmRFVVRYSG5zNjdKNGpnQnpqQVZhTmxrYXExLWtFeFhjMEZnTUhkcUY5ZmM?oc=5",
+     "date": "2026-12-24",
+     "press": "국민일보",
+     "related": []
+    }
+   ]
+  }
+ ],
+ "briefing": {
+  "summary": "지방공무원 정기인사와 행정업무 개선 정책이 추진됩니다.",
+  "points": [
+   {
+    "text": "경기도교육청, 지방공무원 1천633명 규모 정기인사를 단행함.",
+    "why": "정기인사 결과 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 지방공무원 1천633명 규모 정기인사 단행",
+      "press": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTa1JmT0FCRlNQY3Y5SmJqSjJBdldGMEJGVTd2emVmV0xJLVNIZ210cE5OVFFLN3hmSGFOLU1xcS1CcENETVVxLXNGMlYteUlvQWFXOU9GQlQtSzA4Zmw4Z3JPdzM2M3JqOGV4LWtB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, ‘행정업무 ZERO’를 내년 25개 지원청에 전면 도입함.",
+    "why": "지원청 업무 이관 대비",
+    "refs": [
+     {
+      "title": "교사 잡무 덜어준다…경기도교육청 ‘행정업무 ZERO’ 내년 25개 지원청 전면 도입",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VURwcTBZaWQ1OFpjdXc5SlRlVHoxa3h0a3RxVjZFYnFBVEZ5QjcyRWcyMTFtYkVXckNGWEZKZkF1cjBldVZkdXVoMzY2OHNZYzFGaXdQZlA4dl96TTlVSGNB?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "동두천양주교육지원청, 학교시설 유지관리에 드론 투입을 단계적 확대함.",
+    "why": "시설관리 방식 참고",
+    "refs": [
+     {
+      "title": "학교시설 유지관리에도 드론 투입…동두천양주교육지원청, 단계적 확대",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HbFlrM3JPWGRPOHJWdFpsOTBSSUgzT3RGWWpuWkRPNHZQSDB5NEVtdDlReGNydU9nZFU3eVpndklrbWdBdnFacHo3WkRfbmdQdDhVNGluLXg3bWc?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ },
+ "audio": {
+  "file": "audio/2026-12-24.mp3",
+  "sec": 126,
+  "script": [
+   "지은: 12월 24일 목요일 경기교육 주요 뉴스입니다.",
+   "민호: 먼저 지방공무원 정기인사와 행정업무 개선 정책 소식부터 전해드립니다.",
+   "민호: 이와 함께 교사들의 잡무를 덜어주기 위해 '행정업무 ZERO'를 내년 25개 교육지원청에 전면 도입합니다.",
+   "지은: 시설 관리 분야 소식도 있습니다. 동두천양주교육지원청이 학교시설 유지관리에 드론 투입을 단계적으로 확대하기로 했습니다.",
+   "민호: 공직 채용 소식도 전해졌습니다. 경기도교육청은 고졸 인재 지방공무원 임용시험 최종합격자 14명을 발표했습니다.",
+   "지은: 교육장 인사 소식도 있죠?",
+   "민호: 네, 경기도교육청이 지역 추천 교육장 공모제로 7곳을 추가 임용하면서, 지역 추천 교육장이 18곳으로 확대됩니다.",
+   "지은: 학교 현장 개선 움직임도 속도를 냅니다. 경기도교육청은 교사의 100가지 요구 중 80건에 대한 해결 방안을 마련했습니다.",
+   "민호: 다음은 에이아이 미래교육 협력 소식입니다.",
+   "지은: 경기도교육청이 인천광역시교육청과 손을 잡고 에이아이 기반 미래교육 협약을 체결했습니다.",
+   "민호: 두 교육청은 '읽걷쓰 에이아이'와 'RAS 교육'을 연계해 미래교육 교수학습 모델을 공동 개발할 계획입니다.",
+   "지은: 지역 교육지원청 소식도 살펴보겠습니다.",
+   "민호: 가평교육지원청이 전국 최초로 노인일자리와 연계해 폐교를 관리하는 지역 협력 모델을 구축했습니다.",
+   "지은: 교육 예산 관련 보도도 있습니다. 내년 예산 425억원이 전액 삭감되면서, 경기 고교생 수학여행 50만원 지원이 중단된다는 소식입니다.",
+   "민호: 반면에 경기도교육청은 급식비와 교복비 652억원을 더 부담하기로 했습니다.",
+   "지은: 오늘 언론 사설도 짚어보겠습니다. 경기일보에는 '내년에도 명퇴 대란, 교사·학생 피해 막아야'라는 사설이 실렸습니다.",
+   "민호: 오늘 전해드린 기사의 자세한 내용은 뉴스 페이지에서 확인해 보시기 바랍니다.",
+   "지은: 오늘도 활기차고 안전한 하루 보내시기 바랍니다. 고맙습니다."
+  ],
+  "model": {
+   "script": "gemini-flash-latest",
+   "voice": "gemini-3.1-flash-tts-preview"
+  }
+ }
+}
