@@ -316,7 +316,7 @@ def main():
     mp3 = AUDIO / f'{day}.mp3'
     to_mp3(pcm, rate, mp3)
     issue = json.loads(path.read_text(encoding='utf-8'))     # 그새 바뀌었을 수 있어 다시 읽음
-    issue['audio'] = {'file': f'audio/{day}.mp3', 'sec': sec, 'script': lines,
+    issue['audio'] = {'file': f'audio/{day}.mp3?v={int(time.time())}', 'sec': sec,   # ?v= 다시 만들면 새 파일로 받게 'script': lines,
                       'model': {'script': text_model, 'voice': tts_model}}
     path.write_text(json.dumps(issue, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f'· 오디오 붙임: {mp3} {mp3.stat().st_size // 1024}KB, 약 {sec // 60}분 {sec % 60}초')

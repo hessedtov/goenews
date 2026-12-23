@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       date:
-        description: '특정 날짜로 다시 만들기 (YYYY-MM-DD, 비우면 오늘)'
+        description: '특정 날짜로 다시 만들기 (YYYY-MM-DD, 비우면 오늘+알림. 오늘 날짜를 넣으면 오늘을 오디오까지 다시 만들고 알림 없음)'
         required: false
       check_only:
         description: '수집하지 않고 피드 점검만'
@@ -59,6 +59,11 @@ jobs:
           have_audio() { gh api "repos/${{ github.repository }}/contents/docs/audio/$1.mp3" --silent 2>/dev/null; }
           d=$(TZ=Asia/Seoul date +%F); h=$(TZ=Asia/Seoul date +%-H)
           if [ "${{ github.event_name }}" != "schedule" ] && [ "${{ github.event.inputs.scheduled }}" != "true" ]; then
+            if [ "${{ github.event.inputs.date }}" = "$d" ]; then
+              # 날짜 칸에 오늘을 넣으면: 오늘 지면을 오디오까지 다시 만들되 알림은 다시 보내지 않는다
+              echo "오늘($d) 지면을 다시 만듭니다 (오디오 포함, 알림 없음)."
+              echo "run=true" >> "$GITHUB_OUTPUT"; echo "date=" >> "$GITHUB_OUTPUT"; echo "notify=false" >> "$GITHUB_OUTPUT"; exit 0
+            fi
             echo "run=true" >> "$GITHUB_OUTPUT"; echo "date=${{ github.event.inputs.date }}" >> "$GITHUB_OUTPUT"
             echo "notify=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
