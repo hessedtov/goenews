@@ -113,12 +113,13 @@ def similar(a: str, b: str) -> float:
     return len(x & y) / len(x | y) if x | y else 0.0
 
 
-def cluster(items: list[dict], threshold: float, priority: list[str]) -> list[dict]:
-    """같은 사안을 묶어 대표 1건 + related[]로 접는다."""
+def cluster(items: list[dict], threshold: float, priority: list[str], same=None) -> list[dict]:
+    """같은 사안을 묶어 대표 1건 + related[]로 접는다. same(a, b)를 주면 그 기준으로도 묶는다."""
     groups: list[list[dict]] = []
     for it in items:
         for g in groups:
-            if similar(it['title'], g[0]['title']) >= threshold:
+            if similar(it['title'], g[0]['title']) >= threshold or \
+                    (same and any(same(it['title'], o['title']) for o in g)):
                 g.append(it)
                 break
         else:
@@ -315,17 +316,45 @@ def recent_titles(day, section: str, n: int) -> list[str]:
     return out
 
 
-def hr_numbers(title: str) -> set[str]:
-    """인사 기사 제목의 인원·숫자 (세 자리 이상, 연도 19xx·20xx 제외). '1,633명'과 '1633명'을 같게 본다."""
-    nums = re.findall(r'\d{3,}', title.replace(',', ''))
-    return {n for n in nums if not re.fullmatch(r'(19|20)\d\d', n)}
+HR_NOUNS = ('교육장', '합격자', '승진', '교장', '교감', '전보', '임용', '정기인사', '인사')
+
+
+def kor_num(title: str) -> str:
+    """'1,633명'·'1천633명'·'1천 명'·'2만3천' 같은 표기를 아라비아 숫자로 맞춘다."""
+    t = title.replace(',', '')
+    t = re.sub(r'(\d+)\s?만\s?(\d+)\s?천\s?(\d{1,3})?',
+               lambda m: str(int(m[1]) * 10000 + int(m[2]) * 1000 + int(m[3] or 0)), t)
+    t = re.sub(r'(\d+)\s?만\s?(\d{1,4})?', lambda m: str(int(m[1]) * 10000 + int(m[2] or 0)), t)
+    t = re.sub(r'(\d+)\s?천\s?(\d{1,3})?', lambda m: str(int(m[1]) * 1000 + int(m[2] or 0)), t)
+    return t
+
+
+def hr_numbers(title: str, small=False) -> set[str]:
+    """인사 기사 제목의 인원·숫자. 연도(19xx·20xx)와 날짜(N년·N월·N일)는 뺀다.
+    small=False면 세 자리 이상만 (그것만으로 같은 사안이라 볼 만한 숫자)."""
+    t = re.sub(r'\d+\s?(년|월|일)', ' ', kor_num(title))
+    nums = re.findall(r'\d+', t)
+    return {n for n in nums if not re.fullmatch(r'(19|20)\d\d', n) and (small or len(n) >= 3)}
+
+
+def hr_keys(title: str) -> set[tuple[str, str]]:
+    """(인사 낱말, 숫자) 짝. 예: '교육장 7명' → ('교육장','7'). 작은 숫자는 낱말과 함께일 때만 사안 표시로 쓴다."""
+    nums = hr_numbers(title, small=True)
+    return {(w, n) for w in HR_NOUNS if w in title for n in nums}
+
+
+def same_story_hr(a: str, b: str) -> bool:
+    """두 인사 기사가 같은 사안인가: 제목이 비슷하거나(0.6), 세 자리 이상 같은 숫자(1,633명·564명)를 담았거나,
+    같은 인사 낱말+숫자(교육장 7명·합격자 14명)를 함께 담았거나 (v2.3.1, v2.3.2)."""
+    if similar(a, b) >= 0.6:
+        return True
+    big = hr_numbers(a)
+    return bool((big and big & hr_numbers(b)) or (hr_keys(a) & hr_keys(b)))
 
 
 def same_hr(title: str, shown: list[str]) -> bool:
-    """직전 지면 인사 기사와 같은 사안인가: 제목이 비슷하거나(0.6), 같은 인원수(예: 1,633명·564명)를 담았거나.
-    같은 정기인사를 다른 언론사가 다른 제목으로 쓴 기사가 다음 날 다시 실리던 것을 막는다 (v2.3.1)."""
-    mine = hr_numbers(title)
-    return any(similar(title, t) >= 0.6 or (mine and mine & hr_numbers(t)) for t in shown)
+    """직전 지면 인사 기사와 같은 사안이면 다시 싣지 않는다."""
+    return any(same_story_hr(title, t) for t in shown)
 
 
 # ── 수집 ────────────────────────────────────────────────────
@@ -422,7 +451,8 @@ def collect(day: datetime, conf: dict) -> dict:
         if not items:
             continue
         th = (rules.get('섹션별_묶음_유사도') or {}).get(name, rules['묶음_유사도'])
-        items = cluster(items, th, rules['대표우선순위'])
+        items = cluster(items, th, rules['대표우선순위'],
+                        same_story_hr if name == S_HR else None)   # 인사는 같은 숫자 사안도 한 건으로
         items.sort(key=lambda x: (-len(x['related']), x['date']), reverse=False)
         cap = caps.get(name)
         if cap:
