@@ -2,7 +2,7 @@
 
 1) 제미나이 글 모델이 그날 AI 브리핑·기사 제목으로 2~3분짜리 대화 대본을 쓴다.
 2) 기사 제목에 없는 숫자·날짜가 든 대사는 뺀다 (지어낸 사실 막기).
-3) 제미나이 음성 합성(TTS)이 두 목소리로 읽고, ffmpeg로 mp3를 만든다.
+3) 제미나이 음성 합성(TTS)이 두 목소리로 읽고, lameenc로 mp3를 만든다.
 
   python audio.py --date 2026-12-22 --publish   사이트에 붙이기: docs/audio/날짜.mp3, 지면 JSON에 audio 기록,
                                                  30일 지난 오디오는 지움
@@ -236,11 +236,22 @@ def synth(lines: list[str], key: str) -> tuple[bytes, int, str]:
 
 
 def to_mp3(pcm: bytes, rate: int, mp3: Path):
-    if not shutil.which('ffmpeg'):
-        raise RuntimeError('ffmpeg 없음')
+    """PCM → mp3. lameenc(작은 파이썬 패키지)로 바로 만든다. ffmpeg 설치(10분 걸림)가 필요 없다."""
     mp3.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(rate), '-ac', '1',
-                    '-i', 'pipe:0', '-b:a', '48k', str(mp3)], input=pcm, check=True)
+    try:
+        import lameenc
+    except ImportError:
+        if not shutil.which('ffmpeg'):
+            raise RuntimeError('mp3 변환기 없음 (pip install lameenc)')
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 's16le', '-ar', str(rate), '-ac', '1',
+                        '-i', 'pipe:0', '-b:a', '48k', str(mp3)], input=pcm, check=True)
+        return
+    enc = lameenc.Encoder()
+    enc.set_bit_rate(48)
+    enc.set_in_sample_rate(rate)
+    enc.set_channels(1)
+    enc.set_quality(2)                            # 2 = 좋은 음질 (0 최고 ~ 7 빠름)
+    mp3.write_bytes(enc.encode(pcm) + enc.flush())
 
 
 def prune(today: dt.date):

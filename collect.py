@@ -315,6 +315,19 @@ def recent_titles(day, section: str, n: int) -> list[str]:
     return out
 
 
+def hr_numbers(title: str) -> set[str]:
+    """인사 기사 제목의 인원·숫자 (세 자리 이상, 연도 19xx·20xx 제외). '1,633명'과 '1633명'을 같게 본다."""
+    nums = re.findall(r'\d{3,}', title.replace(',', ''))
+    return {n for n in nums if not re.fullmatch(r'(19|20)\d\d', n)}
+
+
+def same_hr(title: str, shown: list[str]) -> bool:
+    """직전 지면 인사 기사와 같은 사안인가: 제목이 비슷하거나(0.6), 같은 인원수(예: 1,633명·564명)를 담았거나.
+    같은 정기인사를 다른 언론사가 다른 제목으로 쓴 기사가 다음 날 다시 실리던 것을 막는다 (v2.3.1)."""
+    mine = hr_numbers(title)
+    return any(similar(title, t) >= 0.6 or (mine and mine & hr_numbers(t)) for t in shown)
+
+
 # ── 수집 ────────────────────────────────────────────────────
 def collect(day: datetime, conf: dict) -> dict:
     pub = conf['발행']
@@ -395,8 +408,8 @@ def collect(day: datetime, conf: dict) -> dict:
             continue
         if it.pop('old') and sec != S_HR:
             continue
-        if sec == S_HR and any(similar(clf.bare(it['title']), t) >= 0.6 for t in shown_hr):
-            continue                                 # 직전 지면에 이미 실린 인사 기사
+        if sec == S_HR and same_hr(clf.bare(it['title']), shown_hr):
+            continue                                 # 직전 지면에 이미 실린 인사 기사 (같은 사안 포함)
         buckets.setdefault(sec, []).append(it)
 
     sections = []
