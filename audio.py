@@ -31,6 +31,7 @@ DATA = Path('docs/data')
 AUDIO = Path('docs/audio')
 KEEP_DAYS = 30                                   # 오디오 보관 기간 (지면 글은 계속 남음)
 TEXT_MODELS = ['gemini-flash-latest', 'gemini-flash-lite-latest']
+PREFERRED_TTS = ['gemini-3.1-flash-tts-preview']   # 두 목소리 대화가 되는 것으로 확인한 모델을 먼저 (3.8은 형식이 달라 400)
 HOSTS = {'지은': ('Host1', 'Kore'), '민호': ('Host2', 'Puck')}   # 대본 이름 → (TTS 화자 표시, 목소리)
 SKIP = {'주요언론 헤드라인'}
 PER_SECTION = 8
@@ -177,7 +178,8 @@ def tts_models(key: str) -> list[str]:
         v = re.search(r'(\d+)\.(\d+)', n)
         ver = (int(v[1]), int(v[2])) if v else (0, 0)
         return ('pro' in n, 'lite' in n, (-ver[0], -ver[1]))
-    return sorted(names, key=rank)
+    names = sorted(names, key=rank)
+    return [n for n in PREFERRED_TTS if n in names] + [n for n in names if n not in PREFERRED_TTS]
 
 
 def speak(lines: list[str], model: str, key: str) -> tuple[bytes, int]:

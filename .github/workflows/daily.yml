@@ -124,7 +124,7 @@ jobs:
         timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python audio.py --publish
+        run: python -u audio.py --publish
 
       - name: PDF 만들기
         if: ${{ needs.check.outputs.audio_only != 'true' && github.event.inputs.check_only != 'true' }}

@@ -24,7 +24,7 @@ jobs:
         run: |
           d="${{ inputs.date }}"
           [ -n "$d" ] || d="$(ls docs/data/20*.json | sort | tail -1 | xargs basename -s .json)"
-          python audio.py --date "$d" --out out
+          python -u audio.py --date "$d" --out out
       - uses: actions/upload-artifact@v4
         with:
           name: audio
