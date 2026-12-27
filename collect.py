@@ -113,6 +113,40 @@ def similar(a: str, b: str) -> float:
     return len(x & y) / len(x | y) if x | y else 0.0
 
 
+JOSA = re.compile(r'(에게서|에서는|으로는|에게|에서|으로|부터|까지|처럼|보다|라는|이라는|과의|와의|하는|한다|했다|된다|됐다|에는|에도|의|에|을|를|이|가|은|는|과|와|로|도|만)$')
+
+
+def words(title: str) -> set[str]:
+    """제목의 한글 낱말 (조사를 떼고 두 글자 이상)."""
+    t = re.sub(r'\s+-\s+[^-]+$', '', title)
+    out = set()
+    for w in re.findall(r'[가-힣]{2,}', t):
+        w2 = JOSA.sub('', w)
+        out.add(w2 if len(w2) >= 2 else w)
+    return out
+
+
+class RareWords:
+    """지난 지면 전체(search.json)에 거의 나온 적 없는 낱말 = 그날 사안의 이름표 (예: '호산', '해봄길').
+    두 기사가 이런 낱말을 함께 담고 제목도 어느 정도(0.25) 비슷하면 같은 사안으로 묶는다 (v2.3.3)."""
+    def __init__(self, titles: list[str], max_df: int = 3):
+        self.df: dict[str, int] = {}
+        for t in titles:
+            for w in words(t):
+                self.df[w] = self.df.get(w, 0) + 1
+        self.max_df = max_df
+
+    def rare(self, title: str) -> set[str]:
+        return {w for w in words(title) if self.df.get(w, 0) <= self.max_df}
+
+    def same(self, a: str, b: str) -> bool:
+        if similar(a, b) < 0.25:
+            return False
+        bb = re.sub(r'[^가-힣]', '', b)
+        aa = re.sub(r'[^가-힣]', '', a)
+        return any(w in bb for w in self.rare(a)) or any(w in aa for w in self.rare(b))
+
+
 def cluster(items: list[dict], threshold: float, priority: list[str], same=None) -> list[dict]:
     """같은 사안을 묶어 대표 1건 + related[]로 접는다. same(a, b)를 주면 그 기준으로도 묶는다."""
     groups: list[list[dict]] = []
@@ -169,7 +203,12 @@ class Classifier:
         """판정용 제목: 구글뉴스 제목 끝 ' - 언론사'를 뗀다 ('월드장애인사랑뉴스'가 '인사'로 걸리지 않게)."""
         return re.sub(r'\s+-\s+[^-]+$', '', t)
 
-    SCHOOL = re.compile(r'[가-힣]{2,6}(초등학교|중학교|고등학교|유치원|초교|여고|여중|[초중고](?![등가-힣]))')
+    # 'OO초·OO중·OO고' 줄임말도 학교로 본다. 다만 '앞두고·숨지고·업무보고·단독사고·검토중·최초' 같은
+    # 동사·낱말 끝은 학교가 아니다 (v2.3.3: '안성재…앞두고 복귀', '터널서 단독사고'가 학교 소식으로 들어오던 것)
+    SCHOOL = re.compile(r'[가-힣]{2,6}(?:초등학교|중학교|고등학교|유치원|초교|여고|여중'
+                        r'|(?<![최연월애기])초(?![등가-힣])'
+                        r'|(?<![토행의비사상작])중(?![가-힣])'
+                        r'|(?<![지두하되받보있없라다않넣놓쓰오가타알살열맡찾히이기우내사면해했됐왔갔렸웠졌봤냈켰섰났겠쳤셨였])고(?![등가-힣]))')
 
     def is_edu(self, t: str) -> bool:
         return any(w in t for w in self.r['교육어']) or bool(self.SCHOOL.search(t))
@@ -180,6 +219,8 @@ class Classifier:
         # 다른 시도 표시(전남광주·부산·함평…)가 있고 '경기'가 없으면 경기 기사가 아니다
         if self.other_re and self.other_re.search(t) and '경기' not in t:
             return False
+        for w in self.r.get('경기지역_예외', []):          # '안성재'(사람 이름)의 '안성' 같은 것
+            t = t.replace(w, ' ')
         return (any(w in t for w in self.r['경기지역'])
                 or bool(self.LONE_DOE.search(t)))
 
@@ -441,6 +482,14 @@ def collect(day: datetime, conf: dict) -> dict:
             continue                                 # 직전 지면에 이미 실린 인사 기사 (같은 사안 포함)
         buckets.setdefault(sec, []).append(it)
 
+    # 같은 사안 묶기에 쓸 '드문 낱말' 사전: 지난 지면 제목 전체 (오늘 날짜는 빼고)
+    try:
+        past = [r[2] for r in json.loads((DATA / 'search.json').read_text(encoding='utf-8'))
+                if r[0] != f'{day:%Y-%m-%d}']
+    except Exception:
+        past = []
+    rare = RareWords(past)
+
     sections = []
     caps = rules['최대건수']
     hl = headlines(day, conf)
@@ -451,8 +500,13 @@ def collect(day: datetime, conf: dict) -> dict:
         if not items:
             continue
         th = (rules.get('섹션별_묶음_유사도') or {}).get(name, rules['묶음_유사도'])
-        items = cluster(items, th, rules['대표우선순위'],
-                        same_story_hr if name == S_HR else None)   # 인사는 같은 숫자 사안도 한 건으로
+        if name == S_HR:                             # 인사는 같은 숫자 사안도 한 건으로
+            same = lambda x, y: same_story_hr(x, y) or rare.same(x, y)
+        elif name == S_OPINION:                      # 사설·칼럼은 신문마다 다른 글이라 낱말로 묶지 않음
+            same = None
+        else:
+            same = rare.same
+        items = cluster(items, th, rules['대표우선순위'], same)
         items.sort(key=lambda x: (-len(x['related']), x['date']), reverse=False)
         cap = caps.get(name)
         if cap:
