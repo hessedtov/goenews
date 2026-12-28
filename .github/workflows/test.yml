@@ -1,0 +1,19 @@
+name: 규칙 되돌림 시험
+
+# 분류·묶음 규칙을 고쳐 올릴 때마다 tests/cases.yml 의 기사들로 시험한다 (매일 아침 발행과는 상관없음)
+on:
+  push:
+    paths: ['collect.py', 'qa.py', 'sources.yml', 'tests/**', '.github/workflows/test.yml']
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -q -r requirements.txt pytest
+      - run: python -m pytest -q tests

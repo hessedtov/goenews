@@ -207,8 +207,8 @@ class Classifier:
     # 동사·낱말 끝은 학교가 아니다 (v2.3.3: '안성재…앞두고 복귀', '터널서 단독사고'가 학교 소식으로 들어오던 것)
     SCHOOL = re.compile(r'[가-힣]{2,6}(?:초등학교|중학교|고등학교|유치원|초교|여고|여중'
                         r'|(?<![최연월애기])초(?![등가-힣])'
-                        r'|(?<![토행의비사상작])중(?![가-힣])'
-                        r'|(?<![지두하되받보있없라다않넣놓쓰오가타알살열맡찾히이기우내사면해했됐왔갔렸웠졌봤냈켰섰났겠쳤셨였])고(?![등가-힣]))')
+                        r'|(?<![토행의비사상작존집])중(?![가-힣])'
+                        r'|(?<![지두하되받보있없라다않넣놓쓰오가타알살열맡찾히이기우내사면해했됐왔갔렸웠졌봤냈켰섰났겠쳤셨였먹창])고(?![등가-힣]))')
 
     def is_edu(self, t: str) -> bool:
         return any(w in t for w in self.r['교육어']) or bool(self.SCHOOL.search(t))
@@ -470,12 +470,18 @@ def collect(day: datetime, conf: dict) -> dict:
     print(f'· 원본 {len(pool_items)}건 확보')
 
     clf = Classifier(rules, local_presses, planned)
+    import qa                                        # 발행 전 점검 (v2.4)
+    gate, dropped = qa.Gate(rules, clf), []
     shown_hr = recent_titles(day, S_HR, pub.get('인사_소급일수', back))
     buckets: dict[str, list[dict]] = {}
     for it in pool_items:
         sec = clf.section(it)
         if not sec:
             continue
+        if sec != S_OPINION and (why := gate.drop(it['title'])):
+            if not it['old']:
+                dropped.append({'section': sec, 'title': it['title'], 'why': why})
+            continue                                 # 오분류가 거의 확실한 기사 (사고·연예 기사 등)
         if it.pop('old') and sec != S_HR:
             continue
         if sec == S_HR and same_hr(clf.bare(it['title']), shown_hr):
@@ -521,9 +527,16 @@ def collect(day: datetime, conf: dict) -> dict:
             note = f'{press} {"월화수목금"[day.weekday()] if day.weekday() < 5 else ""}요판 교육전문 섹션'
         sections.append({'name': name, 'note': note, 'items': items})
 
-    return {'issue': day.strftime('%Y-%m-%d'),
-            'built_at': datetime.now(KST).isoformat(timespec='seconds'),
-            'sections': sections}
+    issue = {'issue': day.strftime('%Y-%m-%d'),
+             'built_at': datetime.now(KST).isoformat(timespec='seconds'),
+             'sections': sections}
+    try:                                             # 점검이 실패해도 발행은 계속
+        rep = qa.review(issue, rules, clf, rare, dropped)
+        print(f"· 발행 전 점검: 자동으로 뺀 기사 {len(dropped)}건, 기록 {len(rep['findings'])}건")
+        issue['_qa'] = rep
+    except Exception as e:                           # noqa: BLE001
+        print(f'! 발행 전 점검 생략: {e}', file=sys.stderr)
+    return issue
 
 
 def save_index():
@@ -574,6 +587,10 @@ def main():
         return
 
     DATA.mkdir(parents=True, exist_ok=True)
+    rep = issue.pop('_qa', None)
+    if rep:
+        import qa
+        qa.save(rep)
     (DATA / f"{issue['issue']}.json").write_text(
         json.dumps(issue, ensure_ascii=False, indent=1), encoding='utf-8')
 
