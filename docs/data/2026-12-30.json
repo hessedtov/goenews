@@ -1,0 +1,846 @@
+{
+ "issue": "2026-12-30",
+ "built_at": "2026-12-30T07:32:50+09:00",
+ "sections": [
+  {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "‘돈로주의’에 공습당한 세계[뉴스분석]",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003492065?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "헌재, 12·3회의 목적 요구… 본안 심리 유력",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001894155?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "4년만에 직장인 소득세 낮추기로… 연봉 8500만원때 55만원 덜낸다",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003773361?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "李 ‘돌멩이’ 결집령… 여당은 ‘공천 가점’ [뉴스 프리즘]",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003713290?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "5000만원 연봉자, 세금 19만원 ↓… ‘유리지갑’ 직장인 감세 혜택",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004186655?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "“대법원장만 계엄 위헌 공표 의무 있나”... 헌재, 국회 소추단에 추가 설명 요구",
+     "url": "https://n.news.naver.com/article/newspaper/023/0004018277?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "산은, 지방 안가려 김민석 후원 독려했다",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003576078?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "‘레임덕 위기’ 트럼프의 도박…쿠바 공습으로 정치적 반전 시도",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002839038?date=20261230",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "미국이 올해 공격한 나라들엔 공통점 있다... 美 군사 행동에 드리운 중국의 그림자",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000974241?date=20261230",
+     "approx": false
+    }
+   ]
+  },
+  {
+   "name": "경기도교육청",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 특성화고·중소기업 연결 강화…현장 맞춤형 직업교육 모색 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16M1dLOHBuYkpqWmNWVUh2Z3pGR3NXU1ZLbHVZSWpyWkpUdmI3alQwOE9lbGFGaXpjVko5S0hGYWU4Z19WZG9LMWhvSFkyUUhfcGROc0hOT1VSRzdGdHRqRzRn?oc=5",
+     "date": "2026-12-29",
+     "press": "경기신문",
+     "related": [
+      "뉴스후",
+      "퍼블릭뉴스통신",
+      "월드장애인사랑뉴스",
+      "로이슈",
+      "오늘뉴스",
+      "경기타임스 e",
+      "국제뉴스",
+      "경기도교육청",
+      "경기시사투데이",
+      "경기평화신문",
+      "뉴스인오늘",
+      "웹이코노미",
+      "팍스경제TV",
+      "디스커버리뉴스",
+      "중앙이코노미뉴스"
+     ]
+    },
+    {
+     "title": "경기도교육청, 중등교사 임용 1차 합격자 3593명 발표 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBubEFQazdaYms5YUVFYzFQMHh4SnVmdnJCYkxaS0lVTU1PNmtnalNYQTNINVBRVEFRT0xVWDZZblE0WTBsc3B5MHVGOHVLSnhJN0VIUkx3?oc=5",
+     "date": "2026-12-29",
+     "press": "뉴스1",
+     "related": [
+      "미디어와이",
+      "일간경기",
+      "피디언뉴스",
+      "오늘뉴스",
+      "브릿지경제",
+      "디스커버리뉴스",
+      "파이낸셜뉴스",
+      "퍼블릭뉴스통신",
+      "비즈월드"
+     ]
+    },
+    {
+     "title": "경기 BTL 학교 283곳 관리운영 순차 만료…전환 매뉴얼 배포 - 뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tcnQzc1RiTUhnZVVtME4wVTE3N1hzcDczQUY5Mkd0b0R4YmdIWDc1X3JUVjVsMEsyY1FvRGF3UmlvWTg5Q0pHcklvSG9iVU9FbDUyV3d6M05DOW01RUUyN9IBeEFVX3lxTFBEeU0ydHp5dnFIdlIxWnNIVTR3T0tiQ1JmUGNueV9SU0tZNkRGY0FDR3kwNkNpSnNlOEtwZUF0VGxIS1FuSjhXUXdxYWRJbGtpR1A1WGhoZDJjd01MT1VSa1FmUDQwNHJlVmtZUmJUOUs4eFJDajlUUQ?oc=5",
+     "date": "2026-12-29",
+     "press": "뉴시스",
+     "related": [
+      "인천일보",
+      "일간경기",
+      "로이슈",
+      "디스커버리뉴스",
+      "스마트비즈",
+      "브릿지경제"
+     ]
+    },
+    {
+     "title": "[에듀뷰] 안민석 “지역교육청에 힘 실어야”…경기교육 행정체계 전환 예고 - 쓰담미디어",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tSXpGVlo1MVF5QXNuTU1aNjMxdWRHV2oxZFVuT24zNXhoSXhVN2QyZ2MwWVd0cmotVUV2NFdwR2RDQ2ctcy1IcjNqeVVZQW9CRjNDZzFjdVFKNExQMGR5cW9CaDU5aU0?oc=5",
+     "date": "2026-12-29",
+     "press": "쓰담미디어",
+     "related": [
+      "머니투데이",
+      "CNB뉴스",
+      "데일리엔뉴스",
+      "경기타임스 e",
+      "아주경제"
+     ]
+    },
+    {
+     "title": "경기도교육청성남도서관, 2027년 겨울방학 독서체험 특강·독서교실 운영…유아·초등학생 선착순 모집 - 월드장애인사랑뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PVUdMUjJCQ1FwblFmY2NhM09nLV9hajE5ajEzWk1iQUlkR0tZTEhESnNBQmtNcDM1VzQ0eTZmYVhaeHRpcXg5aFVuNTlqVjlRN0xzRHlOa3VFblJjMjl0eWRFMDY5eWt3RS1iMkMzTQ?oc=5",
+     "date": "2026-12-29",
+     "press": "월드장애인사랑뉴스",
+     "related": [
+      "분당신문",
+      "수도권지역뉴스",
+      "경기도교육청",
+      "경기헤드라인"
+     ]
+    },
+    {
+     "title": "경기도교육청, 신규교사 교직 적응을 돕기 위한 멘토링 가이드북 제작 완료 보고회 개최 > 뉴스 - 더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45TEhSUklFeWFiVzJVZ1FUTE9aS0ZiWURxMGc4LXhDYzQ2cmRPT0RHOG1NNmhGQXpLS2YtMUFvNXg0TE1xYWFCclkzNA?oc=5",
+     "date": "2026-12-29",
+     "press": "더코리아",
+     "related": [
+      "시사 앤 뉴스",
+      "유스연합"
+     ]
+    },
+    {
+     "title": "경기도교육청 특성화고 자율주행 교육 수료식 열려 - 열린뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IeWtrbDFBbldXQnp5bXNMLTlxT2dILVFwOHVsaFI5enRlNW51alZqbnNlWGtGSGNCNFB4aFFlQmhhbFFyS2FfMUJrOGFPTFdBb2haZEVDUWxsR0s4bWFKZXlNbkFyUQ?oc=5",
+     "date": "2026-12-29",
+     "press": "열린뉴스통신",
+     "related": [
+      "메트로신문",
+      "전국매일신문"
+     ]
+    },
+    {
+     "title": "오산시, 청소년 항공인재 육성 4자 협약…경량항공기 조종사 교육 전액 지원 - 이로운넷",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTQUhSLTZXbWlnU1ZrazFXZzFyMTF0ZkpxTzVSRGthV0h4NUllanBuZU9iRmpodkx5TFFkOE1YUVZSc0p6c2JXWE0weUlXWkJFbjR0WXdLVTZjdEdzREJ0RHRvczFHS1U?oc=5",
+     "date": "2026-12-29",
+     "press": "이로운넷",
+     "related": [
+      "www.newsq.kr",
+      "퍼블릭뉴스통신"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "경기교육 인사",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 내년도 중등교사 임용후보자 제1차 합격자 발표 - 기호일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lOVBKSGlucy13b3NQT3ZIa2M5R1hpakxmN0xtd0FXM2RrNjhvaEZJNG9QYVBXSGdWY1pndi1namJDd0cxcHVmUTFSaThmYk0yd1o0RFNkdG1pREF5TnpqWVZpcWlDbVFFaThwZ1hTaw?oc=5",
+     "date": "2026-12-29",
+     "press": "기호일보",
+     "related": [
+      "피앤피뉴스",
+      "데일리안",
+      "월드장애인사랑뉴스",
+      "비욘드포스트",
+      "이뉴스투데이",
+      "Queen 이코노미퀸",
+      "하나뉴스",
+      "경기도교육청",
+      "경기헤드라인",
+      "누리일보",
+      "더글로벌타임즈",
+      "서울뉴스통신",
+      "시사파일",
+      "화성인터넷신문",
+      "더코리아",
+      "부천포커스",
+      "스포츠서울",
+      "더팩트",
+      "로이슈",
+      "화성저널"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "교육행정",
+   "note": null,
+   "items": [
+    {
+     "title": "경기교육청, 283개 BTL학교 '관리전환 행정업무 매뉴얼' 제작 - 아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3JLRXpWN0w0THZpRFQzTEFBRHVGMm9waDhwbXlzSFFjTE1uWGlpZFJxRWN2WW5fa25WdnBOblhIcDVIYWp0dHJqc2U4Wk83cURHMUU1Vk1WQzJIckx6QnRFZTZDQ0VseHZrUTBXREpMUTZjM3BMbU5ONjkwbU11MUd3?oc=5",
+     "date": "2026-12-29",
+     "press": "아시아경제",
+     "related": [
+      "매일일보",
+      "경기헤드라인",
+      "더글로벌타임즈",
+      "시사파일",
+      "웹이코노미",
+      "오늘뉴스",
+      "안전신문",
+      "뉴스후",
+      "경기도교육청",
+      "더코리아",
+      "시사앤피플",
+      "퍼블릭뉴스통신",
+      "내외뉴스통신",
+      "월드장애인사랑뉴스"
+     ]
+    },
+    {
+     "title": "여주교육지원청, 새해 58명 인사…행정실장 9명 새 얼굴·감사 라인 전면 교체 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91SnJTQXhsZHZhWGNTb3dCMEx6XzV2UUVZSjhpZE5xTVlBUDhXUmFUajdXRHFEMUpGRk5pQmQ2S1lRT0o0U3IzdkZycjNfSkNlSDdrWFF5MFlWb00?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "[신년사] 안민석 교육감 \"2027년은 '교권 회복·행정 업무 해방 원년'…교육의 새판 열 것\" - 컨슈머타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mMVM5ZUZwNHo1VEh1b1dCT3A3SUs4ZmdrZ2gyekVUYmhiNmo3MEdrelRUZDBSc0Nsak12RDAzckdwc3RuSDFROUdQQXdSQ3pRczItVEJCSm5Yb1RlNk8tRXBHQWxkcW9XOXc?oc=5",
+     "date": "2026-12-29",
+     "press": "컨슈머타임스",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "경기교육 AX·AI",
+   "note": null,
+   "items": [
+    {
+     "title": "[신년인터뷰] ⑨ 안민석 경기도교육감 \"초등 교내 AI 전면 금지 기준 논의\" - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FMlBoX1hFZlhpOWxCdDczVUZlVEtHNUplcVNhZ0JFMFcyNWpqcFB0YVA2RWR4TDE3NFdzcFVkaFNfN0t2VS04cS05aEd6ZHlhSG9fQ0hreHV2eEnSAWBBVV95cUxPM0lDTk90ZC1tWTRNWjNqTzduWFRMYUgxT3VGbnE4c1FENi00eFV3c0tmNldLaXhRUkVpQXJPN0ROT19qOVZlMURTN2FKMlpUdk0zZktnSExFZ3UtdGJWcXA?oc=5",
+     "date": "2026-12-29",
+     "press": "연합뉴스",
+     "related": [
+      "경인일보",
+      "OBS경인TV"
+     ]
+    },
+    {
+     "title": "경기도교육청, 경기도 중등교사 1차 합격 3593명…2차 시험 AI 부정행위 땐 최대 5년 응시 정지 - 경기타임스 e",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94YWdkS1NEUUVyQkhwWmhUa0VMYUdsNXp5TkNvRjRaU0VXenJCM0xpcFBMNWN3MUdJWjhyWEpLOHdoZVBSemxKVkZkTzg1MEgyUjNUMXpmYV85dkM2RjM1cWJqeDltUWxQRS1F?oc=5",
+     "date": "2026-12-29",
+     "press": "경기타임스 e",
+     "related": [
+      "천지일보"
+     ]
+    },
+    {
+     "title": "[신년사2027] 안민석 경기도교육감 “AI 시대 교육 새판 짠다”…경기교육대전환 추진 - 주간한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wc0hfV096UjgzS3UyejlSdElSS05fSThSMFdPeG1PcUtOQTRHbVlwdHI5OG9ObGloTG1kX3dLWmY2X3NVUDA0d0p5YUZxWm8zdGdBTkFsV05zM0ptYkNHUHpBZjNVak1UX1FYanBsWmLSAXRBVV95cUxNclRRbC1wZWRzc3hvRlhGTGlSTjMxZ0NmY2xQYVcxR2R4Q3c0bnRUSEw4ZmxhcmEteTZQV2ZlZkVxUm8wU3ZGSDhtNUQ0YmxzcHB5em9iZlJibGdjemtxTnAxaGRKaDlYWE5DRUZUTHREQk9vNA?oc=5",
+     "date": "2026-12-29",
+     "press": "주간한국",
+     "related": [
+      "OhmyNews"
+     ]
+    },
+    {
+     "title": "경기도의회 오남석 의원, 31개 시군 AI 인재양성 정책·교육 수요 점검 - 오늘뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9YQkpzd3Fqc2RoTU5DXzlwMVRFOWNyd2xHWXY2NF9TcHdpVjlEcEZNd2hHcTVtdGVhSVFyOGN2NTJlRU1R?oc=5",
+     "date": "2026-12-29",
+     "press": "오늘뉴스",
+     "related": [
+      "경인매일"
+     ]
+    },
+    {
+     "title": "안민석 경기교육감 “AI 시대 교육 대전환…초등 생성형AI 사용 제한” - 문화일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zWVhxczc4bHNqdUx5MGYwU1g1aXB3UFhvVEN3UUoyZElUdGFxUWRNU3p3Y1JoenBhanhBS01Hb3p5OURWWGFFbVNRNHdFNXpK?oc=5",
+     "date": "2026-12-29",
+     "press": "문화일보",
+     "related": []
+    },
+    {
+     "title": "안민석 경기교육감 “객관식 평가 시대 끝내야…AI 시대 교육 패러다임 바꿀 것” - 매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tWUdTN2ZaeHpWaUtYbnBNX2RaNk8tclhTS0pZSFkzNUZ1QmxtUHg5dWp1VkRERmltcmNvQ1FtQy1UMmEybnc?oc=5",
+     "date": "2026-12-29",
+     "press": "매일경제",
+     "related": []
+    },
+    {
+     "title": "안민석 교육감, 'HBM의 아버지' 김정호 교수 초청...AI 시대 교육혁신 모색 - 아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Q0dPT0dyeDZaVEVZRU81dTE3ZFk2WEtJZTBmU09LM0tKY29ocEE5NFVSUzVtWlBBUXZiUjhYRGROMG5wQUJCZ2NlQzlaR2VKZXliTUs1YzdfQQ?oc=5",
+     "date": "2026-12-29",
+     "press": "아주경제",
+     "related": []
+    },
+    {
+     "title": "안민석, 생성형 AI 초등학교선 금지·중고교선 제한적 허용 검토 - 노컷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0SWJlZ2I5UENkVThvRVRYQ0xBN1U1bGdZNjdNNkxvdnBCd3dvZTczQUFpQVNhd2dUaDhta3JaWDBoSmx5Y00tN2lac3FmVTh1UTZrdA?oc=5",
+     "date": "2026-12-29",
+     "press": "노컷뉴스",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육지원청 및 학교",
+   "note": null,
+   "items": [
+    {
+     "title": "안민석 경기교육감, 교육지원청 중심 행정체계 전환 추진…지역교육장 권한 강화 - 경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4MVg2MDc2clZBTzhHaDZfQV8zVUI2UWFlX2pOZlZKX1FKZ3JvRVlwRmloa3ptMm96MVlGVkdGem4zNTdXcGUzMkVodEpDTFFFbnNPY1FKNGEwdGNaYV82Zi1B?oc=5",
+     "date": "2026-12-29",
+     "press": "경기신문",
+     "related": [
+      "프레시안",
+      "국제뉴스",
+      "여성종합뉴스",
+      "월드장애인사랑뉴스",
+      "NSP통신",
+      "뉴스타운",
+      "비욘드포스트",
+      "신문고뉴스",
+      "더코리아",
+      "쿠키뉴스",
+      "경기도교육청",
+      "경기평화신문",
+      "누리일보",
+      "성남포커스",
+      "세계환경신문",
+      "웹이코노미",
+      "중앙뉴스타임스",
+      "코리아타임뉴스"
+     ]
+    },
+    {
+     "title": "동두천양주교육지원청, 학교폭력 예방 화해중재 성과 공유 나서 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hd1JwSERUYXRCRjJpRVNIcXl1OEZEYkllbGpCSEhBd2o3QktMNkd0VjVyWlMyQnNMVVlqUnNSNmtQMEZqYUlieU90RXRJMzc3UklhQlloa2R4WXM?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": [
+      "경기신문",
+      "경기도교육청",
+      "경기in",
+      "경기헤드라인"
+     ]
+    },
+    {
+     "title": "신설 화성교육지원청 어디로…서부권 교육 수요 증가에 입지 주목 - 아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oZHdzXzE5Qk5sdFNDa2hRamhSckVCaWxpZEFmR2k3SDN3TmdYVjVGcEJoVEpQN3VoU0p2VWFTcElvWXIxOS0yQTJoTjNBSVJkVTZyZU13SDh0WUxRWTFyV3ByNTkzUzNSd2N6OHFn?oc=5",
+     "date": "2026-12-29",
+     "press": "아시아투데이",
+     "related": [
+      "경기뉴스광장",
+      "서울일보",
+      "신아일보",
+      "매일일보"
+     ]
+    },
+    {
+     "title": "고양교육지원청, 한국관광공사와 손잡고 해외 학교 교류 문 연다 - www.ggmtoday.com",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SNGQyV24xSC1DYy0tT0VudkloekdDeVF2SUVfYlFxRW8zdUhfSGxkcXFtUW5vRnZWcVBIMHNRYk1vQklaZ09WaXNETm5MTjZVa0xlQk9wM2t1RE94RThhTDFnaFBSM3NhSU0w?oc=5",
+     "date": "2026-12-29",
+     "press": "www.ggmtoday.com",
+     "related": [
+      "뉴스파노라마",
+      "웹이코노미"
+     ]
+    },
+    {
+     "title": "안민석 경기도교육감, 화성오산교육지원청에서 1일 교육장 체험 - 뉴스미터",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFcFZsN3JkWUI2RWduZVZZd0Y0N00wbnYtbHZZbXJvanZmZTZUVXVzY1RJUXdRUUZBU1JZLXZma08wUkc0Ti0xVXFWV3RHQkJ4?oc=5",
+     "date": "2026-12-29",
+     "press": "뉴스미터",
+     "related": [
+      "아시아경제"
+     ]
+    },
+    {
+     "title": "“지역의 일터가 학생의 배움터로”…수원교육지원청·수원청년상인회, 업무협약으로 ‘벽깨기’에 나서 - 중앙뉴스미디어",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Zd05UTGhkSnF0VGFmaE11S2ZYdEZEQzhvWXl0MmE0Z3dxOUdtMFdxaldHaERZYWhPQnBJdTA4OTNxbGllOUd3VF9xT0JqS1JUdVhWTV9rZV9ISWlu?oc=5",
+     "date": "2026-12-29",
+     "press": "중앙뉴스미디어",
+     "related": [
+      "뉴스미터"
+     ]
+    },
+    {
+     "title": "동두천양주교육지원청, 교육장과 함께하는 특수교육 학부모 타운홀 미팅 개최",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387115",
+     "date": "2026-12-29",
+     "press": "경기도교육청",
+     "related": [
+      "경기뉴스원"
+     ]
+    },
+    {
+     "title": "가평교육지원청, 학생들의 꿈과 도전에 ‘특별한 산타’로 나섰다 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tZ1o1NGtmVkt4dHJlWHdmOUt2YlROZnF0dEdaQlplVzZqRk14bVpsNWNRNGVrelRVazhhQ2YtX29IU3NkSEo5QU1OOG5YdWFQSXZLdjdLLTBidUU?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "“대화·화해로 학교폭력 예방해요”… 고양 행신중, 교육부장관상 수상 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxaEVPVjFyek1lY0pCN2x3ZV9ScFVXVjdiMmg4NDlRLVlVOUg0bHcza0ZZeTVUb2F0TndsNkQtbjVBZzlPZmVqR09WeGFxZkctRzhpWEdlMlczVWc?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "조지영 안양시의원 “학교 밖 청소년 지원, 환경 개선·조기 연결 체계 구축해야” - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tMHhvNUVCd0FQc0NTVF9VSThZMnlISFJEVm1BcEVDMW1EZVp1aXVzbmw2VVBGZElaQW4wM01zNnlKSm5oNXd1TkdsTUJ5WlhGendXUGlwandIZ1U?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "시흥 학교급식 예비식 기부사업 디지털 관리체계 구축 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qZ0pSV0lMT2J4SDAzS09FVDVMU216elVDNWM0WmRseXJVR0s4ZXlTQzl0WkQ1V1dpS25yaHZsNVhRdko2UWhGWnNDbFpjZXN6LTktbl9qZlhaM2M?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "동두천양주교육지원청, 성인 문해교육 프로그램 재지정 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXaVl5WC1ERldfaURpT01YejZ5eWdNWXljVXNnOVRPbXIxaHRmUzdBOWlaU09EZmNzbTRXMktSdHEwejR6YldUSGZ4RlBURkNyYTR5d3J0aHJqejg?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "동두천양주교육지원청, 특수교육 학부모와 교육 현안 소통 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHTDB3R1lweDJxVXk3OFlOaE5rVXV6RkJDS2ttLUdKenpRX19fMTlmblZYQTNyVUVqVXFReXQxUVNSdGM1cjFsZTAyRUJYclp2ZU9XLWdXQnpLSEU?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "경기대, 2027학년도 신입생 977명 정시 모집…진로별 전형 고도화 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NZEN6cnY1UVh1WFVoZXhsWmxmVS1KOGRrbFBoNWRZZC1fdHE0SmRjYktVaDMybm9mRVJJVm9FbkoycGVRZGZzVllqN3hacjJDc3NQaDRKNmRoSGc?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    },
+    {
+     "title": "하루 100원씩 모아 12년째 나눔…수원 학생 희망 전한 ‘일백장학회’ - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZEtEWV92MHphdG1EM0MxUHdIekQtRjFVZG80a1FWVFE3Ql92V19kT09jTS05OHNIVkFkbzNZVE51b3l3QlBtb2g0aFZGMlQtY1lpQWJWZzlmZXM?oc=5",
+     "date": "2026-12-29",
+     "press": "경기일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "경기교육 이런일이",
+   "note": null,
+   "items": [
+    {
+     "title": "안민석 경기도교육감, '전지적 교육장 시점'서 교육지원청 중심 행정 제시 - 매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53TnJrSFlfNFQ0ME1jOGdUUzZkVTNFU3hkdVBwdkRuc3otblNGcXJsVDdybjYtd2Q3bzhLZGNJZGlXdHJocVRMU29sRmRjekFNWHhpWDBHb1psc1lYM2NFVWhtQzQ?oc=5",
+     "date": "2026-12-29",
+     "press": "매일일보",
+     "related": []
+    },
+    {
+     "title": "‘당근’에 사진 올라간 성남 사립고 교사…치료 권고에도 병가 처리 논란 - https://www.newscenterkorea.com/",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WVWJ4a0xUTFphOUFHMDgwb0lSWGVHSlJ1LVdBMndCaDdZdFBLMllaRHRxRmdmVThQRUQ2SmJ5RmFxcjZtUjlHZ2xDUHVLZENqOUdDd0RPQ0ItUmp4YWo3bHVfcEpBRV8zWUdoSjJqUm92QQ?oc=5",
+     "date": "2026-12-29",
+     "press": "https://www.newscenterkorea.com/",
+     "related": []
+    },
+    {
+     "title": "[늘어나는 학생, 멈춰 선 지원] 3. 특수교육 인력난에 갈등까지…경기 학교 현장 '이중고'",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340442",
+     "date": "2026-12-30",
+     "press": "인천일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육계",
+   "note": null,
+   "items": [
+    {
+     "title": "교육부, 교권 보호 전담기구 신설…서논술 평가 활성화 기구도(종합) - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13LTRsd3U4OTBZTlllbGwxXzZWOWxVRlFZM0R4ODJmWHFvNERZZ0lNd2xnNmNRVGlPYTZaMGFTYVBwdWc0SlFLdm5RWWVFUnFheVVrblJkSE9MQnPSAWBBVV95cUxNYVVSRnUyN0tpSnpCVGt6c1RWV19Ea3RKR0NmRTBUUkp0c2FHTHduZUNLNk13LUJ6RlRDdUJkU3ctSmJLUFhYUU4ybzh1QS0xMUoxYWpER3FsLUllWEpHZGw?oc=5",
+     "date": "2026-12-29",
+     "press": "연합뉴스",
+     "related": [
+      "경기일보",
+      "이슈에디코",
+      "뉴스핌",
+      "MBC 뉴스",
+      "news.sbs.co.kr",
+      "스페셜타임스",
+      "서울경제",
+      "퍼블릭타임스"
+     ]
+    },
+    {
+     "title": "교육부 \"靑, 대학 총장들에 학생총회 저지 공문 발송은 '가짜뉴스'\" - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAydW8xTGJXVHBIRGh5UXU5ejFKS2trNUFKRUtSZkhNODlVX3pYM1FORk1DTVVKRXJ5clNiVUM3LVdHamRhTEwydzNIOTJ3anZmaW81RUpydmFOUQ?oc=5",
+     "date": "2026-12-29",
+     "press": "뉴스1",
+     "related": [
+      "Queen 이코노미퀸",
+      "머니투데이",
+      "더팩트",
+      "대전일보",
+      "에듀프레스",
+      "뉴스핌",
+      "국민일보",
+      "한국일보"
+     ]
+    },
+    {
+     "title": "[신년사] 정근식 교육감협의회장 \"지방교육자치의 가치 지킬 것\" - 연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yalpQTzZIcy1YNDB6eERnZWpzM3R2TnI1WThmbW9xa05aRHZaYWdyc0ZCbWdNc0dHNDk0YjQtY1RjSTFTSmJaN2l1d3EzQWQ5Wi01SFBZdTBxXzDSAWBBVV95cUxOdkM2RXQwVlprY1NwZG1EMWgxWGgxVWMxVC1JbVVVU1Q4cUdiQWN3ZDFoWG1ubFZSb3VTRmdBZmNfdk0xMUdHQkpSWDk2Y0hQMjRVRnNhX0wtU2dNTlRJRDk?oc=5",
+     "date": "2026-12-29",
+     "press": "연합뉴스",
+     "related": [
+      "뉴시스",
+      "뉴스1",
+      "뉴스핌",
+      "헤럴드경제",
+      "더팩트",
+      "인천신문",
+      "자치의정브리핑"
+     ]
+    },
+    {
+     "title": "교육부, '교권보호' 전담조직 신설…학교폭력·자살 대응 통합 - 뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QWjZXaV92T3ViSTNHRWdSSlhQMzlBS1hMdlBCVDl1TWJhanBhbFk0OGVaenlRTUt2LWdwOGg0QzV4WHdqMUVyRDdyMkJkRkNabjJtOG5sM1BFZ1QtbVpUStIBeEFVX3lxTE90MHpGNDFrQ1B4VW1YNEdBTnZFbVRGUjVxbjh6empCVWZQeVVTanFjRVNlMEhfOWs3QTdZX0tsRktQdExTLUNmT2pIOVVCZzk1eDN3VnRVNDRCTnE1bzc5aXUxYVN6eVZIb0hWOEdmNmY3UEtBal91Sw?oc=5",
+     "date": "2026-12-29",
+     "press": "뉴시스",
+     "related": [
+      "서울신문",
+      "KBC광주방송",
+      "충청신문",
+      "한국교육신문",
+      "머니투데이",
+      "대학IN"
+     ]
+    },
+    {
+     "title": "과기정통부·교육부, 안전한 학교 생성형 AI 활용 가이드 배포 - 디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJWU1nZ2pkd0NadGxMQi1RR19XQTVHQVAtWlNuRU0yd3VhOWJXdnRtQzgtYnZtQmNxeE9oRU42QmVzUlpNTnIwWndhYnBCQ3JKZzdkSXMyd0J4bng4V1FqWXJuNFNRd0RKWXZETFptb0g2WmM?oc=5",
+     "date": "2026-12-29",
+     "press": "디지털투데이",
+     "related": [
+      "한국미디어창업뉴스",
+      "교육언론[창]",
+      "누리일보",
+      "리더스타임즈",
+      "디지털포용뉴스",
+      "CWN"
+     ]
+    },
+    {
+     "title": "[포토] 충남교육청, 천안 지역 중학교 교육 활동 보호 주체 숙의 토론회 개최 - 충남일보",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xT1NMNGtvN0dTWmpERlJNOVE4VE5LVWx3Q0FpeXZ6cU1oNDZnaUhKbXhPSG1pQ2dVRXlqQlQ5d01XUnZPRlpQUXZsd1pTcVMzS1JteDFsckdKdmloaHdPckFFXzBkTllfQURsZ0FUQXpQRHM?oc=5",
+     "date": "2026-12-29",
+     "press": "충남일보",
+     "related": [
+      "타파인",
+      "충청매일",
+      "www.briefingcc.com",
+      "뉴스홈",
+      "금강일보"
+     ]
+    },
+    {
+     "title": "핵심 빠진 '국가 10년 교육 청사진'",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340443",
+     "date": "2026-12-30",
+     "press": "인천일보",
+     "related": [
+      "헤럴드경제",
+      "삼다일보",
+      "제민일보",
+      "EBS",
+      "YTN 사이언스"
+     ]
+    },
+    {
+     "title": "당진교육지원청, 2027년 1월 1일 자 지방공무원 전출 직원 이임식 개최 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wYU9WQU8tWnF3Qm5UbGozemNJU0ZXZ3B4d3JtMEhWUXNya3N5Q2g5eWlHcml5Vmk2YXRuRVRYa3F1eXMtX0VmZmpkR2ZldlR5MjJDckV3ODNiMGxvZGs4eU84UQ?oc=5",
+     "date": "2026-12-29",
+     "press": "경기뉴스원",
+     "related": [
+      "경기종합뉴스",
+      "뉴스미터",
+      "타임뉴스",
+      "뉴데일리 충청세종"
+     ]
+    },
+    {
+     "title": "서산경찰서, 청소년 목소리로 학교폭력 예방 해법 찾는다 - 중도일보",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2VFJVSEl1QzUwWlExMGRybkt4clRoNFBpN1M4NXRkY1E5TVVYWGVHTllkRWtXU3hTTmMycDR4djJfODVMMV8xOFVZMUs2dTVnZER6b2tvYmg5MEMySzdDS0J1aw?oc=5",
+     "date": "2026-12-29",
+     "press": "중도일보",
+     "related": [
+      "투데이충남",
+      "서산포스트",
+      "충남일보",
+      "대전일보"
+     ]
+    },
+    {
+     "title": "천안교육지원청, 신부동 일대 학년 말 유관기관 합동 교외생활지도 실시 - m.ctnews.kr",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHRVEzczBWejBqMlVaUEJNTXl1N0FiTHRhWHMzakZEYWhXZjA3S0pId0tudVFOTVhuTEdyNERSSHlzZG5tM1NvelBuVXRvRFNu?oc=5",
+     "date": "2026-12-29",
+     "press": "m.ctnews.kr",
+     "related": [
+      "중도일보",
+      "뉴스티앤티",
+      "엠뉴스"
+     ]
+    },
+    {
+     "title": "김희정 교육위원장, 대입 개편 빠진 국가교육발전계획 반쪽짜리 국교위에 유감 표명 - 글로벌경제신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXX2FHakZBcFpEbjY4cXBuZ250RVhVV3o2emIzMnkyWTJqREd3ZnI1ZEM3Z1N2R3VKMElvM0NNS3BJLUI4WE5qSkJDWl9GdUtoQWc4Wjh2WWtHOHVHNVNja0lWS29wMGUyN1djVdIBcEFVX3lxTE05Ti1nOFJxeFRJbHJUSUxua0FYMGdITWdIV2ViYy1aamE1OEdtLXdQNHQtZVUxQ19iZTEwbW5vVlYzQmRDc0hoeVJ4dXd2d3JoZG00VmFFSjV0VWRyVlBKR2M4U29QWDVpSDhTZkI3SDM?oc=5",
+     "date": "2026-12-29",
+     "press": "글로벌경제신문",
+     "related": [
+      "한국대학신문",
+      "브레이크뉴스",
+      "일간투데이"
+     ]
+    },
+    {
+     "title": "‘2026 어린이집 모범 교직원’ 25명 표창 수여식 - 경인일보",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0ZEJla0F1N005QTUxTE1yMnBJRkhHSWdKVW9MclZIbG1nak9kcE9qM1RGU3EwN1VYQzJJbDBFc19XRV94R1ljelRNa2Iwdzk2T1E?oc=5",
+     "date": "2026-12-29",
+     "press": "경인일보",
+     "related": [
+      "경기신문",
+      "뉴스미터"
+     ]
+    },
+    {
+     "title": "보은교육지원청, 2026년도 4분기 청렴 및 친절 우수직원 표창 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04ODBmVXRzQWdOWV8wamZYNGRRU010QVZ0SDhmcUdsSHZ4M2NnbEFLaG45ekQ2X0N4Yzh1aGNMQXBjLWpsblJabmxXSUlmS0x5UXBheVBHdE4tVXk1aTZtVlFqRQ?oc=5",
+     "date": "2026-12-29",
+     "press": "경기뉴스원",
+     "related": [
+      "아이뉴스24",
+      "국제뉴스"
+     ]
+    },
+    {
+     "title": "대전시교육청, ‘현장 체감형 교직원 업무경감’ 실현 위한 정책 협의회 개최 - 경기뉴스원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yeERmSzRYY3pSVEhNSDZJVHhoZEtKS2tyRXVaS01aT2c0MkRXb1d3eVIzcVE5SEc4MmN0RC1vckN0WlJ1ZWt6MTFDLWEtcWMzbmtfZVBYN3JHV1lxNmhrZ1dEcw?oc=5",
+     "date": "2026-12-29",
+     "press": "경기뉴스원",
+     "related": [
+      "타임뉴스",
+      "뉴스미터"
+     ]
+    },
+    {
+     "title": "국립공주대 사범대학 교육부 '2027년 교육실습 운영 역량강화 사업' 중등 주관기관 선정.. 전국 중등 교원양성기관 유일 - 베리타스알파",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13dkJzQUpOOXpfU0FHOVVXR05Qbko4cmVsTmkzY2pCVDBFWEZCUWxOX2N3QmlsdWo2bHh4OERWcFVpYVF1OWt4VkZlbVp2Wmg2cmRfMHZYYXJGa0Rra0c2RVBFWW52YzliYTlJcw?oc=5",
+     "date": "2026-12-29",
+     "press": "베리타스알파",
+     "related": [
+      "글로컬타임스",
+      "브레이크뉴스"
+     ]
+    },
+    {
+     "title": "인하대, 수도권 최대 규모 학생총회…95.7% 찬성으로 ‘조희대 탄핵 규탄’ 결의 - 경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80SWdMZnN3TS1LOC1Ic2htalFrVTNFaWYxSnE0SElOclEtazhEdG1Wb2Q3Q09yNnh6LXdLYUZYS2FXSmw1b0VvZFJZMkpGem41RnljTGZNY2x5cnM?oc=5",
+     "date": "2026-12-30",
+     "press": "경기일보",
+     "related": [
+      "인천일보",
+      "한국일보"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "사설 및 칼럼",
+   "note": null,
+   "items": [
+    {
+     "title": "[신종수 칼럼] 올해 최고의 뉴스는 대학생들 재발견 - 국민일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBORm9OR3UzOFFUUVRUTmlKSVBwWXlTU3dmZ1M3THRBSTZHUjdQb28wWU0xbW1oekZPdTRQYzgwRGlqMFhRS2pXdFdoNFQyOGU0Z2tHQ25zbG8?oc=5",
+     "date": "2026-12-29",
+     "press": "국민일보",
+     "related": []
+    },
+    {
+     "title": "[팔면봉] 與 대표 “탄핵 기각, 내 거취와 무관”, 그의 형 “학생 시위 배후에 美·재계”. 외",
+     "url": "https://www.chosun.com/opinion/palmyeonbong/2026/12/29/DTEGQHBB3BAQ5KKA7Q3JAJSBNA/",
+     "date": "2026-12-29",
+     "press": "조선일보",
+     "related": []
+    },
+    {
+     "title": "[사설] 교육 대계 청사진서 ‘대입’ 빠져… 국교위 1년간 뭘 했나 - 한국일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xRnBKS2RXaEZKVUhTUU9xb2lNZnVFamZqZUM2YzkxUU5zczFjQUROSmQ0ODMxLUhNWF9rVy14OUIyd2g4QWhIVG1ZLXhGa1ZRdW53bW5ITjNJaWh6S0gtMHFXVVRPU0JOaTJUdnJ30gFzQVVfeXFMTjYxa3RUMS1ibHVvMUdvdkZleTZOb01LQmRXYlAwSEo5TkVVZTVmUFlBcklERVpINEViTVVUX3Jmd1p4ZlRJdFdXamh3OEV3ZlIzU2d2SnNrOWNFR19FUlA3SENGU0NvSHY5WGt2QlIzeEtBUQ?oc=5",
+     "date": "2026-12-29",
+     "press": "한국일보",
+     "related": []
+    },
+    {
+     "title": "[기고] 안민석 경기도교육감, 2027년 신년사 - https://www.newscenterkorea.com/",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUHFFWlpzd2x0R0tmcFNZVDIyRVZiMEJUZ2RTX3dHV0RITEFtVE4xU0R0QkF6bTM0TU50RmhZYlFDRWJpZ21zdmk1Zkt1aERPSHZiU2ZMSE1VajdFdEMwbTU0NWxmNWJNaTZ1blVNb0RKQQ?oc=5",
+     "date": "2026-12-29",
+     "press": "https://www.newscenterkorea.com/",
+     "related": []
+    },
+    {
+     "title": "[데스크칼럼] 국가교육위원회의 존재 이유 - 뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hM2YwV1pvajV0NWtaRmpBeFJxSjhpZEp2aTZ3MXV5Z0FtcmF5eE81a0gtMy1PbEN0dG42dmpSckQySDVmN2RyNGtWLUpmb3NCNnF1TkwtLVZsQQ?oc=5",
+     "date": "2026-12-29",
+     "press": "뉴스1",
+     "related": []
+    },
+    {
+     "title": "[기고] 학교가 사라지면 원도심 미래도 사라진다",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340425",
+     "date": "2026-12-30",
+     "press": "인천일보",
+     "related": []
+    },
+    {
+     "title": "[열린세상] 학생총회가 우리에게 던지는 질문 - 서울신문",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFJFVGo5UzA4WHpvVDFNTVdubWxTN0JEUVlCSnpDbVk0dkxzSmwyRkRRRGhQMy1oWTctVHRFdGEtbjEzUlhQYjFlQ1FNZ0JycEVybHIzSXZDLThZRldhZVZBa1Q2LVo5QzFHUEt5aXl2d21ZV0oyb1RqYjZNMDhmNFduUTVxZkU?oc=5",
+     "date": "2026-12-30",
+     "press": "서울신문",
+     "related": []
+    },
+    {
+     "title": "[사설] 엄중한 시기, 교육부 수장까지 공백 - 경북신문",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YRHRSZjVKNHV6ejQ4QUlnaEs2b0l3MWpCVmpkSk1lUEt4a3dvMUhtd0FvRGRfOWZaNkZBNWtKZ0ZxNXJudVNCMlFhMjNaUU5WN2pfTk5ST0U?oc=5",
+     "date": "2026-12-30",
+     "press": "경북신문",
+     "related": []
+    }
+   ]
+  }
+ ],
+ "briefing": {
+  "summary": "BTL 관리전환 매뉴얼 배포와 교육지원청 중심 개편 추진.",
+  "points": [
+   {
+    "text": "경기교육청, BTL 학교 관리운영 만료 대비 행정 매뉴얼 제작·배포함.",
+    "why": "시설 및 계약 업무 참고",
+    "refs": [
+     {
+      "title": "경기교육청, 283개 BTL학교 '관리전환 행정업무 매뉴얼' 제작",
+      "press": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3JLRXpWN0w0THZpRFQzTEFBRHVGMm9waDhwbXlzSFFjTE1uWGlpZFJxRWN2WW5fa25WdnBOblhIcDVIYWp0dHJqc2U4Wk83cURHMUU1Vk1WQzJIckx6QnRFZTZDQ0VseHZrUTBXREpMUTZjM3BMbU5ONjkwbU11MUd3?oc=5"
+     },
+     {
+      "title": "경기 BTL 학교 283곳 관리운영 순차 만료…전환 매뉴얼 배포",
+      "press": "뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tcnQzc1RiTUhnZVVtME4wVTE3N1hzcDczQUY5Mkd0b0R4YmdIWDc1X3JUVjVsMEsyY1FvRGF3UmlvWTg5Q0pHcklvSG9iVU9FbDUyV3d6M05DOW01RUUyN9IBeEFVX3lxTFBEeU0ydHp5dnFIdlIxWnNIVTR3T0tiQ1JmUGNueV9SU0tZNkRGY0FDR3kwNkNpSnNlOEtwZUF0VGxIS1FuSjhXUXdxYWRJbGtpR1A1WGhoZDJjd01MT1VSa1FmUDQwNHJlVmtZUmJUOUs4eFJDajlUUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "안민석 교육감, 교육지원청 중심 행정체계 전환 및 권한 강화 추진함.",
+    "why": "조직 개편 동향 확인",
+    "refs": [
+     {
+      "title": "[에듀뷰] 안민석 “지역교육청에 힘 실어야”…경기교육 행정체계 전환 예고",
+      "press": "쓰담미디어",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tSXpGVlo1MVF5QXNuTU1aNjMxdWRHV2oxZFVuT24zNXhoSXhVN2QyZ2MwWVd0cmotVUV2NFdwR2RDQ2ctcy1IcjNqeVVZQW9CRjNDZzFjdVFKNExQMGR5cW9CaDU5aU0?oc=5"
+     },
+     {
+      "title": "안민석 경기교육감, 교육지원청 중심 행정체계 전환 추진…지역교육장 권한 강화",
+      "press": "경기신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4MVg2MDc2clZBTzhHaDZfQV8zVUI2UWFlX2pOZlZKX1FKZ3JvRVlwRmloa3ptMm96MVlGVkdGem4zNTdXcGUzMkVodEpDTFFFbnNPY1FKNGEwdGNaYV82Zi1B?oc=5"
+     }
+    ]
+   },
+   {
+    "text": "여주교육지원청, 행정실장·감사 라인 포함 58명 새해 인사 단행함.",
+    "why": "인사 동향 참고",
+    "refs": [
+     {
+      "title": "여주교육지원청, 새해 58명 인사…행정실장 9명 새 얼굴·감사 라인 전면 교체",
+      "press": "경기일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91SnJTQXhsZHZhWGNTb3dCMEx6XzV2UUVZSjhpZE5xTVlBUDhXUmFUajdXRHFEMUpGRk5pQmQ2S1lRT0o0U3IzdkZycjNfSkNlSDdrWFF5MFlWb00?oc=5"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ },
+ "audio": {
+  "file": "audio/2026-12-30.mp3?v=1798583649",
+  "sec": 149,
+  "script": [
+   "지은: 12월 30일 수요일 경기교육 주요 뉴스입니다.",
+   "민호: 첫 소식입니다. 경기도교육청이 283개 BTL 학교의 관리운영 만료에 대비해 관리전환 행정업무 매뉴얼을 제작해 배포했습니다.",
+   "지은: 학교 현장의 행정 부담을 덜어주는 조치가 될 것으로 보입니다. 다음으로 안민석 교육감이 교육지원청 중심의 행정체계 전환과 지역교육장 권한 강화를 추진합니다.",
+   "민호: 네, 안 교육감은 화성오산교육지원청에서 1일 교육장 체험을 하며 지역교육청에 힘을 실어야 한다고 거듭 밝혔습니다.",
+   "지은: 교육지원청 인사 소식도 있습니다. 여주교육지원청이 새해를 맞아 58명 규모의 인사를 단행하며, 행정실장 9명을 새로 배치하고 감사 라인을 전면 교체했습니다.",
+   "민호: 이어서 시험 소식입니다. 경기도교육청이 내년도 중등교사 임용후보자 제1차 합격자 3593명을 발표했습니다.",
+   "지은: 이번 2차 시험에서 에이아이를 활용한 부정행위가 적발될 경우 최대 5년 동안 응시가 정지된다는 안내도 함께 나왔습니다.",
+   "민호: 에이아이 교육 방향에 대한 관심도 높습니다. 안민석 교육감은 신년 인터뷰 등을 통해 에이아이 시대 교육 대전환을 예고했는데요.",
+   "지은: 특히 초등학교에서는 생성형 에이아이 사용을 금지하거나 제한하고, 중고등학교에서는 제한적으로 허용하는 기준을 검토하고 있다고 밝혔습니다.",
+   "민호: 객관식 평가 시대를 끝내고 에이아이 시대에 맞는 교육 패러다임으로 바꾸겠다는 구상입니다.",
+   "지은: 아울러 안 교육감은 신년사에서 2027년은 교권 회복과 행정 업무 해방의 원년이라며 경기교육의 새판을 열겠다고 강조했습니다.",
+   "민호: 지역 교육계 소식도 있습니다. 서부권 교육 수요가 늘어나면서 신설되는 화성교육지원청의 입지가 어디로 정해질지 주목받고 있습니다.",
+   "지은: 교육부 소식으로는, 학교폭력과 자살 대응을 통합하고 교권을 보호하기 위한 전담조직과 함께 서논술 평가 활성화 기구를 신설한다는 내용이 있습니다.",
+   "민호: 언론 사설에서는 국가 10년 교육 청사진에서 대입이 빠졌다며 국가교육위원회가 1년 동안 무엇을 했는지 묻는 사설이 실렸습니다.",
+   "지은: 특수교육 인력난과 갈등으로 경기 학교 현장이 이중고를 겪고 있다는 기사도 눈에 띕니다.",
+   "민호: 오늘 전해드린 소식의 자세한 내용은 경기교육 뉴스 페이지에서 확인해 보시기 바랍니다.",
+   "지은: 오늘도 안전하고 활기찬 하루 보내시기 바랍니다. 고맙습니다."
+  ],
+  "model": {
+   "script": "gemini-flash-latest",
+   "voice": "gemini-3.1-flash-tts-preview"
+  }
+ }
+}
