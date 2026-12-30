@@ -1,0 +1,272 @@
+{
+ "issue": "2026-12-31",
+ "built_at": "2026-12-31T07:33:48+09:00",
+ "sections": [
+  {
+   "name": "주요언론 헤드라인",
+   "note": null,
+   "items": [
+    {
+     "press": "경향신문(서울)",
+     "title": "김정은 “아직도 트럼프에 좋은 감정”",
+     "url": "https://n.news.naver.com/article/newspaper/032/0003492353?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "국민일보(서울)",
+     "title": "쿠바 공습 본 金, ‘ICBM 실전배치’ 공개",
+     "url": "https://n.news.naver.com/article/newspaper/005/0001894398?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "동아일보(서울)",
+     "title": "트럼프 쿠바 공습 틈타… 김정은 ‘핵질서’ 흔들기",
+     "url": "https://n.news.naver.com/article/newspaper/020/0003773669?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "서울신문(서울)",
+     "title": "청년이 새로 쓴 ‘2026 공정학개론’[뉴스 프리즘]",
+     "url": "https://n.news.naver.com/article/newspaper/081/0003713648?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "세계일보(서울)",
+     "title": "“美, 핵지위 존중하라”… ‘대화조건’ 건 김정은 [한반도 비핵화 먹구름]",
+     "url": "https://n.news.naver.com/article/newspaper/022/0004186998?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "조선일보(서울)",
+     "title": "100개 대학서 ‘탄핵 규탄 학생총회’... 좌·우도 영·호남도 한목소리",
+     "url": "https://n.news.naver.com/article/newspaper/023/0004018509?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "중앙일보(서울)",
+     "title": "尹정부 ‘YTN 민영화’ 뒤집었다…유진이엔티 최대주주 지위 박탈",
+     "url": "https://n.news.naver.com/article/newspaper/025/0003576383?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "한겨레(서울)",
+     "title": "북-미 대화 여지 둔 김정은, 한국엔 “배척 대상”",
+     "url": "https://n.news.naver.com/article/newspaper/028/0002839255?date=20261231",
+     "approx": false
+    },
+    {
+     "press": "한국일보(서울)",
+     "title": "이 대통령, 공소청 이끌 검찰총장 후보자에 이정현 공소청 차장 지명",
+     "url": "https://n.news.naver.com/article/newspaper/469/0000974524?date=20261231",
+     "approx": false
+    }
+   ]
+  },
+  {
+   "name": "경기도교육청",
+   "note": null,
+   "items": [
+    {
+     "title": "경기도교육청, 학생이 시작한 폰프리, 함께 만든 변화",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387335",
+     "date": "2026-12-30",
+     "press": "경기도교육청",
+     "related": []
+    },
+    {
+     "title": "경기도교육청성남도서관, 책으로 만나는 경기교육 ‘벽깨기’",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387257",
+     "date": "2026-12-30",
+     "press": "경기도교육청",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 사립교원 권익 보호 해법 찾기...현장 실태부터 법령까지 종합 분석",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387253",
+     "date": "2026-12-30",
+     "press": "경기도교육청",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, G마크 우수축산물 학교급식 ‘종이 없는 검수’ 전면 시행",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387251",
+     "date": "2026-12-30",
+     "press": "경기도교육청",
+     "related": []
+    },
+    {
+     "title": "경기도교육청, 2027년 생활임금 12,990원 결정",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387249",
+     "date": "2026-12-30",
+     "press": "경기도교육청",
+     "related": []
+    },
+    {
+     "title": "“양성평등, 학교의 일상이 되다” 경기도교육청, 자율실천학교 우수 운영교 25교 선정",
+     "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387139",
+     "date": "2026-12-30",
+     "press": "경기도교육청",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육지원청 및 학교",
+   "note": null,
+   "items": [
+    {
+     "title": "수리고 김도환·최소은, 경기도협회장배 스노보드 남녀고등부 동반 우승",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363746593",
+     "date": "2026-12-31",
+     "press": "중부일보",
+     "related": []
+    },
+    {
+     "title": "성수석 시장 “이천 과학고 설립 의지 없다” 비판…개교 2030년 미정",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340514",
+     "date": "2026-12-31",
+     "press": "인천일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "경기교육 이런일이",
+   "note": null,
+   "items": [
+    {
+     "title": "김일중 경기도의원, “이천과학고 부지 변경은 중단 자초”...“아이들 미래 막는 독단행정”",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363746610",
+     "date": "2026-12-31",
+     "press": "중부일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "교육계",
+   "note": null,
+   "items": [
+    {
+     "title": "[사랑이 닿은 자리] 마음 돌봄이 필요한 그룹홈 아동·청소년과 종사자에게 닿은 사랑",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363746628",
+     "date": "2026-12-31",
+     "press": "중부일보",
+     "related": []
+    },
+    {
+     "title": "아동학대 의혹으로 계약 해지된 인천 초교 교사…‘부당해고’ 판정에 학부모 반발",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363746620",
+     "date": "2026-12-31",
+     "press": "중부일보",
+     "related": []
+    },
+    {
+     "title": "인하대 학생 서포터즈 츠나G “G20 정상회의 최적지는 인천”",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340562",
+     "date": "2026-12-31",
+     "press": "인천일보",
+     "related": []
+    },
+    {
+     "title": "[문화산책] 숭의에서 문학으로, 그리고 미래로",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340551",
+     "date": "2026-12-31",
+     "press": "인천일보",
+     "related": []
+    },
+    {
+     "title": "[늘어나는 학생, 멈춰 선 지원] 4. 특수교사에게 책임만큼 권한과 지원을 (끝)",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340535",
+     "date": "2026-12-31",
+     "press": "인천일보",
+     "related": []
+    }
+   ]
+  },
+  {
+   "name": "사설 및 칼럼",
+   "note": null,
+   "items": [
+    {
+     "title": "[교육 돌아보기]대학 간판이 평생의 성적표가 아닌 청년을 꿈꾸며",
+     "url": "https://www.khan.co.kr/article/202612302001005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=opinion_news",
+     "date": "2026-12-30",
+     "press": "경향신문",
+     "related": []
+    },
+    {
+     "title": "[이수정칼럼] 교육감의 통고권자 지정을 반대한다",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363746544",
+     "date": "2026-12-31",
+     "press": "중부일보",
+     "related": []
+    },
+    {
+     "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
+     "url": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
+     "date": "2026-12-31",
+     "press": "조선일보",
+     "related": []
+    }
+   ]
+  }
+ ],
+ "briefing": {
+  "summary": "학교급식 검수 방식 개선 및 생활임금 결정 사항을 확인해야 함.",
+  "points": [
+   {
+    "text": "경기도교육청, G마크 우수축산물 학교급식 '종이 없는 검수' 전면 시행함.",
+    "why": "급식 검수 절차 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, G마크 우수축산물 학교급식 ‘종이 없는 검수’ 전면 시행",
+      "press": "경기도교육청",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387251"
+     }
+    ]
+   },
+   {
+    "text": "경기도교육청, 2027년 생활임금을 12,990원으로 결정함.",
+    "why": "노무·임금 기준 확인",
+    "refs": [
+     {
+      "title": "경기도교육청, 2027년 생활임금 12,990원 결정",
+      "press": "경기도교육청",
+      "url": "https://www.goe.go.kr/goe/na/ntt/selectNttInfo.do?mi=10102&bbsId=1922&nttSn=2387249"
+     }
+    ]
+   }
+  ],
+  "by": "ai",
+  "model": "gemini-flash-latest"
+ },
+ "audio": {
+  "file": "audio/2026-12-31.mp3?v=1798670394",
+  "sec": 155,
+  "script": [
+   "지은: 12월 31일 목요일 경기교육 주요 뉴스입니다.",
+   "민호: 먼저 에이아이 브리핑으로 주요 소식 전해드립니다. 학교급식 검수 방식 개선과 생활임금 결정 사항이 있습니다.",
+   "지은: 경기도교육청이 G마크 우수축산물 학교급식에 대해 '종이 없는 검수'를 전면 시행합니다. 급식 검수 방식이 한층 개선될 것으로 보입니다.",
+   "민호: 또한 경기도교육청은 2027년 생활임금을 12,990원으로 결정했습니다.",
+   "지은: 이어서 도교육청 주요 기사 살펴보겠습니다. 학생들의 자발적인 실천을 다룬 '학생이 시작한 폰프리, 함께 만든 변화' 소식이 눈에 띕니다.",
+   "민호: 경기도교육청은 사립교원의 권익 보호 해법 찾기에도 나섰습니다. 현장 실태 파악부터 관련 법령까지 종합적으로 분석하고 있습니다.",
+   "지은: 학교 현장의 양성평등 문화 확산 소식도 있습니다. '양성평등, 학교의 일상이 되다'를 슬로건으로 자율실천학교 우수 운영교 25교를 선정했습니다.",
+   "민호: 경기도교육청성남도서관에서는 책으로 만나는 경기교육 '벽깨기' 소식을 전해왔습니다.",
+   "지은: 지역과 학교 소식입니다. 스포츠 분야에서 기쁜 소식이 들어왔는데요. 수리고 김도환, 최소은 학생이 경기도협회장배 스노보드 남녀고등부에서 나란히 동반 우승을 차지했습니다.",
+   "민호: 지역 교육 현안도 있습니다. 성수석 시장이 이천 과학고 설립 의지가 없다며 비판하고 나섰는데요, 개교 2030년이 미정이라는 소식입니다.",
+   "지은: 이와 관련해 김일중 경기도의원은 이천과학고 부지 변경은 중단을 자초하는 것이며, 아이들 미래를 막는 독단행정이라고 비판했습니다.",
+   "민호: 교육계 기사로는 특수교육 현장의 목소리를 다룬 '특수교사에게 책임만큼 권한과 지원을'이라는 기사가 실렸습니다.",
+   "지은: 아동학대 의혹으로 계약 해지된 인천 초등학교 교사에 대해 부당해고 판정이 나오며 학부모들이 반발하고 있다는 소식도 전해졌습니다.",
+   "민호: 한편 마음 돌봄이 필요한 그룹홈 아동·청소년과 종사자에게 온정을 전한 '사랑이 닿은 자리' 기사도 눈길을 끕니다.",
+   "지은: 사설과 칼럼 코너에서는 '교육감의 통고권자 지정을 반대한다'는 내용의 이수정 칼럼이 실렸습니다.",
+   "민호: 또한 '대학 간판이 평생의 성적표가 아닌 청년을 꿈꾸며'라는 교육 돌아보기 칼럼도 소개되었습니다.",
+   "지은: 오늘 전해드린 내용의 자세한 기사는 뉴스 페이지에서 직접 확인해 보시기 바랍니다.",
+   "민호: 한 해를 마무리하는 오늘, 차분하고 뜻깊은 하루 보내시기 바랍니다. 청취해 주신 여러분 고맙습니다."
+  ],
+  "model": {
+   "script": "gemini-flash-latest",
+   "voice": "gemini-3.1-flash-tts-preview"
+  }
+ }
+}
